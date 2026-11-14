@@ -1,0 +1,35 @@
+# 장 사이 간주 배치표 (가안, 2026-11-14). 열: 자리 → 곡(cue) → 근거(그 장 마지막 장면 / 다음 장 첫 장면)
+# 자리: open = 1장 앞, after NN = NN장 끝(다음 장 앞), close = 30장 끝
+# 곡 파일: audiobook/bgm/<cue>.wav (방향안 bgm/BGM_작업지시서.md). _a = 가을판(1–18장), _b = 겨울판(19–30장), H_ = 명절 단독곡.
+# 1장만 원고로 정했다. 2–30장은 PLAN.md 장별 지도의 줄거리로 정한 가안이고, 장이 나오면 마지막 장면을 보고 고친다.
+open	theme_open	책 시작. 성수동 가게를 닫고 뉴욕으로, 건조한 체념과 낯섦
+after 01	F_memory_a	(원고) 밤 7호선 소리, 문틀 '지수 95.3', 서른두 해 늦은 "Thank you." / 2장 카운터 첫날. 대안 A_arrive_a
+after 02	B_shop_a	카운터 첫날, No ticket, no clothes / 3장 주머니 확인
+after 03	C_clue_a	회색 코트 No. 4417, "그건 만지지 마." / 4장 러소 씨
+after 04	D_warm_a	반지 속주머니, 사정을 짐작함 / 5장 다림질
+after 05	B_shop_a	잭슨하이츠 점심, 발레리아의 영어 교정 / 6장 핼러윈 수선
+after 06	H_halloween	사탕 돌기, 루스와 마커스 첫 등장 / 7장 루스의 수업
+after 07	C_clue_a	루스가 지나가듯 말한 회색 코트의 옛 건물주 / 8장 항의 손님
+after 08	D_warm_a	따지지 않고 푼 스웨터 항의 / 9장 바뀐 양복
+after 09	A_arrive_a	주인을 가렸다, 면접 시간에 맞춰 맨해튼으로 / 10장 Grand Central
+after 10	D_warm_a	두 양복 모두 제때 전함 / 11장 도서관
+after 11	C_clue_a	1999년 영수증에 마커스가 관심 / 12장 우편함
+after 12	E_friction_a	임대 종료 통지, "가게 일에 상관 마." / 13장 들러리 드레스
+after 13	D_warm_a	드레스 수선, 로사의 첫 칭찬 / 14장 결혼식
+after 14	F_memory_a	하객이 젊은 시절 외삼촌을 기억함 / 15장 케빈
+after 15	E_friction_a	케빈과 서로의 거울, 한국어에 대답 못 함 / 16장 추수감사절
+after 16	H_thanksgiving	로사의 집, 세 문장의 감사 / 17장 안감
+after 17	E_friction_a	편지와 열쇠, 외삼촌이 빼앗음 / 18장 루스의 기억
+after 18	F_memory_a	1999년 12월, 크리스마스 직전의 구급차 / 19장 연말 대목
+after 19	B_shop_b	연말 대목, 혼자 해낸 카운터 / 20장 자료실
+after 20	C_clue_b	마이크로필름 부고, 한인 신문 / 21장 첫눈
+after 21	E_friction_b	첫눈 오는 날 큰 싸움 / 22장 엽서
+after 22	D_warm_b	바르셀로나 엽서, 마커스의 커피 / 23장 12월 24일
+after 23	H_christmas	외삼촌의 1999년 이야기, 하누카 촛불과 크리스마스이브 / 24장 새해 전야
+after 24	H_newyear	자정 넘은 7호선, 남기로 함 / 25장 번역
+after 25	F_memory_b	할아버지 편지를 케빈에게 옮겨 줌 / 26장 가게 계획
+after 26	B_shop_b	수거·배달, 빈티지 코너 계획 / 27장 플러싱
+after 27	D_warm_b	깁스 푼 외삼촌과 화해, 묘 / 28장 협상
+after 28	A_arrive_b	5년 재계약, 지수가 가게를 맡음 / 29장 설날
+after 29	H_lunar	가게에서 떡국, 외삼촌 은퇴 발표 / 30장 마지막 금요일
+close	theme_close	"It's Jisu. J-I-S-U." 코트가 주인에게 돌아감, 지하 창고 열쇠
