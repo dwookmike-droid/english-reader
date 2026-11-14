@@ -114,6 +114,10 @@ Thank you, Mrs. Lee. Say hello to your husband. Long time no see him.
 Jisu, put this on the rack. Number sixty-two. No, sixty-two. Six, two.
 Snow tomorrow. Big snow. Everybody bring coat, coat, coat. Busy day.
 I'm fine. I'm fine! Don't worry about me. Go. Go home.
+
+=== uncle_ko
+prompt: the same Korean man in his late sixties, now speaking Korean to his niece; short, blunt sentences, an older man's plain Korean, unhurried
+scene: Andy Han talks to his niece in Korean, upstairs and at the counter after closing.
 왔냐. 밥은 먹었고.
 그거 만지지 마라. 손님 옷이다.
 내일 일곱 시. 늦지 마라.
@@ -122,6 +126,14 @@ I'm fine. I'm fine! Don't worry about me. Go. Go home.
 가게 일에 상관 마. 석 달 있다 갈 애가 뭘 안다고.
 됐다. 피곤하다. 올라가서 자라.
 이 가게, 내가 삼십육 년 했다. 하루도 안 쉬고.
+손목은 괜찮다. 의사가 육 주면 된다더라. 신경 쓰지 마라.
+셔츠는 깃부터 봐라. 깃이 누러면 손님이 화낸다. 거기서부터 다시 해.
+로사 말 잘 들어라. 뒷방은 로사가 사장이다. 나도 거기선 말 못 한다.
+저 옷걸이 끝에 있는 건 건드리지 마라. 물어보지도 말고.
+배고프면 냉장고에 김치 있다. 밥은 니가 해 먹어라. 나는 손이 이래서 못 한다.
+토요일은 다섯 시에 닫는다. 일요일은 쉰다. 그것만 알면 된다.
+니는 그 방에서 컸다. 두 살까지. 니 엄마가 문틀에 키를 그었다.
+됐다, 됐어. 고맙다는 말은 안 해도 된다. 내일 늦지나 마라.
 
 === rosa
 prompt: Rosa, a woman in her late fifties from Cuenca, Ecuador, who has lived in New York for twenty years; working English with a light Ecuadorian Spanish accent, Spanish words pronounced natively; brisk

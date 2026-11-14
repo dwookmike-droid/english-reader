@@ -16,3 +16,7 @@ audiobook/**/*.mov
 audiobook/video/**/*.png
 audiobook/video/**/*.jpg
 audiobook/video/out/
+
+# 키 파일(값은 어디에도 남기지 않는다)
+audiobook/.env.local
+.env*
