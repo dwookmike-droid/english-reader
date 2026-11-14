@@ -282,7 +282,6 @@ Anything to declare? Food, plants, more than ten thousand dollars in cash?
 Okay. Look at the camera for me. Right there. Perfect.
 That's a long trip. Welcome home.
 Next! Sir, step up to the line, please. Behind the yellow line.
-Have a good one.
 
 === woman
 prompt: a woman in her thirties commuting through Jamaica station in Queens; casual, kind, quick
