@@ -440,8 +440,14 @@ def spec(v, lang, s, eng_narr, eng_dlg, pid):
     return f"index|{v}|{json.dumps(e) if e else ''}|{a}"
 
 
+# 샘플이 없는 배역의 임시 대체(11-14, 무료 하루 한도로 못 만듦). 샘플이 생기면 이 줄에서 뺀다.
+SUB = {'customer': 'woman', 'staff': 'woman', 'announcement': 'kevin'}
+
+
 def voice_for(s, lang):
     v = s['who']
+    if not (VB / 'ref' / f'{v}_01.wav').exists() and v in SUB:
+        v = SUB[v]
     if v == 'narr' and lang != 'ko':
         return 'jisu'          # 서술 기준 녹음은 한국어라 영어 토막은 같은 목소리의 영어 샘플로(그라시아 narr→yunha)
     return v

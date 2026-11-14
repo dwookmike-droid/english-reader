@@ -18,7 +18,7 @@ RATE = 24000
 NARR_MAX = 700
 CHARS_PER_SEC = dict(ko=6.5, en=14.0, es=14.0)
 SAMPLE_MODEL = 'gemini-2.5-pro-preview-tts'      # 그라시아 BOOK_MODEL(11-10 Mike 선택)
-USD_PER_M = {SAMPLE_MODEL: dict(out=20.0, inp=1.0)}
+USD_PER_M = {SAMPLE_MODEL: dict(out=20.0, inp=1.0), 'gemini-2.5-flash-preview-tts': dict(out=10.0, inp=0.5)}   # 유료 단가(무료 키면 실제 0)
 
 
 def load_tsv(path, ncol):
@@ -170,8 +170,10 @@ class DailyLimit(Exception):
 def load_key():
     """audiobook/.env.local의 GEMINI_API_KEY(유료 키). 셸 기본 키(무료 등급)는 쓰지 않는다. 값은 출력하지 않는다."""
     p = CONF / '.env.local'
-    if not p.exists():
-        sys.exit('audiobook/.env.local 없음 — Mike가 GEMINI_API_KEY=… 한 줄을 넣어야 한다')
+    if not p.exists():                     # 11-14 Mike: 무료 키(셸 기본 키와 같음)로 한도까지
+        if os.environ.get('GEMINI_API_KEY'):
+            return os.environ['GEMINI_API_KEY']
+        sys.exit('audiobook/.env.local도 셸 GEMINI_API_KEY도 없음')
     for line in p.read_text().splitlines():
         if line.strip().startswith('GEMINI_API_KEY='):
             return line.split('=', 1)[1].strip().strip('"\'')
@@ -200,9 +202,10 @@ def post(url, body, headers):
             with urllib.request.urlopen(req, timeout=900) as r:
                 return json.load(r)
         except urllib.error.HTTPError as e:
-            msg = e.read().decode(errors='replace')[:600]
-            if e.code == 429 and 'per_day' in msg.lower().replace('perday', 'per_day'):
-                raise DailyLimit('Gemini 하루 요청 한도')
+            msg = e.read().decode(errors='replace')[:4000]
+            if e.code == 429:               # 11-14: 한도 오류는 기다리지 않고 멈춘다
+                q = re.findall(r'"quotaId":\s*"([^"]+)"', msg) or re.findall(r'quota[^.,]*', msg)
+                raise DailyLimit('429 한도: ' + ', '.join(dict.fromkeys(q)) if q else '429 한도(종류 미상)')
             if e.code in (429, 500, 502, 503, 504) and n < 5:
                 time.sleep(20 * (n + 1)); continue
             raise RuntimeError(f'HTTP {e.code}: {msg}')

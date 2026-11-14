@@ -11,7 +11,7 @@
   기준 녹음: voicebox/ref/short/<배역>_01.wav/.txt. 모두 커밋하지 않는다.
 - 비용 상한 BUDGET(누적, cache/ledger.tsv 기준). 넘을 것 같으면 요청 전에 멈춘다.
 """
-import argparse, difflib, json, re, sys, unicodedata, wave
+import argparse, difflib, json, re, sys, time, unicodedata, wave
 from array import array
 from pathlib import Path
 
@@ -28,6 +28,7 @@ MAX_PARTS = 5         # 프로필 하나에 넣는 조각 수(약 150초, 그라
 PASS = 0.85
 MAX_RETRIES = 13      # 다시 만들기 상한(11-14 지시)
 RETRIES = [0]
+LAST = [0.0]
 
 
 def scripts():
@@ -266,6 +267,8 @@ def main():
     ap.add_argument('--plan', action='store_true')
     ap.add_argument('--redo', action='store_true')
     ap.add_argument('--cut-only', action='store_true')
+    ap.add_argument('--model', default=A.SAMPLE_MODEL)
+    ap.add_argument('--gap', type=float, default=0, help='요청 사이 쉼(초, 분당 한도)')
     ap.add_argument('--tries', type=int, default=2, help='배역당 최대 요청 수(첫 요청 + 미달 시 다시)')
     a = ap.parse_args()
     sc = scripts()
@@ -294,10 +297,13 @@ def main():
             if k and RETRIES[0] >= MAX_RETRIES:
                 print(f'  다시 만들기 {MAX_RETRIES}회를 다 써서 {n}은 첫 결과로 둔다'); break
             RETRIES[0] += 1 if k else 0
-            if A.spent() + est_usd(sc[n], lang) * 1.3 > BUDGET:
+            if A.spent() + est_usd(sc[n], lang) * 1.3 > BUDGET and a.model == A.SAMPLE_MODEL:
                 print(f'비용 상한 ${BUDGET}에 닿아 멈춤(누적 ${A.spent():.3f})'); return finish(report)
             try:
-                pcm = A.gemini(prompt_of(sc[n]), voice, f'sample {n} try{k + 1}')
+                if LAST[0]:
+                    time.sleep(max(0, a.gap - (time.time() - LAST[0])))
+                LAST[0] = time.time()
+                pcm = A.gemini(prompt_of(sc[n]), voice, f'sample {n} try{k + 1}', model=a.model)
             except A.DailyLimit as e:
                 print(f'{n}: {e} — 저장하고 멈춤'); return finish(report)
             except RuntimeError as e:
