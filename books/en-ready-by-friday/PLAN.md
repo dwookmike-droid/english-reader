@@ -45,7 +45,7 @@
   | `[en-금요일] 오디오북` | 배역, 목소리 샘플, Voicebox 장 생성, 검수 | `audiobook/` (video·bgm 제외) |
   | `[en-금요일] 유튜브 영상` | 장별 유튜브 영상 | `audiobook/video/` |
   | `[en-금요일] BGM` | 간주·배경음 | `audiobook/bgm/` |
-- **같은 워크트리를 쓴다** (`claude/en-ready-by-friday`). 서로 맡은 곳만 고친다. 이 세션은 새 장 파일만 만들고, 검수에 넘긴 장은 검수 세션이 고친다. **커밋은 이 세션만** 장 단위로 한다. 음원·영상·캐시는 커밋하지 않는다.
+- **브랜치:** 하위 세션은 각자 `claude/en-ready-by-friday`에서 뗀 워크트리에서 일하고, 맡은 곳만 고쳐 자기 브랜치에 커밋한다. 이 세션이 그 브랜치를 `claude/en-ready-by-friday`로 합친다(합치기 전에 Mike에게 알림). 이 세션은 새 장 파일만 만들고, 검수에 넘긴 장은 검수 세션이 고친다. 음원·영상·캐시는 커밋하지 않는다(`.gitignore`).
 - **보고:** 장 하나 끝날 때와 막힐 때. 형식 "한 일 / 결과 파일 경로 / 확인 필요 / Mike 결정 필요". push·PR·merge는 허브를 거쳐 Mike 승인 뒤에만.
 - **폴더:** `src/`(장 원고), `CHARACTERS.md`, `PLAN.md`, `REVIEW.md`. 오디오북 때 `audiobook/`(`chNN.tsv` 말투 지시, `voicebox/readings.tsv` 소리용 표기, `out_vb/`), `audiobook/video/`, `audiobook/bgm/`. 공용 도구는 그라시아에서 복사하지 않는다. `books/_kit/`로 뗄 때 허브에 계획을 먼저 보고한다.
 - **오디오북 방식 (Mike 11-14):** 배역마다 **Gemini TTS로 한 번에 최대한 길게 뽑은 샘플**을 만들고, 그 샘플로 **Voicebox**에서 장 음성을 생성한다(그라시아의 ElevenLabs 샘플 대신). Whisper 받아쓰기 검수. Gemini는 유료 키를 쓴다(셸 기본 `GEMINI_API_KEY`는 무료 등급). 샘플 생성과 장 생성은 매번 요청 수·비용을 적어 Mike 승인 뒤에.
