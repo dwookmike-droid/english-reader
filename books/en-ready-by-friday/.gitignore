@@ -1,0 +1,18 @@
+# 코드·설정·문서·원고만 커밋한다. 음원·영상·이미지·캐시는 로컬에만 둔다(그라시아와 같은 규칙).
+__pycache__/
+node_modules/
+print/*.html
+audiobook/cache*/
+audiobook/out*/
+audiobook/voicebox/ref*/
+audiobook/voicebox/samples/
+audiobook/voicebox/gen/
+audiobook/**/*.wav
+audiobook/**/*.mp3
+audiobook/**/*.m4a
+audiobook/**/*.flac
+audiobook/**/*.mp4
+audiobook/**/*.mov
+audiobook/video/**/*.png
+audiobook/video/**/*.jpg
+audiobook/video/out/
