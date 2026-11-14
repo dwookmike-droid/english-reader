@@ -1,0 +1,46 @@
+# 소리용 표기 후보 (초안 2026-11-14). 책 본문·자막은 그대로 두고, 낭독할 때만 바꾼다(그라시아 readings.tsv와 같은 형식).
+# 열: 장(* = 모든 장) → 원문 조각 → 읽을 글.
+# ⟦en:…⟧ 는 영어로, ⟦ko:…⟧ 는 한국어로 읽힌다. 표시 없는 라틴 문자는 영어, 한글은 한국어.
+# 한국어 토막의 숫자는 한자어 수로 바뀐다(그라시아 ko_digits: 7호선→칠 호선, 1993년→천구백구십삼 년, 8분→팔 분).
+# 시각 "N시"는 고유어(일곱 시). 1장 원고는 이미 '일곱 시', '열두 시'로 써 있어 고칠 곳이 없다.
+# 아래는 생성 전 후보다. 시험 생성(승인 뒤) 받아쓰기·청취로 확정한다.
+
+# ── 모든 장: 기호
+*	’	'
+*	‘	'
+*	 → 	,
+*	·	,
+
+# ── 1장: 대문자 간판·여권 글자 (대문자는 낱자로 읽힐 수 있다)
+1	UNITED STATES OF AMERICA.	⟦en:United States of America.⟧
+1	NEW YORK, U.S.A.	⟦en:New York, U.S.A.⟧
+1	SUNNYSIDE.	⟦en:Sunnyside.⟧
+1	HAN’S CLEANERS	⟦en:Han's Cleaners.⟧
+1	Dry Cleaning · Alterations	⟦en:Dry cleaning. Alterations.⟧
+1	Same Day Service	⟦en:Same day service.⟧
+
+# ── 1장: 삼촌 문자 속 약어·숫자 (한국어 서술 안이라 '사십육 에스티'로 읽힐 수 있다)
+1	46 St 내려	⟦en:Forty-sixth Street⟧ 내려
+1	LIRR 타고	⟦en:L, I, R, R⟧ 타고
+1	거기서 7번	거기서 칠 번
+1	JFK 공항	⟦en:J, F, K⟧ 공항
+
+# ── 1장: 안내 방송 (영어 대사 안의 숫자·대시)
+1	This is 46th Street–Bliss Street.	This is Forty-sixth Street, Bliss Street.
+
+# ── 1장: 들리는 대로 쓴 말 {들리는 대로|원래 말} — 왼쪽(들리는 대로)을 읽는다(안)
+1	Whereya comin' from?	Where ya comin' from?
+1	You good?	You good?
+
+# ── 1장: 서술 속 숫자 (자동 변환으로 충분한지 시험 때 확인)
+# '46. 그 숫자만은' → 자동이면 '사십육.' 지수가 영어 Forty-six를 알아들은 장면이라 ⟦en:Forty-six.⟧도 후보. 청취로 정한다.
+1	46. 그 숫자만은	⟦en:Forty-six.⟧ 그 숫자만은
+# '지수 95.3'(1995년 3월 키 자국) → 자동이면 '구십오 점 삼'. 후보: '구오 점 삼'. 청취로 정한다.
+1	‘지수 95.3’	'지수, 구오 점 삼'
+
+# ── 1장: 메모(@letter) 괄호
+1	(괜찮아요?)	괜찮아요?
+
+# ── 검수 목록에만 올린다(본문 그대로, 생성 뒤 받아쓰기·앞 무음으로 끊김 확인): 영어 낱말 + 한국어 조사
+# Visitors 쪽, citizens 줄로, AirTrain을, Jamaica 역은, Woodside는, Woodside에, LIRR 타고, Queens Boulevard., Andy. 삼촌의,
+# thank you가, over there. 저쪽., too. 저도요.
