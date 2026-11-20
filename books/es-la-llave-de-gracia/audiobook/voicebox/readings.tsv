@@ -5,15 +5,16 @@
 1	스페인어에서 h는	스페인어에서 에이치는
 1	그라-th-아스. 그라-th-아스.	⟦es:Gra, zi, as. Gra, zi, as.⟧
 1	hola의 h처럼, 내 이름의 h도	hola의 에이치처럼, 내 이름의 에이치도
-2	ll와 y를	에예와 이 그리에가를
+2	ll와 y를	엘엘과 와이를
 2	영어의 sh 소리다	영어의 에스에이치 소리다
-2	Vale가 ll를	Vale가 에예를
-2	끝에 s나 es가	끝에 에세나 es가
+2	Vale가 ll를	Vale가 엘엘을
+# 11-18 Mike: 글자는 영어 알파벳 낱개 읽듯, 철자·문어체가 아니라 발음대로 적는다
+2	끝에 s나 es가	끝에 에스 또는 이에스가
 3	1 kg tomates. 4 melocotones. 200 g queso.	일 킬로 tomates. 네 개 melocotones. 이백 그램 queso.
-3	200 g queso. 200을	이백 그램 queso. 이백을
+3	200 g queso. 200을	⟦ko:이백 그램 께소.⟧ 이백을
 3	종이의 200 g 옆에	종이의 이백 그램 옆에
-3	1,020.	일 점 영이영.
-3	4,50 €.	사 쉼표 오십 유로.
+3	1,020.	천이십 그램.
+3	4,50 €.	사 유로 오십.
 1	영어 th처럼	영어 티에이치처럼
 # 11-14 Mike 4차: Rellotger는 '레요제' → 후보 b Reyoyé(1장 주소·몬세 대사 모두 같은 소리). rellotger가 rellotge보다 먼저
 *	Rellotger	Reyoyé
@@ -58,7 +59,6 @@
 24	una vez: «Gracias, Montse. Kwaenchanayo».	una vez: «Gracias, Montse. ⟦ko:괜찮아요⟧.
 30	«Gracias, Montse. Kwaenchanayo.»	«Gracias, Montse. ⟦ko:괜찮아요⟧.
 # 11-14 Mike 4차: 4장 mirá만 느낌표(후보 C, Mike "끝에 강세가 더 강해"). 22장 등 나머지 보세오는 원고 철자 그대로(D)
-4	mirá	¡Mirá!
 # 11-14 전수조사: 한국어가 섞인 조각 속 스페인어 연도(숫자가 한국어 토막으로 떨어져 한국어 목소리가 읽었다)
 29	viernes 20 de	viernes veinte de
 17	Bodas 1965-1970	Bodas, mil novecientos sesenta y cinco a mil novecientos setenta
@@ -95,10 +95,87 @@
 # 11-14 Mike "토 보스 허였다": 짧은 한국어+스페인어 한 낱말+조사는 한국어 목소리로 한 번에
 2	또 vos였다	⟦ko:또 보스였다⟧
 # 11-17 Mike: 몬세 calle는 카탈루냐 노인의 ll(깔례) 후보 C. 스페인어 낱말 뒤 '와'가 따로 떨어져 감탄사 '와~'로 읽혀 낱말을 된소리 한글로 붙인다
-2	¡Calle! ¡Ca-lle!	¡Calie! ¡Ca-lie!
+2	¡Calle! ¡Ca-lle!	¡No es cashe! Calie. Ca-lie.
 2	A la calle de tu abuela.	A la calie de tu abuela.
 2	coreana와 coreano처럼, 말끝의 a와 o가	⟦ko:꼬레아나와 꼬레아노처럼, 말끝의 아와 오가⟧
-2	Carrer와 calle처럼, 여기서는 광장도 이름이 두 개였다.	⟦ko:까레르와 까예처럼, 여기서는 광장도 이름이 두 개였다. 플라사와, 플라자.⟧
-2	reyóye와	⟦ko:레요예와⟧
+2	Carrer와 calle처럼, 여기서는 광장도 이름이 두 개였다.	⟦ko:까레르와 까예처럼, 여기서는 광장도 이름이 두 개였다. 플라사와 플라자.⟧
+2	reyóye와 Reyoyé.	⟦ko:레요제와 레요예.⟧
+# 11-18 Mike: "와"가 감탄사로 들림 → 쉼표 빼고(62), 레요예와를 혼자 두지 않고 한 토막(66). 서술 M.은 엠은(--hangul이면 에메은이 됨)
+2	보낸 M.은	보낸 엠은
 2	La yave. La calle.	La yave. La calie.
 2	aquí, la calle del	aquí, la calie del
+2	pa amb tomàquet라고	⟦ko:빠 암 또마껫이라고⟧
+# 11-18 Mike "이처럼 10장까지": --hangul에서 조사가 혼자 남거나 받침이 안 맞는 곳
+3	Mercat de la Llibertat는	⟦ko:메르캇. 데. 라. 리베르탓은⟧
+5	쓴 M.은	쓴 엠은
+6	줄의 M을	줄의 엠을
+7	he, has, ha를	⟦ko:에, 아스, 아를⟧
+2	괜찮지 않았다. 하지만 bien	사실 괜찮지 않았다. 하지만 bien
+# 11-18 Mike 2장 수정 대기(핸드오프 14절): 오디오만. 원고는 그대로
+2	Cashe, calle… ¡Es lo mismo!	¡Ay, cashe, calle… ¿cuál es la diferencia? ¡Es igualito!
+2	En catalán, reyóye.	En catalán, reyóche.
+2	reyóye. 나는 숨을	⟦ko:레요제.⟧ 나는 숨을
+2	¿Bien, Yuna?	¿Bien? ¿Bien, Yuna?
+# 11-18 Mike 3장(유튜브 보며): 비문 뜻풀이는 오디오에서만 문장으로("X. ‘뜻’이라는 말이었다"), euros는 유로스, 무게는 단위로
+3	걸어서 5분 거리	걸어서 오 분 거리
+3	veinte euros. 나는 손바닥에 적었다. veinte, 20.	⟦ko:베인떼 유로스. 나는 손바닥에 베인떼, 이십이라고 적었다.⟧
+3	guapa. 예쁜 사람.	guapa. 예쁜 사람이라는 말이었다.
+3	직역하면 ‘너에게 뭘 놓아 줄까’.	직역하면 너에게 뭘 놓아 줄까라는 말이었다.
+3	quiero. 나는 원한다.	quiero. 나는 원한다라는 말이었다.
+3	algo más. 뭔가 더.	algo más. 뭔가 더 필요한 건 없어요?라는 말이었다.
+3	너무 긴 단어라 소리 내어	너무 긴 단어라, 소리 내어
+3	cuánto es. 얼마예요.	cuánto es. 얼마예요?라는 말이었다.
+3	할머니가 손으로 입 모양을	pregunta. 물어봐요라는 말이었다. 할머니가 손으로 입 모양을
+3	quién es el último. 누가 마지막인가요.	quién es el último. 누가 마지막이에요?라는 말이었다.
+3	yo. 나.	yo. 나요라는 말이었다.
+3	dos와 cien. 둘과 백.	⟦ko:도스와 시엔.⟧ 둘과 백이라는 말이었다.
+3	cinco. 다섯. cincuenta. 오늘 아침에 배운 그 50.	cinco. 다섯이라는 말이었다. cincuenta. 오늘 아침에 배운 그 오십이었다.
+3	5유로 50센트.	오 유로 오십 센트.
+3	tía. 고모, 이모. abuela를 붙이면 할머니뻘의 고모.	tía. 고모, 이모라는 뜻이었다. abuela를 붙이면 할머니뻘의 고모라는 뜻이었다.
+3	ya. 이미, 벌써. 그러니까 ‘알아요’.	ya. 이미, 벌써라는 뜻이었다. 그러니까 알아요라는 말이었다.
+3	no sé. 몰라요.	no sé. 몰라요라는 말이었다.
+3	diez. 열.	diez. 열이라는 말이었다.
+3	그리고 이름 하나를.	그리고 이름 하나를 더 배웠다.
+3	No… ¿De quién?	No… ¿de quién?
+3	Montse… Marc.	Montse… ¿Marc?
+3	시장에서 굶지는	시장에서 굼찌는
+# 11-19 4장: 비문 뜻풀이를 문장으로(오디오만, 자막은 video/sub_text.tsv)
+# 11-19 5장: 비문 뜻풀이를 문장으로(오디오만, 자막은 video/sub_text.tsv)
+5	qué hora es. 몇 시예요.	qué hora es. 몇 시예요, 라는 말이었다.
+5	tienes. 너는 가지고 있다. 두 시간을 가지고 있다.	tienes. 너는 가지고 있다는 말이었다. 그러니까 두 시간을 가지고 있다는 뜻이었다.
+5	tengo. 나는 가지고 있다.	tengo. 나는 가지고 있다는 말이었다.
+5	iguales. 똑같은.	iguales. 똑같다는 말이었다.
+5	puerta. 문.	puerta. 문이라는 뜻이었다.
+5	también. ~도, 역시. la misma flor. 같은 꽃.	también. 무엇도, 역시라는 뜻이었다. la misma flor. 같은 꽃이라는 말이었다.
+5	abuelo. 할아버지. abuela의 짝.	abuelo. 할아버지라는 뜻이었다. abuela의 짝이었다.
+5	마르티. M.	마르티. ⟦ko:엠.⟧
+5	carta는 편지, cartas는 편지들. once는 열하나.	carta는 편지, cartas는 편지들이었다. once는 열하나였다.
+5	sabe. 안다.	sabe. 안다는 말이었다.
+5	hace calor. 덥다.	hace calor. 덥다는 말이었다.
+5	parque. 공원. arriba. 위. viento. 바람.	parque. 공원이라는 말이었다. arriba. 위라는 뜻이었다. viento. 바람이라는 말이었다.
+5	nosotras. 우리. 여자들만 있는 우리.	nosotras. 우리라는 말이었다. 여자들만 있는 우리.
+5	mar. 바다.	mar. 바다라는 뜻이었다.
+5	tengo sed. 나는 목마름을 가지고 있다. tengo calor. 나는 더위를 가지고 있다.	tengo sed. 나는 목마름을 가지고 있다는 말이었다. tengo calor. 나는 더위를 가지고 있다는 말이었다.
+5	años. 해, 나이.	años. 해, 나이라는 뜻이었다.
+5	amiga. 친구. 여자 친구.	amiga. 친구, 여자 친구라는 뜻이었다.
+5	hermano. 형제. 오빠.	hermano. 형제, 여기서는 오빠라는 뜻이었다.
+5	poco a poco. 조금씩.	poco a poco. 조금씩이라는 말이었다.
+# 4장 _v8(11-19 Mike 4장 수정 1–17). 서술 비문 뜻풀이는 문장으로, 조사 붙는 스페인어는 한글로
+# 11-19: 4장 원고 고칠 곳(◆ 5·6·7·9·10·17)을 src/ch04.txt에 반영함. 원고에 들어간 문장의 읽기 행은 지우거나 새 원고 글에 맞춤
+4	despacio. 천천히.	데스빠시오는 천천히라는 말이었다.
+4	querés는 시장에서 배운 quiero와 닮아 있었다. 뭘 원하냐는 말. Vale가 하면 끝이 조금 달라질 뿐이었다. billete는 표라는 말이었다.	께레스는 시장에서 배운 끼에로와 닮아 있었다. 뭘 원하냐는 말. 발레가 하면 끝이 조금 달라질 뿐이었다. 비예떼는 표라는 말이었다.
+4	línea. 선, 노선. estación. 역. 여러 개는 estaciones.	리네아는 선, 노선이라는 말이었다. 에스따시온은 역. 여러 개면 에스따시오네스였다.
+4	pròxima는 다음이라는 말이라고, 나중에 Vale가 알려 주었다.	쁘록시마는 다음이라는 말이라고, 나중에 발레가 알려 주었다.
+4	몬세는 mira라고 했는데, Vale는 mirá라고 했다. 끝을 세게 올려서.	⟦ko:몬세는⟧ ⟦es:Mira.⟧ ⟦ko:발레는⟧ ⟦es:¡Mirá!⟧ ⟦ko:같은 말인데, 발레는 끝을 세게 올렸다.⟧
+4	bonita. 예쁜. casa가 여성 낱말이니까 bonita.	보니따는 예쁘다는 말이었다. 까사가 여성 낱말이니까 보니따.
+4	hay. ~이 있다. gente. 사람들. hay mucha gente. 사람이 많다.	아이 무차 헨떼는 사람이 많다는 말이었다. 아이는 무엇무엇이 있다, 헨떼는 사람들이라는 뜻이었다.
+4	me ayuda. 나를 도와주나요.	메 아유다는 나를 도와주나요, 라는 말이었다.
+4	cerca. 가깝다. todo recto. 똑바로. luego. 그다음에. derecha. 오른쪽.	세르까는 가깝다, 또도 렉또는 똑바로, 루에고는 그다음에, 데레차는 오른쪽이라는 말이었다.
+4	나는 오른손 손등에 볼펜으로 D를 크게 적었다. derecha의 D.	나는 오른손 손등에 볼펜으로 디를 크게 적었다. 데레차의 디.
+4	veinte. 20. 20분.	베인떼는 이십, 그러니까 이십 분이라는 말이었다.
+4	perdida. 길을 잃은. 남자라면 perdido.	뻬르디다는 길을 잃었다는 뜻이었다. 남자라면 뻬르디도였다.
+4	para. ~에게. 코레아나에게. 이 집에서 coreana는 나 하나뿐이었다.	빠라는 누구에게라는 말이었다. 꼬레아나에게. 이 집에서 꼬레아나는 나 하나뿐이었다.
+4	lunes. 월요일. 10:00. yave는 열쇠. Serralleria는 몬세에게 배운 말이었다. 열쇠 가게. trae는 앱을 찾아보니 가져오라는 말이었다.	루네스는 월요일. 열 시. 세라예리아는 몬세에게 배운 말이었다. 열쇠 가게. 뜨라에는 앱을 찾아보니 가져오라는 말이었다.
+4	같은 한 글자. M.	같은 한 글자. ⟦ko:엠.⟧
+4	La Casa Batlló.	La Casa Bayó.
+4	Está cerca.	Está serca.

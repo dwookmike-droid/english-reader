@@ -47,6 +47,8 @@ def audit(ch, tag=''):
     rows = list(csv.DictReader(open(V.OUTV / f'ch{ch:02d}{tag}.qa.tsv'), delimiter='\t'))
     probs, rates = [], []
     for r in rows:
+        if r['voice'] == 'fixed':                  # 정해진 녹음(voicebox_book.LINE_FIXED)은 캐시가 없다(11-19)
+            continue
         w = wav_of(r, pid)
         if not w.exists():
             probs.append((r, '캐시 wav 없음'))

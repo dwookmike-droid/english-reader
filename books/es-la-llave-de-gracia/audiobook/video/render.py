@@ -88,7 +88,7 @@ def font(path, size, index=0):
 
 
 def is_latin(c):
-    return ord(c) < 0x250 and c != ' '
+    return (ord(c) < 0x250 or c in '€') and c != ' '     # €는 SD Gothic에 없어 깨졌다(11-18 3장)
 
 
 class Mix:
@@ -283,8 +283,54 @@ def addr_font():
     return font(GEORGIA_BI, 58)
 
 
-def make_pages(items):
-    """시간표 조각 → 화면 한 쪽씩(Page). 제목(title) 조각은 카드로 따로 그린다."""
+def speech_words(audio, ch):
+    """장 소리 전체의 받아쓰기 낱말 시각(캐시 out/words/chNN.json). 서술 자막 넘김을 말소리에 맞추는 데 쓴다(11-18 Mike
+    "음성이랑 자막 전환 싱크 안 맞음": 글자 수 비율로 나누던 것이 긴 조각에서 어긋났다)."""
+    cache = HERE / 'out' / 'words' / f'ch{ch:02d}.json'
+    key = f'{audio.stat().st_size}:{int(audio.stat().st_mtime)}'
+    if cache.exists():
+        d = json.loads(cache.read_text())
+        if d.get('key') == key:
+            return d['words']
+    import sys as _s
+    _s.path.insert(0, str(AB))
+    import warnings
+    warnings.filterwarnings('ignore')
+    import voicebox_book as VB
+    r = VB.whisper_model().transcribe(str(audio), language='ko', fp16=False, word_timestamps=True,
+                                      condition_on_previous_text=False)
+    words = [dict(w=x['word'], s=round(x['start'], 2), e=round(x['end'], 2)) for g in r['segments'] for x in g.get('words', [])]
+    cache.parent.mkdir(parents=True, exist_ok=True)
+    cache.write_text(json.dumps(dict(key=key, words=words), ensure_ascii=False))
+    return words
+
+
+def split_by_speech(t0, t1, chunks, words):
+    """조각 [t0, t1] 안의 받아쓰기 낱말로 쪽 경계 시각을 정한다. 쪽 글자 비율만큼 낱말 글자가 지나간 자리의 다음 낱말 시작.
+    낱말이 모자라면 None(글자 수 비율로 돌아간다)."""
+    ws = [w for w in words if t0 - 0.1 <= w['s'] < t1]
+    if len(ws) < 2 * len(chunks):
+        return None
+    lens = [max(1, len(re.sub(r'\W', '', w['w']))) for w in ws]
+    tot, cum = sum(lens), []
+    acc = 0
+    for x in lens:
+        acc += x; cum.append(acc / tot)
+    total = sum(weight(c) for c in chunks)
+    bounds, f, j = [t0], 0.0, 0
+    for c in chunks[:-1]:
+        f += weight(c) / total
+        while j < len(ws) - 1 and cum[j] < f - 1e-6:
+            j += 1
+        nxt = ws[min(j + 1, len(ws) - 1)]['s']
+        bounds.append(max(bounds[-1] + 0.3, min(nxt, t1 - 0.3)))
+    bounds.append(t1)
+    return bounds
+
+
+def make_pages(items, words=None):
+    """시간표 조각 → 화면 한 쪽씩(Page). 제목(title) 조각은 카드로 따로 그린다.
+    words(받아쓰기 낱말 시각)가 있으면 서술 쪽 넘김을 말소리에 맞춘다."""
     pages = []
     for it in items:
         k = it['kind']
@@ -302,8 +348,9 @@ def make_pages(items):
         total = sum(weight(c) for c in chunks)
         t = it['start']
         span = it['end'] - it['start']
-        for c in chunks:
-            d = span * weight(c) / total
+        bounds = split_by_speech(it['start'], it['end'], chunks, words) if (words and len(chunks) > 1) else None
+        for ci, c in enumerate(chunks):
+            d = (bounds[ci + 1] - bounds[ci]) if bounds else span * weight(c) / total
             pages.append(Page(start=t, end=t + d, kind=k, who=it.get('who'), lines=c,
                               gloss=gloss, scene=it['scene']))
             t += d
@@ -493,6 +540,31 @@ def render_end():
 
 # ---------------------------------------------------------------- 장 하나
 
+def gloss_extra():
+    """video/gloss_extra.tsv: 장 → 스페인어 대사(원고 그대로) → 한국어 해석. 원고는 건드리지 않는다."""
+    f = HERE / 'gloss_extra.tsv'
+    if not f.exists():
+        return {}
+    out = {}
+    for l in f.read_text().splitlines():
+        if l.strip() and not l.startswith('#'):
+            c, es, ko = l.split('\t')[:3]
+            out[(int(c), es.strip())] = ko.strip()
+    return out
+
+
+def sub_text():
+    """video/sub_text.tsv: 장 → [(원고 글 조각, 자막 글)]."""
+    f = HERE / 'sub_text.tsv'
+    out = {}
+    if f.exists():
+        for l in f.read_text().splitlines():
+            if l.strip() and not l.startswith('#'):
+                c, a, b = l.split('\t')[:3]
+                out.setdefault(int(c), []).append((a, b))
+    return out
+
+
 class Chapter:
     def __init__(self, ch):
         self.ch = ch
@@ -501,8 +573,17 @@ class Chapter:
         if not tl.exists() or not self.audio.exists():
             raise SystemExit(f'{ch}장: 시간표나 소리가 없습니다 ({tl.name}, {self.audio.name})')
         self.items = json.loads(tl.read_text())
+        extra = gloss_extra()                          # 원고에 뜻풀이 없는 스페인어 대사의 영상용 해석(11-18 Mike)
+        for it in self.items:
+            if it['kind'] == 'say' and not (it.get('gloss') or '').strip() and (ch, it['text'].strip()) in extra:
+                it['gloss'] = extra[(ch, it['text'].strip())]
+            for a_, b_ in sub_text().get(ch, []):      # 오디오 대본에서 문장·뜻을 바꾼 곳은 자막도(11-18 Mike)
+                it['text'] = it['text'].replace(a_, b_)
+                if it.get('gloss'):                     # 뜻풀이 자막도(11-19 4장 카사 바요 → 바트요)
+                    it['gloss'] = it['gloss'].replace(a_, b_)
         self.duration = audio_duration(self.audio)
-        self.pages = make_pages(self.items)
+        words = speech_words(self.audio, ch) if os.environ.get('SUB_SYNC', '1') == '1' else None
+        self.pages = make_pages(self.items, words)
         self.page_starts = [p.start for p in self.pages]
         labels = load_scenes()
         # 장면 시작 시각

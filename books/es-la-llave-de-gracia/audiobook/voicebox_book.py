@@ -102,6 +102,7 @@ KO_GLUE = [('였', '이었'), ('라고', '이라고'), ('란', '이란'), ('라�
 
 
 HANGUL = False   # --hangul(11-17 Mike): v4 그대로에 조사 붙은 낱말 한글 표기만 켠다
+SCRIPT = False   # --script(11-18 Mike 승인): 서술 조각 글을 voicebox/script/chNN_ko.tsv(음성용 대본, 한글 표기판)에서 읽는다
 V5 = False   # --v5(11-16 3장 시험): 조사 붙은 낱말 한글 표기·윤하 스페인어 한국어 기준 녹음·쉼 줄임·꼬리 검사
 
 
@@ -172,7 +173,18 @@ def pieces(text):
     return fixed
 
 
+def script_ko(ch):
+    """음성용 대본(조각 번호 → 엔진에 넣을 글). 파일이 없는 장은 {} → 지금 방식 그대로."""
+    f = VB / 'script' / f'ch{ch:02d}_ko.tsv'
+    if not f.exists():
+        return {}
+    return {int(a): b for a, b in (l.split('\t', 1) for l in f.read_text().splitlines() if l.strip() and not l.startswith('#'))}
+
+
 def spoken(seg, ch, tight=False):
+    if SCRIPT and seg['who'] == 'narr' and seg['kind'] != 'title' and seg.get('_n') in script_ko(ch):
+        # 문단을 한국어 한 토막으로(‖에서만 나눔). 스페인어 토막 없음 → 이음매·목소리 바뀜 없음(11-17 샘플 ②)
+        return [('ko', ko_digits(re.sub(r'\s+', ' ', x).strip())) for x in script_ko(ch)[seg['_n']].split('‖') if x.strip()]
     if seg['kind'] == 'title':
         n, es = re.match(r'(\d+)장\. (.*)$', seg['text']).groups()
         es = re.sub(r'([?!])\.$', r'\1', es)
@@ -496,7 +508,8 @@ def norm(s, lang):
 
 def score(text, heard, lang):
     a, b = norm(text, lang), norm(heard, lang)
-    return difflib.SequenceMatcher(None, a, b).ratio() if a and b else 0.0
+    # --script: 문단 한 토막(자모 200자 넘음)은 autojunk가 거의 맞게 들린 글도 0.64로 깎는다(11-17 샘플). 끈다
+    return difflib.SequenceMatcher(None, a, b, autojunk=not SCRIPT).ratio() if a and b else 0.0
 
 
 def cut_carrier(pcm, lang):
@@ -629,6 +642,11 @@ def make(pid, voice, text, lang):
     tries = TRIES
     if len(norm(text, lang)) <= SHORT:
         tries = [t for t in TRIES if t[0] == 'carrier'] + [t for t in TRIES if t[0] == 'plain']
+    if (_CH, text) in LINE_SEED:                   # 후보 시험에서 귀·받아쓰기로 고른 것 → 그대로 쓴다
+        pcm, m = attempt(pid, voice, text, lang, *LINE_SEED[(_CH, text)])
+        if pcm:
+            m['tries'], m['pass'] = 1, True
+            return pcm, m
     best = None
     for mode, seed in tries:
         pcm, m = attempt(pid, voice, text, lang, mode, seed)
@@ -710,6 +728,47 @@ def cap_pauses(pcm, most=0.6):
     return out.tobytes()
 
 
+PAUSES = False   # --pauses(11-18 Mike "쉼표가 나오면 충분한 쉼", "마침표 쉼표 뒤에는 적절하게 간격")
+PAUSE_MIN = dict(comma=(0.12, 0.40), stop=(0.30, 0.65))   # (이 길이 이상인 쉼을, 이 길이까지 늘린다)
+
+
+def stretch_pauses(pcm, text=''):
+    """서술 토막 안 쉼표·마침표 자리 쉼을 늘린다. 글의 문장부호 수(끝 부호 빼고)만큼만, 가장 긴 쉼부터 고른다.
+    11-18 첫 판은 소리 크기만 보고 0.12초 넘는 틈을 다 늘려 "일이었…다", "적었…다"처럼 낱말 안을 끊었다.
+    0.3초 넘는 쉼(마침표 자리)은 0.65초, 나머지(쉼표 자리)는 0.4초까지. 말소리는 건드리지 않는다."""
+    n = len(re.findall(r'[,.?!…;:](?=\s)', text.strip()))
+    if not n:
+        return pcm
+    a = array('h', pcm)
+    fr = int(A.RATE * 0.01)
+    lv = [max(map(abs, a[k:k + fr]), default=0) for k in range(0, len(a), fr)]
+    thr = max(200, max(lv, default=0) * 0.015)
+    loud = [j for j, x in enumerate(lv) if x >= thr]
+    if not loud:
+        return pcm
+    runs, i = [], loud[0]
+    while i < loud[-1]:
+        if lv[i] < thr:
+            j = i
+            while j < len(lv) and lv[j] < thr:
+                j += 1
+            if (j - i) * 0.01 >= 0.1:
+                runs.append((i, j))
+            i = j
+        else:
+            i += 1
+    pick = sorted(sorted(runs, key=lambda r: r[1] - r[0], reverse=True)[:n])
+    out, k = bytearray(), 0
+    for i, j in pick:
+        run = (j - i) * 0.01
+        want = PAUSE_MIN['stop'][1] if run >= PAUSE_MIN['stop'][0] else PAUSE_MIN['comma'][1]
+        if want > run:
+            mid = (i + j) // 2 * fr
+            out += a[k:mid].tobytes() + b'\0\0' * int(A.RATE * (want - run))
+            k = mid
+    return bytes(out) + a[k:].tobytes()
+
+
 def fade(pcm, sec=0.012):
     """토막 앞뒤를 아주 짧게 페이드. 잘라 붙인 자리의 딸깍 소리를 막는다(캐시된 토막에도 적용되게 조립 때 한다)."""
     a = array('h', pcm)
@@ -763,6 +822,33 @@ def mix(pcms, step=0.12):
 # 밝은 감정을 세게 + 반음 올리고 5% 빠르게(마르티와 구별).
 # 같은 날 Mike: "방정은 폐기" → 택시 기사도 원래 말투 그대로. 틀은 남겨 둔다(비어 있으면 아무것도 안 함).
 VOICE_TONE = {}
+# 대사 한 줄만 감정 덮어쓰기: (장, 엔진에 넣는 글) → (감정 비율 또는 None=감정 없음, 세기). 11-18 Mike 2장 지적
+LINE_TONE = {(2, '¿Adónde?'): (None, 0.0),                                       # "너무 경쾌해"
+             (2, '¡No es cashe! Calie. Ca-lie.'): ({'calm': 1.0}, 0.45),          # 너무 세지 않게 고쳐 주기
+             (2, '¡Ay, cashe, calle… ¿cuál es la diferencia? ¡Es igualito!'): ({'happy': 0.6, 'calm': 0.4}, 0.45),
+             (3, '¿Montse? ¿Sí?'): (None, 0.0),                                  # 윤하 톤이 너무 다름, 감정 과함
+             (3, 'No… ¿de quién?'): ({'calm': 1.0}, 0.3),
+             (3, 'Montse… ¿Marc?'): (None, 0.0),                                  # 감정 없이가 끝이 가장 올라감(+6.4반음)
+             (3, '¿Quién es el último?'): (None, 0.0),
+             (4, '¿Dale?'): (None, 0.0)}                                         # 11-19 감정 과함 → 가벼운 질문
+# 대사 한 줄 빠르기(atempo, 1보다 작으면 느리게). 11-18 Mike 3장 "너무 빨리 말한다, 또박또박"
+LINE_TEMPO = {(3, '¿Quién es el último?'): 0.85}
+# 대사 한 줄을 후보 시험에서 고른 (mode, seed)로 먼저 만든다(11-19 4장). 키는 엔진에 넣는 글
+LINE_SEED = {(4, '¡Yuna! Hoy, turismo. Vos y yo. ¡Dale!'): ('plain', 23),     # 받아쓰기 "Yuna hoy"(다른 시드는 "Y una")
+             (4, '¿Dale?'): ('plain', 11),                                      # 감정 없음, 끝 +5.4반음
+             (4, '¿Turismo? Muy bien. Pero, Vale… despacio con Yuna.'): ('plain', 7),   # despacio 또렷(v7은 "después yo")
+             (4, 'La Casa Bayó. De Gaudí. ¿Te gusta?'): ('plain', 7),          # Batlló → '바요'
+             (4, '¿El metro? Está serca. Todo recto, y luego, a la derecha.'): ('plain', 23)}   # cerca가 '뻬르카'(θ)로 → s
+# 대사 한 줄을 생성하지 않고 정해진 녹음으로(11-19 Mike 4장 안내방송: 실제 TMB L3 녹음, 유튜브 D_3XyJ5fuU0에서 배경음 분리)
+LINE_FIXED = {(4, 'Pròxima estació: Diagonal.'): VB / 'fixed' / 'ch04_megafonia_diagonal.wav'}
+_CH = 0
+
+
+def inserts(ch):
+    """voicebox/inserts.tsv: 장 → 이 조각 글 뒤 → 새 서술(오디오에만 넣는 문장, 원고는 그대로. 11-19 Mike 4장)."""
+    f = VB / 'inserts.tsv'
+    rows = [l.split('\t') for l in f.read_text().splitlines() if l.strip() and not l.startswith('#')] if f.exists() else []
+    return [(a, b) for c, a, b in rows if int(c) == ch]
 
 
 def tone_shift(pcm, semitones=0.0, tempo=1.0):
@@ -792,6 +878,8 @@ def spec(v, lang, s, eng_narr, eng_dlg, pid, ch=0):
     if eng == 'cosy':
         return f"cosy|{v}|{'' if narr else (s.get('note') or '')}|short2"
     e, a = emotion_of(s.get('note'))
+    if (ch, s.get('_line')) in LINE_TONE:
+        e, a = LINE_TONE[(ch, s['_line'])]
     if v in VOICE_TONE:                    # 인물별 말투 덮어쓰기(11-14)
         e, a = VOICE_TONE[v]['emotion'], VOICE_TONE[v]['alpha']
     return f"index|{v}|{json.dumps(e) if e else ''}|{a}"
@@ -855,7 +943,16 @@ def after_particle(pcm, ko_text):
 
 
 def build(ch, only=None, plan=False, pace=False, narr='narr', tag='', eng_narr='voicebox', eng_dlg='voicebox', sel=None, glue=False):
+    global _CH
+    _CH = ch
     segs = A.segments(ch)
+    for after, text in inserts(ch):
+        k = next((k for k, s in enumerate(segs) if s['text'] == after), None)
+        if k is None:
+            sys.exit(f'inserts.tsv: {ch}장에 "{after}" 조각이 없음')
+        segs.insert(k + 1, dict(kind='narr', who='narr', text=text, pause='para', lang='ko'))
+    for k, s in enumerate(segs, 1):
+        s['_n'] = k                            # 조각 번호(1부터) — 음성용 대본 찾기
     if only:
         segs = segs[:only]
     if sel:
@@ -885,18 +982,28 @@ def build(ch, only=None, plan=False, pace=False, narr='narr', tag='', eng_narr='
                     v = 'yunha'           # 같은 목소리(Seulki). narr 프로필은 한국어 샘플이라 스페인어를 못 읽는다(vale→Baila, 11-11)
                 elif v == 'narr':
                     v = narr
+                s['_line'] = text
                 sp_ = spec(v, lang, s, eng_narr, eng_dlg, pid, ch)
-                p, m = make(sp_, v, text, lang)
+                if (ch, text) in LINE_FIXED:
+                    p = A.trim(pcm_of(LINE_FIXED[(ch, text)]))
+                    m = dict(voice='fixed', lang=lang, mode='fixed', seed=0, text=text, heard='(녹음)', sec=round(len(p) / 2 / A.RATE, 2),
+                             score=1.0, expect=0, tries=0, **{'pass': True})
+                else:
+                    p, m = make(sp_, v, text, lang)
                 if V5 and p and s['who'] == 'narr' and lang == 'es':
                     p, m = near_pitch(sp_, v, text, lang, last_ko_f0, p, m)
                 if V5 and p and lang == 'ko' and sp_.startswith('cosy|'):
                     p = cap_pauses(p)
+                if p and (ch, text) in LINE_TEMPO and s['who'] != 'narr':
+                    p = speed(p, LINE_TEMPO[(ch, text)])
                 if v in VOICE_TONE and p and lang == 'es':
                     p = tone_shift(p, VOICE_TONE[v]['semitones'], VOICE_TONE[v]['tempo'])
                 if pace and lang == 'ko' and len(text) >= 20 and eng_narr == 'voicebox':
                     p = breathe(p, *PACE['breath'])   # CosyVoice는 문장 끝 쉼이 이미 길다. 더하면 '~다' 사이가 끊긴다(11-13 Mike)
                 if cosy and s['who'] == 'narr' and p:
                     p = speed(p, PACE_COSY['narr_speed'])
+                if PAUSES and p and s['who'] == 'narr' and lang == 'ko':
+                    p = stretch_pauses(p, text)
                 if V5 and p and s['who'] == 'narr' and lang == 'ko':
                     last_ko_f0 = f0_of(p) or last_ko_f0
                 got.append(p)
@@ -970,10 +1077,14 @@ def main():
     ap.add_argument('--glue', action='store_true', help='스페인어 낱말+조사는 붙이고 조사 뒤를 띄운다(11-14)')
     ap.add_argument('--v5', action='store_true', help='11-16 시험: 낱말+조사 한글 표기, 윤하 스페인어 한국어 기준 녹음, 쉼 0.6초, 꼬리 검사')
     ap.add_argument('--hangul', action='store_true', help='11-17: 조사 붙은 스페인어 낱말만 한글 표기(hangul_es.tsv)로 한국어 토막에 넣는다')
+    ap.add_argument('--pauses', action='store_true', help='11-18: 서술 토막 안 쉼표·마침표 쉼 늘리기')
+    ap.add_argument('--script', action='store_true', help='11-18: 서술 조각 글을 voicebox/script/chNN_ko.tsv에서(없는 장은 지금 방식)')
     ap.add_argument('--segs', help="조각 번호만(1부터), 예: '50-58,63-71'")
     a = ap.parse_args()
-    global V5, HANGUL
+    global V5, HANGUL, SCRIPT, PAUSES
     V5 = a.v5
+    PAUSES = a.pauses
+    SCRIPT = a.script
     HANGUL = a.hangul
     for c in a.chs:
         build(c, a.only, a.plan, a.pace, a.narr, a.tag, a.engine_narr, a.engine_dlg, a.segs, a.glue)
