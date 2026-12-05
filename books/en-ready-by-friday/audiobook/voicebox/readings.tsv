@@ -10,12 +10,10 @@
 1	SUNNYSIDE.	⟦en:Sunnyside.⟧
 
 # ── 1장: 삼촌 문자 속 약어·숫자 (한국어 서술 안이라 '사십육 에스티'로 읽힐 수 있다)
+# REVIEW 34(12-05) 46 St·LIRR 확인, 그대로 둠
 1	46 St 내려	⟦en:Forty-sixth Street⟧ 내려
 1	LIRR 타고	⟦en:L, I, R, R⟧ 타고
 1	JFK 공항	⟦en:J, F, K⟧ 공항
-
-# ── 1장: 안내 방송(대시)
-1	46th Street–Bliss Street	46th Street, Bliss Street
 
 # ── 1장: 들리는 대로 쓴 말 — 엔진이 한 낱말로 못 읽을 때 대비해 띄어 쓴다
 1	Whereya comin’ from?	Where ya comin' from?
@@ -23,13 +21,13 @@
 # ── 1장: 서술 속 숫자 (청취로 확정)
 # '46. 그 숫자만은' — 지수가 영어 Forty-six를 알아들은 장면이라 영어로.
 1	46. 그 숫자만은	⟦en:Forty-six.⟧ 그 숫자만은
-# '지수 95.3'(1995년 3월 키 자국) — 자동이면 '구십오 점 삼'. '구오 점 삼'으로 읽힌다.
-1	지수 95.3	지수, 구오 점 삼
+# '지수 95.3'(1995년 3월 키 자국) — 자동이면 '구십오 점 삼'. REVIEW 34(12-05)대로 '구십오 년 삼 월'.
+1	지수 95.3	지수, 구십오 년 삼 월
 
 # ── 1장: 메모(@letter) 화살표·괄호
 1	 → 	,
 1	(괜찮아요?)	괜찮아요?
 
 # ── 검수 목록에만 올린다(본문 그대로, 생성 뒤 받아쓰기·앞 무음으로 끊김 확인): 영어 낱말 + 한국어 조사
-# Visitors 쪽, citizens 줄로, AirTrain을, Jamaica 역은, Woodside는, Woodside에, LIRR 타고, Queens Boulevard., Andy. 삼촌의,
+# Visitors 쪽, Citizens 줄로, AirTrain을, Jamaica 역은, Woodside는, Woodside에, LIRR 타고, Queens Boulevard., Andy. 삼촌의,
 # thank you가, over there. 저쪽., too. 저도요.
