@@ -14,13 +14,13 @@
 
 | 주소 | 내용 |
 |---|---|
-|  | 지금까지 나온 오류와 규칙(먼저 읽는다), Mike의 메모 원문, 인물표, 장면 설명 |
-|  | 1–5장: 장마다 원고(줄 번호 붙음) → 말투 메모 → 토막 |
-|  | 6–10장 |
-|  | 11–15장 |
-|  | 16–20장 |
-|  | 21–25장 |
-|  | 26–30장 |
+| https://raw.githubusercontent.com/dwookmike-droid/english-reader/gracia-audit-bundle/books/es-la-llave-de-gracia/audiobook/audit/01_reference.md | 지금까지 나온 오류와 규칙(먼저 읽는다), Mike의 메모 원문, 인물표, 장면 설명 |
+| https://raw.githubusercontent.com/dwookmike-droid/english-reader/gracia-audit-bundle/books/es-la-llave-de-gracia/audiobook/audit/02_ch01-05.txt | 1–5장: 장마다 원고(줄 번호 붙음) → 말투 메모 → 토막 |
+| https://raw.githubusercontent.com/dwookmike-droid/english-reader/gracia-audit-bundle/books/es-la-llave-de-gracia/audiobook/audit/03_ch06-10.txt | 6–10장 |
+| https://raw.githubusercontent.com/dwookmike-droid/english-reader/gracia-audit-bundle/books/es-la-llave-de-gracia/audiobook/audit/04_ch11-15.txt | 11–15장 |
+| https://raw.githubusercontent.com/dwookmike-droid/english-reader/gracia-audit-bundle/books/es-la-llave-de-gracia/audiobook/audit/05_ch16-20.txt | 16–20장 |
+| https://raw.githubusercontent.com/dwookmike-droid/english-reader/gracia-audit-bundle/books/es-la-llave-de-gracia/audiobook/audit/06_ch21-25.txt | 21–25장 |
+| https://raw.githubusercontent.com/dwookmike-droid/english-reader/gracia-audit-bundle/books/es-la-llave-de-gracia/audiobook/audit/07_ch26-30.txt | 26–30장 |
 
 원고 형식:
 - `줄 번호: 내용` 꼴이다. 빈 줄은 뺐다. 문단 하나가 조각 하나다.
@@ -78,7 +78,7 @@
 23. 우리말 뜻(`::` 뒤)과 서술의 설명이 서로 다르지 않은가.
 
 ### 바. 그림
-24. 그림 파일은 주지 않았다. 대신 기준자료 6절의 장면 설명이 그 장의 내용과 맞는지, 긴장된 장면·해변 장면처럼 표정이나 옷차림을 따로 지정해야 할 장면이 어디인지 적는다.
+24. 그림 파일은 주지 않았다. 대신 기준 자료(01_reference.md) 6절의 장면 설명이 그 장의 내용과 맞는지, 긴장된 장면·해변 장면처럼 표정이나 옷차림을 따로 지정해야 할 장면이 어디인지 적는다.
 
 ## 5. 내는 꼴
 
