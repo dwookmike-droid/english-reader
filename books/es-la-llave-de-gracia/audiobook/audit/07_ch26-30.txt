@@ -1,0 +1,2587 @@
+######## 26장 원고 (../src/ch26.txt) — 줄 번호: 내용 ########
+
+1: # 26 | Si te quedas | 시 테 케다스
+3: 화요일 저녁 일곱 시, 나는 다시 공방 지하실에 내려갔다. El martes, a las siete de la tarde, bajé otra vez al sótano del taller. Marc había encendido la bombilla y la lámpara del banco de trabajo. 마르크가 전구와 작업대의 등을 켜 두었다.
+5: El reloj estaba contra la pared, limpio, alto, de madera oscura. 시계는 벽에 기대서 있었다. 깨끗하고, 높고, 어두운 나무 빛으로. 이제 천은 없었다. Ya no tenía la sábana. 유리 뒤에 조안의 진자가 꽃잎 다섯 장의 꽃을 달고 가만히 매달려 있었다. Las agujas marcaban las doce. No se movían. 바늘은 열두 시를 가리킨 채 움직이지 않았다.
+7: @marc —Lo paré a las doce. Para ti. Está listo. Si le das cuerda ahora, funcionará. :: 열두 시에 세워 뒀어요. 당신을 위해서. 다 됐어요. 지금 태엽을 감으면 갈 거예요.
+9: lo paré. 내가 세웠다는 말이었다. está listo. 다 됐다는 뜻이었다. si le das cuerda. 태엽을 감으면이라는 말이었다. 마르티의 편지에 있던 dale cuerda, 태엽을 감아 달라는 말과 같은 낱말이었다. 열두 시에 세워 두었다고 했다. 나를 위해서. 지금 태엽을 감으면 시계는 갈 거라고. funcionará. 움직일 것이라는, 미래의 말이었다.
+11: 나는 주머니에서 열쇠를 꺼냈다. 늘 가지고 다녔다. La tenía siempre conmigo. 마르크가 내 손을 보았다.
+13: @marc —Pero si esperamos ocho días, será el once de noviembre. Sant Martí. El santo de mi abuelo. :: 그런데 여드레만 기다리면 십일월 십일일이에요. 산트 마르티. 할아버지 이름의 성인 날이요.
+15: si esperamos ocho días. 여드레를 기다리면이라는 말이었다. el santo. 성인, 그리고 그 성인의 날이라는 뜻이었다. 하지만 여드레만 기다리면 십일월 십일일이라고 했다. 산트 마르티, 할아버지와 이름이 같은 성인의 날이었다.
+17: @marc —Montse hacía una comida ese día, cuando vivía mi abuelo. Si lo ponemos en marcha el once, Montse estará aquí. Y Vale. Y Joan, si puede venir de Sitges. :: 할아버지가 살아 계실 때 몬세가 그날 점심을 차렸어요. 십일일에 시계를 움직이면 몬세도 여기 있을 거예요. 발레도. 조안도, 시체스에서 올 수 있으면.
+19: una comida. 식사, 여기서는 점심이라는 뜻이었다. si lo ponemos en marcha. 시계를 움직이게 하면이라는 말이었다. 할아버지가 살아 있을 때는 몬세가 그날마다 점심을 차렸다고 했다. 그날 시계를 움직이면 몬세도, 발레도, 올 수만 있다면 조안도 그 자리에 있을 거라고.
+21: 나는 열쇠를 다시 넣었다. Guardé la llave otra vez.
+23: @yunha —Si esperamos, ¿me prometes que no lo tocas? :: 기다리면, 당신은 안 만진다고 약속해요?
+25: @marc —Si lo toco, me cortas la mano. :: 만지면 내 손을 잘라요.
+27: @yunha —Vale. :: 좋아요.
+29: ¿me prometes? 약속하느냐는 말이었다. no lo tocas. 만지지 않는다는 뜻이었다. 기다린다면, 시계를 만지지 않겠다고 약속하느냐고 내가 물었다. me cortas la mano. 내 손을 자르라는 말이었다. 만지면 자기 손을 잘라도 된다고 마르크는 말했다.
+31: Marc sonrió. 그러고는 나를 보지 않고, 작업대의 등을 끄면서 말했다.
+33: @marc —El domingo. Parque de la Ciutadella. A las once, delante del Arco de Triunfo. :: 일요일. 시우타데야 공원. 열한 시, 개선문 앞에서.
+35: el Arco de Triunfo. 개선문이라는 뜻이었다. 일요일 열한 시, 시우타데야 공원의 개선문 앞에서 보자고 했다.
+37: @yunha —¿Para qué? :: 뭐 하러요?
+39: 마르크는 스위치에 손을 얹은 채 잠깐 멈췄다.
+41: @marc —Para pasear. Para hablar. Es {una cita|*우*나 *_시_*타}, Yuna. :: 산책하러. 이야기하러. 데이트예요, 유나.
+43: ¿para qué? 뭐 하러냐는 말이었다. para pasear. 산책하러라는 뜻이었다. una cita. 데이트, 만날 약속이라는 말이었다. 산책하러, 이야기하러 가자는 것이었다. 데이트라고 했다.
+45: 그리고 불을 껐다. 어둠 속이라 마르크는 내 얼굴을 볼 수 없었다. 다행이었다. Mejor.
+47: ##
+49: 일요일, 나는 옷을 세 번 갈아입었다. Me cambié de ropa tres veces. 발레가 마테 잔을 들고 내 침대에 앉아 하나하나 평을 했다.
+51: @vale —Ese no. Ese tampoco. Ese sí. ¿Ves? Si te ponés el verde, te brillan los ojos. Es ciencia. :: 그건 아니야. 그것도 아니고. 그거야. 봤지? 초록색을 입으면 눈이 반짝여. 과학이야.
+53: @yunha —No es ciencia. :: 과학 아니거든.
+55: @vale —Es ciencia argentina. :: 아르헨티나 과학이야.
+57: ese no. 그건 아니라는 말이었다. ese sí. 그건 된다는 뜻이었다. te brillan los ojos. 눈이 반짝인다는 말이었다. 초록색을 입으면 눈이 반짝인다고, 그건 과학이라고 발레는 말했다. ciencia. 과학이라는 뜻이었다. 내가 과학이 아니라고 하자, 발레는 아르헨티나 과학이라고 했다.
+59: 몬세는 부엌 문간에서 나를 위아래로 훑어보고는 아무 말도 하지 않았다. 그런데 내가 나갈 때, 몬세가 노래하는 소리가 들렸다. La oí cantar.
+61: ##
+63: 개선문은 거대한 붉은 벽돌 문이었다. 양쪽으로 야자수가 늘어선 아주 넓은 산책로가 그 문에서 시작했다. 1888년 만국박람회 때 세운 문이었다. 전쟁을 기념하려고 만든 게 아니었다. 그게 마음에 들었다. Un arco de triunfo sin soldados. 군인이 없는 개선문이었다.
+65: Marc ya estaba allí. 이번에는 짙은 재킷이 아니라 회색 스웨터 차림에, 양손에 커피를 한 잔씩 들고 있었다. 나를 보자 한 잔을 들어 보였다.
+67: @marc —Uno con leche. Para ti. :: 우유 넣은 거. 당신 거예요.
+69: uno con leche. 우유를 넣은 커피라는 말이었다. para ti. 당신 것이라는 뜻이었다. 마르크는 내 몫의 커피를 들고 기다리고 있었다.
+71: Caminamos por el paseo hasta el parque. 일요일이라 바르셀로나 사람들이 다 나와 있었다. 자전거를 탄 가족들, 나무 밑에서 북을 치는 젊은이들, 아이들에게 커다란 비눗방울을 만들어 주는 아저씨, 잔디밭의 연인들, 개들. En las palmeras gritaban unos pájaros verdes. 야자수에서 초록 새들이 시끄럽게 울었다.
+73: @marc —Cotorras. Antes no había. Se escaparon de las tiendas de animales hace años. Ahora hay miles. Vienen de Argentina. :: 앵무새예요. 옛날엔 없었어요. 몇 해 전에 동물 가게에서 도망쳤대요. 지금은 수천 마리예요. 아르헨티나에서 왔어요.
+75: @yunha —¿De Argentina? Como Vale. :: 아르헨티나에서요? 발레처럼요.
+77: @marc —Como Vale. Hacen mucho ruido y viven muy bien aquí. :: 발레처럼요. 시끄럽고, 여기서 아주 잘 살아요.
+79: cotorras. 앵무새라는 뜻이었다. se escaparon. 도망쳤다는 말이었다. 몇 해 전에 동물 가게에서 도망쳐서, 지금은 수천 마리가 되었다고 했다. 초록 새들은 아르헨티나에서 온 앵무새였다. hacen mucho ruido. 아주 시끄럽다는 말이었다. ruido는 축제 준비 때 마르크에게 배운 말이었다. 발레처럼 시끄럽고, 여기서 아주 잘 산다고 했다.
+81: 나는 너무 웃어서 커피를 조금 쏟았다. Me reí tanto que se me cayó un poco de café.
+83: 공원 안쪽에는 계단과 기둥과 조각이 있는 커다란 분수가 있었다. 맨 위에는 말이 끄는 금빛 마차가 햇빛에 빛났다. 물이 바위를 타고 폭포처럼 연못으로 쏟아졌다.
+85: @marc —La Cascada. Cuando la construyeron, Gaudí era estudiante. Trabajó aquí, en algunas piedras. Uno de sus primeros trabajos, dicen. :: 폭포예요. 이걸 지을 때 가우디가 학생이었어요. 여기서 돌 몇 개를 다뤘대요. 가우디의 첫 일 가운데 하나래요.
+87: @yunha —Si lo ves desde aquí, no parece Gaudí. :: 여기서 보면 가우디 같지 않은데요.
+89: @marc —Si fuera de Gaudí, no podríamos entrar sin pagar. :: 가우디 거라면 돈 안 내고는 못 들어와요.
+91: la cascada. 폭포라는 뜻이었다. 이걸 지을 때 가우디는 학생이었고, 여기서 돌 몇 개를 다뤘다고 했다. 여기서 보면 가우디 같지 않다고 내가 말하자, 마르크가 대답했다. si fuera de Gaudí. 가우디의 것이라면, 이라는 말이었다. 가우디의 것이었다면 돈을 내지 않고는 들어올 수 없었을 거라고. 맞는 말이었다. 나는 또 웃었다.
+93: ##
+95: 공원 호수에서 노 젓는 배를 빌려주고 있었다. 아이들과 할아버지들이 짧게 줄을 서 있었다. 마르크가 돈을 내고, 우리는 초록색 배에 올랐다. Subimos a {una barca|*우*나 *바*르카} verde. Él remaba. 노는 마르크가 저었다. 나는 마르크 맞은편에 무릎 위로 손을 모으고 앉아, 어디를 봐야 할지 몰랐다.
+97: {El lago|엘 *라*고}. 호수라는 뜻이었다. 호수 한가운데에서 마르크가 노를 멈췄다. 배는 오리들 사이, 노랗게 물든 나무 아래 가만히 떠 있었다. La barca se quedó quieta.
+99: @marc —Tengo que decirte una cosa. Dos cosas. :: 할 말이 있어요. 두 가지.
+101: tengo que decirte una cosa. 당신에게 할 말이 있다는 뜻이었다. dos cosas. 두 가지라는 말이었다. 할 말이 있다고 했다. 두 가지.
+103: @yunha —Vale. :: 네.
+105: @marc —La primera. Este verano, antes de que vinieras, iba a {vender|벤*데*르} el taller. Mi padre quería venderlo. Yo dije que sí. :: 첫째. 올여름, 당신이 오기 전에 공방을 팔려고 했어요. 아버지가 팔고 싶어 했고, 나도 그러자고 했어요.
+107: la primera. 첫째라는 뜻이었다. antes de que vinieras. 당신이 오기 전에, 라는 말이었다. vender. 팔다라는 뜻이었다. 공방을 팔려고 했었다고 했다. 아버지가 원했고, 자기도 그러자고 했다고.
+109: @marc —Una empresa quería poner una tienda de móviles. Tenía los papeles en un cajón. Iba a {firmar|피르*마*르} en septiembre. Nadie lo sabía. Ni Montse. :: 어떤 회사가 휴대폰 가게를 내려고 했어요. 서류는 서랍에 있었고요. 구월에 서명할 생각이었어요. 아무도 몰랐어요. 몬세도요.
+111: una tienda de móviles. 휴대폰 가게라는 뜻이었다. 휴대폰을 뜻하는 móvil. 가방을 도둑맞은 날 경찰서에서 배운 말이었다. firmar. 서명하다라는 말이었다. 마르크는 물을 보며 말했다. 어떤 회사가 공방 자리에 휴대폰 가게를 내려고 했다. 서류는 서랍에 있었고, 구월에 서명할 생각이었다고 했다. 아무도 몰랐다고. 몬세도.
+113: @yunha —¿Y no firmaste? :: 그런데 서명 안 했어요?
+115: @marc —No. Llegaste tú, con la llave. Y pensé: si vendo el taller, las cajas de mi abuelo se van a la basura. Su libreta. «No se vende». Y mi abuelo. :: 안 했어요. 당신이 열쇠를 들고 왔으니까. 그래서 생각했어요. 공방을 팔면 할아버지 상자들은 쓰레기통으로 간다. 할아버지 수첩도. ‘팔지 않음.’ 그리고 할아버지도.
+117: ¿y no firmaste? 그런데 서명하지 않았느냐는 말이었다. 구월에 서명할 참이었는데, 내가 열쇠를 들고 왔다. 그래서 서명하지 않았다고 했다. 공방을 팔면 할아버지의 상자들도, ‘팔지 않음’이라고 적어 둔 수첩도 쓰레기통으로 간다는 생각이 들었다고. la basura. 쓰레기통이라는 뜻이었다. no se vende. 팔지 않는다는 말이었다. 할아버지 수첩의 괘종시계 기록에서 처음 본 말이었다.
+119: @marc —Si no hubieras venido, ahora habría una tienda de móviles detrás de la plaza de la Vila. :: 당신이 오지 않았으면 지금쯤 빌라 광장 뒤에 휴대폰 가게가 있었을 거예요.
+121: si no hubieras venido. 당신이 오지 않았더라면, 이라는 말이었다. 이미 지나간 일을 거꾸로 가정하는 말이었다. 내가 오지 않았다면 지금쯤 빌라 광장 뒤에는 휴대폰 가게가 있었을 거라고 했다.
+123: 마르크가 눈을 들었다. 또 하나의 휴대폰 가게. 마르티의 공방이 있던 시계공 거리처럼. 아버지에게는 지난달에 말했다고 했다. 아버지는 “네 공방이다” 한마디만 했다고. 숨기는 게 없다던 사람에게도 닫아 둔 서랍이 하나 있었던 것이다. 나는 그 말을 하지 않았다. 뭐라고 해야 할지 몰랐다. 첫날 시장이 떠올랐다. 웃지도 않고, 나를 어린애 대하듯 말하던 무뚝뚝한 남자.
+125: @yunha —Por eso eras tan {antipático|안티*파*티코} al principio. :: 그래서 처음에 그렇게 퉁명스러웠군요.
+127: @marc —No. Era antipático porque soy antipático. Pero un poco, también por eso. :: 아니요. 퉁명스러운 건 내가 원래 퉁명스러워서예요. 그래도 조금은 그것 때문이기도 했어요.
+129: antipático. 퉁명스럽다, 무뚝뚝하다는 뜻이었다. al principio. 처음에라는 말이었다. 그래서 처음에 그렇게 퉁명스러웠느냐고 물었더니, 아니라고 했다. 퉁명스러운 건 원래 그런 사람이라서라고. 그래도 조금은 그 때문이기도 했다고.
+131: 마르크가 거의 웃을 뻔했다.
+133: @yunha —¿Y la segunda cosa? :: 두 번째는요?
+135: la segunda cosa. 두 번째 것이라는 말이었다. 마르크는 아주 오래 대답하지 않았다. 두 번째가 남아 있었다. 오리 한 마리가 엿들으려는 듯 천천히 배 옆을 지나갔다.
+137: @marc —Si te vas a Corea, lo entenderé. Tienes a tu madre. Tienes tu vida. Si te vas, no te voy a pedir que te quedes. :: 한국으로 간다면 이해할게요. 어머니가 계시고, 당신 삶이 있으니까. 간다고 해도 남아 달라고 하지 않을 거예요.
+139: si te vas. 당신이 간다면이라는 말이었다. lo entenderé. 이해하겠다는 뜻이었다. no te voy a pedir que te quedes. 남아 달라고 하지 않겠다는 말이었다. 내가 한국으로 간다면 이해하겠다고 했다. 나에게는 엄마가 있고 내 삶이 있으니까. 간다고 해도 남아 달라고 하지는 않겠다고.
+141: @marc —Pero {si te quedas|시 테 *케*다스}… si te quedas, me harías muy feliz. {Me gustas|메 *구*스타스}, Yuna. Desde el mercado. Desde «doscientos». Eso es todo. :: 그런데 남는다면… 남는다면 나는 아주 행복할 거예요. 당신이 좋아요, 유나. 시장에서부터. ‘이백’이라고 했던 그때부터. 그게 다예요.
+143: si te quedas. 당신이 남는다면이라는 말이었다. me harías muy feliz. 나를 아주 행복하게 할 거라는 뜻이었다. me gustas. 당신이 나에게 좋다는 말이었다. 축제 준비 때 배운 me gusta와 같은 모양이었다. 이번에는 파랑이 아니라 내가 주어였다. 하지만 남는다면. 내가 남는다면 자기는 아주 행복할 거라고 했다. 그리고 내가 좋다고 했다. 시장에서부터, ‘이백’ 때부터. doscientos. 이백이라는 뜻이었다. 시장에서 마르크가 가르쳐 준 숫자였다. 그게 다라고.
+145: 마르크는 판결을 기다리는 사람처럼 진지하게 나를 보았다.
+147: 한꺼번에 많은 것이 떠올랐다. 돌아가는 표 없는 편도 비행기표. 부산의 엄마. 석 달째 비어 있는 서울의 내 집. 1978년 십일월에 떠나 다시 돌아오지 않은 할머니. 평생을 기다린 마르티.
+149: 그리고 나는 평생을 기다리고 싶지 않았다. Y no quise esperar toda la vida.
+151: @yunha —Tú también me gustas. Mucho. Desde la Vespa, creo. Desde las luces de la fiesta. :: 나도 당신이 좋아요. 많이. 베스파 때부터였던 것 같아요. 축제 불빛 때부터.
+153: tú también me gustas. 나도 당신이 좋다는 말이었다. 나도 당신이 좋다고 했다. 많이. 베스파 때부터, 축제의 불빛 때부터였던 것 같다고. las luces de la fiesta. 축제의 불빛이라는 뜻이었다. luces는 축제 준비 때 마르크에게 배운 말이었다.
+155: 스페인어로 말했다. 단어를 찾지 않았다. 단어들이 거기 있었다. Estaban allí.
+157: Marc soltó los remos. La barca se movió un poco. 마르크가 노를 놓았다. 배가 조금 흔들렸다. 물가에서 아이가 소리를 지르고, 그 아이의 할아버지가 웃었다. 마르크가 나에게 몸을 숙여 입을 맞췄다. 커피와 가을 맛이 나는, 짧은 입맞춤.
+159: 그 순간에는 사전이 필요 없었다.
+161: @yunha —Si nos caemos al agua, será culpa tuya. :: 물에 빠지면 당신 탓이에요.
+163: @marc —Si nos caemos al agua, te salvo. :: 물에 빠지면 내가 구해 줄게요.
+165: @yunha —No sabes nadar. :: 수영 못하잖아요.
+167: @marc —¿Cómo lo sabes? :: 어떻게 알아요?
+169: @yunha —No lo sé. Pero tienes cara de no saber. :: 몰라요. 그래도 못할 것 같은 얼굴이에요.
+171: si nos caemos al agua. 우리가 물에 빠지면이라는 말이었다. culpa tuya. 당신 탓이라는 뜻이었다. te salvo. 내가 구해 주겠다는 말이었다. nadar. 수영하다라는 뜻이었다. 수영도 못하지 않느냐고 하자, 마르크가 어떻게 아느냐고 물었다. 모른다고, 그래도 못할 것 같은 얼굴이라고 나는 대답했다.
+173: 마르크가 웃었다. 오리들이 놀랄 만큼 크게, 진짜로.
+175: ##
+177: No le contesté lo más importante. Él no me lo preguntó. 가장 중요한 것에는 대답하지 않았다. 남을지, 떠날지. 마르크도 묻지 않았다. 우리는 노를 하나씩 나눠 잡고 천천히 물가로 돌아왔다. 배가 조금 비뚤게 갔다. 상관없었다. Nos daba igual.
+179: Comimos dos bocadillos en un banco. 오후에는 버스만 한 돌 매머드 옆 벤치에서 샌드위치를 먹었다. 아이들이 매머드에 기어오르려 하고 있었다. Hablamos de todo menos de Corea. 한국 이야기만 빼고 무엇이든 이야기했다. 몬세, 발레, 조안, 그리고 십일월 십일일.
+181: Por la noche, en mi habitación, abrí el cuaderno. 밤에 내 방에서 수첩을 폈다. 페이지 한가운데에 si라고 썼다. 만약이라는 뜻이었다. 아주 작은 말. 글자 두 개.
+183: Si te quedas, me harás feliz. 당신이 남으면 나는 행복할 거라는 말이었다. {Si te quedaras|시 테 케*다*라스}, me harías feliz. 당신이 남는다면 나는 행복할 텐데, 라는 말이었다. 첫 문장에서는 모든 게 가능하다. 두 번째처럼 si 뒤에 -ra로 끝나는 모양이 오면, 그 일은 더 멀리 있다. 문이 조금 더 닫혀 있는 것이다. 마르크는 호수에서 두 모양을 섞어 썼다. si te quedas, me harías feliz. 교과서대로라면 me harás가 맞다. 시험이었다면 틀린 답이다. En un examen, sería un error. 그런데 호수에서는 틀린 게 아니었다. En el lago, no era un error. 그건 두려움이었다. 가능하다고 믿고 싶으면서도, 너무 믿지는 않으려는 마음.
+185: 그리고 세 번째, 가장 슬픈 모양이 있었다. si 뒤에 hubiera와 과거분사. Si no hubieras venido, ahora habría una tienda de móviles. 당신이 오지 않았더라면 지금 휴대폰 가게가 있었을 거라는 말이었다. 일어나지 않은 일을 말하는 모양이었다. 이제는 일어날 수 없는 일.
+187: Esa noche no supe qué iba a hacer. Si te quedas. Las palabras del lago daban vueltas en mi cabeza. 그날 밤 나는 내가 어떻게 할지 알지 못했다. 하지만 한 가지는 알았다. 질문은 더 이상 ‘나는 여기서 뭘 하고 있나?’가 아니었다. ‘나는 뭘 원하나?’였다. ¿Qué quiero?
+189: 나는 그날 있었던 일을 스페인어로 일기에 적었다.
+191: @letter
+192: Domingo, 8 de noviembre.
+193: @end
+195: 십일월 팔일 일요일.
+197: @letter
+198: Parque de la Ciutadella. Arco de Triunfo de ladrillo rojo. Cotorras verdes, de Argentina, como Vale.
+199: @end
+201: 시우타데야 공원. 붉은 벽돌로 된 개선문. 발레처럼 아르헨티나에서 온 초록 앵무새들.
+203: @letter
+204: La Cascada: Gaudí trabajó allí de estudiante.
+205: @end
+207: 폭포. 가우디가 학생 때 거기서 일했다.
+209: @letter
+210: Una cita. Una barca en el lago. Marc remaba.
+211: @end
+213: 데이트. 호수 위의 배. 노는 마르크가 저었다.
+215: @letter
+216: Marc iba a vender el taller. No firmó. «Si no hubieras venido…»
+217: @end
+219: 마르크는 공방을 팔려고 했다. 그런데 서명하지 않았다. ‘당신이 오지 않았더라면.’
+221: @letter
+222: Marc: «Si te vas, no te voy a pedir que te quedes. Pero si te quedas, me harías muy feliz. Me gustas».
+223: @end
+225: 마르크는 이렇게 말했다. ‘당신이 간다면 남아 달라고 하지 않을게요. 하지만 남는다면 나는 아주 행복할 거예요. 당신이 좋아요.’
+227: @letter
+228: Yo: «Tú también me gustas». En español. No «te quiero». Todavía no.
+229: @end
+231: 나는 ‘나도 당신이 좋아요’라고 했다. 스페인어로. ‘사랑해’는 아니었다. 아직은.
+233: @letter
+234: Marc no es antipático. Bueno, un poco.
+235: @end
+237: 마르크는 퉁명스러운 사람이 아니다. 음, 조금은.
+239: @letter
+240: Marc y yo no somos primos. Nunca lo fuimos.
+241: @end
+243: 마르크와 나는 사촌이 아니다. 한 번도 그런 적이 없었다.
+245: @letter
+246: Si te quedas: posible. Si te quedaras: más lejos. Si no hubieras venido: ya pasó.
+247: @end
+249: ‘남는다면’은 가능한 일. ‘남는다면 좋을 텐데’는 더 먼 일. ‘당신이 오지 않았더라면’은 이미 지나간 일.
+251: @letter
+252: ¿Quedarme? Me encantaría. Pero ¿qué quiero?
+253: @end
+255: 내가 남는다고? 그러면 정말 좋겠다. 그런데 나는 뭘 원하지?
+
+---- 26장 말투 메모 (ch26.tsv) ----
+# 26장 말투 지시(11-10). 열: 조각 앞머리 → 지시(영어, 짧게). @scene 행은 장면 설명. 호수 장면은 비교판 S4 때 쓴 것, 나머지 장면은 뒤에 채움.
+@scene 화요일 저녁 일곱 시, 나는 다시	Tuesday evening in the basement of the old workshop. Marc, the reserved locksmith, has finished restoring his grandfather Martí's clock; it is ready, stopped at twelve. Yuna has the key to wind it, but Marc suggests waiting eight days for November 11, Sant Martí, his grandfather's saint's day, so Montse, Vale and Joan can be there. Then, switching off the lamp, he asks Yuna on a date ("una cita"). Shy, warm, a little playful.
+화요일 저녁 일곱 시, 나는 다시	quiet, expectant
+Lo paré a las doce.	low and simple, a gift; "Para ti" softly
+Pero si esperamos ocho días	explaining, warm, a little hopeful
+Si esperamos, ¿me prometes	half joking, teasing, a little suspicious
+Si lo toco, me cortas la mano.	deadpan, dry humor
+El domingo. Parque de la Ciutadella.	not looking at her, plain and brief, a bit shy
+¿Para qué?	honestly puzzled
+Para pasear. Para hablar.	a little shy, warm, then clear; stress "una cita"
+@scene 일요일, 나는 옷을 세 번 갈아입었다	Sunday morning in Yuna's room. She changes clothes three times while Vale, the young Argentine lodger, sits on her bed with her mate and judges each outfit, insisting green makes Yuna's eyes shine and that this is "science", then "Argentine science". Light, teasing, friendly.
+일요일, 나는 옷을 세 번 갈아입었다	lightly amused, a little nervous
+Ese no. Ese tampoco.	quick verdicts, then pleased; Rioplatense, "te ponés" with the stress on the end
+No es ciencia.	laughing protest
+Es ciencia argentina.	mock-serious, deadpan
+몬세는 부엌 문간에서	warm, quietly touched
+@scene 개선문은 거대한 붉은 벽돌 문이었다	The date: Yuna meets Marc at the Arc de Triomf and they walk into the Ciutadella park on a busy Sunday. Marc, usually dry and brief, makes small jokes: the green parrots came from Argentina and are noisy, like Vale; if the fountain were by Gaudí, they would have to pay. Yuna laughs a lot. Easy, sunny, a first date.
+개선문은 거대한 붉은 벽돌 문이었다	bright, easy
+Uno con leche. Para ti.	simple and kind, holding out the coffee
+Cotorras. Antes no había.	explaining like a local, dry
+¿De Argentina? Como Vale.	amused, catching the joke
+Como Vale. Hacen mucho ruido	deadpan joke about Vale
+La Cascada. Cuando la construyeron	explaining, a little proud of his city
+Si lo ves desde aquí	honest, a little doubtful
+Si fuera de Gaudí	dry joke, straight face
+# 공원 호수(비교판 S4 대목, 11-10 작성분)
+@scene 공원 호수에서 노 젓는 배를	Autumn, a rowing boat in the middle of the park lake. Marc, a reserved locksmith of few words, finally tells Yuna two things: he nearly sold his grandfather's workshop, and he likes her. Yuna answers in Spanish without searching for words. Quiet and intimate, no drama.
+공원 호수에서 노 젓는 배를	quiet, a little nervous
+Tengo que decirte una cosa.	serious, unhurried
+La primera. Este verano	a plain confession, looking at the water
+¿Y no firmaste?	softly
+No. Llegaste tú	low and sincere
+Por eso eras tan	a small, gentle tease
+No. Era antipático	dry humor, almost smiling
+¿Y la segunda cosa?	gently
+Si te vas a Corea	slow and careful, holding back emotion; "Eso es todo" plain and short
+한꺼번에 많은 것이 떠올랐다	slow, thoughtful
+Tú también me gustas.	softly and sure, a quiet smile
+Si nos caemos al agua, será	laughing, flustered, teasing
+Si nos caemos al agua, te salvo.	calm and sure, playful
+No sabes nadar.	teasing, a guess
+¿Cómo lo sabes?	surprised, almost laughing
+No lo sé. Pero tienes cara	teasing, warm
+@scene No le contesté lo más importante.	The rest of the day after the kiss. Yuna has not answered Marc's real question: will she stay in Barcelona? That night she writes "si" in her notebook and thinks about the grammar: "si te quedas" (possible), "si te quedaras" (further away), and Marc's mix "si te quedas, me harías", wrong in an exam but in the lake it was fear. Quiet, reflective, happy but unsure.
+No le contesté lo más importante.	calm, content
+Por la noche, en mi habitación	reflective, thinking slowly about words
+Esa noche no supe qué iba a hacer.	quiet, unsure, honest
+# 11-13 빠진 지시 채움(IndexTTS 감정). 편지에도 감정 한 줄.
+Vale.	soft, a little nervous smile
+
+
+######## 26장 토막 (실제로 읽히는 글. ko=한국어 서술 목소리, es=스페인어 목소리) ########
+1 title         narr→narr
+      ko 이십육 장.
+      es Si te quedas.
+  2 narr          narr→narr
+      ko 화요일 저녁 일곱 시, 나는 다시 공방 지하실에 내려갔다.
+      es El martes, a las siete de la tarde, bajé otra vez al sótano del taller. Marc había encendido la bomb
+      ko 마르크가 전구와 작업대의 등을 켜 두었다.
+      es El reloj estaba contra la pared, limpio, alto, de madera oscura.
+      ko 시계는 벽에 기대서 있었다. 깨끗하고, 높고, 어두운 나무 빛으로. 이제 천은 없었다.
+      es Ya no tenía la sábana.
+      ko 유리 뒤에 조안의 진자가 꽃잎 다섯 장의 꽃을 달고 가만히 매달려 있었다.
+      es Las agujas marcaban las doce. No se movían.
+      ko 바늘은 열두 시를 가리킨 채 움직이지 않았다.
+  3 say           marc→marc
+      es Lo paré a las doce. Para ti. Está listo. Si le das cuerda ahora, funcionará.
+  4 narr          narr→narr
+      es lo paré.
+      ko 내가 세웠다는 말이었다.⏸
+      es está listo.
+      ko 다 됐다는 뜻이었다.⏸
+      es si le das cuerda.
+      ko 태엽을 감으면이라는 말이었다.⏸
+      ko 마르티의 편지에 있던
+      es dale cuerda
+      ko 태엽을 감아 달라는 말과 같은 낱말이었다.⏸
+      ko 열두 시에 세워 두었다고 했다. 나를 위해서. 지금 태엽을 감으면 시계는 갈 거라고.
+      es funcionará.
+      ko 움직일 것이라는, 미래의 말이었다. 나는 주머니에서 열쇠를 꺼냈다. 늘 가지고 다녔다.
+      es La tenía siempre conmigo.
+      ko 마르크가 내 손을 보았다.
+  5 say           marc→marc
+      es Pero si esperamos ocho días, será el once de noviembre. Sant Martí. El santo de mi abuelo.
+  6 narr          narr→narr
+      es si esperamos ocho días.
+      ko 여드레를 기다리면이라는 말이었다.⏸
+      es el santo.
+      ko 성인, 그리고 그 성인의 날이라는 뜻이었다.⏸
+      ko 하지만 여드레만 기다리면 십일월 십일일이라고 했다. 산트 마르티, 할아버지와 이름이 같은 성인의 날이었다.
+  7 say           marc→marc
+      es Montse hacía una comida ese día, cuando vivía mi abuelo. Si lo ponemos en marcha el once, Montse est
+  8 narr          narr→narr
+      es una comida.
+      ko 식사, 여기서는 점심이라는 뜻이었다.⏸
+      es si lo ponemos en marcha.
+      ko 시계를 움직이게 하면이라는 말이었다.⏸
+      ko 할아버지가 살아 있을 때는 몬세가 그날마다 점심을 차렸다고 했다. 그날 시계를 움직이면 몬세도, 발레도, 올 수만 있다면 조안도 그 자리에 있을 거라고. 나는 열쇠를 다시 넣었다.
+      es Guardé la yave otra vez.
+  9 say          yunha→yunha
+      es Si esperamos, ¿me prometes que no lo tocas?
+ 10 say           marc→marc
+      es Si lo toco, me cortas la mano.
+ 11 say          yunha→yunha
+      es Vale.
+ 12 narr          narr→narr
+      es ¿me prometes?
+      ko 약속하느냐는 말이었다.⏸
+      es no lo tocas.
+      ko 만지지 않는다는 뜻이었다.⏸
+      ko 기다린다면, 시계를 만지지 않겠다고 약속하느냐고 내가 물었다.
+      es me cortas la mano.
+      ko 내 손을 자르라는 말이었다.⏸
+      ko 만지면 자기 손을 잘라도 된다고 마르크는 말했다.
+      es Marc sonrió.
+      ko 그러고는 나를 보지 않고, 작업대의 등을 끄면서 말했다.
+ 13 say           marc→marc
+      es El domingo. Parque de la Ciutadella. A las once, delante del Arco de Triunfo.
+ 14 narr          narr→narr
+      es el Arco de Triunfo.
+      ko 개선문이라는 뜻이었다.⏸
+      ko 일요일 열한 시, 시우타데야 공원의 개선문 앞에서 보자고 했다.
+ 15 say          yunha→yunha
+      es ¿Para qué?
+ 16 narr          narr→narr
+      ko 마르크는 스위치에 손을 얹은 채 잠깐 멈췄다.
+ 17 say           marc→marc
+      es Para pasear. Para hablar. Es una cita, Yuna.
+ 18 narr          narr→narr
+      es ¿para qué?
+      ko 뭐 하러냐는 말이었다.⏸
+      es para pasear.
+      ko 산책하러라는 뜻이었다.⏸
+      es una cita.
+      ko 데이트, 만날 약속이라는 말이었다.⏸
+      ko 산책하러, 이야기하러 가자는 것이었다. 데이트라고 했다. 그리고 불을 껐다. 어둠 속이라 마르크는 내 얼굴을 볼 수 없었다. 다행이었다.
+      es Mejor.
+ 19 narr          narr→narr
+      ko 일요일, 나는 옷을 세 번 갈아입었다.
+      es Me cambié de ropa tres veces.
+      ko 발레가 마테 잔을 들고 내 침대에 앉아 하나하나 평을 했다.
+ 20 say           vale→vale
+      es Ese no. Ese tampoco. Ese sí. ¿Ves? Si te ponés el verde, te brillan los ojos. Es ciencia.
+ 21 say          yunha→yunha
+      es No es ciencia.
+ 22 say           vale→vale
+      es Es ciencia argentina.
+ 23 narr          narr→narr
+      es ese no.
+      ko 그건 아니라는 말이었다.⏸
+      es ese sí.
+      ko 그건 된다는 뜻이었다.⏸
+      es te brillan los ojos.
+      ko 눈이 반짝인다는 말이었다.⏸
+      ko 초록색을 입으면 눈이 반짝인다고, 그건 과학이라고 발레는 말했다.
+      es ciencia.
+      ko 과학이라는 뜻이었다.⏸
+      ko 내가 과학이 아니라고 하자, 발레는 아르헨티나 과학이라고 했다.
+ 24 narr          narr→narr
+      ko 몬세는 부엌 문간에서 나를 위아래로 훑어보고는 아무 말도 하지 않았다. 그런데 내가 나갈 때, 몬세가 노래하는 소리가 들렸다.
+      es La oí cantar.
+ 25 narr          narr→narr
+      ko 개선문은 거대한 붉은 벽돌 문이었다. 양쪽으로 야자수가 늘어선 아주 넓은 산책로가 그 문에서 시작했다. 천팔백 팔십팔년 만국박람회 때 세운 문이었다. 전쟁을 기념하려고 만든 게 아
+      es Un arco de triunfo sin soldados.
+      ko 군인이 없는 개선문이었다.
+      es Marc ya estaba allí.
+      ko 이번에는 짙은 재킷이 아니라 회색 스웨터 차림에, 양손에 커피를 한 잔씩 들고 있었다. 나를 보자 한 잔을 들어 보였다.
+ 26 say           marc→marc
+      es Uno con leche. Para ti.
+ 27 narr          narr→narr
+      es uno con leche.
+      ko 우유를 넣은 커피라는 말이었다.⏸
+      es para ti.
+      ko 당신 것이라는 뜻이었다.⏸
+      ko 마르크는 내 몫의 커피를 들고 기다리고 있었다.
+      es Caminamos por el paseo hasta el parque.
+      ko 일요일이라 바르셀로나 사람들이 다 나와 있었다. 자전거를 탄 가족들, 나무 밑에서 북을 치는 젊은이들, 아이들에게 커다란 비눗방울을 만들어 주는 아저씨, 잔디밭의 연인들, 개들.
+      es En las palmeras gritaban unos pájaros verdes.
+      ko 야자수에서 초록 새들이 시끄럽게 울었다.
+ 28 say           marc→marc
+      es Cotorras. Antes no había. Se escaparon de las tiendas de animales hace años. Ahora hay miles. Vienen
+ 29 say          yunha→yunha
+      es ¿De Argentina? Como Vale.
+ 30 say           marc→marc
+      es Como Vale. Hacen mucho ruido y viven muy bien aquí.
+ 31 narr          narr→narr
+      es cotorras.
+      ko 앵무새라는 뜻이었다.⏸
+      es se escaparon.
+      ko 도망쳤다는 말이었다.⏸
+      ko 몇 해 전에 동물 가게에서 도망쳐서, 지금은 수천 마리가 되었다고 했다. 초록 새들은 아르헨티나에서 온 앵무새였다.
+      es hacen mucho ruido.
+      ko 아주 시끄럽다는 말이었다.⏸
+      ko 루이도는 축제 준비 때 마르크에게 배운 말이었다.⏸
+      ko 발레처럼 시끄럽고, 여기서 아주 잘 산다고 했다. 나는 너무 웃어서 커피를 조금 쏟았다.
+      es Me reí tanto que se me cayó un poco de café.
+      ko 공원 안쪽에는 계단과 기둥과 조각이 있는 커다란 분수가 있었다. 맨 위에는 말이 끄는 금빛 마차가 햇빛에 빛났다. 물이 바위를 타고 폭포처럼 연못으로 쏟아졌다.
+ 32 say           marc→marc
+      es La Cascada. Cuando la construyeron, Gaudí era estudiante. Trabajó aquí, en algunas piedras. Uno de s
+ 33 say          yunha→yunha
+      es Si lo ves desde aquí, no parece Gaudí.
+ 34 say           marc→marc
+      es Si fuera de Gaudí, no podríamos entrar sin pagar.
+ 35 narr          narr→narr
+      es la cascada.
+      ko 폭포라는 뜻이었다.⏸
+      ko 이걸 지을 때 가우디는 학생이었고, 여기서 돌 몇 개를 다뤘다고 했다. 여기서 보면 가우디 같지 않다고 내가 말하자, 마르크가 대답했다.
+      es si fuera de Gaudí.
+      ko 가우디의 것이라면, 이라는 말이었다.⏸
+      ko 가우디의 것이었다면 돈을 내지 않고는 들어올 수 없었을 거라고. 맞는 말이었다.⏸
+      ko 나는 또 웃었다.
+ 36 narr          narr→narr
+      ko 공원 호수에서 노 젓는 배를 빌려주고 있었다. 아이들과 할아버지들이 짧게 줄을 서 있었다. 마르크가 돈을 내고, 우리는 초록색 배에 올랐다.
+      es Subimos a una barca verde. Él remaba.
+      ko 노는 마르크가 저었다. 나는 마르크 맞은편에 무릎 위로 손을 모으고 앉아, 어디를 봐야 할지 몰랐다.
+      es El lago.
+      ko 호수라는 뜻이었다.⏸
+      ko 호수 한가운데에서 마르크가 노를 멈췄다. 배는 오리들 사이, 노랗게 물든 나무 아래 가만히 떠 있었다.
+      es La barca se quedó quieta.
+ 37 say           marc→marc
+      es Tengo que decirte una cosa. Dos cosas.
+ 38 narr          narr→narr
+      es tengo que decirte una cosa.
+      ko 당신에게 할 말이 있다는 뜻이었다.⏸
+      es dos cosas.
+      ko 두 가지라는 말이었다.⏸
+      ko 할 말이 있다고 했다. 두 가지.
+ 39 say          yunha→yunha
+      es Vale.
+ 40 say           marc→marc
+      es La primera. Este verano, antes de que vinieras, iba a vender el taller. Mi padre quería venderlo. Yo
+ 41 narr          narr→narr
+      es la primera.
+      ko 첫째라는 뜻이었다.⏸
+      es antes de que vinieras.
+      ko 당신이 오기 전에, 라는 말이었다.⏸
+      es vender.
+      ko 팔다라는 뜻이었다.⏸
+      ko 공방을 팔려고 했었다고 했다. 아버지가 원했고, 자기도 그러자고 했다고.
+ 42 say           marc→marc
+      es Una empresa quería poner una tienda de móviles. Tenía los papeles en un cajón. Iba a firmar en septi
+ 43 narr          narr→narr
+      es una tienda de móviles.
+      ko 휴대폰 가게라는 뜻이었다.⏸
+      ko 휴대폰을 뜻하는
+      es móvil.
+      ko 가방을 도둑맞은 날 경찰서에서 배운 말이었다.⏸
+      es firmar.
+      ko 서명하다라는 말이었다.⏸
+      ko 마르크는 물을 보며 말했다. 어떤 회사가 공방 자리에 휴대폰 가게를 내려고 했다. 서류는 서랍에 있었고, 구월에 서명할 생각이었다고 했다. 아무도 몰랐다고. 몬세도.
+ 44 say          yunha→yunha
+      es ¿Y no firmaste?
+ 45 say           marc→marc
+      es No. Llegaste tú, con la yave. Y pensé: si vendo el taller, las cajas de mi abuelo se van a la basura
+ 46 narr          narr→narr
+      es ¿y no firmaste?
+      ko 그런데 서명하지 않았느냐는 말이었다.⏸
+      ko 구월에 서명할 참이었는데, 내가 열쇠를 들고 왔다. 그래서 서명하지 않았다고 했다. 공방을 팔면 할아버지의 상자들도, ‘팔지 않음’이라고 적어 둔 수첩도 쓰레기통으로 간다는 생각이
+      es la basura.
+      ko 쓰레기통이라는 뜻이었다.⏸
+      es no se vende.
+      ko 팔지 않는다는 말이었다.⏸
+      ko 할아버지 수첩의 괘종시계 기록에서 처음 본 말이었다.
+ 47 say           marc→marc
+      es Si no hubieras venido, ahora habría una tienda de móviles detrás de la plaza de la Vila.
+ 48 narr          narr→narr
+      es si no hubieras venido.
+      ko 당신이 오지 않았더라면, 이라는 말이었다.⏸
+      ko 이미 지나간 일을 거꾸로 가정하는 말이었다.⏸
+      ko 내가 오지 않았다면 지금쯤 빌라 광장 뒤에는 휴대폰 가게가 있었을 거라고 했다. 마르크가 눈을 들었다. 또 하나의 휴대폰 가게. 마르티의 공방이 있던 시계공 거리처럼. 아버지에게는
+ 49 say          yunha→yunha
+      es Por eso eras tan antipático al principio.
+ 50 say           marc→marc
+      es No. Era antipático porque soy antipático. Pero un poco, también por eso.
+ 51 narr          narr→narr
+      es antipático.
+      ko 퉁명스럽다, 무뚝뚝하다는 뜻이었다.⏸
+      es al principio.
+      ko 처음에라는 말이었다.⏸
+      ko 그래서 처음에 그렇게 퉁명스러웠느냐고 물었더니, 아니라고 했다. 퉁명스러운 건 원래 그런 사람이라서라고. 그래도 조금은 그 때문이기도 했다고. 마르크가 거의 웃을 뻔했다.
+ 52 say          yunha→yunha
+      es ¿Y la segunda cosa?
+ 53 narr          narr→narr
+      es la segunda cosa.
+      ko 두 번째 것이라는 말이었다.⏸
+      ko 마르크는 아주 오래 대답하지 않았다. 두 번째가 남아 있었다. 오리 한 마리가 엿들으려는 듯 천천히 배 옆을 지나갔다.
+ 54 say           marc→marc
+      es Si te vas a Corea, lo entenderé. Tienes a tu madre. Tienes tu vida. Si te vas, no te voy a pedir que
+ 55 narr          narr→narr
+      es si te vas.
+      ko 당신이 간다면이라는 말이었다.⏸
+      es lo entenderé.
+      ko 이해하겠다는 뜻이었다.⏸
+      es no te voy a pedir que te quedes.
+      ko 남아 달라고 하지 않겠다는 말이었다.⏸
+      ko 내가 한국으로 간다면 이해하겠다고 했다. 나에게는 엄마가 있고 내 삶이 있으니까. 간다고 해도 남아 달라고 하지는 않겠다고.
+ 56 say           marc→marc
+      es Pero si te quedas… si te quedas, me harías muy feliz. Me gustas, Yuna. Desde el mercado. Desde «dosc
+ 57 narr          narr→narr
+      es si te quedas.
+      ko 당신이 남는다면이라는 말이었다.⏸
+      es me harías muy feliz.
+      ko 나를 아주 행복하게 할 거라는 뜻이었다.⏸
+      es me gustas.
+      ko 당신이 나에게 좋다는 말이었다.⏸
+      ko 축제 준비 때 배운 메 구스따와 같은 모양이었다.⏸
+      ko 이번에는 파랑이 아니라 내가 주어였다. 하지만 남는다면. 내가 남는다면 자기는 아주 행복할 거라고 했다. 그리고 내가 좋다고 했다. 시장에서부터, ‘이백’ 때부터.
+      es doscientos.
+      ko 이백이라는 뜻이었다.⏸
+      ko 시장에서 마르크가 가르쳐 준 숫자였다. 그게 다라고. 마르크는 판결을 기다리는 사람처럼 진지하게 나를 보았다.
+ 58 narr          narr→narr
+      ko 한꺼번에 많은 것이 떠올랐다. 돌아가는 표 없는 편도 비행기표. 부산의 엄마. 석 달째 비어 있는 서울의 내 집. 천구백 칠십팔년 십일월에 떠나 다시 돌아오지 않은 할머니. 평생을
+      es Y no quise esperar toda la vida.
+ 59 say          yunha→yunha
+      es Tú también me gustas. Mucho. Desde la Vespa, creo. Desde las luces de la fiesta.
+ 60 narr          narr→narr
+      es tú también me gustas.
+      ko 나도 당신이 좋다는 말이었다.⏸
+      ko 나도 당신이 좋다고 했다. 많이. 베스파 때부터, 축제의 불빛 때부터였던 것 같다고.
+      es las luces de la fiesta.
+      ko 축제의 불빛이라는 뜻이었다.⏸
+      ko 루쎄스는 축제 준비 때 마르크에게 배운 말이었다. 스페인어로 말했다. 단어를 찾지 않았다. 단어들이 거기 있었다.
+      es Estaban allí. Marc soltó los remos. La barca se movió un poco.
+      ko 마르크가 노를 놓았다. 배가 조금 흔들렸다. 물가에서 아이가 소리를 지르고, 그 아이의 할아버지가 웃었다. 마르크가 나에게 몸을 숙여 입을 맞췄다. 커피와 가을 맛이 나는, 짧은 
+ 61 say          yunha→yunha
+      es Si nos caemos al agua, será culpa tuya.
+ 62 say           marc→marc
+      es Si nos caemos al agua, te salvo.
+ 63 say          yunha→yunha
+      es No sabes nadar.
+ 64 say           marc→marc
+      es ¿Cómo lo sabes?
+ 65 say          yunha→yunha
+      es No lo sé. Pero tienes cara de no saber.
+ 66 narr          narr→narr
+      es si nos caemos al agua.
+      ko 우리가 물에 빠지면이라는 말이었다.⏸
+      es culpa tuya.
+      ko 당신 탓이라는 뜻이었다.⏸
+      es te salvo.
+      ko 내가 구해 주겠다는 말이었다.⏸
+      es nadar.
+      ko 수영하다라는 뜻이었다.⏸
+      ko 수영도 못하지 않느냐고 하자, 마르크가 어떻게 아느냐고 물었다. 모른다고, 그래도 못할 것 같은 얼굴이라고 나는 대답했다. 마르크가 웃었다. 오리들이 놀랄 만큼 크게, 진짜로.
+ 67 narr          narr→narr
+      es No le contesté lo más importante. Él no me lo preguntó.
+      ko 가장 중요한 것에는 대답하지 않았다. 남을지, 떠날지. 마르크도 묻지 않았다. 우리는 노를 하나씩 나눠 잡고 천천히 물가로 돌아왔다. 배가 조금 비뚤게 갔다. 상관없었다.
+      es Nos daba igual. Comimos dos bocadillos en un banco.
+      ko 오후에는 버스만 한 돌 매머드 옆 벤치에서 샌드위치를 먹었다. 아이들이 매머드에 기어오르려 하고 있었다.
+      es Hablamos de todo menos de Corea.
+      ko 한국 이야기만 빼고 무엇이든 이야기했다. 몬세, 발레, 조안, 그리고 십일월 십일일.
+ 68 narr          narr→narr
+      es Por la noche, en mi habitación, abrí el cuaderno.
+      ko 밤에 내 방에서 수첩을 폈다. 페이지 한가운데에 시라고 썼다. 만약이라는 뜻이었다.⏸
+      ko 아주 작은 말. 글자 두 개.
+      es Si te quedas, me harás feliz.
+      ko 당신이 남으면 나는 행복할 거라는 말이었다.⏸
+      es Si te quedaras, me harías feliz.
+      ko 당신이 남는다면 나는 행복할 텐데, 라는 말이었다.⏸
+      ko 첫 문장에서는 모든 게 가능하다.
+      ko 두 번째처럼
+      es si
+      ko 뒤에 라로 끝나는 모양이 오면, 그 일은 더 멀리 있다. 문이 조금 더 닫혀 있는 것이다. 마르크는 호수에서 두 모양을 섞어 썼다.
+      es si te quedas, me harías feliz.
+      ko 교과서대로라면 메 아라스가 맞다. 시험이었다면 틀린 답이다.
+      es En un examen, sería un error.
+      ko 그런데 호수에서는 틀린 게 아니었다.
+      es En el lago, no era un error.
+      ko 그건 두려움이었다. 가능하다고 믿고 싶으면서도, 너무 믿지는 않으려는 마음.
+ 69 narr          narr→narr
+      ko 그리고 세 번째, 가장 슬픈 모양이 있었다.
+      es si
+      ko 뒤에 우비에라와 과거분사.
+      es Si no hubieras venido, ahora habría una tienda de móviles.
+      ko 당신이 오지 않았더라면 지금 휴대폰 가게가 있었을 거라는 말이었다.⏸
+      ko 일어나지 않은 일을 말하는 모양이었다.⏸
+      ko 이제는 일어날 수 없는 일.
+ 70 narr          narr→narr
+      es Esa noche no supe qué iba a hacer. Si te quedas. Las palabras del lago daban vueltas en mi cabeza.
+      ko 그날 밤 나는 내가 어떻게 할지 알지 못했다. 하지만 한 가지는 알았다. 질문은 더 이상 ‘나는 여기서 뭘 하고 있나?’가 아니었다. ‘나는 뭘 원하나?’였다.
+      es ¿Qué quiero?
+      ko 나는 그날 있었던 일을 스페인어로 일기에 적었다.
+ 71 letter        narr→narr
+      es Domingo, ocho de noviembre.
+ 72 narr          narr→narr
+      ko 십일월 팔일 일요일.
+ 73 letter        narr→narr
+      es Parque de la Ciutadella. Arco de Triunfo de ladrillo rojo. Cotorras verdes, de Argentina, como Vale.
+ 74 narr          narr→narr
+      ko 시우타데야 공원. 붉은 벽돌로 된 개선문. 발레처럼 아르헨티나에서 온 초록 앵무새들.
+ 75 letter        narr→narr
+      es La Cascada: Gaudí trabajó allí de estudiante.
+ 76 narr          narr→narr
+      ko 폭포. 가우디가 학생 때 거기서 일했다.
+ 77 letter        narr→narr
+      es Una cita. Una barca en el lago. Marc remaba.
+ 78 narr          narr→narr
+      ko 데이트. 호수 위의 배. 노는 마르크가 저었다.
+ 79 letter        narr→narr
+      es Marc iba a vender el taller. No firmó. «Si no hubieras venido…
+ 80 narr          narr→narr
+      ko 마르크는 공방을 팔려고 했다. 그런데 서명하지 않았다. ‘당신이 오지 않았더라면.
+ 81 letter        narr→narr
+      es Marc: «Si te vas, no te voy a pedir que te quedes. Pero si te quedas, me harías muy feliz. Me gustas
+ 82 narr          narr→narr
+      ko 마르크는 이렇게 말했다. ‘당신이 간다면 남아 달라고 하지 않을게요. 하지만 남는다면 나는 아주 행복할 거예요. 당신이 좋아요.
+ 83 letter        narr→narr
+      es Yo: «Tú también me gustas». En español. No «te quiero». Todavía no.
+ 84 narr          narr→narr
+      ko 나는 ‘나도 당신이 좋아요’라고 했다. 스페인어로. ‘사랑해’는 아니었다. 아직은.
+ 85 letter        narr→narr
+      es Marc no es antipático. Bueno, un poco.
+ 86 narr          narr→narr
+      ko 마르크는 퉁명스러운 사람이 아니다. 음, 조금은.
+ 87 letter        narr→narr
+      es Marc y yo no somos primos. Nunca lo fuimos.
+ 88 narr          narr→narr
+      ko 마르크와 나는 사촌이 아니다. 한 번도 그런 적이 없었다.
+ 89 letter        narr→narr
+      es Si te quedas: posible. Si te quedaras: más lejos. Si no hubieras venido: ya pasó.
+ 90 narr          narr→narr
+      ko 남는다면’은 가능한 일. ‘남는다면 좋을 텐데’는 더 먼 일. ‘당신이 오지 않았더라면’은 이미 지나간 일.
+ 91 letter        narr→narr
+      es ¿Quedarme? Me encantaría. Pero ¿qué quiero?
+ 92 narr          narr→narr
+      ko 내가 남는다고? 그러면 정말 좋겠다. 그런데 나는 뭘 원하지?
+26장: 조각 92개, 토막 282개
+
+
+######## 27장 원고 (../src/ch27.txt) — 줄 번호: 내용 ########
+
+1: # 27 | El laberinto | 엘 라베린토
+3: 월요일 밤, 엄마에게서 전화가 왔다. El lunes por la noche me llamó mi madre. 영상 통화였다. 바르셀로나에 온 뒤로 처음이었다. 부산은 화요일 아침이었다. 엄마는 출근할 때 입는 재킷을 입고, 늘 그렇듯 바빴다. Tenía prisa, como siempre.
+5: «사진 속 아저씨 얘기, 몬세 할머니한테 전했어?»
+7: «응. 할머니가 눈물을 닦았어.»
+9: 엄마는 말이 없었다. 그러다 할머니가 그랬던 것처럼 카메라에 얼굴을 바짝 대고 나를 보았다.
+11: «윤하야. 거기서 행복하면 엄마는 그걸로 됐어. 근데 얼굴은 한번 보자. 엄마 혼자 김장하기 싫다.»
+13: 나는 웃었다. Me reí. 그런데 전화를 끊고 나서, 까맣게 꺼진 화면을 오래 바라보았다.
+15: 부산의 엄마. 그리고 호수의 배 위에서 ‘남는다면’이라고 말하던 마르크. Mi madre, en Busan. Y Marc, en una barca, diciendo: si te quedas.
+17: 어떻게 해야 할지 몰랐다. 그리고 나는 어떻게 해야 할지 모를 때 아무것도 하지 않는다. 그게 내 특기다. Es mi especialidad.
+19: ##
+21: 화요일 아침 아홉 시, 발레가 지하철 표 두 장을 들고 내 방에 들어왔다.
+23: @vale —Hoy no tengo clase y vos no tenés excusa. Nos vamos. :: 오늘은 나 수업 없고, 너는 핑계 없어. 가자.
+25: @yunha —¿Adónde? :: 어디로?
+27: @vale —A perdernos. :: 길 잃으러.
+29: no tengo clase. 수업이 없다는 말이었다. excusa. 핑계라는 뜻이었다. ¿adónde? 어디로 가느냐는 말이었다. a perdernos. 우리가 길을 잃으러, 라는 뜻이었다. 길을 잃으러 간다고 했다. 자기는 수업이 없고 나는 핑계가 없으니까.
+31: 우리는 초록색 노선을 타고 거의 끝까지, 산자락의 문데트 역까지 갔다. Fuimos en la línea verde, casi hasta el final. 문데트에서 andén을 나와 자전거 경기장 옆을 지나 철문 앞에 도착했다. andén은 승강장이었다. 시체스에 가던 날 기차역에서 배운 말이었다. 문 뒤에 오래된 정원이 있었다.
+33: @address
+34: Parc del Laberint d'Horta
+35: @end
+37: 오르타 미로 공원. 발레가 입장료를 냈다. 화요일은 무료가 아니었다.
+39: @vale —El Laberinto de Horta. El jardín más viejo de Barcelona. Lo hizo un marqués, hace más de doscientos años, para pasear y divertirse. :: 오르타 미로야. 바르셀로나에서 제일 오래된 정원이고. 이백 년도 더 전에 어떤 후작이 산책하고 놀려고 만들었대.
+41: el jardín más viejo. 가장 오래된 정원이라는 뜻이었다. un marqués. 후작이라는 말이었다. 바르셀로나에서 가장 오래된 정원이라고 했다. 이백 년도 더 전에 어느 후작이 산책하고 놀려고 만든 곳.
+43: @vale —Y en el centro hay un {laberinto|라베*린*토} de verdad. Con paredes de árboles. :: 그리고 한가운데에 진짜 미로가 있어. 나무로 된 벽이.
+45: un laberinto de verdad. 진짜 미로라는 뜻이었다. paredes de árboles. 나무로 된 벽이라는 말이었다. 한가운데에 그런 미로가 있다고 했다. 우리는 오래된 궁전 앞을 지나, 돌계단과 조각상과 연못이 있는 계단식 정원을 올라갔다. 위에서 아래의 미로가 내려다보였다. 높은 초록 벽들이 아주 정확하게 다듬어져 완벽한 무늬를 그리고 있었다. 사이프러스라고 발레가 알려 주었다. 입구의 돌에는 옛 장면이 새겨져 있었다. 한 여자가 남자에게 실을 건네는 장면.
+47: @vale —Ariadna y Teseo. Ella le dio un {hilo|*일*로} para salir del laberinto. Si Teseo no hubiera tenido el hilo, se habría quedado allí para siempre. :: 아리아드네와 테세우스야. 아리아드네가 미로를 빠져나오라고 실을 줬어. 테세우스한테 실이 없었으면 영영 거기 갇혔을 거야.
+49: un hilo. 실이라는 뜻이었다. para salir. 빠져나오려고, 라는 말이었다. 아리아드네와 테세우스였다. 미로에서 빠져나오라고 아리아드네가 실을 건넸다고 했다. 그 실이 없었다면 테세우스는 영영 거기 남았을 거라고. si Teseo no hubiera tenido el hilo. 테세우스에게 실이 없었더라면, 이라는 말이었다. 지난 일요일 밤 수첩에 적어 둔, 이미 지나간 일을 가정하는 모양이었다.
+51: @yunha —¿Y nosotras? ¿Tenemos hilo? :: 그럼 우리는? 우리한테 실 있어?
+53: @vale —No. Tenemos teléfono. Pero hoy, no. :: 아니. 전화가 있지. 그런데 오늘은 안 돼.
+55: ¿y nosotras? 그럼 우리는 어떠냐는 말이었다. nosotras는 몬세와 언덕에 올랐던 날 배운, 여자들만 있는 우리였다. 우리에게 실은 없었다. 전화가 있었다. 그런데 오늘은 안 된다고 했다.
+57: 발레가 내 손에서 휴대폰을 빼앗아 자기 가방에 넣었다.
+59: ##
+61: 미로 안에 들어가자 세상이 사라졌다. Dentro del laberinto, el mundo desapareció. 우리 키보다 높은 초록 벽과, 오른쪽으로, 왼쪽으로, 다시 오른쪽으로 꺾이는 흙길뿐이었다. 사이프러스와 젖은 흙 냄새가 났다. 가까이에서 다른 사람들 목소리가 들렸지만, 아무도 보이지 않았다.
+63: 처음에는 웃었다. Al principio nos reíamos. 발레는 아주 자신 있게 길을 골랐고, 매번 틀렸다.
+65: @vale —Por acá. No, por allá. No, por acá. :: 이쪽. 아니, 저쪽. 아니, 이쪽.
+67: por acá. 이쪽이라는 뜻이었다. por allá. 저쪽이라는 말이었다. 발레는 이쪽이라고 했다가, 저쪽이라고 했다가, 다시 이쪽이라고 했다.
+69: 돌 벤치가 있는 구석에서 발레가 갑자기 앉았다.
+71: @vale —¿Te acordás de la azotea? ¿Cuando te dije que le escondí algo a mi familia dos años, en la misma ciudad? :: 옥상 기억나? 내가 가족한테 이 년 동안 뭘 숨겼다고 했던 거. 같은 도시에 살면서.
+73: ¿te acordás? 기억나느냐는 말이었다. 아르헨티나식이라 끝이 조금 달랐다. la azotea. 옥상이라는 뜻이었다. 옥상에서 한 말을 기억하느냐고 물었다. 같은 도시에 살면서 가족에게 이 년 동안 뭔가를 숨겼다던 말.
+75: @yunha —Sí. :: 응.
+77: @vale —Estudiaba medicina en Buenos Aires. Mis viejos estaban re orgullosos. «Nuestra hija, la doctora». :: 부에노스아이레스에서 의대에 다녔어. 우리 부모님은 엄청 자랑스러워했지. ‘우리 딸, 의사 선생님.’
+79: medicina. 의학, 여기서는 의대라는 뜻이었다. mis viejos. 아르헨티나 말로 우리 부모님이라는 말이었다. orgullosos. 자랑스러워한다는 뜻이었다. 발레는 부에노스아이레스에서 의대에 다녔다. 부모님은 딸이 의사가 된다고 아주 자랑스러워했다.
+81: @vale —Y yo, en el segundo año, lo dejé. No podía más. Odiaba la sangre, odiaba los exámenes, odiaba todo. Me puse a estudiar diseño, a escondidas. :: 그런데 나는 이 학년 때 그만뒀어. 더는 못 하겠더라. 피도 싫고, 시험도 싫고, 전부 싫었어. 몰래 디자인 공부를 시작했어.
+83: lo dejé. 그만두었다는 말이었다. no podía más. 더는 할 수 없었다는 뜻이었다. odiaba. 싫어했다는 말이었다. a escondidas. 몰래라는 뜻이었다. 그런데 이 학년 때 그만두었다고 했다. 피도 시험도 다 싫었다고. 그리고 몰래 디자인 공부를 시작했다.
+85: @vale —Durante dos años les dije que iba a la facultad de medicina. Les mentía cada domingo, en la comida familiar. Con la carne del asado en la boca. :: 이 년 동안 부모님한테는 의대에 다닌다고 했고. 일요일마다 가족 점심에서 거짓말을 했어. 입에 고기를 문 채로.
+87: les mentía. 그들에게 거짓말을 했다는 말이었다. 마르크에게 처음 거짓말을 하던 날, 나도 떠올렸던 말이었다. la comida familiar. 가족이 모이는 점심이라는 뜻이었다. 이 년 동안 부모님에게는 의대에 다닌다고 했다. 일요일마다, 가족이 모인 점심 식탁에서 거짓말을 했다.
+89: @yunha —¿Y qué pasó? :: 그래서 어떻게 됐어?
+91: @vale —Mi vieja lo descubrió. Por una amiga suya, en el súper. Lloró una semana. :: 엄마가 알아냈어. 엄마 친구한테 들었대, 마트에서. 일주일을 우셨어.
+93: ¿y qué pasó? 그래서 어떻게 됐느냐는 말이었다. lo descubrió. 알아냈다는 뜻이었다. lloró. 울었다는 말이었다. 결국 어머니가 알았다. 마트에서 만난 친구에게 들었다고 했다. 어머니는 일주일을 울었다.
+95: @vale —Después me dijo: «Ojalá me lo hubieras dicho antes. Me habría enojado igual, pero solo un día». ¿Entendés? :: 그다음에 그러셨어. ‘더 일찍 말해 줬으면 좋았을걸. 그래도 화는 났겠지만, 하루만 났을 거야.’ 알겠어?
+97: ojalá me lo hubieras dicho antes. 더 일찍 말해 줬더라면 좋았을걸, 이라는 말이었다. 카스타냐다 밤에 몬세에게 들은 바로 그 모양이었다. me habría enojado. 화가 났을 거라는 뜻이었다. 그러고 나서 말했다고 했다. 더 일찍 말해 줬으면 좋았을 거라고. 그래도 화는 났겠지만 하루만 났을 거라고.
+99: @vale —Lo peor no fue dejar medicina. Lo peor fueron los dos años de mentiras. {Me arrepiento de|메 아레*피엔*토 데} eso. Me arrepiento de no habérselo dicho el primer día. Del resto, no. :: 제일 나빴던 건 의대를 그만둔 게 아니야. 이 년 동안의 거짓말이었지. 나는 그걸 후회해. 첫날 말하지 않은 걸 후회해. 나머지는 안 해.
+101: lo peor. 가장 나쁜 것이라는 뜻이었다. mentiras. 거짓말들이라는 말이었다. me arrepiento de eso. 나는 그걸 후회한다는 뜻이었다. del resto, no. 나머지는 아니라는 말이었다. 가장 나빴던 건 의대를 그만둔 게 아니었다. 이 년의 거짓말이었다. 발레는 첫날 말하지 않은 것을 후회한다고 했다. 나머지는 후회하지 않는다고.
+103: 발레는 웃었지만 눈이 반짝였다. 나는 마르크에게 두려워하며 거짓말하던 내 두 주를 생각했다.
+105: @vale —Por eso estoy acá. Por eso vine a Barcelona. Para hacer lo que yo quiero, sin esconderme de nadie. :: 그래서 내가 여기 있는 거야. 그래서 바르셀로나에 온 거고. 누구한테도 숨지 않고 내가 원하는 걸 하려고.
+107: por eso estoy acá. 그래서 내가 여기 있다는 말이었다. sin esconderme. 숨지 않고, 라는 뜻이었다. 그래서 바르셀로나에 왔다고 했다. 누구에게도 숨지 않고, 자기가 원하는 걸 하려고.
+109: 발레가 일어나 내 어깨를 가볍게 쳤다.
+111: @vale —Ahora, perdete. En serio. Yo me voy por la izquierda. Nos vemos en el centro. O en {la salida|라 살*리*다}. O en Buenos Aires. :: 이제 길 잃어 봐. 진짜로. 나는 왼쪽으로 갈게. 한가운데서 보자. 아니면 출구에서. 아니면 부에노스아이레스에서.
+113: perdete. 길을 잃어 보라는 말이었다. la izquierda. 왼쪽이라는 뜻이었다. la salida. 출구라는 말이었다. 이제 길을 잃어 보라고 했다. 자기는 왼쪽으로 가겠다고. 한가운데서 보자고, 아니면 출구에서, 아니면 부에노스아이레스에서.
+115: 그리고 발레는 초록 벽 뒤로 사라졌다.
+117: ##
+119: 나는 혼자 남았다. Me quedé sola.
+121: Probé un camino. Terminaba en una pared. Probé otro. Volví al mismo banco de piedra. 한 길로 가 보았다. 벽이었다. 다른 길로 가니 아까 그 돌 벤치였다. 세 번째 길도 벽이었다. Empecé a caminar más rápido. 걸음이 빨라졌다. 다른 사람들의 목소리가 점점 멀어졌다. 머리 위의 하늘은 회색 네모였다. El cielo era un rectángulo gris.
+123: 생각했다. 길을 잃었다. Estoy perdida. 아무것도 모르던 그 일요일, 파세치 데 그라시아에서 발레를 놓치고 혼자 돌아와 처음 쓴 말이었다. 그리고 몬세의 말이 떠올랐다. Perdida, pero en casa. 길은 잃었어도 집에는 왔다는 말이었다.
+125: 나는 멈췄다. 숨을 쉬었다. Me paré. Respiré.
+127: 그리고 마침내 모든 것을 생각했다. 늘 하던 것처럼 하나씩 차례로가 아니라, 미로처럼 한꺼번에.
+129: 여기 남아서 엄마를 다시 보지 않는다면 나는 후회할 것이다. {Me arrepentiré|메 아레펜티*레*}. 나는 후회할 것이라는, 미래의 말이었다. 그건 안다. 엄마는 기다릴 것이다. 마르티가 할머니를 기다렸던 것처럼. 나는 누구도 평생 나를 기다리게 하고 싶지 않다.
+131: 그런데 떠나서 돌아오지 않는다면, 그때도 후회할 것이다. 할머니처럼 될 것이다. 이 도시를 떠나 다시는 돌아오지 않은 할머니. Ojalá ella hubiera vuelto una vez. 할머니가 한 번만이라도 돌아왔더라면 좋았을걸, 하는 말이었다. 두 사람이 이야기라도 나눴더라면. 그리고 마르크… 나는 할머니처럼 되고 싶지 않다. No quiero ser ella.
+133: 둘 중 하나를 고를 필요가 없었다. 그게 내가 보지 못한 것이었다. 다른 출구가 있었다. Había otra salida. 더 일찍 보았으면 좋았을 것이다. 그래도 지금 보이고 있었다.
+135: 엄마를 보러 갈 것이다. 할머니와 해마다 그랬던 것처럼 엄마와 김장을 할 것이다. 서울의 집을 정리할 것이다. 그리고 돌아올 것이다. Iría a ver a mi madre. Y volvería. 엄마를 보러 가고, 다시 돌아온다는 말이었다. 왕복 표를 끊을 것이다. 이번에는 돌아오는 표와 함께. Esta vez, con vuelta.
+137: 하지만 엄마는 멀리 부산에 혼자 남을 것이다. Pero mi madre se quedaría sola en Busan, muy lejos. 그건 고칠 수 없는 일이었다. 시계로도, 열쇠로도. 나는 그걸 안고 사는 법을 배워야 할 것이다. 엄마도.
+139: No lo pensé más. Empecé a caminar. 더 생각하지 않았다. 걷기 시작했다. 오른쪽. 왼쪽. 벽. 뒤로. 다시 왼쪽. 실은 없었다. No tenía hilo. 그래도 더 좋은 게 있었다. 내가 어디로 가고 싶은지 이제 알았다.
+141: Y de repente, el camino se abrió. 그리고 갑자기 길이 열렸다. 둥근 빈터. 한가운데 기둥 위에 날개 달린 소년의 조각상이 있었다. 손에 활을 든 벌거벗은 아이가, 길 잃은 모든 사람을 보고 웃는 것 같았다.
+143: @vale —Eros. El amor. Está en el centro del laberinto. Qué casualidad, ¿no? :: 에로스. 사랑이야. 미로 한가운데에 있네. 우연이지, 그치?
+145: el amor. 사랑이라는 뜻이었다. qué casualidad. 이런 우연이 있느냐는 말이었다. 카스타냐다 밤, 몬세가 우연이 아니라 시계 때문이라고 할 때 들은 말이었다. 등 뒤에서 들린 목소리는 발레였다. 에로스라고 했다. 사랑이 미로 한가운데에 있다고, 우연이지 않느냐고. 머리카락에 사이프러스 잎이 붙어 있었다.
+147: @vale —Me perdí de verdad. Pero de verdad, eh. Tres veces en el mismo banco. ¿Y vos? :: 진짜로 길 잃었어. 진짜로. 같은 벤치에 세 번이나 갔어. 너는?
+149: @yunha —Yo también. Y ya sé lo que voy a hacer. :: 나도. 그리고 이제 뭘 할지 알아.
+151: me perdí de verdad. 진짜로 길을 잃었다는 말이었다. ya sé lo que voy a hacer. 이제 뭘 할지 안다는 뜻이었다. 발레는 정말로 길을 잃었다고 했다. 같은 벤치에 세 번이나 갔다고. 나도 잃었다고 했다. 그리고 이제 어떻게 할지 안다고.
+153: 나는 발레를 아주 꽉 껴안았다.
+155: ##
+157: 그날 밤 나는 발레의 컴퓨터로 비행기표를 샀다. Esa noche compré un billete. Era caro. 표는 비쌌다. 바르셀로나에서 서울로 가는 날은 십일월 이십일 금요일, 서울에서 바르셀로나로 돌아오는 날은 일월 팔일 금요일이었다. 왕복. Ida y vuelta. 가는 것과 돌아오는 것이라는 뜻이었다. 시체스에 가던 날 매표소에서 배운 말이었다.
+159: 버튼을 누를 때 손이 떨렸다. Vale aplaudió desde la cama. 발레가 침대에서 박수를 쳤다.
+161: @vale —¿Y los papeles? Vos llegaste en agosto. Ya te pasaste de los noventa días, ¿no? :: 서류는? 너 팔월에 왔잖아. 구십 일 벌써 넘지 않았어?
+163: los papeles. 서류라는 뜻이었다. noventa días. 구십 일이라는 말이었다. 서류는 어떻게 됐느냐고 발레가 물었다. 팔월에 왔으니 구십 일이 벌써 지나지 않았느냐고.
+165: @yunha —No me he pasado. En octubre, Montse me llevó a la oficina de Extranjería. Me dieron una prórroga, hasta finales de noviembre, por los papeles de mi abuela. :: 안 넘었어. 시월에 몬세가 외국인청에 데려갔거든. 할머니 서류 때문에 십일월 말까지 연장해 줬어.
+167: Extranjería. 외국인청이라는 뜻이었다. una prórroga. 연장이라는 말이었다. 넘지 않았다고 했다. 시월에 몬세와 외국인청에 가서, 할머니의 서류 일로 십일월 말까지 연장을 받아 두었으니까.
+169: @yunha —Y en Seúl voy a pedir {un visado de estudiante|운 비*사*도 데 에스투*디안*테}. Mañana me apunto a {una escuela de idiomas|*우*나 에스*쿠엘*라 데 이*디오*마스}, aquí en Gràcia, para enero. Un año. :: 그리고 서울에서 학생 비자를 신청할 거야. 내일 그라시아에 있는 어학원에 등록할 거야. 일월부터. 일 년.
+171: un visado de estudiante. 학생 비자라는 뜻이었다. una escuela de idiomas. 어학원이라는 말이었다. me apunto. 등록한다는 뜻이었다. 나는 수첩에 끼워 둔 접힌 종이를 꺼내 보여 주었다. 어학원 안내문이었다. 서울에 가면 학생 비자를 신청하고, 내일은 그라시아의 이 어학원에 등록할 생각이었다. 일월부터 일 년.
+173: @vale —¡Una escuela! ¿Vos? Si ya hablás mejor que yo. :: 어학원! 네가? 이미 나보다 잘하는데.
+175: @yunha —Tú hablas argentino. :: 너는 아르헨티나 말 하잖아.
+177: @vale —Eso no es un idioma, es una actitud. ¿Se lo vas a decir a Marc? :: 그건 언어가 아니라 태도야. 마르크한테 말할 거야?
+179: ¡una escuela! 어학원이라니, 하고 놀라는 말이었다. hablás mejor que yo. 나보다 말을 잘한다는 뜻이었다. 발레는 내가 이미 자기보다 스페인어를 잘한다고 했다. 너는 아르헨티나 말을 하지 않느냐고 내가 받았다. una actitud. 태도라는 말이었다. 그건 언어가 아니라 태도라고 발레는 대꾸했다.
+181: @yunha —El miércoles. En el santo de su abuelo. A todos a la vez. :: 수요일에. 할아버지 성인 날에. 다 있을 때 한꺼번에.
+183: el miércoles. 수요일이라는 뜻이었다. a la vez. 한꺼번에라는 말이었다. 마르크에게 말할 거냐고 발레가 물었다. 수요일에 말할 생각이었다. 할아버지의 성인 날에, 모두가 있는 자리에서 한꺼번에.
+185: @vale —¿Y si se enoja? :: 화내면?
+187: @yunha —No se va a enojar. Y si se enoja, se le pasará. :: 화 안 낼 거야. 화내도 금방 풀릴 거고.
+189: ¿y si se enoja? 화를 내면 어쩌느냐는 말이었다. se le pasará. 곧 풀릴 거라는 뜻이었다. 화를 내면 어쩌느냐고 했다. 안 낼 거라고, 내더라도 곧 풀릴 거라고 나는 말했다.
+191: 잠들기 전에 수첩을 펼쳤다. 그날 새로 배운 문장들을 모두 적고 오래 바라보았다. me arrepentiré는 아직 피할 수 있는 후회였고, 이미 지나가 바꿀 수 없는 일을 말하는 문장에는 모두 haber가 들어 있었다. 이미 닫힌 문처럼. 그런데 그날의 마지막 문장은 그렇지 않았다. volveré. 돌아올 것이라는 말이었다.
+193: 그리고 그날 하루를 스페인어로 일기에 적었다.
+195: @letter
+196: Martes, 10 de noviembre.
+197: @end
+199: 십일월 십일 화요일.
+201: @letter
+202: Anoche me llamó mi madre. Quiere ver mi cara.
+203: @end
+205: 어젯밤 엄마가 전화를 했다. 내 얼굴을 보고 싶다고 한다.
+207: @letter
+208: Laberinto de Horta. Paredes de cipreses. Ariadna le dio un hilo a Teseo.
+209: @end
+211: 오르타 미로. 사이프러스로 된 벽. 아리아드네는 테세우스에게 실을 주었다.
+213: @letter
+214: Vale dejó medicina y lo escondió dos años. «Me arrepiento de eso. Del resto, no».
+215: @end
+217: 발레는 의대를 그만두고 이 년 동안 숨겼다. ‘나는 그걸 후회해. 나머지는 아니야.’
+219: @letter
+220: ¿Cuál es el camino? No lo sé. Me he perdido sola. No importa. «Perdida, pero en casa».
+221: @end
+223: 어느 길일까? 모르겠다. 나는 혼자 길을 잃었다. 상관없다. ‘길은 잃었어도 집에는 왔네.’
+225: @letter
+226: Si me quedo sin ver a mi madre, me arrepentiré. Si me voy y no vuelvo, también.
+227: @end
+229: 엄마를 보지 않고 여기 남으면 나는 후회할 것이다. 떠나서 돌아오지 않아도 후회할 것이다.
+231: @letter
+232: Había otra salida. En el centro: Eros. El amor. Qué casualidad.
+233: @end
+235: 다른 출구가 있었다. 한가운데에는 에로스. 사랑. 이런 우연이.
+237: @letter
+238: He comprado un billete de ida y vuelta. 20 de noviembre – 8 de enero.
+239: @end
+241: 왕복 비행기표를 샀다. 십일월 이십일부터 일월 팔일까지.
+243: @letter
+244: Visado de estudiante. Escuela de idiomas en Gràcia, un año.
+245: @end
+247: 학생 비자. 그라시아의 어학원, 일 년.
+249: @letter
+250: Volveré pronto.
+251: @end
+253: 곧 돌아올 것이다.
+
+---- 27장 말투 메모 (ch27.tsv) ----
+# 27장 말투 지시(11-10). 열: 조각 앞머리 → 지시(영어, 짧게). @scene 행은 장면 설명.
+@scene 월요일 밤, 엄마에게서 전화가 왔다	Monday night. Yuna's mother calls from Busan on video, busy as always before work. She is glad Yuna is happy in Barcelona but wants to see her face, and doesn't want to make kimchi alone this year. After the call Yuna is torn between her mother and Marc, who asked her on the boat to stay. Quiet, wistful.
+월요일 밤, 엄마에게서 전화가 왔다	warm, a little wistful
+엄마는 말이 없었다	gentle, quiet
+나는 웃었다. Me reí.	quiet, torn
+@scene 화요일 아침 아홉 시, 발레가	Tuesday morning. Vale, the young Argentine lodger, drags Yuna out "to get lost" at the Labyrinth of Horta, the oldest garden in Barcelona. Vale explains the place and the carving of Ariadne giving Theseus a thread, then takes Yuna's phone away. Light, friendly, Vale in charge.
+Hoy no tengo clase y vos no tenés excusa.	brisk and cheerful, not taking no for an answer; Rioplatense
+¿Adónde?	surprised, still sleepy
+A perdernos.	simply, with a smile; she means it literally
+El Laberinto de Horta.	explaining like a guide, pleased; stress "laberinto"
+Ariadna y Teseo.	telling the myth simply, like teaching; stress "hilo"
+¿Y nosotras? ¿Tenemos hilo?	playful, half serious
+No. Tenemos teléfono.	dry joke, then firm: "Pero hoy, no"
+@scene 미로 안에 들어가자 세상이 사라졌다	Inside the hedge maze. First they laugh as Vale picks every wrong turn. Then on a stone bench Vale tells Yuna a secret: she quit medicine in Buenos Aires and hid it from her parents for two years; what she regrets is the lies, not the choice ("me arrepiento de eso"). Then she sends Yuna off to get lost alone. Light at first, then honest and close.
+미로 안에 들어가자 세상이 사라졌다	hushed, a little playful
+Por acá. No, por allá.	confident, then changing her mind, laughing
+¿Te acordás de la azotea?	quieter, more serious than usual
+Sí.	quietly: yes, she remembers
+Estudiaba medicina en Buenos Aires.	honest, a little self-mocking; the parents' words quoted with pride
+¿Y qué pasó?	gently
+Mi vieja lo descubrió.	honest, eyes shining; stress "me arrepiento de"
+Por eso estoy acá.	sure of herself, calm
+Ahora, perdete. En serio.	playful, pushing her off; Rioplatense "perdete"
+@scene 나는 혼자 남았다. Me quedé sola.	Yuna alone in the maze. She gets lost, panics a little, then stops, breathes, and finally thinks it through: staying without seeing her mother, or leaving like her grandmother and never coming back, she would regret both. There is another exit: go home to her mother for a while, and come back. At the centre she finds the statue of Eros, and Vale. Inner, slow, then clear and relieved.
+나는 혼자 남았다. Me quedé sola.	quiet, uneasy
+나는 멈췄다. 숨을 쉬었다.	slower, calming down
+둘 중 하나를 고를 필요가 없었다	clear, relieved
+Eros. El amor.	playful, a knowing smile
+Me perdí de verdad.	laughing at herself; "¿Y vos?" curious
+Yo también. Y ya sé	calm and sure, a quiet joy
+@scene 그날 밤 나는 발레의 컴퓨터로	That night Yuna buys a return ticket: Barcelona to Seoul on November 20, back on January 8. Vale asks about her visa; Yuna explains the extension and her plan to study at a language school in Gràcia. They joke about "speaking Argentine". Yuna will tell Marc and everyone on Wednesday, Sant Martí. Light, hopeful.
+그날 밤 나는 발레의 컴퓨터로	nervous, then happy
+¿Y los papeles?	practical, a little worried
+No me he pasado.	calm, explaining her plan clearly, a little proud
+¡Una escuela! ¿Vos?	surprised, teasing; Rioplatense "hablás"
+Tú hablas argentino.	teasing back, deadpan
+Eso no es un idioma	mock-offended, then curious about Marc
+El miércoles. En el santo	calm, decided
+¿Y si se enoja?	half teasing, half worried
+No se va a enojar.	sure and light, smiling
+잠들기 전에 수첩을 펼쳤다	reflective, at peace
+
+
+######## 27장 토막 (실제로 읽히는 글. ko=한국어 서술 목소리, es=스페인어 목소리) ########
+1 title         narr→narr
+      ko 이십칠 장.
+      es El laberinto.
+  2 narr          narr→narr
+      ko 월요일 밤, 엄마에게서 전화가 왔다.
+      es El lunes por la noche me llamó mi madre.
+      ko 영상 통화였다. 바르셀로나에 온 뒤로 처음이었다. 부산은 화요일 아침이었다. 엄마는 출근할 때 입는 재킷을 입고, 늘 그렇듯 바빴다.
+      es Tenía prisa, como siempre.
+      ko 사진 속 아저씨 얘기, 몬세 할머니한테 전했어?» «응. 할머니가 눈물을 닦았어.
+  3 narr          narr→narr
+      ko 엄마는 말이 없었다. 그러다 할머니가 그랬던 것처럼 카메라에 얼굴을 바짝 대고 나를 보았다. «윤하야. 거기서 행복하면 엄마는 그걸로 됐어. 근데 얼굴은 한번 보자. 엄마 혼자 김
+  4 narr          narr→narr
+      ko 나는 웃었다.
+      es Me reí.
+      ko 그런데 전화를 끊고 나서, 까맣게 꺼진 화면을 오래 바라보았다. 부산의 엄마. 그리고 호수의 배 위에서 ‘남는다면’이라고 말하던 마르크.
+      es Mi madre, en Busan. Y Marc, en una barca, diciendo: si te quedas.
+      ko 어떻게 해야 할지 몰랐다. 그리고 나는 어떻게 해야 할지 모를 때 아무것도 하지 않는다. 그게 내 특기다.
+      es Es mi especialidad.
+  5 narr          narr→narr
+      ko 화요일 아침 아홉 시, 발레가 지하철 표 두 장을 들고 내 방에 들어왔다.
+  6 say           vale→vale
+      es Hoy no tengo clase y vos no tenés excusa. Nos vamos.
+  7 say          yunha→yunha
+      es ¿Adónde?
+  8 say           vale→vale
+      es A perdernos.
+  9 narr          narr→narr
+      es no tengo clase.
+      ko 수업이 없다는 말이었다.⏸
+      es excusa.
+      ko 핑계라는 뜻이었다.⏸
+      es ¿adónde?
+      ko 어디로 가느냐는 말이었다.⏸
+      es a perdernos.
+      ko 우리가 길을 잃으러, 라는 뜻이었다.⏸
+      ko 길을 잃으러 간다고 했다. 자기는 수업이 없고 나는 핑계가 없으니까. 우리는 초록색 노선을 타고 거의 끝까지, 산자락의 문데트 역까지 갔다.
+      es Fuimos en la línea verde, casi hasta el final.
+      ko 문데트에서 안덴을 나와 자전거 경기장 옆을 지나 철문 앞에 도착했다. 안덴은 승강장이었다.⏸
+      ko 시체스에 가던 날 기차역에서 배운 말이었다.⏸
+      ko 문 뒤에 오래된 정원이 있었다.
+ 10 address       narr→narr
+      es Parc del Laberint d'Horta.
+ 11 narr          narr→narr
+      ko 오르타 미로 공원. 발레가 입장료를 냈다. 화요일은 무료가 아니었다.
+ 12 say           vale→vale
+      es El Laberinto de Horta. El jardín más viejo de Barcelona. Lo hizo un marqués, hace más de doscientos 
+ 13 narr          narr→narr
+      es el jardín más viejo.
+      ko 가장 오래된 정원이라는 뜻이었다.⏸
+      es un marqués.
+      ko 후작이라는 말이었다.⏸
+      ko 바르셀로나에서 가장 오래된 정원이라고 했다. 이백 년도 더 전에 어느 후작이 산책하고 놀려고 만든 곳.
+ 14 say           vale→vale
+      es Y en el centro hay un laberinto de verdad. Con paredes de árboles.
+ 15 narr          narr→narr
+      es un laberinto de verdad.
+      ko 진짜 미로라는 뜻이었다.⏸
+      es paredes de árboles.
+      ko 나무로 된 벽이라는 말이었다.⏸
+      ko 한가운데에 그런 미로가 있다고 했다. 우리는 오래된 궁전 앞을 지나, 돌계단과 조각상과 연못이 있는 계단식 정원을 올라갔다. 위에서 아래의 미로가 내려다보였다. 높은 초록 벽들이 
+ 16 say           vale→vale
+      es Ariadna y Teseo. Ella le dio un hilo para salir del laberinto. Si Teseo no hubiera tenido el hilo, s
+ 17 narr          narr→narr
+      es un hilo.
+      ko 실이라는 뜻이었다.⏸
+      es para salir.
+      ko 빠져나오려고, 라는 말이었다.⏸
+      ko 아리아드네와 테세우스였다. 미로에서 빠져나오라고 아리아드네가 실을 건넸다고 했다. 그 실이 없었다면 테세우스는 영영 거기 남았을 거라고.
+      es si Teseo no hubiera tenido el hilo.
+      ko 테세우스에게 실이 없었더라면, 이라는 말이었다.⏸
+      ko 지난 일요일 밤 수첩에 적어 둔, 이미 지나간 일을 가정하는 모양이었다.
+ 18 say          yunha→yunha
+      es ¿Y nosotras? ¿Tenemos hilo?
+ 19 say           vale→vale
+      es No. Tenemos teléfono. Pero hoy, no.
+ 20 narr          narr→narr
+      es ¿y nosotras?
+      ko 그럼 우리는 어떠냐는 말이었다.⏸
+      ko 노소뜨라스는 몬세와 언덕에 올랐던 날 배운, 여자들만 있는 우리였다. 우리에게 실은 없었다. 전화가 있었다. 그런데 오늘은 안 된다고 했다. 발레가 내 손에서 휴대폰을 빼앗아 자기
+ 21 narr          narr→narr
+      ko 미로 안에 들어가자 세상이 사라졌다.
+      es Dentro del laberinto, el mundo desapareció.
+      ko 우리 키보다 높은 초록 벽과, 오른쪽으로, 왼쪽으로, 다시 오른쪽으로 꺾이는 흙길뿐이었다. 사이프러스와 젖은 흙 냄새가 났다. 가까이에서 다른 사람들 목소리가 들렸지만, 아무도 보
+      es Al principio nos reíamos.
+      ko 발레는 아주 자신 있게 길을 골랐고, 매번 틀렸다.
+ 22 say           vale→vale
+      es Por acá. No, por allá. No, por acá.
+ 23 narr          narr→narr
+      es por acá.
+      ko 이쪽이라는 뜻이었다.⏸
+      es por allá.
+      ko 저쪽이라는 말이었다.⏸
+      ko 발레는 이쪽이라고 했다가, 저쪽이라고 했다가, 다시 이쪽이라고 했다. 돌 벤치가 있는 구석에서 발레가 갑자기 앉았다.
+ 24 say           vale→vale
+      es ¿Te acordás de la azotea? ¿Cuando te dije que le escondí algo a mi familia dos años, en la misma ciu
+ 25 narr          narr→narr
+      es ¿te acordás?
+      ko 기억나느냐는 말이었다.⏸
+      ko 아르헨티나식이라 끝이 조금 달랐다.
+      es la azotea.
+      ko 옥상이라는 뜻이었다.⏸
+      ko 옥상에서 한 말을 기억하느냐고 물었다. 같은 도시에 살면서 가족에게 이 년 동안 뭔가를 숨겼다던 말.
+ 26 say          yunha→yunha
+      es Sí.
+ 27 say           vale→vale
+      es Estudiaba medicina en Buenos Aires. Mis viejos estaban re orgullosos. «Nuestra hija, la doctora».
+ 28 narr          narr→narr
+      es medicina.
+      ko 의학, 여기서는 의대라는 뜻이었다.⏸
+      es mis viejos.
+      ko 아르헨티나 말로 우리 부모님이라는 말이었다.⏸
+      es orgullosos.
+      ko 자랑스러워한다는 뜻이었다.⏸
+      ko 발레는 부에노스아이레스에서 의대에 다녔다. 부모님은 딸이 의사가 된다고 아주 자랑스러워했다.
+ 29 say           vale→vale
+      es Y yo, en el segundo año, lo dejé. No podía más. Odiaba la sangre, odiaba los exámenes, odiaba todo. 
+ 30 narr          narr→narr
+      es lo dejé.
+      ko 그만두었다는 말이었다.⏸
+      es no podía más.
+      ko 더는 할 수 없었다는 뜻이었다.⏸
+      es odiaba.
+      ko 싫어했다는 말이었다.⏸
+      es a escondidas.
+      ko 몰래라는 뜻이었다.⏸
+      ko 그런데 이 학년 때 그만두었다고 했다. 피도 시험도 다 싫었다고. 그리고 몰래 디자인 공부를 시작했다.
+ 31 say           vale→vale
+      es Durante dos años les dije que iba a la facultad de medicina. Les mentía cada domingo, en la comida f
+ 32 narr          narr→narr
+      es les mentía.
+      ko 그들에게 거짓말을 했다는 말이었다.⏸
+      ko 마르크에게 처음 거짓말을 하던 날, 나도 떠올렸던 말이었다.⏸
+      es la comida familiar.
+      ko 가족이 모이는 점심이라는 뜻이었다.⏸
+      ko 이 년 동안 부모님에게는 의대에 다닌다고 했다. 일요일마다, 가족이 모인 점심 식탁에서 거짓말을 했다.
+ 33 say          yunha→yunha
+      es ¿Y qué pasó?
+ 34 say           vale→vale
+      es Mi vieja lo descubrió. Por una amiga suya, en el súper. Lloró una semana.
+ 35 narr          narr→narr
+      es ¿y qué pasó?
+      ko 그래서 어떻게 됐느냐는 말이었다.⏸
+      es lo descubrió.
+      ko 알아냈다는 뜻이었다.⏸
+      es lloró.
+      ko 울었다는 말이었다.⏸
+      ko 결국 어머니가 알았다. 마트에서 만난 친구에게 들었다고 했다. 어머니는 일주일을 울었다.
+ 36 say           vale→vale
+      es Después me dijo: «Ojalá me lo hubieras dicho antes. Me habría enojado igual, pero solo un día». ¿Ent
+ 37 narr          narr→narr
+      es ojalá me lo hubieras dicho antes.
+      ko 더 일찍 말해 줬더라면 좋았을걸, 이라는 말이었다.⏸
+      ko 카스타냐다 밤에 몬세에게 들은 바로 그 모양이었다.⏸
+      es me habría enojado.
+      ko 화가 났을 거라는 뜻이었다.⏸
+      ko 그러고 나서 말했다고 했다. 더 일찍 말해 줬으면 좋았을 거라고. 그래도 화는 났겠지만 하루만 났을 거라고.
+ 38 say           vale→vale
+      es Lo peor no fue dejar medicina. Lo peor fueron los dos años de mentiras. Me arrepiento de eso. Me arr
+ 39 narr          narr→narr
+      es lo peor.
+      ko 가장 나쁜 것이라는 뜻이었다.⏸
+      es mentiras.
+      ko 거짓말들이라는 말이었다.⏸
+      es me arrepiento de eso.
+      ko 나는 그걸 후회한다는 뜻이었다.⏸
+      es del resto, no.
+      ko 나머지는 아니라는 말이었다.⏸
+      ko 가장 나빴던 건 의대를 그만둔 게 아니었다. 이 년의 거짓말이었다.⏸
+      ko 발레는 첫날 말하지 않은 것을 후회한다고 했다. 나머지는 후회하지 않는다고. 발레는 웃었지만 눈이 반짝였다. 나는 마르크에게 두려워하며 거짓말하던 내 두 주를 생각했다.
+ 40 say           vale→vale
+      es Por eso estoy acá. Por eso vine a Barcelona. Para hacer lo que yo quiero, sin esconderme de nadie.
+ 41 narr          narr→narr
+      es por eso estoy acá.
+      ko 그래서 내가 여기 있다는 말이었다.⏸
+      es sin esconderme.
+      ko 숨지 않고, 라는 뜻이었다.⏸
+      ko 그래서 바르셀로나에 왔다고 했다. 누구에게도 숨지 않고, 자기가 원하는 걸 하려고. 발레가 일어나 내 어깨를 가볍게 쳤다.
+ 42 say           vale→vale
+      es Ahora, perdete. En serio. Yo me voy por la izquierda. Nos vemos en el centro. O en la salida. O en B
+ 43 narr          narr→narr
+      es perdete.
+      ko 길을 잃어 보라는 말이었다.⏸
+      es la izquierda.
+      ko 왼쪽이라는 뜻이었다.⏸
+      es la salida.
+      ko 출구라는 말이었다.⏸
+      ko 이제 길을 잃어 보라고 했다. 자기는 왼쪽으로 가겠다고. 한가운데서 보자고, 아니면 출구에서, 아니면 부에노스아이레스에서. 그리고 발레는 초록 벽 뒤로 사라졌다.
+ 44 narr          narr→narr
+      ko 나는 혼자 남았다.
+      es Me quedé sola. Probé un camino. Terminaba en una pared. Probé otro. Volví al mismo banco de piedra.
+      ko 한 길로 가 보았다. 벽이었다. 다른 길로 가니 아까 그 돌 벤치였다. 세 번째 길도 벽이었다.
+      es Empecé a caminar más rápido.
+      ko 걸음이 빨라졌다. 다른 사람들의 목소리가 점점 멀어졌다. 머리 위의 하늘은 회색 네모였다.
+      es El cielo era un rectángulo gris.
+      ko 생각했다. 길을 잃었다.
+      es Estoy perdida.
+      ko 아무것도 모르던 그 일요일, 파세치 데 그라시아에서 발레를 놓치고 혼자 돌아와 처음 쓴 말이었다.⏸
+      ko 그리고 몬세의 말이 떠올랐다.
+      es Perdida, pero en casa.
+      ko 길은 잃었어도 집에는 왔다는 말이었다.
+ 45 narr          narr→narr
+      ko 나는 멈췄다. 숨을 쉬었다.
+      es Me paré. Respiré.
+      ko 그리고 마침내 모든 것을 생각했다. 늘 하던 것처럼 하나씩 차례로가 아니라, 미로처럼 한꺼번에. 여기 남아서 엄마를 다시 보지 않는다면 나는 후회할 것이다.
+      es Me arrepentiré.
+      ko 나는 후회할 것이라는, 미래의 말이었다.⏸
+      ko 그건 안다. 엄마는 기다릴 것이다. 마르티가 할머니를 기다렸던 것처럼. 나는 누구도 평생 나를 기다리게 하고 싶지 않다. 그런데 떠나서 돌아오지 않는다면, 그때도 후회할 것이다. 
+      es Ojalá ella hubiera vuelto una vez.
+      ko 할머니가 한 번만이라도 돌아왔더라면 좋았을걸, 하는 말이었다.⏸
+      ko 두 사람이 이야기라도 나눴더라면. 그리고 마르크… 나는 할머니처럼 되고 싶지 않다.
+      es No quiero ser ella.
+ 46 narr          narr→narr
+      ko 둘 중 하나를 고를 필요가 없었다. 그게 내가 보지 못한 것이었다. 다른 출구가 있었다.
+      es Había otra salida.
+      ko 더 일찍 보았으면 좋았을 것이다. 그래도 지금 보이고 있었다. 엄마를 보러 갈 것이다. 할머니와 해마다 그랬던 것처럼 엄마와 김장을 할 것이다. 서울의 집을 정리할 것이다. 그리고
+      es Iría a ver a mi madre. Y volvería.
+      ko 엄마를 보러 가고, 다시 돌아온다는 말이었다.⏸
+      ko 왕복 표를 끊을 것이다. 이번에는 돌아오는 표와 함께.
+      es Esta vez, con vuelta.
+      ko 하지만 엄마는 멀리 부산에 혼자 남을 것이다.
+      es Pero mi madre se quedaría sola en Busan, muy lejos.
+      ko 그건 고칠 수 없는 일이었다. 시계로도, 열쇠로도. 나는 그걸 안고 사는 법을 배워야 할 것이다. 엄마도.
+      es No lo pensé más. Empecé a caminar.
+      ko 더 생각하지 않았다. 걷기 시작했다. 오른쪽. 왼쪽. 벽. 뒤로. 다시 왼쪽. 실은 없었다.
+      es No tenía hilo.
+      ko 그래도 더 좋은 게 있었다. 내가 어디로 가고 싶은지 이제 알았다.
+      es Y de repente, el camino se abrió.
+      ko 그리고 갑자기 길이 열렸다. 둥근 빈터. 한가운데 기둥 위에 날개 달린 소년의 조각상이 있었다. 손에 활을 든 벌거벗은 아이가, 길 잃은 모든 사람을 보고 웃는 것 같았다.
+ 47 say           vale→vale
+      es Eros. El amor. Está en el centro del laberinto. Qué casualidad, ¿no?
+ 48 narr          narr→narr
+      es el amor.
+      ko 사랑이라는 뜻이었다.⏸
+      es qué casualidad.
+      ko 이런 우연이 있느냐는 말이었다.⏸
+      ko 카스타냐다 밤, 몬세가 우연이 아니라 시계 때문이라고 할 때 들은 말이었다.⏸
+      ko 등 뒤에서 들린 목소리는 발레였다. 에로스라고 했다. 사랑이 미로 한가운데에 있다고, 우연이지 않느냐고. 머리카락에 사이프러스 잎이 붙어 있었다.
+ 49 say           vale→vale
+      es Me perdí de verdad. Pero de verdad, eh. Tres veces en el mismo banco. ¿Y vos?
+ 50 say          yunha→yunha
+      es Yo también. Y ya sé lo que voy a hacer.
+ 51 narr          narr→narr
+      es me perdí de verdad.
+      ko 진짜로 길을 잃었다는 말이었다.⏸
+      es ya sé lo que voy a hacer.
+      ko 이제 뭘 할지 안다는 뜻이었다.⏸
+      ko 발레는 정말로 길을 잃었다고 했다. 같은 벤치에 세 번이나 갔다고. 나도 잃었다고 했다. 그리고 이제 어떻게 할지 안다고. 나는 발레를 아주 꽉 껴안았다.
+ 52 narr          narr→narr
+      ko 그날 밤 나는 발레의 컴퓨터로 비행기표를 샀다.
+      es Esa noche compré un billete. Era caro.
+      ko 표는 비쌌다. 바르셀로나에서 서울로 가는 날은 십일월 이십일 금요일, 서울에서 바르셀로나로 돌아오는 날은 일월 팔일 금요일이었다. 왕복.
+      es Ida y vuelta.
+      ko 가는 것과 돌아오는 것이라는 뜻이었다.⏸
+      ko 시체스에 가던 날 매표소에서 배운 말이었다. 버튼을 누를 때 손이 떨렸다.
+      es Vale aplaudió desde la cama.
+      ko 발레가 침대에서 박수를 쳤다.
+ 53 say           vale→vale
+      es ¿Y los papeles? Vos llegaste en agosto. Ya te pasaste de los noventa días, ¿no?
+ 54 narr          narr→narr
+      es los papeles.
+      ko 서류라는 뜻이었다.⏸
+      es noventa días.
+      ko 구십 일이라는 말이었다.⏸
+      ko 서류는 어떻게 됐느냐고 발레가 물었다. 팔월에 왔으니 구십 일이 벌써 지나지 않았느냐고.
+ 55 say          yunha→yunha
+      es No me he pasado. En octubre, Montse me llevó a la oficina de Extranjería. Me dieron una prórroga, ha
+ 56 narr          narr→narr
+      es Extranjería.
+      ko 외국인청이라는 뜻이었다.⏸
+      es una prórroga.
+      ko 연장이라는 말이었다.⏸
+      ko 넘지 않았다고 했다. 시월에 몬세와 외국인청에 가서, 할머니의 서류 일로 십일월 말까지 연장을 받아 두었으니까.
+ 57 say          yunha→yunha
+      es Y en Seúl voy a pedir un visado de estudiante. Mañana me apunto a una escuela de idiomas, aquí en Gr
+ 58 narr          narr→narr
+      es un visado de estudiante.
+      ko 학생 비자라는 뜻이었다.⏸
+      es una escuela de idiomas.
+      ko 어학원이라는 말이었다.⏸
+      es me apunto.
+      ko 등록한다는 뜻이었다.⏸
+      ko 나는 수첩에 끼워 둔 접힌 종이를 꺼내 보여 주었다. 어학원 안내문이었다. 서울에 가면 학생 비자를 신청하고, 내일은 그라시아의 이 어학원에 등록할 생각이었다. 일월부터 일 년.
+ 59 say           vale→vale
+      es ¡Una escuela! ¿Vos? Si ya hablás mejor que yo.
+ 60 say          yunha→yunha
+      es Tú hablas argentino.
+ 61 say           vale→vale
+      es Eso no es un idioma, es una actitud. ¿Se lo vas a decir a Marc?
+ 62 narr          narr→narr
+      es ¡una escuela!
+      ko 어학원이라니, 하고 놀라는 말이었다.⏸
+      es hablás mejor que yo.
+      ko 나보다 말을 잘한다는 뜻이었다.⏸
+      ko 발레는 내가 이미 자기보다 스페인어를 잘한다고 했다. 너는 아르헨티나 말을 하지 않느냐고 내가 받았다.
+      es una actitud.
+      ko 태도라는 말이었다.⏸
+      ko 그건 언어가 아니라 태도라고 발레는 대꾸했다.
+ 63 say          yunha→yunha
+      es El miércoles. En el santo de su abuelo. A todos a la vez.
+ 64 narr          narr→narr
+      es el miércoles.
+      ko 수요일이라는 뜻이었다.⏸
+      es a la vez.
+      ko 한꺼번에라는 말이었다.⏸
+      ko 마르크에게 말할 거냐고 발레가 물었다. 수요일에 말할 생각이었다. 할아버지의 성인 날에, 모두가 있는 자리에서 한꺼번에.
+ 65 say           vale→vale
+      es ¿Y si se enoja?
+ 66 say          yunha→yunha
+      es No se va a enojar. Y si se enoja, se le pasará.
+ 67 narr          narr→narr
+      es ¿y si se enoja?
+      ko 화를 내면 어쩌느냐는 말이었다.⏸
+      es se le pasará.
+      ko 곧 풀릴 거라는 뜻이었다.⏸
+      ko 화를 내면 어쩌느냐고 했다. 안 낼 거라고, 내더라도 곧 풀릴 거라고 나는 말했다.
+ 68 narr          narr→narr
+      ko 잠들기 전에 수첩을 펼쳤다. 그날 새로 배운 문장들을 모두 적고 오래 바라보았다. 메 아레뻰띠레는 아직 피할 수 있는 후회였고, 이미 지나가 바꿀 수 없는 일을 말하는 문장에는 모
+      es volveré.
+      ko 돌아올 것이라는 말이었다. 그리고 그날 하루를 스페인어로 일기에 적었다.
+ 69 letter        narr→narr
+      es Martes, diez de noviembre.
+ 70 narr          narr→narr
+      ko 십일월 십일 화요일.
+ 71 letter        narr→narr
+      es Anoche me llamó mi madre. Quiere ver mi cara.
+ 72 narr          narr→narr
+      ko 어젯밤 엄마가 전화를 했다. 내 얼굴을 보고 싶다고 한다.
+ 73 letter        narr→narr
+      es Laberinto de Horta. Paredes de cipreses. Ariadna le dio un hilo a Teseo.
+ 74 narr          narr→narr
+      ko 오르타 미로. 사이프러스로 된 벽. 아리아드네는 테세우스에게 실을 주었다.
+ 75 letter        narr→narr
+      es Vale dejó medicina y lo escondió dos años. «Me arrepiento de eso. Del resto, no».
+ 76 narr          narr→narr
+      ko 발레는 의대를 그만두고 이 년 동안 숨겼다. ‘나는 그걸 후회해. 나머지는 아니야.
+ 77 letter        narr→narr
+      es ¿Cuál es el camino? No lo sé. Me he perdido sola. No importa. «Perdida, pero en casa».
+ 78 narr          narr→narr
+      ko 어느 길일까? 모르겠다. 나는 혼자 길을 잃었다. 상관없다. ‘길은 잃었어도 집에는 왔네.
+ 79 letter        narr→narr
+      es Si me quedo sin ver a mi madre, me arrepentiré. Si me voy y no vuelvo, también.
+ 80 narr          narr→narr
+      ko 엄마를 보지 않고 여기 남으면 나는 후회할 것이다. 떠나서 돌아오지 않아도 후회할 것이다.
+ 81 letter        narr→narr
+      es Había otra salida. En el centro: Eros. El amor. Qué casualidad.
+ 82 narr          narr→narr
+      ko 다른 출구가 있었다. 한가운데에는 에로스. 사랑. 이런 우연이.
+ 83 letter        narr→narr
+      es He comprado un billete de ida y vuelta. veinte de noviembre – ocho de enero.
+ 84 narr          narr→narr
+      ko 왕복 비행기표를 샀다. 십일월 이십일부터 일월 팔일까지.
+ 85 letter        narr→narr
+      es Visado de estudiante. Escuela de idiomas en Gràcia, un año.
+ 86 narr          narr→narr
+      ko 학생 비자. 그라시아의 어학원, 일 년.
+ 87 letter        narr→narr
+      es Volveré pronto.
+ 88 narr          narr→narr
+      ko 곧 돌아올 것이다.
+27장: 조각 88개, 토막 271개
+
+
+######## 28장 원고 (../src/ch28.txt) — 줄 번호: 내용 ########
+
+1: # 28 | Las tres y diez | 라스 트레스 이 디에스
+3: 십일월 십일일은 춥고 파란 아침으로 시작했다. El once de noviembre amaneció frío y azul. 몬세는 요리를 하려고 여섯 시에 일어났다. 내가 부엌에 들어갔을 때는 벌써 양파와 포도주와 버섯 냄새가 났다.
+5: @montse —Fricandó. Ternera con setas. Era el plato preferido de mi hermano. :: 프리칸도야. 송아지 고기 버섯 찜. 우리 오빠가 제일 좋아하던 음식이지.
+7: ternera. 송아지 고기라는 뜻이었다. setas. 버섯이라는 말이었다. el plato preferido. 가장 좋아하는 음식이라는 뜻이었다. 프리칸도는 송아지 고기를 버섯과 함께 익힌 음식이었다. 오빠가 가장 좋아하던 것.
+9: @montse —Cada año, el día de Sant Martí, se lo hacía. Desde que murió, no lo he vuelto a hacer. Hoy, sí. :: 해마다 산트 마르티 날이면 해 줬어. 오빠가 떠난 뒤로는 한 번도 안 했어. 오늘은 해.
+11: cada año. 해마다라는 뜻이었다. desde que murió. 그가 세상을 떠난 뒤로, 라는 말이었다. 몬세는 돌아보지도 않고 말했다. 산트 마르티 날이면 해마다 해 주었는데, 오빠가 떠난 뒤로는 한 번도 하지 않았다고 했다. 오늘은 한다고. 그러고는 나에게 앞치마를 둘러 주고 칼을 건넸다. 나는 양파를 썰다가 울었다. 양파 때문만은 아니었다. Lloré, y no solo por las cebollas.
+13: 열두 시에 발레가 고양이 잠옷을 입고, 신문지로 싼 꾸러미를 들고 내려왔다.
+15: @vale —Alfajores. De una tienda argentina de Sant Antoni. Si en Argentina hay un santo, hay alfajores. Es la ley. :: 알파호르야. 산트 안토니에 있는 아르헨티나 가게에서 샀어. 아르헨티나에선 성인 날이면 알파호르가 있어야 해. 법이야.
+17: @montse —Sant Martí no es argentino. :: 산트 마르티는 아르헨티나 사람이 아니야.
+19: @vale —Che, Montse, todos los santos son un poco argentinos. :: 에이, 몬세, 성인들은 다 조금씩 아르헨티나 사람이에요.
+21: alfajores. 아르헨티나 과자의 이름이었다. es la ley. 그게 법이라는 말이었다. 아르헨티나에서는 성인의 날이면 알파호르가 있어야 한다고 발레는 우겼다. 산트 마르티는 아르헨티나 사람이 아니라고 몬세가 말하자, 발레는 성인들은 다 조금씩 아르헨티나 사람이라고 했다.
+23: ##
+25: 조안은 털조끼를 입고, {un paraguas|운 파*라*구아스}와 비닐봉지를 들고 한 시 기차로 시체스에서 왔다. un paraguas. 우산이라는 뜻이었다. 비는 오지 않았지만 조안은 늘 우산을 들고 다녔다. Joan siempre llevaba paraguas. 시체스에 다시 가서 보여 주겠다던 약속은 조안이 먼저 깼다. 그가 기차를 타고 왔다. 마르크가 베스파로 역에 마중을 나갔다. 조안은 비뚤어진 헬멧을 쓴 채 아이처럼 웃으며 오토바이에서 내렸다.
+27: @joan —Mare de Déu! ¡A mi edad! ¡En moto! Si me ve mi mujer, me mata. :: 세상에! 이 나이에! 오토바이라니! 우리 마누라가 보면 날 죽일 거야.
+29: @marc —Su mujer murió hace seis años, Joan. :: 부인은 육 년 전에 돌아가셨잖아요, 조안.
+31: @joan —Por eso. Si me ve desde el cielo, me mata. :: 그러니까. 하늘에서 보면 날 죽일 거라고.
+33: Mare de Déu. 카탈루냐어로 세상에, 하는 말이었다. en moto. 오토바이로라는 뜻이었다. si me ve mi mujer, me mata. 아내가 보면 나를 죽일 거라는 말이었다. 부인은 육 년 전에 돌아가시지 않았느냐고 마르크가 말하자, 조안은 그러니까 하늘에서 보면 죽일 거라고 했다. el cielo. 하늘이라는 뜻이었다.
+35: 우리 다섯은 몬세의 부엌, 작은 식탁에 바짝 붙어 앉아 점심을 먹었다. 프리칸도가 너무 맛있어서 아무도 말을 하지 않았다. 조안이 잔을 들었다.
+37: @joan —Por Martí. Que hoy es su santo y no ha venido a comer. Típico de él. Siempre llegaba tarde a todo, menos al trabajo. :: 마르티를 위하여. 오늘이 자기 성인 날인데 점심 먹으러 안 왔네. 딱 그 친구답지. 일 말고는 늘 늦었으니까.
+39: por Martí. 마르티를 위하여, 라는 말이었다. 자기 성인의 날인데 점심을 먹으러 오지 않았다고 했다. típico de él. 딱 그답다는 뜻이었다. 일 말고는 뭐든 늦던 친구답다고.
+41: @todos —Por Martí. :: 마르티를 위하여.
+43: 몬세는 울지 않았다. 그래도 잔을 식탁에 내려놓기까지 아주 오래 걸렸다.
+45: ##
+47: 세 시 십오 분 전, 우리는 공방 지하실로 내려갔다. A las tres menos cuarto, bajamos al sótano. menos cuarto. 십오 분 전이라는 뜻이었다. 시체스 기차역에서 배운 말이었다. 우리는 좁은 계단을 한 사람씩 줄지어 내려갔다. 손전등을 든 마르크가 앞에, 그다음 벽을 짚고 천천히 내려오는 조안, 그다음 몬세, 그다음 발레, 그리고 맨 뒤에 손에 열쇠를 쥔 나.
+49: 마르크가 전구와 작업대의 등을 켰다. 시계는 벽에 기대어 높고 어둡게, 새겨진 꽃들을 달고 우리를 기다리고 있었다. 유리 뒤에는 조안의 진자가 가만히 있었다. 바늘은 열두 시. 그리고 하얀 시계판에 금빛 글씨. En la esfera blanca, en letras doradas: «Para S. — M. — Barcelona, 1978». 이니셜 S는 순례, 이니셜 M은 마르티였다. 순례에게, 마르티가, 바르셀로나에서, 1978년에.
+51: 조안이 다가가 친구의 얼굴을 만지듯 두 손으로 나무를 쓸었다.
+53: @joan —Hola, vell. Hola, viejo. :: 안녕, 이 친구야. 안녕, 늙은이.
+55: vell. 카탈루냐어로 늙은이라는 뜻이었다. viejo. 스페인어로 같은 말이었다. 조안은 카탈루냐어로, 그리고 스페인어로, 아주 작게 인사했다. 안녕, 늙은 친구. 그러고는 나를 돌아보았다.
+57: @joan —¿Sabes por qué estaba parado a las tres y diez? :: 이 시계가 왜 세 시 십 분에 멈춰 있었는지 아니?
+59: parado. 멈춰 있었다는 뜻이었다. las tres y diez. 세 시 십 분이라는 말이었다. 이 시계가 왜 세 시 십 분에 멈춰 있었는지 아느냐고 물었다.
+61: 나는 고개를 저었다. 마르크도 몰랐다. 몬세는 알았다. 얼굴에서 보였다. 몬세도 그날 마지막 순간까지 할머니와 함께 부두에 있었다.
+63: @joan —El barco de tu abuela salió del puerto un domingo de noviembre. A las tres y diez de la tarde. Martí estaba en el muelle. Yo estaba con él. :: 네 할머니가 탄 배는 십일월 어느 일요일에 항구를 떠났어. 오후 세 시 십 분에. 마르티는 부두에 있었고, 나도 같이 있었지.
+65: salió del puerto. 항구를 떠났다는 말이었다. el muelle. 여기서는 부두라는 뜻이었다. 시계 속 태엽을 부를 때와 같은 말이었다. 할머니의 배는 십일월의 어느 일요일에 항구를 떠났다. 오후 세 시 십 분이었다. 마르티는 부두에 서 있었고, 조안이 그 곁에 있었다.
+67: @joan —No dijo adiós con la mano. No dijo nada. Cuando el barco desapareció, volvimos al taller. :: 손을 흔들지도 않았어. 아무 말도 안 했어. 배가 사라지자 우리는 공방으로 돌아왔어.
+69: no dijo adiós con la mano. 손을 흔들어 작별하지 않았다는 말이었다. desapareció. 사라졌다는 뜻이었다. 마르티는 손을 흔들지 않았다고 했다. 아무 말도 하지 않았다고. 배가 보이지 않게 되자 두 사람은 공방으로 돌아왔다.
+71: @joan —Él abrió el reloj, movió las agujas hasta las tres y diez, la hora del barco, y paró el péndulo con un dedo. Y dijo: «Fins que torni». {Hasta que vuelva|*아*스타 케 *부엘*바}. Y así se quedó. :: 마르티가 시계를 열고, 바늘을 세 시 십 분에, 배가 떠난 시각에 맞추고, 손가락으로 진자를 멈췄어. 그리고 말했지. ‘돌아올 때까지.’ 그렇게 멈춰 있었던 거야.
+73: las agujas. 시계 바늘이라는 뜻이었다. 마르티는 시계를 열고 바늘을 세 시 십 분으로 돌렸다. 배가 떠난 시각이었다. 그리고 손가락으로 진자를 세웠다. Fins que torni. 카탈루냐어였다. hasta que vuelva. 돌아올 때까지라는 뜻이었다. 그는 그렇게 말했다고 했다. 시계는 그 뒤로 사십팔 년을 그 시각에 서 있었던 것이다.
+75: 할머니의 배가 떠난 날은 1978년 십일월 십이일이었다. 날짜로 치면 바로 내일이었다. 아무도 말하지 않았다. 위쪽 거리로 오토바이 한 대가 지나갔다.
+77: @yunha —Pero ella no volvió. :: 그런데 할머니는 돌아오지 않았잖아요.
+79: @joan —No. Pero has vuelto tú. :: 그래. 그런데 네가 돌아왔구나.
+81: no volvió. 돌아오지 않았다는 말이었다. has vuelto tú. 네가 돌아왔다는 뜻이었다. 할머니는 돌아오지 않았다고 내가 말했다. 조안이 대답했다. 그래. 하지만 네가 돌아왔구나.
+83: ##
+85: 마르크가 시계에 다가가 유리문과 시계판 유리를 열었다.
+87: @marc —Tiene una cosa más. Una cosa que no os he dicho. Tiene música. :: 하나가 더 있어요. 말 안 한 게 있어요. 음악이 나와요.
+89: una cosa más. 하나 더라는 뜻이었다. tiene música. 음악이 있다는 말이었다. 하나가 더 있다고 했다. 우리에게 말하지 않은 것. 이 시계에는 음악이 들어 있다고.
+91: @marc —Tiene un segundo agujero, aquí, cerca del ocho, escondido entre las flores pintadas. Lo encontré la semana pasada. Le di cuerda y la oí una vez. Solo una vez. Después la dejé sin cuerda. No quería oírla sin ti. :: 여기, 숫자 8 근처, 그려진 꽃들 사이에 구멍이 하나 더 숨어 있어요. 지난주에 찾았어요. 태엽을 감아서 딱 한 번 들었어요. 한 번만. 그다음엔 태엽을 풀어 뒀어요. 당신 없이는 듣고 싶지 않았어요.
+93: un segundo agujero. 두 번째 구멍이라는 뜻이었다. 구멍을 뜻하는 agujero. 처음 시계를 연 날 배운 말이었다. 숫자 8 가까이, 그려진 꽃들 사이에 태엽 구멍이 하나 더 숨어 있었다. 지난주에 찾았다고 했다. 감아서 딱 한 번 들어 보고는 다시 풀어 두었다고. no quería oírla sin ti. 당신 없이는 듣고 싶지 않았다는 말이었다. 나 없이는 듣고 싶지 않았다고.
+95: @yunha —¿Música? :: 음악이요?
+97: @marc —Cada hora. Unos martillos pequeños y esas varillas de metal del fondo. Mi abuelo los hizo a mano. No es la música de los relojes normales. No sé qué es. :: 매시 정각에요. 작은 망치들이랑 안쪽의 그 쇠막대들로요. 할아버지가 손으로 만들었어요. 보통 시계 음악이 아니에요. 뭔지는 모르겠어요.
+99: ¿música? 음악이냐는 말이었다. cada hora. 한 시간마다라는 뜻이었다. martillos. 망치들이라는 말이었다. 매시 정각에 작은 망치들이 안쪽의 쇠막대를 친다고 했다. 할아버지가 손으로 만든 것이었다. 보통 시계에서 나는 음악이 아닌데, 무슨 곡인지는 마르크도 몰랐다.
+101: 하프 줄 같던 그 쇠막대들. 처음 시계를 본 날 우리가 묻지 않았던 것. 조안이 나이만큼 깊은 주름을 지으며 웃었다.
+103: @joan —Yo sí lo sé. Le ayudé con los martillos. Tardamos tres meses. :: 나는 알지. 망치 만드는 걸 도왔으니까. 석 달 걸렸어.
+105: yo sí lo sé. 나는 안다는 말이었다. tardamos tres meses. 석 달이 걸렸다는 뜻이었다. 조안은 알았다. 망치 만드는 일을 거들었다고 했다. 석 달이 걸렸다고.
+107: @joan —Martí no sabía música. Solo sabía una canción, y no sabía cómo se llamaba. La había oído una noche de julio, en un banco de hospital. :: 마르티는 음악을 몰랐어. 노래를 딱 하나 알았는데, 제목도 몰랐지. 칠월 어느 밤 병원 벤치에서 들은 노래였어.
+109: no sabía música. 음악을 몰랐다는 말이었다. una noche de julio. 칠월의 어느 밤이라는 뜻이었다. 마르티는 음악을 몰랐다고 했다. 아는 노래는 딱 하나, 제목도 모르는 노래였다. 칠월의 어느 밤 병원 벤치에서 들은 노래.
+111: @joan —La {silbaba|실*바*바} en el taller todo el día. Yo le decía: «Martí, esa canción me va a volver loco». Y él la seguía silbando. :: 공방에서 하루 종일 휘파람으로 불었어. 내가 그랬지. ‘마르티, 그 노래 때문에 미치겠어.’ 그래도 계속 불더라.
+113: 칠월의 밤, 병원 벤치. 손이 떨렸다. silbaba. 휘파람을 불었다는 뜻이었다. me va a volver loco. 나를 미치게 할 거라는 말이었다. 마르티는 그 노래를 공방에서 하루 종일 휘파람으로 불었다고 했다. 조안이 미치겠다고 해도 그치지 않았다고. 몬세가 내 등에 손을 얹었다.
+115: @montse —{Venga|*벵*가}, nena. Dale cuerda. :: 자, 얘야. 태엽을 감아.
+117: venga. 자, 어서라는 뜻이었다. dale cuerda. 태엽을 감으라는 말이었다. 마르티의 편지에 적혀 있던 바로 그 말이었다.
+119: 마르크가 바늘을 천천히 세 시 일 분 전으로 옮겼다. 음악 태엽이 감기지 않아서 시계는 아무 소리도 내지 않았다.
+121: Metí la llave en el primer agujero. 첫 번째 구멍에 열쇠를 넣었다. 언제나처럼 꼭 맞게 들어갔다. 돌렸다. 한 바퀴. 두 바퀴. 세 바퀴. 일곱. 여덟. Después, en el segundo agujero. 그다음에는 두 번째 구멍에 같은 열쇠를 넣었다. 여덟 바퀴 더. Sentí la cuerda llena. 태엽이 꽉 차는 게 느껴졌다. 노래하기 전에 깊이 숨을 들이쉬는 가슴처럼.
+123: 마르크가 손가락으로 진자를 건드렸다. 할아버지와 같은 몸짓이었다. 다만 거꾸로.
+125: 진자가 움직이기 시작했다. El péndulo empezó a moverse. 진자는 오른쪽으로, 그리고 왼쪽으로 흔들렸다. 꽃잎 다섯 장의 꽃이 등불을 받아 이쪽에서, 저쪽에서 빛났다.
+127: Tic. Tac. Tic. Tac.
+129: 낮고 고요한 소리였다. 커다란 심장처럼. Como un corazón grande. 발레가 입을 막았다. 조안이 눈을 감았다. 아무도 숨을 쉬지 않았다.
+131: 긴 바늘이 열두 시에 닿았다.
+133: 그리고 시계가 노래했다. Y el reloj cantó.
+135: 일곱, 여덟, 열 개의 맑은 쇳소리가 지하실을 채웠다. 느리고, 단순하고, 조금 슬프고, 조금 기쁜 {la melodía|라 멜로*디*아}. 선율이라는 뜻이었다. 나는 그 노래를 알았다. 말을 배우기도 전부터 알았다. 할머니의 가사 없는 노래였다. 부엌의 노래. 양파를 썰면서, 김치를 담그면서, 내 머리를 빗겨 주면서, 날마다 오후에 부르던 노래.
+137: 내가 한 번도 이름을 묻지 않은 그 노래였다. 사십팔 년 전 한 남자가 병원 벤치에서 듣고, 외워서, 작은 망치와 쇠막대로 한 음 한 음 옮겨 놓은 노래.
+139: 몬세가 그 노래를 부르기 시작했다. 아주 작게, 가사 없이, 할머니처럼. 나도 따라 불렀다. 목소리가 떨렸지만 멈추지 않았다. 그다음 시계가 낮고 느리게 세 번 종을 쳤다. {Las campanadas|라스 캄파*나*다스}. 종소리라는 뜻이었다. 종을 뜻하는 campanas. 카스타냐다 밤에 몬세에게 들은 그 말에서 나온 낱말이었다. 세 시였다.
+141: 노래가 끝나자 똑딱 소리만 남았다.
+143: 오랫동안 아무도 말하지 않았다. 조안은 손수건으로 안경을 닦았다. Joan se secó las gafas enormes. 발레는 부끄러워하지 않고 울었다. 발레 말로는 아르헨티나 사람들은 그렇게 운다고 했다. 마르크는 아이처럼 입을 조금 벌린 채 시계를 보고 있었다.
+145: @marc —Cuarenta y ocho años sin cantar. Y ahora canta. :: 사십팔 년 동안 노래를 안 했는데. 이제 노래하네요.
+147: sin cantar. 노래하지 않고, 라는 말이었다. y ahora canta. 그리고 이제 노래한다는 뜻이었다. 사십팔 년 동안 노래하지 않던 시계가 이제 노래한다고, 마르크가 말했다.
+149: ##
+151: 우리는 커피와 알파호르를 먹으러 위층 공방으로 올라갔다. 시계는 아래에 홀로 남아 어둠 속에서 똑딱거렸다. 그 생각이 좋았다. 우리 발밑 어딘가에서 누군가가 다시 시간을 세고 있다는 것. Alguien, debajo de nuestros pies, contando el tiempo otra vez.
+153: 그때 나는 말했다. 미로에서 정한 대로, 모두에게 한꺼번에.
+155: @yunha —Tengo que deciros una cosa. El día veinte me voy a Corea. :: 다들 들어 주세요. 이십일에 한국에 가요.
+157: tengo que deciros una cosa. 모두에게 할 말이 있다는 뜻이었다. me voy a Corea. 한국에 간다는 말이었다. 할 말이 있다고 했다. 이십일에 한국에 간다고.
+159: 공방이 조용해졌다. 몬세가 커피 주전자를 내려놓았다. 마르크는 움직이지 않았다.
+161: @yunha —A ver a mi madre. A hacer kimchi con ella. A dejar mi piso de Seúl. Y el ocho de enero vuelvo. Ida y vuelta. Esta vez, con vuelta. :: 엄마 보러요. 엄마랑 김장하러요. 서울 집 정리하러요. 그리고 일월 팔일에 돌아와요. 왕복이에요. 이번에는 돌아오는 표가 있어요.
+163: a hacer kimchi. 김치를 담그러, 라는 말이었다. mi piso. 내 집이라는 뜻이었다. con vuelta. 돌아오는 표와 함께라는 말이었다. 엄마를 보러, 엄마와 김장을 하러, 서울 집을 정리하러. 그리고 일월 팔일에 돌아온다고 했다. 왕복이라고. 이번에는 돌아오는 표가 있다고.
+165: 나는 주머니에서 비행기표 종이를 꺼내 작업대에 올려놓았다. 몬세가 종이를 집어 들고 안경을 쓰고 두 번 읽었다. 그러고는 종이를 내려놓고 두 손으로 내 얼굴을 감쌌다.
+167: @montse —Tu habitación te espera, nena. Con las sábanas limpias. Y si no vuelves el ocho, el nueve voy a buscarte a Corea. Con el delantal. :: 네 방은 기다릴 거야, 얘야. 깨끗한 시트를 깔아 놓고. 팔일에 안 돌아오면, 구일에 내가 한국까지 찾으러 간다. 앞치마 두르고.
+169: tu habitación te espera. 네 방이 너를 기다린다는 말이었다. las sábanas limpias. 깨끗한 시트라는 뜻이었다. 시계를 덮고 있던 그 천과 같은 말이었다. el delantal. 앞치마라는 말이었다. 내 방은 깨끗한 시트를 깔고 기다릴 거라고 했다. 팔일에 돌아오지 않으면 구일에 한국까지 찾으러 가겠다고. 앞치마를 두른 채로.
+171: 발레가 소리를 지르며 뒤에서 나를 껴안았다. 조안이 박수를 쳤다. 마르크만 여전히 말이 없었다.
+173: @yunha —¿Marc? :: 마르크?
+175: 마르크가 나를 보았다. 그다음 비행기표를 보았다. 그다음 다시 나를 보았다.
+177: @marc —El ocho de enero. ¿A qué hora llega el avión? :: 일월 팔일. 비행기는 몇 시에 도착해요?
+179: @yunha —A las cuatro y media de la tarde. :: 오후 네 시 반이요.
+181: @marc —Vale. Iré a buscarte. Con la Vespa. La maleta, que venga en taxi. :: 좋아요. 데리러 갈게요. 베스파로. 가방은 택시로 오라고 해요.
+183: ¿a qué hora llega el avión? 비행기가 몇 시에 도착하느냐는 말이었다. iré a buscarte. 데리러 가겠다는 뜻이었다. la maleta, que venga en taxi. 가방은 택시로 오게 하라는 말이었다. 일월 팔일, 비행기가 몇 시에 닿느냐고 물었다. 오후 네 시 반이라고 하자 데리러 오겠다고 했다. 베스파로. 가방은 택시에 태워 보내라고.
+185: 마르크가 일어나 알파호르를 하나 집어 한 입 베어 물었다.
+187: @yunha —¿Y el veinte? :: 이십일에는요?
+189: @marc —El veinte también. Con la furgoneta. :: 이십일에도요. 승합차로.
+191: ¿y el veinte? 이십일에는 어떠냐는 말이었다. con la furgoneta. 승합차로라는 뜻이었다. 이십일에도 데려다주겠다고 했다. 그날은 승합차로.
+193: 그리고 마침내 웃었다. 호수에서 본, 온전한 웃음이었다. La sonrisa entera, la del lago.
+195: 그날 밤 잠들기 전에 수첩 첫 장을 펼쳤다. Abrí mi cuaderno por la primera página. 첫 장에는 팔월의 내 단어들이 있었다. hola, gracias, perdón, llave. 한 줄에 한 단어씩, 아이처럼 적혀 있었다. 그다음 장부터는 동사들이었다. 먼저 현재형이 있었다. tengo, quiero, busco. 그다음은 현재완료였다. he encontrado. 날짜가 있는 과거도 있었다. llegó, salió. 배경이 되는 과거도 있었다. hacía calor, cantaba. 미래형도 있었다. funcionará, volveremos. 조건형도 있었다. me gustaría. 그리고 바람을 말하는 모양들이 있었다. ojalá, quiero que, si fuera.
+197: Increíble. 믿을 수 없다는 말이었다. 음악당 안에 들어섰을 때 떠올린 말이었다. 내 스페인어가 전부 거기 있었다. Todo mi español estaba allí. 석 달. 시계 하나. 노래 하나. Tres meses. Un reloj. Una canción.
+199: 나는 그날 있었던 일을 스페인어로 일기에 적었다.
+201: @letter
+202: Miércoles, 11 de noviembre. Sant Martí. Hace frío.
+203: @end
+205: 십일월 십일일 수요일. 산트 마르티의 날. 춥다.
+207: @letter
+208: Fricandó de Montse. Alfajores de Vale. Joan ha venido de Sitges en tren, con un paraguas. No llovía. Marc lo ha esperado en la estación, con la Vespa.
+209: @end
+211: 몬세의 프리칸도. 발레의 알파호르. 조안은 우산을 들고 시체스에서 기차로 왔다. 비는 오지 않았다. 마르크가 베스파를 타고 역에서 조안을 기다렸다.
+213: @letter
+214: El reloj estaba parado a las tres y diez: la hora del barco. «Hasta que vuelva».
+215: @end
+217: 시계는 세 시 십 분에 멈춰 있었다. 배가 떠난 시각. ‘돌아올 때까지.’
+219: @letter
+220: A las tres menos cuarto, al taller. He dado cuerda con la llave de mi abuela. El péndulo de Joan se mueve.
+221: @end
+223: 세 시 십오 분 전, 공방으로. 할머니의 열쇠로 태엽을 감았다. 조안의 진자가 움직인다.
+225: @letter
+226: El reloj tiene música. La melodía es la canción de mi abuela. Martí la silbaba en el taller. La aprendió en un banco de hospital.
+227: @end
+229: 시계에는 음악이 있다. 그 선율은 할머니의 노래다. 마르티는 그 노래를 공방에서 휘파람으로 불었다. 병원 벤치에서 배운 노래였다.
+231: @letter
+232: Montse y yo la hemos cantado. Sin palabras. Montse estaba sonriendo. Después, tres campanadas. La alegría de Joan.
+233: @end
+235: 몬세와 나는 그 노래를 불렀다. 가사 없이. 몬세는 웃고 있었다. 그다음 종이 세 번 울렸다. 조안의 기쁨.
+237: @letter
+238: Me voy el próximo viernes, el 20. Vuelvo el 8 de enero. Marc vendrá a buscarme.
+239: @end
+241: 나는 다음 주 금요일, 이십일에 떠난다. 일월 팔일에 돌아온다. 마르크가 데리러 올 것이다.
+243: @letter
+244: Mañana llamo yo a mi madre. Todavía no le he contado lo de la canción.
+245: @end
+247: 내일은 내가 엄마에게 전화한다. 노래 이야기는 아직 하지 않았다.
+
+---- 28장 말투 메모 (ch28.tsv) ----
+# 28장 말투 지시(11-10). 열: 조각 앞머리 → 지시(영어, 짧게). @scene 행은 장면 설명. "Por Martí."(todos)는 조안의 건배와 앞머리가 겹쳐 지시하지 않는다.
+@scene 십일월 십일일은 춥고 파란 아침으로	November 11, Sant Martí, the saint's day of Montse's late brother Martí. Montse cooks fricandó, his favourite dish, for the first time since he died; Yuna cries while chopping onions, and not only because of the onions. Vale, the young Argentine lodger, arrives with alfajores and jokes that all saints are a bit Argentine. Warm, with grief underneath.
+십일월 십일일은 춥고 파란 아침으로	cold clear morning, quiet
+Fricandó. Ternera con setas.	matter-of-fact, not turning round, holding back feeling; "Hoy, sí." quiet and firm
+Alfajores. De una tienda argentina	cheerful, Rioplatense; "Es la ley" mock-serious
+Sant Martí no es argentino.	dry, correcting her
+Che, Montse, todos los santos	cheeky, laughing
+@scene 조안은 털조끼를 입고	Joan, Martí's very old clockmaker friend, arrives from Sitges; Marc, the reserved locksmith, picks him up on his Vespa. Joan jokes about his late wife, then at lunch for five in Montse's kitchen he raises a toast to Martí, who "as usual is late". Affectionate, funny, a little sad.
+조안은 털조끼를 입고	lightly amused, fond
+Mare de Déu! ¡A mi edad!	laughing, delighted and out of breath; "Mare de Déu" in Catalan
+Su mujer murió hace seis años	dry, gently pointing it out
+Por eso. Si me ve desde el cielo	a joke with a straight face, deadpan
+Por Martí. Que hoy es su santo	raising his glass, fond and teasing, a little sad
+몬세는 울지 않았다	quiet, restrained
+@scene 세 시 십오 분 전, 우리는 공방 지하실로	Quarter to three, the workshop basement. All five go down to the restored clock, dedicated "Para S. — M. — Barcelona, 1978". Joan greets the clock like an old friend, in Catalan and then Spanish, and tells Yuna why it was stopped at ten past three: the hour her grandmother's ship left in 1978, when Martí said "Fins que torni" (Catalan for "Hasta que vuelva", until she returns). Hushed and tender.
+세 시 십오 분 전, 우리는 공방 지하실로	hushed, careful steps
+Hola, vell. Hola, viejo.	very softly, greeting the clock like an old friend; the same word in Catalan then Spanish
+¿Sabes por qué estaba parado	gently, a question he has waited to ask
+El barco de tu abuela salió	telling it slowly, remembering; "Fins que torni" in Catalan, then "Hasta que vuelva" softly
+Pero ella no volvió.	quiet, sad
+No. Pero has vuelto tú.	warm and simple, a comfort
+@scene 마르크가 시계에 다가가 유리문과	Still in the basement. Marc reveals the clock also plays music, and he waited to hear it with Yuna. Joan says Martí built it from the one song he knew, heard one night on a hospital bench. Yuna winds the clock with her grandmother's key; the pendulum moves, and at three o'clock the clock plays her grandmother's wordless kitchen song. Montse and Yuna hum along. The emotional climax: quiet awe, tears, no big gestures.
+Tiene una cosa más.	a quiet confession; "No quería oírla sin ti" very soft
+¿Música?	surprised, a whisper
+Cada hora. Unos martillos	explaining simply, puzzled himself
+Yo sí lo sé.	a slow smile, remembering; "esa canción me va a volver loco" fond
+Venga, nena. Dale cuerda.	gentle encouragement, hand on her back
+Metí la llave en el primer agujero.	hushed, slow, every turn counted
+그리고 시계가 노래했다	moved, very quiet, full of wonder
+오랫동안 아무도 말하지 않았다	quiet, tears and a smile
+Cuarenta y ocho años sin cantar.	low, amazed, almost a whisper
+@scene 우리는 커피와 알파호르를 먹으러	Upstairs in the workshop over coffee and alfajores. Yuna tells everyone at once that she is going to Korea on the 20th to see her mother and will come back on January 8, return ticket. A tense moment while Marc is silent, then he says he will pick her up, and take her to the airport too. Relief, warmth, quiet happiness.
+우리는 커피와 알파호르를 먹으러	warm, content
+Tengo que deciros una cosa.	nervous but clear, an announcement
+A ver a mi madre.	steady, reassuring; "Esta vez, con vuelta" with a small smile
+Tu habitación te espera, nena.	moved, holding her face; the threat about Korea is a loving joke
+¿Marc?	softly, unsure, asking for his reaction
+El ocho de enero.	careful, practical, hiding feeling
+A las cuatro y media de la tarde.	simple and plain
+Vale. Iré a buscarte.	dry, decided; the joke about the suitcase deadpan
+¿Y el veinte?	hopeful, a little teasing
+El veinte también.	dry, then the smile shows
+그날 밤 잠들기 전에 수첩 첫 장을	reflective, quietly proud
+# 11-13 빠진 지시 채움(IndexTTS 감정). 편지에도 감정 한 줄.
+Por Martí.	a toast: quiet, warm, together
+
+
+######## 28장 토막 (실제로 읽히는 글. ko=한국어 서술 목소리, es=스페인어 목소리) ########
+1 title         narr→narr
+      ko 이십팔 장.
+      es Las tres y diez.
+  2 narr          narr→narr
+      ko 십일월 십일일은 춥고 파란 아침으로 시작했다.
+      es El once de noviembre amaneció frío y azul.
+      ko 몬세는 요리를 하려고 여섯 시에 일어났다. 내가 부엌에 들어갔을 때는 벌써 양파와 포도주와 버섯 냄새가 났다.
+  3 say         montse→montse
+      es Fricandó. Ternera con setas. Era el plato preferido de mi hermano.
+  4 narr          narr→narr
+      es ternera.
+      ko 송아지 고기라는 뜻이었다.⏸
+      es setas.
+      ko 버섯이라는 말이었다.⏸
+      es el plato preferido.
+      ko 가장 좋아하는 음식이라는 뜻이었다.⏸
+      ko 프리칸도는 송아지 고기를 버섯과 함께 익힌 음식이었다. 오빠가 가장 좋아하던 것.
+  5 say         montse→montse
+      es Cada año, el día de Sant Martí, se lo hacía. Desde que murió, no lo he vuelto a hacer. Hoy, sí.
+  6 narr          narr→narr
+      es cada año.
+      ko 해마다라는 뜻이었다.⏸
+      es desde que murió.
+      ko 그가 세상을 떠난 뒤로, 라는 말이었다.⏸
+      ko 몬세는 돌아보지도 않고 말했다. 산트 마르티 날이면 해마다 해 주었는데, 오빠가 떠난 뒤로는 한 번도 하지 않았다고 했다. 오늘은 한다고. 그러고는 나에게 앞치마를 둘러 주고 칼을
+      es Lloré, y no solo por las cebollas.
+      ko 열두 시에 발레가 고양이 잠옷을 입고, 신문지로 싼 꾸러미를 들고 내려왔다.
+  7 say           vale→vale
+      es Alfajores. De una tienda argentina de Sant Antoni. Si en Argentina hay un santo, hay alfajores. Es l
+  8 say         montse→montse
+      es Sant Martí no es argentino.
+  9 say           vale→vale
+      es Che, Montse, todos los santos son un poco argentinos.
+ 10 narr          narr→narr
+      es alfajores.
+      ko 아르헨티나 과자의 이름이었다.⏸
+      es es la ley.
+      ko 그게 법이라는 말이었다.⏸
+      ko 아르헨티나에서는 성인의 날이면 알파호르가 있어야 한다고 발레는 우겼다. 산트 마르티는 아르헨티나 사람이 아니라고 몬세가 말하자, 발레는 성인들은 다 조금씩 아르헨티나 사람이라고 했
+ 11 narr          narr→narr
+      ko 조안은 털조끼를 입고, 운 빠라구아스와 비닐봉지를 들고 한 시 기차로 시체스에서 왔다.
+      es un paraguas.
+      ko 우산이라는 뜻이었다.⏸
+      ko 비는 오지 않았지만 조안은 늘 우산을 들고 다녔다.
+      es Joan siempre llevaba paraguas.
+      ko 시체스에 다시 가서 보여 주겠다던 약속은 조안이 먼저 깼다. 그가 기차를 타고 왔다. 마르크가 베스파로 역에 마중을 나갔다. 조안은 비뚤어진 헬멧을 쓴 채 아이처럼 웃으며 오토바이
+ 12 say           joan→joan
+      es Mare de Déu! ¡A mi edad! ¡En moto! Si me ve mi mujer, me mata.
+ 13 say           marc→marc
+      es Su mujer murió hace seis años, Joan.
+ 14 say           joan→joan
+      es Por eso. Si me ve desde el cielo, me mata.
+ 15 narr          narr→narr
+      es Mare de Déu.
+      ko 카탈루냐어로 세상에, 하는 말이었다.⏸
+      es en moto.
+      ko 오토바이로라는 뜻이었다.⏸
+      es si me ve mi mujer, me mata.
+      ko 아내가 보면 나를 죽일 거라는 말이었다.⏸
+      ko 부인은 육 년 전에 돌아가시지 않았느냐고 마르크가 말하자, 조안은 그러니까 하늘에서 보면 죽일 거라고 했다.
+      es el cielo.
+      ko 하늘이라는 뜻이었다. 우리 다섯은 몬세의 부엌, 작은 식탁에 바짝 붙어 앉아 점심을 먹었다. 프리칸도가 너무 맛있어서 아무도 말을 하지 않았다. 조안이 잔을 들었다.
+ 16 say           joan→joan
+      es Por Martí. Que hoy es su santo y no ha venido a comer. Típico de él. Siempre llegaba tarde a todo, m
+ 17 narr          narr→narr
+      es por Martí.
+      ko 마르티를 위하여, 라는 말이었다.⏸
+      ko 자기 성인의 날인데 점심을 먹으러 오지 않았다고 했다.
+      es típico de él.
+      ko 딱 그답다는 뜻이었다.⏸
+      ko 일 말고는 뭐든 늦던 친구답다고.
+ 18 say          todos→vale+pau+sofia+luca
+      es Por Martí.
+ 19 narr          narr→narr
+      ko 몬세는 울지 않았다. 그래도 잔을 식탁에 내려놓기까지 아주 오래 걸렸다.
+ 20 narr          narr→narr
+      ko 세 시 십오 분 전, 우리는 공방 지하실로 내려갔다.
+      es A las tres menos cuarto, bajamos al sótano. menos cuarto.
+      ko 십오 분 전이라는 뜻이었다.⏸
+      ko 시체스 기차역에서 배운 말이었다.⏸
+      ko 우리는 좁은 계단을 한 사람씩 줄지어 내려갔다. 손전등을 든 마르크가 앞에, 그다음 벽을 짚고 천천히 내려오는 조안, 그다음 몬세, 그다음 발레, 그리고 맨 뒤에 손에 열쇠를 쥔 
+      es En la esfera blanca, en letras doradas: «Para
+      ko 에스. 엠. —
+      es Barcelona, mil novecientos setenta y ocho
+      ko 이니셜 에스는 순례, 이니셜 엠은 마르티였다. 순례에게, 마르티가, 바르셀로나에서, 천구백 칠십팔년에. 조안이 다가가 친구의 얼굴을 만지듯 두 손으로 나무를 쓸었다.
+ 21 say           joan→joan
+      es Hola, vell. Hola, viejo.
+ 22 narr          narr→narr
+      es vell.
+      ko 카탈루냐어로 늙은이라는 뜻이었다.⏸
+      es viejo.
+      ko 스페인어로 같은 말이었다.⏸
+      ko 조안은 카탈루냐어로, 그리고 스페인어로, 아주 작게 인사했다. 안녕, 늙은 친구. 그러고는 나를 돌아보았다.
+ 23 say           joan→joan
+      es ¿Sabes por qué estaba parado a las tres y diez?
+ 24 narr          narr→narr
+      es parado.
+      ko 멈춰 있었다는 뜻이었다.⏸
+      es las tres y diez.
+      ko 세 시 십 분이라는 말이었다.⏸
+      ko 이 시계가 왜 세 시 십 분에 멈춰 있었는지 아느냐고 물었다. 나는 고개를 저었다. 마르크도 몰랐다. 몬세는 알았다. 얼굴에서 보였다. 몬세도 그날 마지막 순간까지 할머니와 함께 
+ 25 say           joan→joan
+      es El barco de tu abuela salió del puerto un domingo de noviembre. A las tres y diez de la tarde. Martí
+ 26 narr          narr→narr
+      es salió del puerto.
+      ko 항구를 떠났다는 말이었다.⏸
+      es el muelle.
+      ko 여기서는 부두라는 뜻이었다.⏸
+      ko 시계 속 태엽을 부를 때와 같은 말이었다.⏸
+      ko 할머니의 배는 십일월의 어느 일요일에 항구를 떠났다. 오후 세 시 십 분이었다. 마르티는 부두에 서 있었고, 조안이 그 곁에 있었다.
+ 27 say           joan→joan
+      es No dijo adiós con la mano. No dijo nada. Cuando el barco desapareció, volvimos al taller.
+ 28 narr          narr→narr
+      es no dijo adiós con la mano.
+      ko 손을 흔들어 작별하지 않았다는 말이었다.⏸
+      es desapareció.
+      ko 사라졌다는 뜻이었다.⏸
+      ko 마르티는 손을 흔들지 않았다고 했다. 아무 말도 하지 않았다고. 배가 보이지 않게 되자 두 사람은 공방으로 돌아왔다.
+ 29 say           joan→joan
+      es Él abrió el reloj, movió las agujas hasta las tres y diez, la hora del barco, y paró el péndulo con 
+ 30 narr          narr→narr
+      es las agujas.
+      ko 시계 바늘이라는 뜻이었다.⏸
+      ko 마르티는 시계를 열고 바늘을 세 시 십 분으로 돌렸다. 배가 떠난 시각이었다. 그리고 손가락으로 진자를 세웠다.
+      es Fins que torni.
+      ko 카탈루냐어였다.
+      es hasta que vuelva.
+      ko 돌아올 때까지라는 뜻이었다.⏸
+      ko 그는 그렇게 말했다고 했다. 시계는 그 뒤로 사십팔 년을 그 시각에 서 있었던 것이다. 할머니의 배가 떠난 날은 천구백 칠십팔년 십일월 십이일이었다. 날짜로 치면 바로 내일이었다.
+ 31 say          yunha→yunha
+      es Pero ella no volvió.
+ 32 say           joan→joan
+      es No. Pero has vuelto tú.
+ 33 narr          narr→narr
+      es no volvió.
+      ko 돌아오지 않았다는 말이었다.⏸
+      es has vuelto tú.
+      ko 네가 돌아왔다는 뜻이었다.⏸
+      ko 할머니는 돌아오지 않았다고 내가 말했다. 조안이 대답했다. 그래. 하지만 네가 돌아왔구나.
+ 34 narr          narr→narr
+      ko 마르크가 시계에 다가가 유리문과 시계판 유리를 열었다.
+ 35 say           marc→marc
+      es Tiene una cosa más. Una cosa que no os he dicho. Tiene música.
+ 36 narr          narr→narr
+      es una cosa más.
+      ko 하나 더라는 뜻이었다.⏸
+      es tiene música.
+      ko 음악이 있다는 말이었다.⏸
+      ko 하나가 더 있다고 했다. 우리에게 말하지 않은 것. 이 시계에는 음악이 들어 있다고.
+ 37 say           marc→marc
+      es Tiene un segundo agujero, aquí, cerca del ocho, escondido entre las flores pintadas. Lo encontré la 
+ 38 narr          narr→narr
+      es un segundo agujero.
+      ko 두 번째 구멍이라는 뜻이었다.⏸
+      ko 구멍을 뜻하는
+      es agujero.
+      ko 처음 시계를 연 날 배운 말이었다.⏸
+      ko 숫자 팔 가까이, 그려진 꽃들 사이에 태엽 구멍이 하나 더 숨어 있었다. 지난주에 찾았다고 했다. 감아서 딱 한 번 들어 보고는 다시 풀어 두었다고.
+      es no quería oírla sin ti.
+      ko 당신 없이는 듣고 싶지 않았다는 말이었다.⏸
+      ko 나 없이는 듣고 싶지 않았다고.
+ 39 say          yunha→yunha
+      es ¿Música?
+ 40 say           marc→marc
+      es Cada hora. Unos martillos pequeños y esas varillas de metal del fondo. Mi abuelo los hizo a mano. No
+ 41 narr          narr→narr
+      es ¿música?
+      ko 음악이냐는 말이었다.⏸
+      es cada hora.
+      ko 한 시간마다라는 뜻이었다.⏸
+      es martillos.
+      ko 망치들이라는 말이었다.⏸
+      ko 매시 정각에 작은 망치들이 안쪽의 쇠막대를 친다고 했다. 할아버지가 손으로 만든 것이었다. 보통 시계에서 나는 음악이 아닌데, 무슨 곡인지는 마르크도 몰랐다. 하프 줄 같던 그 쇠
+ 42 say           joan→joan
+      es Yo sí lo sé. Le ayudé con los martillos. Tardamos tres meses.
+ 43 narr          narr→narr
+      es yo sí lo sé.
+      ko 나는 안다는 말이었다.⏸
+      es tardamos tres meses.
+      ko 석 달이 걸렸다는 뜻이었다.⏸
+      ko 조안은 알았다. 망치 만드는 일을 거들었다고 했다. 석 달이 걸렸다고.
+ 44 say           joan→joan
+      es Martí no sabía música. Solo sabía una canción, y no sabía cómo se llamaba. La había oído una noche d
+ 45 narr          narr→narr
+      es no sabía música.
+      ko 음악을 몰랐다는 말이었다.⏸
+      es una noche de julio.
+      ko 칠월의 어느 밤이라는 뜻이었다.⏸
+      ko 마르티는 음악을 몰랐다고 했다. 아는 노래는 딱 하나, 제목도 모르는 노래였다. 칠월의 어느 밤 병원 벤치에서 들은 노래.
+ 46 say           joan→joan
+      es La silbaba en el taller todo el día. Yo le decía: «Martí, esa canción me va a volver loco». Y él la 
+ 47 narr          narr→narr
+      ko 칠월의 밤, 병원 벤치. 손이 떨렸다.
+      es silbaba.
+      ko 휘파람을 불었다는 뜻이었다.⏸
+      es me va a volver loco.
+      ko 나를 미치게 할 거라는 말이었다.⏸
+      ko 마르티는 그 노래를 공방에서 하루 종일 휘파람으로 불었다고 했다. 조안이 미치겠다고 해도 그치지 않았다고. 몬세가 내 등에 손을 얹었다.
+ 48 say         montse→montse
+      es Venga, nena. Dale cuerda.
+ 49 narr          narr→narr
+      es venga.
+      ko 자, 어서라는 뜻이었다.⏸
+      es dale cuerda.
+      ko 태엽을 감으라는 말이었다.⏸
+      ko 마르티의 편지에 적혀 있던 바로 그 말이었다. 마르크가 바늘을 천천히 세 시 일 분 전으로 옮겼다. 음악 태엽이 감기지 않아서 시계는 아무 소리도 내지 않았다.
+ 50 narr          narr→narr
+      es Metí la yave en el primer agujero.
+      ko 첫 번째 구멍에 열쇠를 넣었다. 언제나처럼 꼭 맞게 들어갔다. 돌렸다. 한 바퀴. 두 바퀴. 세 바퀴. 일곱. 여덟.
+      es Después, en el segundo agujero.
+      ko 그다음에는 두 번째 구멍에 같은 열쇠를 넣었다. 여덟 바퀴 더.
+      es Sentí la cuerda llena.
+      ko 태엽이 꽉 차는 게 느껴졌다. 노래하기 전에 깊이 숨을 들이쉬는 가슴처럼. 마르크가 손가락으로 진자를 건드렸다. 할아버지와 같은 몸짓이었다. 다만 거꾸로. 진자가 움직이기 시작했다
+      es El péndulo empezó a moverse.
+      ko 진자는 오른쪽으로, 그리고 왼쪽으로 흔들렸다. 꽃잎 다섯 장의 꽃이 등불을 받아 이쪽에서, 저쪽에서 빛났다.
+      es Tic. Tac. Tic. Tac.
+      ko 낮고 고요한 소리였다. 커다란 심장처럼.
+      es Como un corazón grande.
+      ko 발레가 입을 막았다. 조안이 눈을 감았다. 아무도 숨을 쉬지 않았다. 긴 바늘이 열두 시에 닿았다.
+ 51 narr          narr→narr
+      ko 그리고 시계가 노래했다.
+      es Y el reloj cantó.
+      ko 일곱, 여덟, 열 개의 맑은 쇳소리가 지하실을 채웠다. 느리고, 단순하고, 조금 슬프고, 조금 기쁜
+      es la melodía.
+      ko 선율이라는 뜻이었다.⏸
+      ko 나는 그 노래를 알았다. 말을 배우기도 전부터 알았다. 할머니의 가사 없는 노래였다. 부엌의 노래. 양파를 썰면서, 김치를 담그면서, 내 머리를 빗겨 주면서, 날마다 오후에 부르던
+      es Las campanadas.
+      ko 종소리라는 뜻이었다.⏸
+      ko 종을 뜻하는
+      es campanas.
+      ko 카스타냐다 밤에 몬세에게 들은 그 말에서 나온 낱말이었다.⏸
+      ko 세 시였다. 노래가 끝나자 똑딱 소리만 남았다.
+ 52 narr          narr→narr
+      ko 오랫동안 아무도 말하지 않았다. 조안은 손수건으로 안경을 닦았다.
+      es Joan se secó las gafas enormes.
+      ko 발레는 부끄러워하지 않고 울었다. 발레 말로는 아르헨티나 사람들은 그렇게 운다고 했다. 마르크는 아이처럼 입을 조금 벌린 채 시계를 보고 있었다.
+ 53 say           marc→marc
+      es Cuarenta y ocho años sin cantar. Y ahora canta.
+ 54 narr          narr→narr
+      es sin cantar.
+      ko 노래하지 않고, 라는 말이었다.⏸
+      es y ahora canta.
+      ko 그리고 이제 노래한다는 뜻이었다.⏸
+      ko 사십팔 년 동안 노래하지 않던 시계가 이제 노래한다고, 마르크가 말했다.
+ 55 narr          narr→narr
+      ko 우리는 커피와 알파호르를 먹으러 위층 공방으로 올라갔다. 시계는 아래에 홀로 남아 어둠 속에서 똑딱거렸다. 그 생각이 좋았다. 우리 발밑 어딘가에서 누군가가 다시 시간을 세고 있다
+      es Alguien, debajo de nuestros pies, contando el tiempo otra vez.
+      ko 그때 나는 말했다. 미로에서 정한 대로, 모두에게 한꺼번에.
+ 56 say          yunha→yunha
+      es Tengo que deciros una cosa. El día veinte me voy a Corea.
+ 57 narr          narr→narr
+      es tengo que deciros una cosa.
+      ko 모두에게 할 말이 있다는 뜻이었다.⏸
+      es me voy a Corea.
+      ko 한국에 간다는 말이었다.⏸
+      ko 할 말이 있다고 했다. 이십일에 한국에 간다고. 공방이 조용해졌다. 몬세가 커피 주전자를 내려놓았다. 마르크는 움직이지 않았다.
+ 58 say          yunha→yunha
+      es A ver a mi madre. A hacer kimchi con ella. A dejar mi piso de Seúl. Y el ocho de enero vuelvo. Ida y
+ 59 narr          narr→narr
+      es a hacer kimchi.
+      ko 김치를 담그러, 라는 말이었다.⏸
+      es mi piso.
+      ko 내 집이라는 뜻이었다.⏸
+      es con vuelta.
+      ko 돌아오는 표와 함께라는 말이었다.⏸
+      ko 엄마를 보러, 엄마와 김장을 하러, 서울 집을 정리하러. 그리고 일월 팔일에 돌아온다고 했다. 왕복이라고. 이번에는 돌아오는 표가 있다고. 나는 주머니에서 비행기표 종이를 꺼내 작
+ 60 say         montse→montse
+      es Tu habitación te espera, nena. Con las sábanas limpias. Y si no vuelves el ocho, el nueve voy a busc
+ 61 narr          narr→narr
+      es tu habitación te espera.
+      ko 네 방이 너를 기다린다는 말이었다.⏸
+      es las sábanas limpias.
+      ko 깨끗한 시트라는 뜻이었다.⏸
+      ko 시계를 덮고 있던 그 천과 같은 말이었다.⏸
+      es el delantal.
+      ko 앞치마라는 말이었다.⏸
+      ko 내 방은 깨끗한 시트를 깔고 기다릴 거라고 했다. 팔일에 돌아오지 않으면 구일에 한국까지 찾으러 가겠다고. 앞치마를 두른 채로. 발레가 소리를 지르며 뒤에서 나를 껴안았다. 조안이
+ 62 say          yunha→yunha
+      es ¿Marc?
+ 63 narr          narr→narr
+      ko 마르크가 나를 보았다. 그다음 비행기표를 보았다. 그다음 다시 나를 보았다.
+ 64 say           marc→marc
+      es El ocho de enero. ¿A qué hora llega el avión?
+ 65 say          yunha→yunha
+      es A las cuatro y media de la tarde.
+ 66 say           marc→marc
+      es Vale. Iré a buscarte. Con la Vespa. La maleta, que venga en taxi.
+ 67 narr          narr→narr
+      es ¿a qué hora llega el avión?
+      ko 비행기가 몇 시에 도착하느냐는 말이었다.⏸
+      es iré a buscarte.
+      ko 데리러 가겠다는 뜻이었다.⏸
+      es la maleta, que venga en taxi.
+      ko 가방은 택시로 오게 하라는 말이었다.⏸
+      ko 일월 팔일, 비행기가 몇 시에 닿느냐고 물었다. 오후 네 시 반이라고 하자 데리러 오겠다고 했다. 베스파로. 가방은 택시에 태워 보내라고. 마르크가 일어나 알파호르를 하나 집어 한
+ 68 say          yunha→yunha
+      es ¿Y el veinte?
+ 69 say           marc→marc
+      es El veinte también. Con la furgoneta.
+ 70 narr          narr→narr
+      es ¿y el veinte?
+      ko 이십일에는 어떠냐는 말이었다.⏸
+      es con la furgoneta.
+      ko 승합차로라는 뜻이었다.⏸
+      ko 이십일에도 데려다주겠다고 했다. 그날은 승합차로. 그리고 마침내 웃었다. 호수에서 본, 온전한 웃음이었다.
+      es La sonrisa entera, la del lago.
+ 71 narr          narr→narr
+      ko 그날 밤 잠들기 전에 수첩 첫 장을 펼쳤다.
+      es Abrí mi cuaderno por la primera página.
+      ko 첫 장에는 팔월의 내 단어들이 있었다.
+      es hola, gracias, perdón, yave.
+      ko 한 줄에 한 단어씩, 아이처럼 적혀 있었다. 그다음 장부터는 동사들이었다. 먼저 현재형이 있었다.
+      es tengo, quiero, busco.
+      ko 그다음은 현재완료였다.
+      es he encontrado.
+      ko 날짜가 있는 과거도 있었다.
+      es llegó, salió.
+      ko 배경이 되는 과거도 있었다.
+      es hacía calor, cantaba.
+      ko 미래형도 있었다.
+      es funcionará, volveremos.
+      ko 조건형도 있었다.
+      es me gustaría.
+      ko 그리고 바람을 말하는 모양들이 있었다.
+      es ojalá, quiero que, si fuera. Increíble.
+      ko 믿을 수 없다는 말이었다.⏸
+      ko 음악당 안에 들어섰을 때 떠올린 말이었다.⏸
+      ko 내 스페인어가 전부 거기 있었다.
+      es Todo mi español estaba allí.
+      ko 석 달. 시계 하나. 노래 하나.
+      es Tres meses. Un reloj. Una canción.
+      ko 나는 그날 있었던 일을 스페인어로 일기에 적었다.
+ 72 letter        narr→narr
+      es Miércoles, once de noviembre. Sant Martí. Hace frío.
+ 73 narr          narr→narr
+      ko 십일월 십일일 수요일. 산트 마르티의 날. 춥다.
+ 74 letter        narr→narr
+      es Fricandó de Montse. Alfajores de Vale. Joan ha venido de Sitges en tren, con un paraguas. No llovía.
+ 75 narr          narr→narr
+      ko 몬세의 프리칸도. 발레의 알파호르. 조안은 우산을 들고 시체스에서 기차로 왔다. 비는 오지 않았다. 마르크가 베스파를 타고 역에서 조안을 기다렸다.
+ 76 letter        narr→narr
+      es El reloj estaba parado a las tres y diez: la hora del barco. «Hasta que vuelva».
+ 77 narr          narr→narr
+      ko 시계는 세 시 십 분에 멈춰 있었다. 배가 떠난 시각. ‘돌아올 때까지.
+ 78 letter        narr→narr
+      es A las tres menos cuarto, al taller. He dado cuerda con la yave de mi abuela. El péndulo de Joan se m
+ 79 narr          narr→narr
+      ko 세 시 십오 분 전, 공방으로. 할머니의 열쇠로 태엽을 감았다. 조안의 진자가 움직인다.
+ 80 letter        narr→narr
+      es El reloj tiene música. La melodía es la canción de mi abuela. Martí la silbaba en el taller. La apre
+ 81 narr          narr→narr
+      ko 시계에는 음악이 있다. 그 선율은 할머니의 노래다. 마르티는 그 노래를 공방에서 휘파람으로 불었다. 병원 벤치에서 배운 노래였다.
+ 82 letter        narr→narr
+      es Montse y yo la hemos cantado. Sin palabras. Montse estaba sonriendo. Después, tres campanadas. La al
+ 83 narr          narr→narr
+      ko 몬세와 나는 그 노래를 불렀다. 가사 없이. 몬세는 웃고 있었다. 그다음 종이 세 번 울렸다. 조안의 기쁨.
+ 84 letter        narr→narr
+      es Me voy el próximo viernes, el veinte. Vuelvo el ocho de enero. Marc vendrá a buscarme.
+ 85 narr          narr→narr
+      ko 나는 다음 주 금요일, 이십일에 떠난다. 일월 팔일에 돌아온다. 마르크가 데리러 올 것이다.
+ 86 letter        narr→narr
+      es Mañana llamo yo a mi madre. Todavía no le he contado lo de la canción.
+ 87 narr          narr→narr
+      ko 내일은 내가 엄마에게 전화한다. 노래 이야기는 아직 하지 않았다.
+28장: 조각 87개, 토막 277개
+
+
+######## 29장 원고 (../src/ch29.txt) — 줄 번호: 내용 ########
+
+1: # 29 | Hasta luego | 아스타 루에고
+3: 십일월 이십일 금요일 아침 일곱 시, 마르크가 공방 승합차를 몬세의 집 앞에 세웠다. El viernes 20 de noviembre, a las siete de la mañana, Marc aparcó delante de la puerta con la furgoneta del taller.
+5: No era la de Martí. Esa se había roto hacía muchos años. 마르티의 승합차는 아니었다. 그 차는 오래전에 망가졌다. 옆면에 파란 글씨로 SERRALLERIA PUIG라고 적힌 하얀 승합차였다. 푸치 열쇠점이라는 뜻이었다. 그래도 여행 가방과 외투를 들고 올라탈 때 나는 그 다른 차를 생각했다. 칠월의 어느 밤. 열이 나는 아이와 노래하던 여자.
+7: @marc —¿Todo bien? :: 다 괜찮아요?
+9: @yunha —Todo bien. :: 다 괜찮아요.
+11: todo bien. 다 괜찮다는 말이었다. 마르크는 묻고, 나는 대답했다. 몬세는 아직 밤인데도 선글라스를 쓰고 핸드백을 든 채 앞자리에 탔다. 발레와 나는 뒷자리에 바짝 붙어 앉았다. Vale y yo, en el asiento de atrás, con la maleta a los pies y una caja de herramientas al lado.
+13: @vale —{Tío|*티*오}, esto huele a aceite. :: 야, 여기 기름 냄새 나.
+15: @marc —Es una furgoneta de trabajo, no un taxi. :: 일하는 차예요. 택시가 아니고.
+17: @vale —Ya sé, tío. Era un comentario, che. :: 알아, 야. 그냥 한 말이야.
+19: huele a aceite. 기름 냄새가 난다는 말이었다. una furgoneta de trabajo, no un taxi. 택시가 아니라 일하는 차라는 뜻이었다. 나는 웃었다. tío. 원래는 삼촌이라는 뜻이지만, 여기서는 친구를 부르는 말이었다. 발레가 카페 종업원들에게서 배운 말이었다. 이제 발레는 che만 쓰지 않았다. 한 문장 안에 che와 tío를 같이 썼다. 몬세는 그게 두 나라에 대한 범죄라고 했다.
+21: ##
+23: Salimos de Gràcia por calles vacías. 디아고날을 지나, 탑과 꺼진 분수가 있는 에스파냐 광장을 지나, 공단 사이로 바다를 향해 길게 뻗은 도로를 달렸다. 우리 뒤쪽, 도시 쪽 하늘이 분홍빛으로 물들기 시작했다. El cielo empezaba a ponerse rosa detrás de nosotros.
+25: 석 달 반 전, 나는 이 길을 거꾸로 왔다. 흰머리의 택시 기사가 «Gràcia. Vale»라고 하고는 쉬지 않고 떠들던 택시를 타고. 나는 손바닥에 다섯 단어를 적고 있었고, vale가 무슨 뜻인지도 몰랐다.
+27: Ahora sabía muchas cosas. 지금은 많은 걸 알았다. vale는 ‘네’이고, ‘좋아’이고, ‘알았어’이고, ‘그만’이고, ‘알아’이고, 마르크가 나를 보지 않고 말할 때는 ‘사랑해’라는 것. venga는 ‘가자’이고, ‘힘내’이고, ‘서둘러’이고, ‘울지 마’라는 것. tío가 늘 삼촌인 건 아니라는 것. 아무나일 때도 있다. 사전이 아니라 사람들 입속에 있는 말들이 있다는 것. Hay palabras que no están en el diccionario, sino en la boca de la gente.
+29: @marc —Venga, que llegamos. :: 자, 다 왔어요.
+31: que llegamos. 다 왔다는 말이었다. 엘프라트 공항이 앞에 나타났다. 유리와 강철로 된 거대한 건물 뒤로, 잠든 새들처럼 하얀 비행기들이 서 있었다. Los aviones, blancos, como pájaros dormidos.
+33: ##
+35: En el mostrador, la chica de la aerolínea me pidió el pasaporte. Yo se lo di sin pensar. 항공사 카운터의 직원이 여권을 달라고 했다. 나는 생각할 것도 없이 내밀었다.
+37: @azafata —¿Viaja usted sola? :: 혼자 여행하세요?
+39: @yunha —Sí. :: 네.
+41: @azafata —{¿Factura esta maleta?|팍*투*라 *에*스타 말*레*타} :: 이 가방 부치세요?
+43: @yunha —Sí, esta. La pequeña la llevo conmigo. :: 네, 이거요. 작은 건 들고 탈게요.
+45: ¿viaja usted sola? 혼자 여행하느냐는 말이었다. ¿factura esta maleta? 이 가방을 부치느냐는 말이었다. maleta는 바르셀로나에 온 첫날 공항에서 배운 말이었다. 지난여름이었다면 한 단어도 못 알아들었을 질문이었다.
+47: @azafata —Vale. Barcelona–Seúl, directo. Tiene usted también {el vuelo|엘 *부엘*로} de vuelta, el ocho de enero. ¿Quiere que le dé ya un asiento para la vuelta? :: 네. 바르셀로나–서울 직항이네요. 일월 팔일 돌아오는 항공편도 있으시고요. 돌아오는 좌석도 지금 정해 드릴까요?
+49: el vuelo de vuelta. 돌아오는 항공편이라는 뜻이었다. 직원이 화면을 보며 말했다. 일월 팔일에 돌아오는 편도 있다고, 그 자리도 지금 정해 주겠느냐고 물었다.
+51: @yunha —Sí, por favor. {Ventanilla|벤타*니*야}. :: 네, 부탁해요. 창가로요.
+53: @azafata —¿Ventanilla? Para ver Barcelona al llegar. :: 창가요? 도착할 때 바르셀로나 보시려고요.
+55: @yunha —Eso es. :: 바로 그거예요.
+57: ventanilla. 창가 자리라는 뜻이었다. al llegar. 도착할 때라는 말이었다. eso es. 바로 그거라는 뜻이었다. 창가로 달라고 했다. 도착할 때 바르셀로나를 보려는 것이냐고 직원이 물었다. 바로 그것이었다.
+59: 직원이 웃으며 {la tarjeta de embarque|라 타르*헤*타 데 엠*바*르케}를 건네주었다. 탑승권이라는 뜻이었다. 돌아오는 탑승권은 서울에서 받지만, 자리는 벌써 창가로 정해 두었다고 했다. Guardé la tarjeta de embarque en el pasaporte. 나는 탑승권을 여권에 끼우고, 그 뒤에 잘 접은 돌아오는 표를 넣었다.
+61: 몬세는 꾹 다문 입으로 모든 걸 지켜보고 있었다. 승합차에서부터 거의 아무 말도 하지 않았다. 보안 검색대 앞에서 몬세가 핸드백을 열고 꽃무늬 종이로 싼 작은 꾸러미를 꺼냈다.
+63: @montse —Para tu madre. Ábrelo con ella. :: 네 엄마 거야. 엄마랑 같이 열어.
+65: para tu madre. 네 엄마 것이라는 말이었다. ábrelo con ella. 엄마와 같이 열라는 뜻이었다. 엄마에게 주는 것이라고 했다. 엄마와 같이 열어 보라고.
+67: @yunha —¿Qué es? :: 뭐예요?
+69: @montse —La postal. La de tu abuela. «Gracias, Montse. Kwaenchanayo». La he tenido en mi mesita diecisiete años. :: 엽서야. 네 할머니 거. ‘고마워요, 몬세. 괜찮아요.’ 열일곱 해 동안 내 침대 옆에 있었어.
+71: la postal. 엽서라는 뜻이었다. mi mesita. 침대 옆 작은 탁자라는 말이었다. 할머니의 엽서였다. 고마워요, 몬세. 괜찮아요. 몬세의 침대 옆 탁자에 열일곱 해 동안 놓여 있던 그 엽서.
+73: @montse —Ahora tiene que volver a casa un rato. Pero me la traes de vuelta, ¿eh? Es prestada. :: 이제 잠깐 집에 다녀와야지. 그래도 다시 가져와야 해, 알지? 빌려주는 거야.
+75: es prestada. 빌려준 것이라는 뜻이었다. me la traes de vuelta. 다시 가져오라는 말이었다. 이제 엽서도 잠깐 집에 다녀올 때라고 했다. 하지만 꼭 다시 가져와야 한다고. 주는 게 아니라 빌려주는 거라고.
+77: 몬세가 내 손을 꼭 쥐었다.
+79: @yunha —Te la traigo. Te lo prometo. :: 가져올게요. 약속해요.
+81: te la traigo. 가져오겠다는 말이었다. te lo prometo. 약속한다는 뜻이었다. Después me abrazó. Olía a jabón y a café, como el primer día. 꼭 가져오겠다고 약속하자 몬세가 나를 안았다. 첫날처럼 비누와 커피 냄새가 났다. 몬세는 내 귀에 아주 작게 카탈루냐어로 한마디를 하고, 이어서 스페인어로 말했다.
+83: @montse —Ves amb compte, nena. Ten cuidado. Y no me digas adiós. :: 조심해, 얘야. 몸조심하고. 그리고 나한테 잘 가라는 말은 하지 마.
+85: Ves amb compte. 카탈루냐어로 조심하라는 말이었다. ten cuidado. 스페인어로 같은 뜻이었다. no me digas adiós. 나에게 잘 가라고 하지 말라는 말이었다. 조심하라고 했다. 그리고 자기에게 잘 가라는 인사는 하지 말라고.
+87: @montse —Yo, a la gente que quiero que vuelva, no le digo adiós. Le digo «hasta luego». :: 나는 돌아왔으면 하는 사람한텐 ‘잘 가’라고 안 해. ‘나중에 봐’라고 하지.
+89: a la gente que quiero que vuelva. 돌아왔으면 하는 사람들에게, 라는 말이었다. 돌아왔으면 하는 사람에게 몬세는 잘 가라고 하지 않는다. 나중에 보자고 한다. hasta luego는 그런 인사였다.
+91: @yunha —Hasta luego, Montse. :: 나중에 봬요, 몬세.
+93: @montse —Hasta luego, nena. :: 나중에 보자, 얘야.
+95: ##
+97: 발레가 나를 어찌나 세게 안았는지 발이 땅에서 떨어졌다.
+99: @vale —Si no volvés, te mato. Si volvés, también, un poco, por hacerme llorar en un aeropuerto. Traeme algo coreano. Lo más picante que haya. :: 안 돌아오면 죽여 버릴 거야. 돌아와도 조금은 죽일 거야, 공항에서 나 울렸으니까. 한국 거 뭐 가져와. 제일 매운 걸로.
+101: si no volvés. 돌아오지 않으면이라는 말이었다. te mato. 죽여 버리겠다는 뜻이었다. lo más picante. 가장 매운 것이라는 말이었다. 발레는 소매로 얼굴을 닦았다. 돌아오지 않으면 죽여 버리겠다고 했다. 돌아와도 조금은 죽이겠다고, 공항에서 자기를 울렸으니까. 그리고 한국에서 제일 매운 걸 가져오라고.
+103: @yunha —Vale. :: 알았어.
+105: @vale —Dale. :: 좋아.
+107: @yunha —Vale. :: 알았어.
+109: @vale —¡Dale, te dije! :: 좋다니까!
+111: dale. 좋다는 뜻의 아르헨티나 말이었다. 몬세의 집에 온 지 얼마 안 되었을 때, 발레가 vale 대신 쓰는 걸 처음 들었다. 내가 vale, 하면 발레는 dale, 하고 받았다. 마지막에는 발레가 이겼다.
+113: 우리 둘은 여행 가방을 든 사람들 한가운데서, 바보 둘처럼 눈이 젖은 채 웃었다.
+115: Marc esperó hasta el final. Tenía las manos en los bolsillos de la chaqueta. 마르크는 끝까지 기다렸다. 재킷 주머니에 두 손을 넣은 채. 몬세와 발레가 출발 전광판을 보는 척하며 조금 물러나자, 마르크가 한 손을 꺼냈다. 손에 손목시계가 있었다. {Un reloj de pulsera|운 렐*로*흐 데 풀*세*라}. 손목시계라는 뜻이었다. 오래된 강철 시계에, 아직 뻣뻣한 새 가죽 줄이 달려 있었다.
+117: @marc —Es el mío. Bueno, era de mi abuelo. Después, mío. Le he puesto correa nueva. La vieja no aguantaba otro viaje. :: 내 거예요. 아니, 할아버지 거였어요. 그다음에 내 거였고요. 줄은 새로 달았어요. 옛날 줄로는 한 번 더 여행하기 힘들 것 같아서.
+119: es el mío. 내 것이라는 말이었다. correa nueva. 새 시곗줄이라는 뜻이었다. no aguantaba otro viaje. 여행을 한 번 더 견디지 못한다는 말이었다. 자기 시계라고 했다. 아니, 할아버지의 것이었다가 자기 것이 된 시계. 낡은 줄은 여행을 한 번 더 견디지 못할 것 같아 새 줄을 달았다고.
+121: Lo cogí. Lo giré. 받아서 돌려 보았다. 용두에 아주 작은, 꽃잎 다섯 장의 꽃이 있었다. 시장에서 마르크가 이백이라고 말하는 법을 가르쳐 줄 때 손목에서 본 시계였다.
+123: @yunha —Marc, no puedo… :: 마르크, 이건 못 받아요…
+125: @marc —Sí puedes. Para que cuentes los días. Lleva la hora de Barcelona. No lo cambies. Así sabrás qué hora es aquí. :: 받을 수 있어요. 날짜 세라고요. 바르셀로나 시간에 맞춰져 있어요. 바꾸지 마요. 그래야 여기가 몇 시인지 알 테니까.
+127: no puedo. 못 한다는 말이었다. para que cuentes los días. 날짜를 세라는 뜻이었다. no lo cambies. 바꾸지 말라는 말이었다. 받을 수 없다고 했지만 마르크는 받으라고 했다. 날짜를 세라고. 시계는 바르셀로나 시간에 맞춰져 있으니 바꾸지 말라고. 그래야 여기가 몇 시인지 알 테니까.
+129: Me lo puso él mismo en la muñeca. Sus dedos estaban fríos. 마르크가 직접 내 손목에 채워 주었다. 손가락이 차가웠다.
+131: @yunha —¿Y tú qué reloj vas a llevar? :: 그럼 당신은 무슨 시계 차요?
+133: @marc —Tengo uno muy grande en el sótano. Da la hora con una canción. :: 지하실에 아주 큰 게 하나 있어요. 노래로 시간을 알려 줘요.
+135: da la hora con una canción. 노래로 시간을 알려 준다는 뜻이었다. 그럼 당신은 무슨 시계를 차느냐고 물었다. 지하실에 아주 큰 게 하나 있다고 했다. 노래로 시간을 알려 주는 시계.
+137: 마르크가 나에게 입을 맞췄다. 몬세와 발레와 공항의 절반 앞에서. 호수에서처럼 짧은 입맞춤이었다. 하지만 그렇게 짧지는 않았다.
+139: @marc —Venga. Que pierdes el avión. :: 자. 비행기 놓치겠어요.
+141: que pierdes el avión. 비행기를 놓치겠다는 뜻이었다. 그 말뿐이었는데, 목소리가 조금 이상했다.
+143: @yunha —Hasta luego, Marc. :: 나중에 봐요, 마르크.
+145: @marc —Hasta luego, Yuna. Ocho de enero. Cuatro y media. :: 나중에 봐요, 유나. 일월 팔일. 네 시 반.
+147: @yunha —Cuatro y media. :: 네 시 반.
+149: hasta luego. 몬세에게 배운, 돌아올 사람에게 하는 인사였다. ocho de enero. 일월 팔일이라는 뜻이었다. cuatro y media. 네 시 반이라는 말이었다.
+151: ##
+153: 보안 검색대를 지나 한 번 뒤를 돌아보았다. Me di la vuelta una vez. 멀리 유리 너머에 세 사람이 아직 서 있었다. 핸드백을 든 몬세. 두 팔을 흔들며 뛰는 발레. 주머니에 손을 넣고 가만히 서 있는 마르크. 나는 시계를 찬 손목을 들어 올렸다. 마르크가 한 손을 들었다.
+155: En el control de pasaportes había un policía joven, con barba. 여권 심사대에는 수염을 기른 젊은 경찰관이 앉아 있었다. 내 여권을 보고, 나를 보았다.
+157: @policia —¿Vuelve usted a Corea? :: 한국으로 돌아가세요?
+159: @yunha —Sí. Bueno… a ver a mi madre. Y vuelvo aquí en enero. :: 네. 그러니까… 엄마 보러요. 그리고 일월에 여기로 돌아와요.
+161: ¿vuelve usted a Corea? 한국으로 돌아가느냐는 말이었다. 한국으로 돌아가느냐고 물었다. 그렇다고 하려다 고쳐 말했다. 엄마를 보러 간다고. 일월에 여기로 돌아온다고.
+163: 경찰관이 여권에 찍힌 체류 연장 도장을 보았다.
+165: @policia —Ah, ¿vive usted aquí? :: 아, 여기 사세요?
+167: ¿vive usted aquí? 여기 사느냐는 말이었다. 나는 잠깐 생각했다. 그렇게 물어본 사람은 아무도 없었다. 여기 사느냐고.
+169: @yunha —Todavía no. En enero, con visado. Pero mi casa está en Gràcia. :: 아직은 아니에요. 일월에 비자를 받아서요. 그래도 제 집은 그라시아에 있어요.
+171: todavía no. 아직은 아니라는 뜻이었다. con visado. 비자를 받아서라는 말이었다. 아직은 아니라고 했다. 일월에 비자를 받아서 온다고. 그래도 내 집은 그라시아에 있다고.
+173: 경찰관이 눈썹을 올리고 웃었다.
+175: @policia —Pues hasta luego, vecina. :: 그럼 나중에 봐요, 이웃님.
+177: vecina. 이웃이라는 뜻이었다. 경찰관의 인사는 그것이었다. 그럼 나중에 봐요, 이웃님. 그도 잘 가라는 인사 대신 hasta luego, 나중에 보자고 했다.
+179: ##
+181: 비행기 안에서 승무원이 카트를 밀고 지나갔다.
+183: @azafata —¿Agua? ¿Café? :: 물 드릴까요? 커피?
+185: @yunha —Un café con leche, por favor. Y agua, gracias. ¿Me puede dar también una manta? Hace un poco de frío. :: 카페라테 주세요. 물도요, 고맙습니다. 담요도 하나 주실 수 있어요? 조금 춥네요.
+187: @azafata —Claro que sí. Ahora mismo se la traigo. :: 물론이죠. 바로 가져다드릴게요.
+189: una manta. 담요라는 뜻이었다. hace un poco de frío. 조금 춥다는 말이었다. ahora mismo. 지금 바로라는 뜻이었다. Me la trajo con una sonrisa. 커피와 물, 그리고 담요를 부탁한 참이었다. 승무원은 웃으며 담요를 가져다주었다. 나는 다른 승무원을 생각했다. 팔월에 나에게 물을 권했던, 내가 sí, gracias밖에 말하지 못했던 승무원. 같은 사람은 아니었지만, 그 사람에게도 고맙다고 하고 싶었다.
+191: El avión despegó hacia el mar y después giró. Barcelona se hizo pequeña debajo de nosotros. 비행기는 바다 쪽으로 떠올라 크게 돌았다. 바르셀로나가 발아래에서 작아졌다. 바다, 항구, 사그라다 파밀리아의 탑들, 티비다보 산. 그 많은 지붕들 사이 어딘가에, 고양이가 있는 마당이 있었다. 빨래가 널린 옥상이 있었다. Una azotea con ropa tendida. 그리고 지하실에, 몇 분 뒤면 한국 노래로 열한 시를 알릴 시계가 있었다.
+193: 손목의 마르크 시계를 보았다. 바르셀로나 시간. Hora de Barcelona.
+195: 비행기 창밖으로 바다가 반짝였다. 석 달 반 전 나는 이 도시에 편도표 한 장과 다섯 단어를 들고 왔다. 이제 나는 돌아올 표와, 다섯 단어로는 다 적을 수 없는 것들을 들고 떠난다.
+197: Saqué un bolígrafo y escribí en la palma de la mano, como en agosto. {Aunque|*아웅*케} ya no lo necesitaba. 나는 볼펜을 꺼내 팔월처럼 손바닥에 적었다. 이제는 그럴 필요가 없었지만. 다시 다섯 단어. 아니, 여섯.
+199: @letter
+200: vale
+201: venga
+202: tío
+203: hasta luego
+204: volveré
+205: @end
+207: 그리고 수첩을 펴서, 오늘 있었던 일을 스페인어로 적었다.
+209: @letter
+210: Viernes, 20 de noviembre. Aeropuerto de El Prat.
+211: @end
+213: 십일월 이십일 금요일. 엘프라트 공항.
+215: @letter
+216: Hoy tomo el avión. Marc nos ha llevado en la furgoneta del taller.
+217: @end
+219: 오늘 비행기를 탄다. 마르크가 공방 승합차로 우리를 데려다주었다.
+221: @letter
+222: «Vale», «venga», «tío»: las palabras de la calle.
+223: @end
+225: vale, venga, tío. 거리의 말들.
+227: @letter
+228: ¿Factura esta maleta? Sí. Ventanilla, para la vuelta. Tengo la tarjeta de embarque. La de la vuelta, en Seúl.
+229: @end
+231: 이 가방 부치세요? 네. 돌아올 때는 창가 자리. 탑승권이 있다. 돌아오는 탑승권은 서울에서 받는다.
+233: @letter
+234: A Montse: gracias por todo. Montse me ha dado la postal de mi abuela. Para mi madre. «Es prestada».
+235: @end
+237: 몬세에게, 모든 게 고마워요. 몬세가 할머니의 엽서를 주었다. 엄마에게 주라고. ‘빌려주는 거야.’
+239: @letter
+240: Vale: «Si no volvés, te mato».
+241: @end
+243: 발레는 ‘안 돌아오면 죽여 버릴 거야.’
+245: @letter
+246: Me voy, aunque quiero quedarme. Llamaré a Marc desde Corea. Tenemos una cita: el 8 de enero.
+247: @end
+249: 남고 싶지만, 나는 간다. 한국에서 마르크에게 전화할 것이다. 우리는 일월 팔일에 만나기로 했다.
+251: @letter
+252: Marc me ha dado el reloj de su abuelo. Un reloj de pulsera con una flor en la corona. Hora de Barcelona.
+253: @end
+255: 마르크가 할아버지의 시계를 주었다. 용두에 꽃이 있는 손목시계. 바르셀로나 시간.
+257: @letter
+258: El policía: «Hasta luego, vecina».
+259: @end
+261: 경찰관은 ‘그럼 나중에 봐요, 이웃님.’
+263: @letter
+264: Anoche no pude dormir. No me gusta decir adiós. Montse tampoco.
+265: @end
+267: 어젯밤에는 잠을 자지 못했다. 나는 잘 가라는 말을 좋아하지 않는다. 몬세도 그렇다.
+
+---- 29장 말투 메모 (ch29.tsv) ----
+# 29장 말투 지시(11-10). 열: 조각 앞머리 → 지시(영어, 짧게). @scene 행은 장면 설명. 윤하의 "Vale."(두 번)와 "Sí."는 앞머리가 겹쳐 지시하지 않는다.
+@scene 십일월 이십일 금요일 아침 일곱 시	Friday, November 20, seven in the morning, still dark. Marc, the reserved locksmith, picks Yuna up in the workshop van to drive her to the airport, with Montse and Vale. Vale, the young Argentine lodger, now mixes her Argentine "che" with the Spanish "tío" (mate, dude) that she picked up in Barcelona; Montse calls that a crime against two countries. Quiet morning, light teasing over sadness.
+십일월 이십일 금요일 아침 일곱 시	quiet, early, a little sad
+¿Todo bien?	brief, caring, gentle, checking on her
+Todo bien.	softly, not quite true
+Tío, esto huele a aceite.	sleepy, playful complaint; "tío" is new Spanish slang for her
+Es una furgoneta de trabajo	dry, deadpan
+Ya sé, tío. Era un comentario, che.	breezy and cheerful; mixing "tío" and "che" in one sentence
+huele a aceite. 기름	lightly amused
+@scene Salimos de Gràcia por calles vacías.	The drive to the airport at dawn. Yuna remembers arriving three and a half months ago with five words, not knowing what "vale" meant. Now she lists what vale, venga and tío really mean in people's mouths. Reflective, tender, a little proud.
+Salimos de Gràcia por calles vacías.	quiet, dawn
+Ahora sabía muchas cosas.	tender, a small smile, savouring each word
+Venga, que llegamos.	quiet, brief; "venga" here means "come on, we're here"
+@scene En el mostrador, la chica de la aerolínea	Check-in at El Prat. Yuna understands every question from the airline clerk and asks for a window seat for the return flight, to see Barcelona when she lands. Then Montse, who has barely spoken, gives her a small parcel for her mother: the postcard Yuna's grandmother sent her, on loan. Montse says she never says "adiós" to people she wants back, only "hasta luego". Quietly emotional.
+¿Viaja usted sola?	polite routine question
+¿Factura esta maleta?	routine, clear
+Sí, esta. La pequeña	easy and natural, calm; she understands now
+Vale. Barcelona–Seúl, directo.	friendly and efficient
+Sí, por favor. Ventanilla.	sure, a small smile
+¿Ventanilla? Para ver Barcelona	friendly guess
+Eso es.	pleased, a smile
+몬세는 꾹 다문 입으로	quiet, held-in feeling
+Para tu madre. Ábrelo con ella.	short, holding back tears
+¿Qué es?	softly curious
+La postal. La de tu abuela.	voice almost breaking, holding back tears, tender; "Es prestada" said firmly
+Te la traigo. Te lo prometo.	a sincere promise
+Ves amb compte, nena.	whispered in her ear, tender, holding back tears; first Catalan then Spanish; stress "adiós" and "hasta luego"
+Hasta luego, Montse.	moved, choosing the words on purpose
+Hasta luego, nena.	warm, steady
+@scene 발레가 나를 어찌나 세게 안았는지	Goodbyes at security. Vale hugs Yuna, half crying, threatening her if she doesn't come back. They trade "Vale" (Spain's "okay") and "Dale" (the Argentine "okay") back and forth like a game. Then Marc gives Yuna his grandfather's wristwatch, set to Barcelona time, and kisses her. They say "hasta luego", not goodbye. Bittersweet, restrained.
+Si no volvés, te mato.	laughing and crying at once, Rioplatense; mock threats
+Dale.	the Argentine "okay", answering her "vale", playful
+¡Dale, te dije!	laughing, insisting on her word
+Es el mío. Bueno, era de mi abuelo.	low and plain, a bit shy
+Marc, no puedo…	moved, protesting softly
+Sí puedes. Para que cuentes los días.	gentle and firm
+¿Y tú qué reloj vas a llevar?	softly, a small tease
+Tengo uno muy grande en el sótano.	dry, a smile in his voice
+Venga. Que pierdes el avión.	his voice a little strange, holding back
+Hasta luego, Marc.	quiet, steady
+Hasta luego, Yuna.	low, a promise; the date and time said carefully
+Cuatro y media.	repeating it softly, a promise
+@scene 보안 검색대를 지나 한 번 뒤를 돌아보았다	Yuna looks back once at Montse, Vale and Marc behind the glass. At passport control a young police officer asks if she lives here; she realizes her home is now in Gràcia. He answers kindly, "hasta luego, vecina" (neighbour). Quietly happy.
+보안 검색대를 지나 한 번 뒤를 돌아보았다	quiet, moved
+¿Vuelve usted a Corea?	neutral routine question
+Sí. Bueno… a ver a mi madre.	correcting herself, then calm and sure
+Ah, ¿vive usted aquí?	mildly curious
+Todavía no. En enero	thinking, then sure and warm; "mi casa está en Gràcia" quietly proud
+Pues hasta luego, vecina.	a friendly smile; stress "vecina"
+@scene 비행기 안에서 승무원이 카트를 밀고	On the plane. Yuna orders easily in Spanish, remembering that in August she could only say "sí, gracias". Barcelona shrinks below. She looks at Marc's watch on Barcelona time and, as in August, writes words on her palm. Quiet, bittersweet, at peace.
+¿Agua? ¿Café?	routine, polite
+Un café con leche, por favor.	easy and natural, casual
+Claro que sí.	kind, helpful
+El avión despegó hacia el mar	quiet, bittersweet
+Saqué un bolígrafo y escribí	quiet, a small smile
+# 11-13 빠진 지시 채움(IndexTTS 감정). 편지에도 감정 한 줄.
+Sí.	plain, a little tired, at the airport counter
+Vale.	teary, smiling through it
+
+
+######## 29장 토막 (실제로 읽히는 글. ko=한국어 서술 목소리, es=스페인어 목소리) ########
+1 title         narr→narr
+      ko 이십구 장.
+      es Hasta luego.
+  2 narr          narr→narr
+      ko 십일월 이십일 금요일 아침 일곱 시, 마르크가 공방 승합차를 몬세의 집 앞에 세웠다.
+      es El viernes veinte de noviembre, a las siete de la mañana, Marc aparcó delante de la puerta con la fu
+      ko 마르티의 승합차는 아니었다. 그 차는 오래전에 망가졌다. 옆면에 파란 글씨로 세라예리아 뿌치라고 적힌 하얀 승합차였다. 푸치 열쇠점이라는 뜻이었다.⏸
+      ko 그래도 여행 가방과 외투를 들고 올라탈 때 나는 그 다른 차를 생각했다. 칠월의 어느 밤. 열이 나는 아이와 노래하던 여자.
+  3 say           marc→marc
+      es ¿Todo bien?
+  4 say          yunha→yunha
+      es Todo bien.
+  5 narr          narr→narr
+      es todo bien.
+      ko 다 괜찮다는 말이었다.⏸
+      ko 마르크는 묻고, 나는 대답했다. 몬세는 아직 밤인데도 선글라스를 쓰고 핸드백을 든 채 앞자리에 탔다. 발레와 나는 뒷자리에 바짝 붙어 앉았다.
+      es Vale y yo, en el asiento de atrás, con la maleta a los pies y una caja de herramientas al lado.
+  6 say           vale→vale
+      es Tío, esto huele a aceite.
+  7 say           marc→marc
+      es Es una furgoneta de trabajo, no un taxi.
+  8 say           vale→vale
+      es Ya sé, tío. Era un comentario, che.
+  9 narr          narr→narr
+      es huele a aceite.
+      ko 기름 냄새가 난다는 말이었다.⏸
+      es una furgoneta de trabajo, no un taxi.
+      ko 택시가 아니라 일하는 차라는 뜻이었다.⏸
+      ko 나는 웃었다.
+      es tío.
+      ko 원래는 삼촌이라는 뜻이지만, 여기서는 친구를 부르는 말이었다.⏸
+      ko 발레가 카페 종업원들에게서 배운 말이었다.⏸
+      ko 이제 발레는 체만 쓰지 않았다. 한 문장 안에 체와 띠오를 같이 썼다. 몬세는 그게 두 나라에 대한 범죄라고 했다.
+ 10 narr          narr→narr
+      es Salimos de Gràcia por calles vacías.
+      ko 디아고날을 지나, 탑과 꺼진 분수가 있는 에스파냐 광장을 지나, 공단 사이로 바다를 향해 길게 뻗은 도로를 달렸다. 우리 뒤쪽, 도시 쪽 하늘이 분홍빛으로 물들기 시작했다.
+      es El cielo empezaba a ponerse rosa detrás de nosotros.
+      ko 석 달 반 전, 나는 이 길을 거꾸로 왔다.
+      ko 흰머리의 택시 기사가
+      es Gràcia. Vale
+      ko 라고 하고는 쉬지 않고 떠들던 택시를 타고. 나는 손바닥에 다섯 단어를 적고 있었고, 발레가 무슨 뜻인지도 몰랐다.
+ 11 narr          narr→narr
+      es Ahora sabía muchas cosas.
+      ko 지금은 많은 걸 알았다. 발레는 ‘네’이고, ‘좋아’이고, ‘알았어’이고, ‘그만’이고, ‘알아’이고, 마르크가 나를 보지 않고 말할 때는 ‘사랑해’라는 것. 벵가는 ‘가자’이고,
+      es Hay palabras que no están en el diccionario, sino en la boca de la gente.
+ 12 say           marc→marc
+      es Venga, que llegamos.
+ 13 narr          narr→narr
+      es que llegamos.
+      ko 다 왔다는 말이었다.⏸
+      ko 엘프라트 공항이 앞에 나타났다. 유리와 강철로 된 거대한 건물 뒤로, 잠든 새들처럼 하얀 비행기들이 서 있었다.
+      es Los aviones, blancos, como pájaros dormidos.
+ 14 narr          narr→narr
+      es En el mostrador, la chica de la aerolínea me pidió el pasaporte. Yo se lo di sin pensar.
+      ko 항공사 카운터의 직원이 여권을 달라고 했다. 나는 생각할 것도 없이 내밀었다.
+ 15 say        azafata→azafata
+      es ¿Viaja usted sola?
+ 16 say          yunha→yunha
+      es Sí.
+ 17 say        azafata→azafata
+      es ¿Factura esta maleta?
+ 18 say          yunha→yunha
+      es Sí, esta. La pequeña la llevo conmigo.
+ 19 narr          narr→narr
+      es ¿viaja usted sola?
+      ko 혼자 여행하느냐는 말이었다.⏸
+      es ¿factura esta maleta?
+      ko 이 가방을 부치느냐는 말이었다.⏸
+      ko 말레따는 바르셀로나에 온 첫날 공항에서 배운 말이었다.⏸
+      ko 지난여름이었다면 한 단어도 못 알아들었을 질문이었다.
+ 20 say        azafata→azafata
+      es Vale. Barcelona–Seúl, directo. Tiene usted también el vuelo de vuelta, el ocho de enero. ¿Quiere que
+ 21 narr          narr→narr
+      es el vuelo de vuelta.
+      ko 돌아오는 항공편이라는 뜻이었다.⏸
+      ko 직원이 화면을 보며 말했다. 일월 팔일에 돌아오는 편도 있다고, 그 자리도 지금 정해 주겠느냐고 물었다.
+ 22 say          yunha→yunha
+      es Sí, por favor. Ventanilla.
+ 23 say        azafata→azafata
+      es ¿Ventanilla? Para ver Barcelona al llegar.
+ 24 say          yunha→yunha
+      es Eso es.
+ 25 narr          narr→narr
+      es ventanilla.
+      ko 창가 자리라는 뜻이었다.⏸
+      es al llegar.
+      ko 도착할 때라는 말이었다.⏸
+      es eso es.
+      ko 바로 그거라는 뜻이었다.⏸
+      ko 창가로 달라고 했다. 도착할 때 바르셀로나를 보려는 것이냐고 직원이 물었다. 바로 그것이었다. 직원이 웃으며 라 따르헤따 데 엠바르께를 건네주었다. 탑승권이라는 뜻이었다.⏸
+      ko 돌아오는 탑승권은 서울에서 받지만, 자리는 벌써 창가로 정해 두었다고 했다.
+      es Guardé la tarjeta de embarque en el pasaporte.
+      ko 나는 탑승권을 여권에 끼우고, 그 뒤에 잘 접은 돌아오는 표를 넣었다.
+ 26 narr          narr→narr
+      ko 몬세는 꾹 다문 입으로 모든 걸 지켜보고 있었다. 승합차에서부터 거의 아무 말도 하지 않았다. 보안 검색대 앞에서 몬세가 핸드백을 열고 꽃무늬 종이로 싼 작은 꾸러미를 꺼냈다.
+ 27 say         montse→montse
+      es Para tu madre. Ábrelo con ella.
+ 28 narr          narr→narr
+      es para tu madre.
+      ko 네 엄마 것이라는 말이었다.⏸
+      es ábrelo con ella.
+      ko 엄마와 같이 열라는 뜻이었다.⏸
+      ko 엄마에게 주는 것이라고 했다. 엄마와 같이 열어 보라고.
+ 29 say          yunha→yunha
+      es ¿Qué es?
+ 30 say         montse→montse
+      es La postal. La de tu abuela. «Gracias, Montse. Kwaenchanayo». La he tenido en mi mesita diecisiete añ
+ 31 narr          narr→narr
+      es la postal.
+      ko 엽서라는 뜻이었다.⏸
+      es mi mesita.
+      ko 침대 옆 작은 탁자라는 말이었다.⏸
+      ko 할머니의 엽서였다. 고마워요, 몬세. 괜찮아요. 몬세의 침대 옆 탁자에 열일곱 해 동안 놓여 있던 그 엽서.
+ 32 say         montse→montse
+      es Ahora tiene que volver a casa un rato. Pero me la traes de vuelta, ¿eh? Es prestada.
+ 33 narr          narr→narr
+      es es prestada.
+      ko 빌려준 것이라는 뜻이었다.⏸
+      es me la traes de vuelta.
+      ko 다시 가져오라는 말이었다.⏸
+      ko 이제 엽서도 잠깐 집에 다녀올 때라고 했다. 하지만 꼭 다시 가져와야 한다고. 주는 게 아니라 빌려주는 거라고. 몬세가 내 손을 꼭 쥐었다.
+ 34 say          yunha→yunha
+      es Te la traigo. Te lo prometo.
+ 35 narr          narr→narr
+      es te la traigo.
+      ko 가져오겠다는 말이었다.⏸
+      es te lo prometo.
+      ko 약속한다는 뜻이었다.⏸
+      es Después me abrazó. Olía a jabón y a café, como el primer día.
+      ko 꼭 가져오겠다고 약속하자 몬세가 나를 안았다. 첫날처럼 비누와 커피 냄새가 났다. 몬세는 내 귀에 아주 작게 카탈루냐어로 한마디를 하고, 이어서 스페인어로 말했다.
+ 36 say         montse→montse
+      es Ves amb compte, nena. Ten cuidado. Y no me digas adiós.
+ 37 narr          narr→narr
+      es Ves amb compte.
+      ko 카탈루냐어로 조심하라는 말이었다.⏸
+      es ten cuidado.
+      ko 스페인어로 같은 뜻이었다.⏸
+      es no me digas adiós.
+      ko 나에게 잘 가라고 하지 말라는 말이었다.⏸
+      ko 조심하라고 했다. 그리고 자기에게 잘 가라는 인사는 하지 말라고.
+ 38 say         montse→montse
+      es Yo, a la gente que quiero que vuelva, no le digo adiós. Le digo «hasta luego».
+ 39 narr          narr→narr
+      es a la gente que quiero que vuelva.
+      ko 돌아왔으면 하는 사람들에게, 라는 말이었다.⏸
+      ko 돌아왔으면 하는 사람에게 몬세는 잘 가라고 하지 않는다. 나중에 보자고 한다. 아스따 루에고는 그런 인사였다.
+ 40 say          yunha→yunha
+      es Hasta luego, Montse.
+ 41 say         montse→montse
+      es Hasta luego, nena.
+ 42 narr          narr→narr
+      ko 발레가 나를 어찌나 세게 안았는지 발이 땅에서 떨어졌다.
+ 43 say           vale→vale
+      es Si no volvés, te mato. Si volvés, también, un poco, por hacerme llorar en un aeropuerto. Traeme algo
+ 44 narr          narr→narr
+      es si no volvés.
+      ko 돌아오지 않으면이라는 말이었다.⏸
+      es te mato.
+      ko 죽여 버리겠다는 뜻이었다.⏸
+      es lo más picante.
+      ko 가장 매운 것이라는 말이었다.⏸
+      ko 발레는 소매로 얼굴을 닦았다. 돌아오지 않으면 죽여 버리겠다고 했다. 돌아와도 조금은 죽이겠다고, 공항에서 자기를 울렸으니까. 그리고 한국에서 제일 매운 걸 가져오라고.
+ 45 say          yunha→yunha
+      es Vale.
+ 46 say           vale→vale
+      es Dale.
+ 47 say          yunha→yunha
+      es Vale.
+ 48 say           vale→vale
+      es ¡Dale, te dije!
+ 49 narr          narr→narr
+      es dale.
+      ko 좋다는 뜻의 아르헨티나 말이었다.⏸
+      ko 몬세의 집에 온 지 얼마 안 되었을 때, 발레가
+      es vale
+      ko 대신 쓰는 걸 처음 들었다. 내가
+      es vale
+      ko 하면 발레는
+      es dale
+      ko 하고 받았다. 마지막에는 발레가 이겼다. 우리 둘은 여행 가방을 든 사람들 한가운데서, 바보 둘처럼 눈이 젖은 채 웃었다.
+      es Marc esperó hasta el final. Tenía las manos en los bolsillos de la chaqueta.
+      ko 마르크는 끝까지 기다렸다. 재킷 주머니에 두 손을 넣은 채. 몬세와 발레가 출발 전광판을 보는 척하며 조금 물러나자, 마르크가 한 손을 꺼냈다. 손에 손목시계가 있었다.
+      es Un reloj de pulsera.
+      ko 손목시계라는 뜻이었다.⏸
+      ko 오래된 강철 시계에, 아직 뻣뻣한 새 가죽 줄이 달려 있었다.
+ 50 say           marc→marc
+      es Es el mío. Bueno, era de mi abuelo. Después, mío. Le he puesto correa nueva. La vieja no aguantaba o
+ 51 narr          narr→narr
+      es es el mío.
+      ko 내 것이라는 말이었다.⏸
+      es correa nueva.
+      ko 새 시곗줄이라는 뜻이었다.⏸
+      es no aguantaba otro viaje.
+      ko 여행을 한 번 더 견디지 못한다는 말이었다.⏸
+      ko 자기 시계라고 했다. 아니, 할아버지의 것이었다가 자기 것이 된 시계. 낡은 줄은 여행을 한 번 더 견디지 못할 것 같아 새 줄을 달았다고.
+      es Lo cogí. Lo giré.
+      ko 받아서 돌려 보았다. 용두에 아주 작은, 꽃잎 다섯 장의 꽃이 있었다. 시장에서 마르크가 이백이라고 말하는 법을 가르쳐 줄 때 손목에서 본 시계였다.
+ 52 say          yunha→yunha
+      es Marc, no puedo…
+ 53 say           marc→marc
+      es Sí puedes. Para que cuentes los días. Lleva la hora de Barcelona. No lo cambies. Así sabrás qué hora
+ 54 narr          narr→narr
+      es no puedo.
+      ko 못 한다는 말이었다.⏸
+      es para que cuentes los días.
+      ko 날짜를 세라는 뜻이었다.⏸
+      es no lo cambies.
+      ko 바꾸지 말라는 말이었다.⏸
+      ko 받을 수 없다고 했지만 마르크는 받으라고 했다. 날짜를 세라고. 시계는 바르셀로나 시간에 맞춰져 있으니 바꾸지 말라고. 그래야 여기가 몇 시인지 알 테니까.
+      es Me lo puso él mismo en la muñeca. Sus dedos estaban fríos.
+      ko 마르크가 직접 내 손목에 채워 주었다. 손가락이 차가웠다.
+ 55 say          yunha→yunha
+      es ¿Y tú qué reloj vas a llevar?
+ 56 say           marc→marc
+      es Tengo uno muy grande en el sótano. Da la hora con una canción.
+ 57 narr          narr→narr
+      es da la hora con una canción.
+      ko 노래로 시간을 알려 준다는 뜻이었다.⏸
+      ko 그럼 당신은 무슨 시계를 차느냐고 물었다. 지하실에 아주 큰 게 하나 있다고 했다. 노래로 시간을 알려 주는 시계. 마르크가 나에게 입을 맞췄다. 몬세와 발레와 공항의 절반 앞에서
+ 58 say           marc→marc
+      es Venga. Que pierdes el avión.
+ 59 narr          narr→narr
+      es que pierdes el avión.
+      ko 비행기를 놓치겠다는 뜻이었다.⏸
+      ko 그 말뿐이었는데, 목소리가 조금 이상했다.
+ 60 say          yunha→yunha
+      es Hasta luego, Marc.
+ 61 say           marc→marc
+      es Hasta luego, Yuna. Ocho de enero. Cuatro y media.
+ 62 say          yunha→yunha
+      es Cuatro y media.
+ 63 narr          narr→narr
+      es hasta luego.
+      ko 몬세에게 배운, 돌아올 사람에게 하는 인사였다.
+      es ocho de enero.
+      ko 일월 팔일이라는 뜻이었다.⏸
+      es cuatro y media.
+      ko 네 시 반이라는 말이었다.
+ 64 narr          narr→narr
+      ko 보안 검색대를 지나 한 번 뒤를 돌아보았다.
+      es Me di la vuelta una vez.
+      ko 멀리 유리 너머에 세 사람이 아직 서 있었다. 핸드백을 든 몬세. 두 팔을 흔들며 뛰는 발레. 주머니에 손을 넣고 가만히 서 있는 마르크. 나는 시계를 찬 손목을 들어 올렸다. 마
+      es En el control de pasaportes había un policía joven, con barba.
+      ko 여권 심사대에는 수염을 기른 젊은 경찰관이 앉아 있었다. 내 여권을 보고, 나를 보았다.
+ 65 say        policia→policia
+      es ¿Vuelve usted a Corea?
+ 66 say          yunha→yunha
+      es Sí. Bueno… a ver a mi madre. Y vuelvo aquí en enero.
+ 67 narr          narr→narr
+      es ¿vuelve usted a Corea?
+      ko 한국으로 돌아가느냐는 말이었다.⏸
+      ko 한국으로 돌아가느냐고 물었다. 그렇다고 하려다 고쳐 말했다. 엄마를 보러 간다고. 일월에 여기로 돌아온다고. 경찰관이 여권에 찍힌 체류 연장 도장을 보았다.
+ 68 say        policia→policia
+      es Ah, ¿vive usted aquí?
+ 69 narr          narr→narr
+      es ¿vive usted aquí?
+      ko 여기 사느냐는 말이었다.⏸
+      ko 나는 잠깐 생각했다. 그렇게 물어본 사람은 아무도 없었다. 여기 사느냐고.
+ 70 say          yunha→yunha
+      es Todavía no. En enero, con visado. Pero mi casa está en Gràcia.
+ 71 narr          narr→narr
+      es todavía no.
+      ko 아직은 아니라는 뜻이었다.⏸
+      es con visado.
+      ko 비자를 받아서라는 말이었다.⏸
+      ko 아직은 아니라고 했다. 일월에 비자를 받아서 온다고. 그래도 내 집은 그라시아에 있다고. 경찰관이 눈썹을 올리고 웃었다.
+ 72 say        policia→policia
+      es Pues hasta luego, vecina.
+ 73 narr          narr→narr
+      es vecina.
+      ko 이웃이라는 뜻이었다.⏸
+      ko 경찰관의 인사는 그것이었다. 그럼 나중에 봐요, 이웃님.
+      ko 그도 잘 가라는 인사 대신
+      es hasta luego
+      ko 나중에 보자고 했다.
+ 74 narr          narr→narr
+      ko 비행기 안에서 승무원이 카트를 밀고 지나갔다.
+ 75 say        azafata→azafata
+      es ¿Agua? ¿Café?
+ 76 say          yunha→yunha
+      es Un café con leche, por favor. Y agua, gracias. ¿Me puede dar también una manta? Hace un poco de frío
+ 77 say        azafata→azafata
+      es Claro que sí. Ahora mismo se la traigo.
+ 78 narr          narr→narr
+      es una manta.
+      ko 담요라는 뜻이었다.⏸
+      es hace un poco de frío.
+      ko 조금 춥다는 말이었다.⏸
+      es ahora mismo.
+      ko 지금 바로라는 뜻이었다.⏸
+      es Me la trajo con una sonrisa.
+      ko 커피와 물, 그리고 담요를 부탁한 참이었다. 승무원은 웃으며 담요를 가져다주었다. 나는 다른 승무원을 생각했다. 팔월에 나에게 물을 권했던, 내가 시, 그라시아스밖에 말하지 못했던
+ 79 narr          narr→narr
+      es El avión despegó hacia el mar y después giró. Barcelona se hizo pequeña debajo de nosotros.
+      ko 비행기는 바다 쪽으로 떠올라 크게 돌았다. 바르셀로나가 발아래에서 작아졌다. 바다, 항구, 사그라다 파밀리아의 탑들, 티비다보 산. 그 많은 지붕들 사이 어딘가에, 고양이가 있는 
+      es Una azotea con ropa tendida.
+      ko 그리고 지하실에, 몇 분 뒤면 한국 노래로 열한 시를 알릴 시계가 있었다. 손목의 마르크 시계를 보았다. 바르셀로나 시간.
+      es Hora de Barcelona.
+      ko 비행기 창밖으로 바다가 반짝였다. 석 달 반 전 나는 이 도시에 편도표 한 장과 다섯 단어를 들고 왔다. 이제 나는 돌아올 표와, 다섯 단어로는 다 적을 수 없는 것들을 들고 떠난
+ 80 narr          narr→narr
+      es Saqué un bolígrafo y escribí en la palma de la mano, como en agosto. Aunque ya no lo necesitaba.
+      ko 나는 볼펜을 꺼내 팔월처럼 손바닥에 적었다. 이제는 그럴 필요가 없었지만. 다시 다섯 단어. 아니, 여섯.
+ 81 letter        narr→narr
+      es vale. venga. tío. hasta luego. volveré.
+ 82 narr          narr→narr
+      ko 그리고 수첩을 펴서, 오늘 있었던 일을 스페인어로 적었다.
+ 83 letter        narr→narr
+      es Viernes, veinte de noviembre. Aeropuerto de El Prat.
+ 84 narr          narr→narr
+      ko 십일월 이십일 금요일. 엘프라트 공항.
+ 85 letter        narr→narr
+      es Hoy tomo el avión. Marc nos ha llevado en la furgoneta del taller.
+ 86 narr          narr→narr
+      ko 오늘 비행기를 탄다. 마르크가 공방 승합차로 우리를 데려다주었다.
+ 87 letter        narr→narr
+      es Vale», «venga», «tío»: las palabras de la calle.
+ 88 narr          narr→narr
+      es vale, venga, tío.
+      ko 거리의 말들.
+ 89 letter        narr→narr
+      es ¿Factura esta maleta? Sí. Ventanilla, para la vuelta. Tengo la tarjeta de embarque. La de la vuelta,
+ 90 narr          narr→narr
+      ko 이 가방 부치세요? 네. 돌아올 때는 창가 자리. 탑승권이 있다. 돌아오는 탑승권은 서울에서 받는다.
+ 91 letter        narr→narr
+      es A Montse: gracias por todo. Montse me ha dado la postal de mi abuela. Para mi madre. «Es prestada».
+ 92 narr          narr→narr
+      ko 몬세에게, 모든 게 고마워요. 몬세가 할머니의 엽서를 주었다. 엄마에게 주라고. ‘빌려주는 거야.
+ 93 letter        narr→narr
+      es Vale: «Si no volvés, te mato».
+ 94 narr          narr→narr
+      ko 발레는 ‘안 돌아오면 죽여 버릴 거야.
+ 95 letter        narr→narr
+      es Me voy, aunque quiero quedarme. Llamaré a Marc desde Corea. Tenemos una cita: el ocho de enero.
+ 96 narr          narr→narr
+      ko 남고 싶지만, 나는 간다. 한국에서 마르크에게 전화할 것이다. 우리는 일월 팔일에 만나기로 했다.
+ 97 letter        narr→narr
+      es Marc me ha dado el reloj de su abuelo. Un reloj de pulsera con una flor en la corona. Hora de Barcel
+ 98 narr          narr→narr
+      ko 마르크가 할아버지의 시계를 주었다. 용두에 꽃이 있는 손목시계. 바르셀로나 시간.
+ 99 letter        narr→narr
+      es El policía: «Hasta luego, vecina».
+100 narr          narr→narr
+      ko 경찰관은 ‘그럼 나중에 봐요, 이웃님.
+101 letter        narr→narr
+      es Anoche no pude dormir. No me gusta decir adiós. Montse tampoco.
+102 narr          narr→narr
+      ko 어젯밤에는 잠을 자지 못했다. 나는 잘 가라는 말을 좋아하지 않는다. 몬세도 그렇다.
+29장: 조각 102개, 토막 245개
+
+
+######## 30장 원고 (../src/ch30.txt) — 줄 번호: 내용 ########
+
+1: # 30 | Bienvenida | 비엔베니다
+3: 다시 팔월이었다. Agosto otra vez. 그라시아에서는 일 년 전처럼 풀과 페인트와 땀 냄새가 났다. Gràcia olía a pegamento, a pintura y a sudor, como hace un año.
+5: En la asamblea de vecinos hubo una discusión muy larga. 주민 회의에서는 토론이 아주 길었다. 마지막에 이긴 건 내 제안이었다. 어학원에서 배운 스페인어로, 두 손에 골판지를 잔뜩 든 채 밀어붙인 제안. «El tiempo». 시간이라는 뜻이었다. Relojes. Cientos de relojes. 수백 개의 시계라는 말이었다. 발코니 사이에 매단 골판지 시계, 플라스틱 병으로 만든 시계, 바닥에 그린 해시계. 그리고 거리 한가운데에는 높이 삼 미터짜리 거대한 괘종시계. 진자는 마르크가 낡은 세탁기 부품으로 만든 작은 모터로 움직였다.
+7: @marc —Es lo más feo que he hecho en mi vida. :: 내 평생 만든 것 중에 제일 못생겼어요.
+9: lo más feo. 가장 못생긴 것이라는 말이었다. feo. 일 년 전 축제 때 마르크가 내 물고기를 보고 했던 말이었다. 그때도 못생겼지만 마음에 든다고 했다. 마르크가 골판지 진자를 보며 말했다. 자기 평생 만든 것 가운데 가장 못생겼다고.
+11: @yunha —Es {precioso|프레*_시_오*소}. :: 너무 예뻐요.
+13: @marc —Es feo. Pero se mueve. :: 못생겼어요. 그래도 움직이긴 하죠.
+15: precioso. 아주 예쁘다는 뜻이었다. se mueve. 움직인다는 말이었다. 못생겼어도 움직이긴 한다고 마르크는 말했다. Montse dirigía el trabajo desde una silla de plástico, con un abanico y una lista. 몬세는 플라스틱 의자에 앉아 부채와 목록을 들고 일을 지휘했다. 일흔네 살이었고, 배의 선장처럼 명령을 내렸다. Daba órdenes como un capitán de barco. 발레는 막 석사를 마치고 포블레노우의 디자인 사무실에서 새 일을 시작했다. 로마 숫자를 칠하면서 아르헨티나 노래를 크게 불렀다. 이제 몬세의 집에 살지는 않았지만, 일주일에 세 번은 저녁을 먹으러 왔다. Venía a cenar tres veces por semana. «Para controlar la calidad, che.» 품질 검사하러 온다고 했다. 카스타냐다 때 파넬레츠를 집어 먹으며 대던 그 핑계였다.
+17: 나는 학생 비자로 몬세의 집 그 방에 그대로 살고 있었다. Yo seguía en mi habitación, en casa de Montse. Por las mañanas iba a la escuela de idiomas. Por las tardes trabajaba en el taller con Marc. 아침에는 어학원에 갔고, 오후에는 공방에서 마르크와 일했다. 나는 장부와 주문과 전화, 마르크가 싫어하는 일을 전부 맡았다. 서울의 사무실에서 보낸 열두 해가 쓸모 있다는 걸 알았다. 그리고 가끔 밤이면 지하실에 내려갔다. 시계가 노래하는 걸 들으려고. Solo para oír cantar al reloj.
+19: ##
+21: 토요일 오후, 축제 전날, 나는 마르크와 공항에 갔다. 승합차를 타고. En la furgoneta.
+23: 엄마가 작은 여행 가방과 햇빛 가리는 모자, 그리고 스무 시간 동안 못 잔 사람의 얼굴로 도착 출구에서 나왔다. 손에 종이 한 장을 들고 있었다. 엄마 글씨로 스페인어 세 단어가 적혀 있었다. hola, gracias, perdón. 엄마가 혼자 준비한 것이었다.
+25: Me abrazó. 그다음 마르크를 위아래로 오래 훑어보았다. 부산 시장의 아주머니들이 생선을 보듯이.
+27: @marc —Annyeonghaseyo. :: 안녕하세요.
+29: 마르크가 한국어로 말했다. 일주일 동안 연습한 말이었다. 발음은 엉망이었다. 엄마가 웃었다. 할머니가 돌아가신 뒤로 엄마가 그렇게 웃는 건 처음 보았다.
+31: «발음은 형편없는데, 얼굴은 괜찮네.»
+33: @marc —¿Qué ha dicho? :: 뭐라고 하셨어요?
+35: @yunha —Que tienes buena cara. :: 인상이 좋대요.
+37: ¿qué ha dicho? 뭐라고 했느냐는 말이었다. buena cara. 좋은 얼굴, 그러니까 인상이 좋다는 뜻이었다. 인상이 좋다고 하신다고 옮겨 주었다.
+39: 정확히 그 말은 아니었다. 그래도 거의 맞았다. Pero casi.
+41: ##
+43: 엄마는 아무것도 기억하지 못했다. 전화로 여러 번 그렇게 말했다. «엄마는 아무것도 기억 안 나.» 1978년에 엄마는 세 살이었다. 그런데 마당 문 앞에서 엄마가 멈춰 섰다. 바닥 타일, 화분, 빨랫줄, 낡은 벤치를 보았다. 그리고 가끔 볕을 쬐러 내려오는 옆집 회색 고양이를. 엄마는 꼼짝도 하지 않았다. Se quedó muy quieta.
+45: Montse salió de la cocina secándose las manos en el delantal. Vio a mi madre. 몬세가 앞치마에 손을 닦으며 부엌에서 나왔다. 그리고 엄마를 보았다. 몬세도 그대로 멈췄다.
+47: 두 사람이 서로를 보았다. 쉰두 살의 여자와 일흔네 살의 여자. 마흔아홉 해 만이었다. Cuarenta y nueve años después.
+49: @montse —La niña. La meva nena… :: 그 아이. 우리 아가…
+51: la niña. 그 아이라는 뜻이었다. la meva nena. 카탈루냐어로 우리 아가라는 말이었다. nena. 몬세가 처음부터 나를 부르던 말이었다. 몬세가 아주 작게 말했다. 처음은 스페인어로, 그다음은 아이에게 말하듯 카탈루냐어로. 그 아이. 우리 아가. 엄마는 말을 알아듣지 못했다. 그래도 나머지는 전부 알아들었다. 엄마는 손에 든 종이를 보고 단어 하나를 찾았다. 그리고 그 단어를 말했다. 일 년 전 비행기 안의 나처럼, 혀를 이 사이에 넣고.
+53: @madre —Gracias. :: 고맙습니다.
+55: 그다음 엄마는 가방에서 작고 낡은 종이를 꺼냈다. 엽서였다. «Gracias, Montse. Kwaenchanayo.» 엄마는 두 손으로 그 엽서를 몬세에게 돌려주었다.
+57: 몬세가 엽서를 받았다. 그리고 두 손으로 엄마의 얼굴을 감쌌다.
+59: @montse —No, filla. Gracias a ti. Por venir. :: 아니야, 얘야. 내가 고맙지. 와 줘서.
+61: filla. 카탈루냐어로 딸, 여기서는 얘야라는 뜻이었다. gracias a ti. 고마운 건 너라는 말이었다. por venir. 와 줘서라는 뜻이었다. 내가 통역했다. Mi madre lloró. Montse no lloró. 아니라고, 고마운 건 자기라고, 와 줘서 고맙다고 옮기자 엄마가 울었다. 몬세는 울지 않았다. 몬세는 사람들 앞에서 울지 않으니까. 그런데 회색 고양이가 깨어나 엄마에게 다가와 다리에 몸을 비볐다.
+63: @montse —Los gatos de este patio siempre la han querido. Desde el setenta y ocho. :: 이 마당 고양이들은 늘 이 아이를 좋아했어. 칠십팔 년부터.
+65: los gatos de este patio. 이 마당의 고양이들이라는 말이었다. siempre la han querido. 늘 그 아이를 좋아했다는 뜻이었다. 이 마당의 고양이들은 늘 이 아이를 좋아했다고 몬세가 말했다. 칠십팔 년부터.
+67: 엄마는 쪼그려 앉아 고양이를 쓰다듬었다. 사십구 년 전 이 마당에서 고양이들과 놀던 세 살 아이처럼.
+69: ##
+71: 그날 밤, 마르크가 공방을 열었다. 우리는 모두 지하실로 내려갔다. 몬세, 발레, 더위에도 시체스에서 온 조안, 엄마, 그리고 나. Bajamos todos al sótano. 그리고 계단 맨 위에, 내려오지는 않고 서 있던 마르크의 아버지.
+73: Mi madre se puso delante del reloj. 엄마가 시계 앞에 섰다. 시계판의 금빛 글씨를 읽었다. Leyó las letras doradas de la esfera blanca. «Para S. — M. — Barcelona, 1978». 내가 옮겨 주었다. 순례에게, 마르티가. 편지 열 통을 쓴 그 사람이었다. 엄마는 가방에서 티비다보의 사진을 꺼내 시계 옆에 세워 두었다. 세 살의 자기와, 얼굴을 기억하지 못하는 아저씨.
+75: 내일은 다 같이 묘지에 가기로 했다.
+77: 아홉 시 이 분 전이었다. 아무도 말하지 않았다. 조안의 진자가 꽃잎 다섯 장의 꽃을 달고 오갔다.
+79: A las nueve {en punto|엔 *푼*토}, el reloj cantó. en punto. 정각이라는 뜻이었다. 아홉 시 정각에 시계가 노래했다.
+81: 엄마는 처음 두 음에서 이미 알았다. 손으로 입을 막았다. 외할머니가 부엌에서, 마당에서, 엄마를 재우면서 부르던 노래. 엄마가 평생 들었지만 한 번도 따라 부르지 않은 노래.
+83: 그리고 엄마가 노래를 불렀다. 처음으로, 작게, 가사 없이.
+85: 몬세가 함께 불렀다. 나도 두 사람과 함께 불렀다. 그라시아의 한 지하실에서 세 여자가, 카탈루냐의 시계공이 병원 벤치에서 배운 한국 노래를 가사 없이 불렀다. Tres mujeres en un sótano de Gràcia, cantando sin palabras. Después, nueve campanadas. Y el tic-tac. 그다음 종이 아홉 번 울렸다. 그리고 똑딱 소리.
+87: Joan se secó las gafas. Vale no se secó nada. 조안은 안경을 닦았다. 발레는 아무것도 닦지 않았다.
+89: @vale —Che, Yuna, ¿vos te das cuenta? Tu mamá canta mejor que vos. :: 야, 유나, 알아? 너희 엄마가 너보다 노래 잘해.
+91: ¿vos te das cuenta? 알아차렸느냐는 말이었다. canta mejor que vos. 너보다 노래를 잘한다는 뜻이었다. 발레가 내 귀에 속삭였다. 너희 엄마가 너보다 노래를 잘한다고. 어둑한 지하실에서 마르크가 내 손을 잡았다.
+93: 그다음 우리는 거리로 돌아가 새벽 세 시까지 마지막 시계들을 매달았다.
+95: ##
+97: 일요일, 축제가 시작되었다. El domingo empezó la fiesta. 아침부터 우리 거리에 사람이 가득했다. Los turistas hacían fotos al reloj gigante, los niños tocaban el péndulo. 관광객들은 거대한 골판지 시계를 찍었고, 아이들은 진자를 만졌고, 이웃들은 플라스틱 컵에 베르무트를 따랐다. 엄마는 몬세 옆 플라스틱 의자에 앉아 파타타스 브라바스를 먹으며 휴대폰으로 부산 사진을 보여 주고 있었다. 두 사람은 같은 말을 하지 않았다. 그런데 쉬지 않고 이야기했다. Aunque no hablaban la misma lengua, hablaban sin parar.
+99: 오후 중간쯤, 젊은 여자 하나가 내 앞에 멈춰 섰다. 커다란 배낭을 메고, 휴대폰에 지도를 띄우고, 더위에 얼굴이 빨개져 있었다. Era coreana. Lo supe antes de oírla. 한국 사람이었다. 말을 듣기도 전에 알았다. 그 여자는 내 얼굴을 보고 잠깐 망설이더니, 스페인어로 말했다. 천천히, 아주 조심스럽게, 한 단어씩. 막 도착했을 때 그렇게 말하듯이.
+101: @chica —Perdón… Hola. ¿Dónde está… la plaza del Sol? Estoy… perdida. :: 실례합니다… 안녕하세요. 태양 광장이… 어디예요? 길을… 잃었어요.
+103: perdida. 길을 잃었다는 뜻이었다. 일 년 전 내가 처음 썼던 바로 그 단어였다. ¿dónde está? 어디에 있느냐는 말이었다. 태양 광장이 어디냐고, 길을 잃었다고 했다. 일 년 전, 배터리가 나간 휴대폰을 들고 파세치 데 그라시아에 서 있던 건 나였다.
+105: 한국어로 대답할까 생각했다. 그러면 쉬웠을 것이다. Habría sido fácil. 그런데 그 얼굴에서 연습하고 싶어 하는 마음이 보였다. 자기 질문이 자랑스러운 마음이. 내가 비행기에서 hola와 gracias를 준비했듯이, 그 여자도 비행기에서 그 문장을 준비했을 것이다.
+107: @yunha —Hola. Estás muy cerca. Sigue esta calle todo recto. En la segunda, a la derecha. Hay mucha gente y un escenario con música. No te puedes perder. :: 안녕하세요. 아주 가까워요. 이 길로 쭉 가요. 두 번째 골목에서 오른쪽. 사람이 많고 음악 무대가 있어요. 길 잃을 리 없어요.
+109: estás muy cerca. 아주 가깝다는 말이었다. todo recto. 곧장이라는 뜻이었다. a la derecha. 오른쪽이라는 말이었다. un escenario. 무대라는 뜻이었다. 나는 천천히, 스페인어로 대답했다. 아주 가깝다고. 이 길로 곧장 가다가 두 번째 골목에서 오른쪽이라고. 사람이 많고 음악 무대가 있으니 길을 잃을 리 없다고.
+111: @yunha —Bueno… sí te puedes perder. Pero aquí perderse no es malo. :: 아니… 잃을 수도 있겠네요. 그래도 여기선 길을 잃는 게 나쁜 일이 아니에요.
+113: perderse no es malo. 길을 잃는 건 나쁜 일이 아니라는 말이었다. 아니, 잃을 수도 있겠다고 고쳐 말했다. 하지만 여기서는 길을 잃는 게 나쁜 일이 아니라고. Me miró con los ojos muy abiertos. Lo había entendido todo. Lo vi. 여자가 눈을 크게 뜨고 나를 보았다. 다 알아들은 것이다. 나는 보았다.
+115: @chica —Gracias. :: 고맙습니다.
+117: 그 여자는 혀를 이 사이에 넣고 gracias를 완벽하게 소리 냈다. 일 년 전 비행기에서 내가 연습하던 바로 그 소리였다.
+119: @yunha —De nada. :: 천만에요.
+121: de nada. 천만에라는 뜻이었다. 여자가 두 걸음 가다 멈추고 돌아보았다.
+123: @chica —¿Usted es… de aquí? :: 혹시… 여기 사람이세요?
+125: de aquí. 여기 사람이라는 말이었다. 여기 사람이냐고 물었다.
+127: Miré la calle. 나는 거리를 보았다. 발코니 사이의 골판지 시계들. 플라스틱 의자에서 웃고 있는 몬세와 엄마. 사다리에 올라가 칠을 하는 발레. 거대한 시계 옆에서 드라이버를 들고 나를 보는 마르크. 손목에는 바르셀로나 시간에 맞춘 마르티의 시계. 이제 날짜를 셀 필요는 없었다. 주머니에는 할머니의 열쇠. 더는 아무 비밀도 품고 있지 않지만, 버릇처럼, 애정으로, 나는 여전히 그 열쇠를 가지고 다녔다.
+129: @yunha —Sí. Soy de aquí. Bienvenida. :: 네. 여기 사람이에요. 어서 와요.
+131: bienvenida. 잘 왔다는, 환영한다는 뜻이었다.
+133: 그날 밤 나는 그날 있었던 일을 스페인어로 일기에 적었다.
+135: @letter
+136: Domingo, 15 de agosto. Fiesta Mayor de Gràcia.
+137: @end
+139: 팔월 십오일 일요일. 그라시아 축제.
+141: @letter
+142: Nuestra calle: «El tiempo». Un reloj de cartón de tres metros. Marc dice que es feo. Para mí es precioso. No importa: se mueve. Da las horas en punto.
+143: @end
+145: 우리 거리의 주제는 ‘시간’. 삼 미터짜리 골판지 시계. 마르크는 못생겼다고 한다. 나에게는 아주 예쁘다. 상관없다. 움직이니까. 정각마다 시간을 알린다.
+147: @letter
+148: Ayer vino mi madre, en el vuelo de la tarde. Mucha alegría. Montse le dijo: «La niña». Mi madre le dijo: «Gracias». Y le devolvió la postal.
+149: @end
+151: 어제 엄마가 오후 비행기로 왔다. 아주 기뻤다. 몬세는 엄마에게 ‘그 아이’라고 했다. 엄마는 몬세에게 ‘고맙습니다’라고 했다. 그리고 엽서를 돌려주었다.
+153: @letter
+154: {Anoche|아*노*체} el reloj cantó para mi madre. Mi madre cantó. Por primera vez. Montse y yo cantamos con ella, sin letra. La melodía de mi abuela, en el sótano.
+155: @end
+157: 어젯밤 시계가 엄마를 위해 노래했다. 엄마가 노래를 불렀다. 처음으로. 몬세와 나도 엄마와 함께, 가사 없이 불렀다. 지하실에서, 할머니의 선율을.
+159: @letter
+160: Hoy una chica coreana me ha preguntado el camino en español. Le he contestado en español: «Bienvenida». No le he dicho mi nombre. Ella tampoco.
+161: @end
+163: 오늘은 한국 여자 한 사람이 스페인어로 길을 물었다. 나는 스페인어로 대답했다. ‘어서 와요.’ 나는 내 이름을 말하지 않았다. 그 여자도.
+165: @letter
+166: En la muñeca, el reloj de pulsera de Martí. Tengo suerte: tengo dos casas. Hace un año, en el avión, practicaba «gracias» con la lengua entre los dientes. Hoy esa chica lo ha dicho mejor que yo.
+167: @end
+169: 손목에는 마르티의 손목시계. 나는 운이 좋다. 나에게는 집이 두 곳 있다. 일 년 전 비행기에서 나는 혀를 이 사이에 넣고 gracias를 연습했다. 오늘 그 여자는 나보다 그 말을 더 잘했다.
+
+---- 30장 말투 메모 (ch30.tsv) ----
+# 30장 말투 지시(11-10). 열: 조각 앞머리 → 지시(영어, 짧게). @scene 행은 장면 설명. "Gracias."(엄마, 배낭여행자)는 앞머리가 겹쳐 지시하지 않고 장면 설명에 넣는다.
+@scene 다시 팔월이었다. Agosto otra vez.	August again, a year later, the Gràcia street festival. Yuna, who now lives in Barcelona and works in the workshop, has won the neighbours' vote for a street decorated with clocks, including a three-metre cardboard grandfather clock that Marc made move with an old washing-machine motor. Marc calls it the ugliest thing he has ever made; Yuna calls it "precioso" (lovely). Warm, settled, gently humorous.
+다시 팔월이었다. Agosto otra vez.	warm, content, a year later
+Es lo más feo que he hecho	deadpan, looking at his cardboard pendulum
+Es precioso.	fond, sincere, disagreeing with him; stress "precioso"
+Es feo. Pero se mueve.	dry, a hint of pride
+precioso. 아주 예쁘다는	lightly amused, fond
+@scene 토요일 오후, 축제 전날, 나는 마르크와	Saturday, the day before the festival. Yuna and Marc pick up Yuna's mother at the airport; she has come from Busan with three Spanish words written on a paper. Marc greets her in Korean, "Annyeonghaseyo", which he practised for a week, with bad pronunciation; she laughs and says in Korean his pronunciation is awful but his face is fine. Yuna translates it kindly, not quite exactly. Light, warm.
+토요일 오후, 축제 전날	warm, a little nervous
+Annyeonghaseyo.	a Korean greeting he practised for a week, careful and clumsy, with a Catalan accent
+¿Qué ha dicho?	a little anxious, wanting to know
+Que tienes buena cara.	a small smile, softening the translation
+@scene 엄마는 아무것도 기억하지 못했다	Montse's patio. Yuna's mother lived here as a three-year-old in 1978 and says she remembers nothing, yet she stops still at the gate. Montse comes out and sees her for the first time in forty-nine years: "La niña", then in Catalan "la meva nena". The mother says one careful Spanish word, "Gracias", tongue between her teeth for the Castilian "c", and gives back the postcard. Montse answers that the thanks are hers. Deeply moved but quiet; Montse does not cry in front of people.
+엄마는 아무것도 기억하지 못했다	quiet, holding breath
+La niña. La meva nena…	almost a whisper, overwhelmed; first Spanish, then Catalan as if to a small child
+No, filla. Gracias a ti.	tender, holding her face; "filla" is Catalan for daughter
+Los gatos de este patio	softly, smiling through feeling
+엄마는 쪼그려 앉아	tender, quiet
+@scene 그날 밤, 마르크가 공방을 열었다	That night, everyone goes down to the workshop basement: Montse, Vale, old Joan from Sitges, Yuna's mother and Yuna. At nine o'clock the clock plays the grandmother's song; Yuna's mother recognises it at once and, for the first time in her life, hums it, with Montse and Yuna joining in. Vale whispers a joke to Yuna. Hushed, moving, then a small laugh.
+그날 밤, 마르크가 공방을 열었다	hushed
+A las nueve en punto, el reloj cantó.	very quiet, full of wonder
+Che, Yuna, ¿vos te das cuenta?	whispered, teary and teasing, Rioplatense
+@scene 일요일, 축제가 시작되었다	Sunday, the festival. A young Korean backpacker, lost and red from the heat, asks Yuna for directions in slow, careful beginner Spanish, the way Yuna spoke a year ago. Yuna answers in Spanish, kindly and simply, so the girl can practise. The girl says "Gracias" with a perfect Castilian "th". When she asks if Yuna is from here, Yuna answers yes and welcomes her. The last scene of the book: calm, warm, full circle.
+일요일, 축제가 시작되었다	bright, happy, festival day
+Perdón… Hola. ¿Dónde está…	slow and careful, a beginner, a little lost and shy
+Hola. Estás muy cerca.	slow and clear for a learner, kind; a small joke about getting lost
+De nada.	warm, simple
+¿Usted es… de aquí?	careful, curious, polite
+Sí. Soy de aquí. Bienvenida.	calm and sure, a quiet smile; stress "Bienvenida"
+# 11-13 빠진 지시 채움(IndexTTS 감정). 편지에도 감정 한 줄.
+Gracias.	careful, the first Spanish word she tries; a little proud and happy
+
+
+######## 30장 토막 (실제로 읽히는 글. ko=한국어 서술 목소리, es=스페인어 목소리) ########
+1 title         narr→narr
+      ko 삼십 장.
+      es Bienvenida.
+  2 narr          narr→narr
+      ko 다시 팔월이었다.
+      es Agosto otra vez.
+      ko 그라시아에서는 일 년 전처럼 풀과 페인트와 땀 냄새가 났다.
+      es Gràcia olía a pegamento, a pintura y a sudor, como hace un año. En la asamblea de vecinos hubo una d
+      ko 주민 회의에서는 토론이 아주 길었다. 마지막에 이긴 건 내 제안이었다. 어학원에서 배운 스페인어로, 두 손에 골판지를 잔뜩 든 채 밀어붙인 제안.
+      es El tiempo
+      ko 시간이라는 뜻이었다.⏸
+      es Relojes. Cientos de relojes.
+      ko 수백 개의 시계라는 말이었다.⏸
+      ko 발코니 사이에 매단 골판지 시계, 플라스틱 병으로 만든 시계, 바닥에 그린 해시계. 그리고 거리 한가운데에는 높이 삼 미터짜리 거대한 괘종시계. 진자는 마르크가 낡은 세탁기 부품으
+  3 say           marc→marc
+      es Es lo más feo que he hecho en mi vida.
+  4 narr          narr→narr
+      es lo más feo.
+      ko 가장 못생긴 것이라는 말이었다.⏸
+      es feo.
+      ko 일 년 전 축제 때 마르크가 내 물고기를 보고 했던 말이었다.⏸
+      ko 그때도 못생겼지만 마음에 든다고 했다. 마르크가 골판지 진자를 보며 말했다. 자기 평생 만든 것 가운데 가장 못생겼다고.
+  5 say          yunha→yunha
+      es Es precioso.
+  6 say           marc→marc
+      es Es feo. Pero se mueve.
+  7 narr          narr→narr
+      es precioso.
+      ko 아주 예쁘다는 뜻이었다.⏸
+      es se mueve.
+      ko 움직인다는 말이었다.⏸
+      ko 못생겼어도 움직이긴 한다고 마르크는 말했다.
+      es Montse dirigía el trabajo desde una silla de plástico, con un abanico y una lista.
+      ko 몬세는 플라스틱 의자에 앉아 부채와 목록을 들고 일을 지휘했다. 일흔네 살이었고, 배의 선장처럼 명령을 내렸다.
+      es Daba órdenes como un capitán de barco.
+      ko 발레는 막 석사를 마치고 포블레노우의 디자인 사무실에서 새 일을 시작했다. 로마 숫자를 칠하면서 아르헨티나 노래를 크게 불렀다. 이제 몬세의 집에 살지는 않았지만, 일주일에 세 번
+      es Venía a cenar tres veces por semana. «Para controlar la calidad, che.
+      ko 품질 검사하러 온다고 했다. 카스타냐다 때 파넬레츠를 집어 먹으며 대던 그 핑계였다.
+  8 narr          narr→narr
+      ko 나는 학생 비자로 몬세의 집 그 방에 그대로 살고 있었다.
+      es Yo seguía en mi habitación, en casa de Montse. Por las mañanas iba a la escuela de idiomas. Por las 
+      ko 아침에는 어학원에 갔고, 오후에는 공방에서 마르크와 일했다. 나는 장부와 주문과 전화, 마르크가 싫어하는 일을 전부 맡았다. 서울의 사무실에서 보낸 열두 해가 쓸모 있다는 걸 알았
+      es Solo para oír cantar al reloj.
+  9 narr          narr→narr
+      ko 토요일 오후, 축제 전날, 나는 마르크와 공항에 갔다. 승합차를 타고.
+      es En la furgoneta.
+      ko 엄마가 작은 여행 가방과 햇빛 가리는 모자, 그리고 스무 시간 동안 못 잔 사람의 얼굴로 도착 출구에서 나왔다. 손에 종이 한 장을 들고 있었다. 엄마 글씨로 스페인어 세 단어가 
+      es hola, gracias, perdón.
+      ko 엄마가 혼자 준비한 것이었다.
+      es Me abrazó.
+      ko 그다음 마르크를 위아래로 오래 훑어보았다. 부산 시장의 아주머니들이 생선을 보듯이.
+ 10 say           marc→marc
+      es Annyeonghaseyo.
+ 11 narr          narr→narr
+      ko 마르크가 한국어로 말했다. 일주일 동안 연습한 말이었다. 발음은 엉망이었다. 엄마가 웃었다. 할머니가 돌아가신 뒤로 엄마가 그렇게 웃는 건 처음 보았다. «발음은 형편없는데, 얼굴
+ 12 say           marc→marc
+      es ¿Qué ha dicho?
+ 13 say          yunha→yunha
+      es Que tienes buena cara.
+ 14 narr          narr→narr
+      es ¿qué ha dicho?
+      ko 뭐라고 했느냐는 말이었다.⏸
+      es buena cara.
+      ko 좋은 얼굴, 그러니까 인상이 좋다는 뜻이었다.⏸
+      ko 인상이 좋다고 하신다고 옮겨 주었다. 정확히 그 말은 아니었다. 그래도 거의 맞았다.
+      es Pero casi.
+ 15 narr          narr→narr
+      ko 엄마는 아무것도 기억하지 못했다. 전화로 여러 번 그렇게 말했다. «엄마는 아무것도 기억 안 나.» 천구백 칠십팔년에 엄마는 세 살이었다. 그런데 마당 문 앞에서 엄마가 멈춰 섰다
+      es Se quedó muy quieta. Montse salió de la cocina secándose las manos en el delantal. Vio a mi madre.
+      ko 몬세가 앞치마에 손을 닦으며 부엌에서 나왔다. 그리고 엄마를 보았다. 몬세도 그대로 멈췄다. 두 사람이 서로를 보았다. 쉰두 살의 여자와 일흔네 살의 여자. 마흔아홉 해 만이었다.
+      es Cuarenta y nueve años después.
+ 16 say         montse→montse
+      es La niña. La meva nena…
+ 17 narr          narr→narr
+      es la niña.
+      ko 그 아이라는 뜻이었다.⏸
+      es la meva nena.
+      ko 카탈루냐어로 우리 아가라는 말이었다.⏸
+      es nena.
+      ko 몬세가 처음부터 나를 부르던 말이었다.⏸
+      ko 몬세가 아주 작게 말했다. 처음은 스페인어로, 그다음은 아이에게 말하듯 카탈루냐어로. 그 아이. 우리 아가. 엄마는 말을 알아듣지 못했다. 그래도 나머지는 전부 알아들었다. 엄마는
+ 18 say          madre→madre
+      es Gracias.
+ 19 narr          narr→narr
+      ko 그다음 엄마는 가방에서 작고 낡은 종이를 꺼냈다. 엽서였다.
+      es Gracias, Montse.
+      ko 괜찮아요. 엄마는 두 손으로 그 엽서를 몬세에게 돌려주었다. 몬세가 엽서를 받았다. 그리고 두 손으로 엄마의 얼굴을 감쌌다.
+ 20 say         montse→montse
+      es No, filla. Gracias a ti. Por venir.
+ 21 narr          narr→narr
+      es filla.
+      ko 카탈루냐어로 딸, 여기서는 얘야라는 뜻이었다.⏸
+      es gracias a ti.
+      ko 고마운 건 너라는 말이었다.⏸
+      es por venir.
+      ko 와 줘서라는 뜻이었다.⏸
+      ko 내가 통역했다.
+      es Mi madre lloró. Montse no lloró.
+      ko 아니라고, 고마운 건 자기라고, 와 줘서 고맙다고 옮기자 엄마가 울었다. 몬세는 울지 않았다. 몬세는 사람들 앞에서 울지 않으니까. 그런데 회색 고양이가 깨어나 엄마에게 다가와 다
+ 22 say         montse→montse
+      es Los gatos de este patio siempre la han querido. Desde el setenta y ocho.
+ 23 narr          narr→narr
+      es los gatos de este patio.
+      ko 이 마당의 고양이들이라는 말이었다.⏸
+      es siempre la han querido.
+      ko 늘 그 아이를 좋아했다는 뜻이었다.⏸
+      ko 이 마당의 고양이들은 늘 이 아이를 좋아했다고 몬세가 말했다. 칠십팔 년부터.
+ 24 narr          narr→narr
+      ko 엄마는 쪼그려 앉아 고양이를 쓰다듬었다. 사십구 년 전 이 마당에서 고양이들과 놀던 세 살 아이처럼.
+ 25 narr          narr→narr
+      ko 그날 밤, 마르크가 공방을 열었다. 우리는 모두 지하실로 내려갔다. 몬세, 발레, 더위에도 시체스에서 온 조안, 엄마, 그리고 나.
+      es Bajamos todos al sótano.
+      ko 그리고 계단 맨 위에, 내려오지는 않고 서 있던 마르크의 아버지.
+      es Mi madre se puso delante del reloj.
+      ko 엄마가 시계 앞에 섰다. 시계판의 금빛 글씨를 읽었다.
+      es Leyó las letras doradas de la esfera blanca. «Para
+      ko 에스. 엠. —
+      es Barcelona, mil novecientos setenta y ocho
+      ko 내가 옮겨 주었다. 순례에게, 마르티가. 편지 열 통을 쓴 그 사람이었다. 엄마는 가방에서 티비다보의 사진을 꺼내 시계 옆에 세워 두었다. 세 살의 자기와, 얼굴을 기억하지 못하는
+ 26 narr          narr→narr
+      es A las nueve en punto, el reloj cantó. en punto.
+      ko 정각이라는 뜻이었다.⏸
+      ko 아홉 시 정각에 시계가 노래했다. 엄마는 처음 두 음에서 이미 알았다. 손으로 입을 막았다. 외할머니가 부엌에서, 마당에서, 엄마를 재우면서 부르던 노래. 엄마가 평생 들었지만 한
+      es Tres mujeres en un sótano de Gràcia, cantando sin palabras. Después, nueve campanadas. Y el tic-tac.
+      ko 그다음 종이 아홉 번 울렸다. 그리고 똑딱 소리.
+      es Joan se secó las gafas. Vale no se secó nada.
+      ko 조안은 안경을 닦았다. 발레는 아무것도 닦지 않았다.
+ 27 say           vale→vale
+      es Che, Yuna, ¿vos te das cuenta? Tu mamá canta mejor que vos.
+ 28 narr          narr→narr
+      es ¿vos te das cuenta?
+      ko 알아차렸느냐는 말이었다.⏸
+      es canta mejor que vos.
+      ko 너보다 노래를 잘한다는 뜻이었다.⏸
+      ko 발레가 내 귀에 속삭였다. 너희 엄마가 너보다 노래를 잘한다고. 어둑한 지하실에서 마르크가 내 손을 잡았다. 그다음 우리는 거리로 돌아가 새벽 세 시까지 마지막 시계들을 매달았다.
+ 29 narr          narr→narr
+      ko 일요일, 축제가 시작되었다.
+      es El domingo empezó la fiesta.
+      ko 아침부터 우리 거리에 사람이 가득했다.
+      es Los turistas hacían fotos al reloj gigante, los niños tocaban el péndulo.
+      ko 관광객들은 거대한 골판지 시계를 찍었고, 아이들은 진자를 만졌고, 이웃들은 플라스틱 컵에 베르무트를 따랐다. 엄마는 몬세 옆 플라스틱 의자에 앉아 파타타스 브라바스를 먹으며 휴대폰
+      es Aunque no hablaban la misma lengua, hablaban sin parar.
+      ko 오후 중간쯤, 젊은 여자 하나가 내 앞에 멈춰 섰다. 커다란 배낭을 메고, 휴대폰에 지도를 띄우고, 더위에 얼굴이 빨개져 있었다.
+      es Era coreana. Lo supe antes de oírla.
+      ko 한국 사람이었다. 말을 듣기도 전에 알았다. 그 여자는 내 얼굴을 보고 잠깐 망설이더니, 스페인어로 말했다. 천천히, 아주 조심스럽게, 한 단어씩. 막 도착했을 때 그렇게 말하듯이
+ 30 say          chica→chica
+      es Perdón… Hola. ¿Dónde está… la plaza del Sol? Estoy… perdida.
+ 31 narr          narr→narr
+      es perdida.
+      ko 길을 잃었다는 뜻이었다.⏸
+      ko 일 년 전 내가 처음 썼던 바로 그 단어였다.
+      es ¿dónde está?
+      ko 어디에 있느냐는 말이었다.⏸
+      ko 태양 광장이 어디냐고, 길을 잃었다고 했다. 일 년 전, 배터리가 나간 휴대폰을 들고 파세치 데 그라시아에 서 있던 건 나였다. 한국어로 대답할까 생각했다. 그러면 쉬웠을 것이다.
+      es Habría sido fácil.
+      ko 그런데 그 얼굴에서 연습하고 싶어 하는 마음이 보였다. 자기 질문이 자랑스러운 마음이. 내가 비행기에서 올라와 그라시아스를 준비했듯이, 그 여자도 비행기에서 그 문장을 준비했을 것
+ 32 say          yunha→yunha
+      es Hola. Estás muy cerca. Sigue esta calle todo recto. En la segunda, a la derecha. Hay mucha gente y u
+ 33 narr          narr→narr
+      es estás muy cerca.
+      ko 아주 가깝다는 말이었다.⏸
+      es todo recto.
+      ko 곧장이라는 뜻이었다.⏸
+      es a la derecha.
+      ko 오른쪽이라는 말이었다.⏸
+      es un escenario.
+      ko 무대라는 뜻이었다.⏸
+      ko 나는 천천히, 스페인어로 대답했다. 아주 가깝다고. 이 길로 곧장 가다가 두 번째 골목에서 오른쪽이라고. 사람이 많고 음악 무대가 있으니 길을 잃을 리 없다고.
+ 34 say          yunha→yunha
+      es Bueno… sí te puedes perder. Pero aquí perderse no es malo.
+ 35 narr          narr→narr
+      es perderse no es malo.
+      ko 길을 잃는 건 나쁜 일이 아니라는 말이었다.⏸
+      ko 아니, 잃을 수도 있겠다고 고쳐 말했다. 하지만 여기서는 길을 잃는 게 나쁜 일이 아니라고.
+      es Me miró con los ojos muy abiertos. Lo había entendido todo. Lo vi.
+      ko 여자가 눈을 크게 뜨고 나를 보았다. 다 알아들은 것이다. 나는 보았다.
+ 36 say          chica→chica
+      es Gracias.
+ 37 narr          narr→narr
+      ko 그 여자는 혀를 이 사이에 넣고 그라시아스를 완벽하게 소리 냈다. 일 년 전 비행기에서 내가 연습하던 바로 그 소리였다.
+ 38 say          yunha→yunha
+      es De nada.
+ 39 narr          narr→narr
+      es de nada.
+      ko 천만에라는 뜻이었다.⏸
+      ko 여자가 두 걸음 가다 멈추고 돌아보았다.
+ 40 say          chica→chica
+      es ¿Usted es… de aquí?
+ 41 narr          narr→narr
+      es de aquí.
+      ko 여기 사람이라는 말이었다.⏸
+      ko 여기 사람이냐고 물었다.
+      es Miré la calle.
+      ko 나는 거리를 보았다. 발코니 사이의 골판지 시계들. 플라스틱 의자에서 웃고 있는 몬세와 엄마. 사다리에 올라가 칠을 하는 발레. 거대한 시계 옆에서 드라이버를 들고 나를 보는 마르
+ 42 say          yunha→yunha
+      es Sí. Soy de aquí. Bienvenida.
+ 43 narr          narr→narr
+      es bienvenida.
+      ko 잘 왔다는, 환영한다는 뜻이었다. 그날 밤 나는 그날 있었던 일을 스페인어로 일기에 적었다.
+ 44 letter        narr→narr
+      es Domingo, quince de agosto. Fiesta Mayor de Gràcia.
+ 45 narr          narr→narr
+      ko 팔월 십오일 일요일. 그라시아 축제.
+ 46 letter        narr→narr
+      es Nuestra calle: «El tiempo». Un reloj de cartón de tres metros. Marc dice que es feo. Para mí es prec
+ 47 narr          narr→narr
+      ko 우리 거리의 주제는 ‘시간’. 삼 미터짜리 골판지 시계. 마르크는 못생겼다고 한다. 나에게는 아주 예쁘다. 상관없다. 움직이니까. 정각마다 시간을 알린다.
+ 48 letter        narr→narr
+      es Ayer vino mi madre, en el vuelo de la tarde. Mucha alegría. Montse le dijo: «La niña». Mi madre le d
+ 49 narr          narr→narr
+      ko 어제 엄마가 오후 비행기로 왔다. 아주 기뻤다. 몬세는 엄마에게 ‘그 아이’라고 했다. 엄마는 몬세에게 ‘고맙습니다’라고 했다. 그리고 엽서를 돌려주었다.
+ 50 letter        narr→narr
+      es Anoche el reloj cantó para mi madre. Mi madre cantó. Por primera vez. Montse y yo cantamos con ella,
+ 51 narr          narr→narr
+      ko 어젯밤 시계가 엄마를 위해 노래했다. 엄마가 노래를 불렀다. 처음으로. 몬세와 나도 엄마와 함께, 가사 없이 불렀다. 지하실에서, 할머니의 선율을.
+ 52 letter        narr→narr
+      es Hoy una chica coreana me ha preguntado el camino en español. Le he contestado en español: «Bienvenid
+ 53 narr          narr→narr
+      ko 오늘은 한국 여자 한 사람이 스페인어로 길을 물었다. 나는 스페인어로 대답했다. ‘어서 와요.’ 나는 내 이름을 말하지 않았다. 그 여자도.
+ 54 letter        narr→narr
+      es En la muñeca, el reloj de pulsera de Martí. Tengo suerte: tengo dos casas. Hace un año, en el avión,
+ 55 narr          narr→narr
+      ko 손목에는 마르티의 손목시계. 나는 운이 좋다. 나에게는 집이 두 곳 있다. 일 년 전 비행기에서 나는 혀를 이 사이에 넣고 그라시아스를 연습했다. 오늘 그 여자는 나보다 그 말을 
+30장: 조각 55개, 토막 168개
+

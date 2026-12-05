@@ -1,0 +1,1802 @@
+######## 1장 원고 (../src/ch01.txt) — 줄 번호: 내용 ########
+
+1: # 1 | Hola | 올라
+3: 외할머니가 돌아가신 지 사십구 일째 되던 날, 나는 회사를 그만두었다.
+5: 열두 해를 다닌 회사였다. 팀장은 “윤하 씨, 한 달만 쉬었다 와요”라고 했다. 하지만 나는 쉬고 싶은 게 아니었다. 어디로든 가고 싶었다. 다만 그곳이 어디인지 몰랐다.
+7: 그곳을 알려 준 것은 할머니의 상자였다.
+9: 장롱 맨 아래 칸, 겨울 이불 밑에 납작한 과자 상자 하나가 있었다. 뚜껑을 열자 오래된 종이 냄새가 났다. 안에는 편지 열한 통과 열쇠 하나가 들어 있었다.
+11: 열쇠는 내 손가락만 했고, 생각보다 무거웠다. 손잡이에는 작은 꽃이 새겨져 있었다. 우리 집 어느 문에도 맞지 않는 열쇠였다.
+13: 편지 봉투에는 처음 보는 우표가 붙어 있었다. 받는 사람은 박순례. 할머니의 이름이었다. 그 아래 주소는 한국이 아니었다. 읽을 수 없는 낯선 이름 두 줄이었다. 보내는 사람 자리에는 주소 두 줄과 알파벳 하나뿐이었다.
+15: @address
+16: M.
+17: Carrer del Rellotger, 7
+18: Gràcia · Barcelona
+19: @end
+21: Barcelona. 그 단어만은 읽을 수 있었다.
+23: 나는 첫 번째 편지를 펼쳤다. 파란 잉크로 쓴 글씨가 종이 가득 오른쪽으로 기울어져 있었다. 한 글자도 읽을 수 없었다. 첫 줄만 빼고.
+25: @letter
+26: Querida Sun-rye:
+27: @end
+29: 번역 앱에 첫 단어를 넣어 보았다. {querida|케*리*다}. 화면에 뜬 뜻은 이것이었다.
+31: ‘사랑하는.’
+33: 나는 오랫동안 그 화면을 보았다. 할머니는 한 번도 스페인 이야기를 한 적이 없었다. 젊을 때 몇 해 ‘먼 데’ 가 있었다는 말을 들은 게 전부였다. 먼 데가 어디냐고 물으면 할머니는 웃기만 했다.
+35: 나머지는 앱도 읽지 못했다. 카메라를 대면 화면에는 엉뚱한 글자만 떴다. 기울어진 손글씨였다. 내가 글자를 알아봐야 쳐 넣을 수 있는데, 나는 낱말이 어디서 끝나는지도 몰랐다.
+37: 그날 밤 나는 비행기표를 샀다. 편도였다. 엄마에게는 여행을 간다고만 했다. 상자 이야기는 하지 않았다. 할머니의 옛일을 물으면 엄마는 늘 “모른다, 나 어릴 때 일이다” 하고 말을 돌렸다.
+39: ##
+41: 비행기 안에서 나는 스페인어 공부를 시작했다. 정확히 말하면, 단어 두 개를 외웠다.
+43: 첫 번째는 {hola|*올*라}. 안녕하세요.
+45: 이상하게도 h로 시작하는데 ‘홀라’가 아니라 ‘올라’였다. 앱은 짧게 설명했다. 스페인어에서 h는 소리가 나지 않습니다. 쓰기만 하고 읽지 않는 글자라니. 처음부터 마음에 들었다. 나도 그런 글자 같은 기분이었으니까.
+47: 두 번째는 {gracias|*그라*_시_아스}. 고맙습니다.
+49: 앱은 gracias의 ‘시’는 혀끝을 윗니 아래에 살짝 대고 읽는다고 했다. 스페인에서는 그렇게 혀를 물고 바람을 내보낸다고 했다. 영어 th처럼. 밑줄 그은 ‘시’가 그 소리였다. 나는 비행기 화장실 거울 앞에서 혀를 내밀고 연습했다. 그라-th-아스. 그라-th-아스. 누군가 문을 두드렸다.
+51: 자리로 돌아오자 승무원이 카트를 밀고 왔다. 그녀가 나를 보고 웃었다.
+53: @azafata —Hola.
+55: @yunha —Hola.
+57: 됐다. 내 첫 번째 스페인어였다. 승무원이 물병을 들어 보였다.
+59: @azafata —¿{Agua|*아*구아}?
+61: 물이라는 뜻이었다. 물병을 들고 있으니 모를 수가 없었다. 나는 고개를 끄덕였다. 그러자 그녀가 고개를 갸웃했다. 말로 하라는 얼굴이었다. 나는 앱을 재빨리 뒤졌다. 네, 는 {sí|*시*}. 이번엔 혀를 물지 않는 보통 ‘시’였다.
+63: @yunha —Sí. Gracias.
+65: 혀를 이 사이에 넣었다. 승무원이 다시 웃었다. 맞게 한 것 같았다. 그녀는 커피 주전자를 들었다.
+67: @azafata —¿{Café|카*페*}?
+69: café. 이건 앱이 없어도 알았다. 하지만 밤 비행기였고, 나는 자고 싶었다. 아니요, 는 {no|*노*}. 한국어보다 쉬웠다.
+71: @yunha —No, gracias.
+73: 그날 밤 나는 agua를 마시고, café를 거절하고, 스페인어 다섯 단어를 손바닥에 볼펜으로 적은 채 잠들었다. hola, gracias, agua, sí, no.
+75: ##
+77: 엘프라트 {aeropuerto|아에로*푸에*르토}. 바르셀로나 공항이었다. 내리자마자 천장에 매달린 표지판마다 이 단어가 보였다. aeropuerto. 공항.
+79: 입국 심사대의 남자는 수염이 짙었다. 그가 손을 내밀었다.
+81: @policia —Hola. {Pasaporte|파사*포*르테}, {por favor|포르 파*보*르}.
+83: pasaporte가 여권이라는 건 소리만 들어도 알 수 있었다. 그러면 por favor는 ‘주세요’일 것이다. 나는 여권을 건넸다.
+85: @policia —¿{Turismo|투*리*스모}? :: 관광이에요?
+87: @yunha —Sí.
+89: 남자는 도장을 꽝 찍고 여권을 돌려주었다.
+91: @yunha —Gracias.
+93: @policia —{De nada|데 *나*다}.
+95: de nada. 천만에요. 나는 그 말을 입속으로 따라 했다. 고맙다고 하면 사람들은 de nada라고 대답한다. 하나를 말하면 하나가 돌아왔다. 대화라는 건 원래 그런 것인지도 몰랐다.
+97: 짐 찾는 곳에서 한 남자가 내 캐리어를 끌고 가려 했다. 내가 손잡이를 붙잡자 그가 화들짝 놀랐다.
+99: @hombre —¡Ay! ¡{Perdón|페르*돈*}, perdón!
+101: perdón. 미안합니다. 남자는 자기 캐리어와 내 캐리어를 번갈아 가리켰다. 똑같은 검은색이었다. 그는 내 캐리어를 손바닥으로 탕탕 두드리며 천천히 말했다.
+103: @hombre —{Maleta|말*레*타}. Su maleta. :: 캐리어. 당신 캐리어요.
+105: 그러니까 이건 maleta였다. 내 maleta.
+107: @yunha —Sí. Gracias.
+109: @hombre —De nada. ¡Perdón!
+111: 그는 perdón을 세 번쯤 더 하고 자기 maleta를 찾아 사라졌다. 나는 내 maleta를 끌고 밖으로 나왔다. 바르셀로나의 공기는 따뜻했고, 어디선가 바다 냄새가 났다.
+113: ##
+115: {Taxi|*탁*시}는 줄을 서서 탔다. 운전석의 아저씨는 머리가 하얗고 팔이 굵었다.
+117: @taxista —Hola. ¿{Adónde|아*돈*데}? :: 어디로 갈까요?
+119: 나는 휴대폰을 내밀었다. 예약해 둔 하숙집 주소가 떠 있었다. 아저씨는 눈을 가늘게 뜨고 화면을 읽더니 고개를 끄덕였다.
+121: @taxista —Gràcia. {Vale|*발*레}.
+123: vale. 처음 듣는 말이었다. 하지만 표정을 보니 알 것 같았다. 좋아요. 알았어요. 오케이.
+125: taxi가 출발하자 아저씨는 전화를 받았다.
+127: @taxista —Sí. Vale. Vale, vale. No, no… Sí, vale. Vale. ¡Adiós!
+129: 나는 손가락을 접어 세어 보았다. 일 분 동안 vale가 다섯 번이었다. 바르셀로나에 내린 지 한 시간. 내가 가장 많이 들은 단어는 hola도 gracias도 아닌 vale였다.
+131: 전화를 끊은 아저씨가 백미러로 나를 보며 뭐라고 길게 말했다. 한 단어도 알아들을 수 없었다. 나는 앱에서 미리 찾아 둔 문장을 꺼냈다.
+133: @yunha —Perdón… {No entiendo|*노* 엔*티엔*도}. :: 미안해요. 못 알아듣겠어요.
+135: 아저씨가 껄껄 웃었다.
+137: @taxista —¡{No pasa nada|*노* *파*사 *나*다}! :: 괜찮아요!
+139: 그러고는 자기 가슴을 가리키며 말했다.
+141: @taxista —Yo, Barcelona. ¿Y tú? ¿China? ¿Japonesa? :: 나는 바르셀로나 사람. 당신은요? 중국 사람? 일본 사람?
+143: @yunha —No, no.
+145: 나는 다시 앱을 열었다. ‘저는 한국 사람이에요.’ 화면에 답이 떴다.
+147: @yunha —{Soy|*소*이} {coreana|코레*아*나}.
+149: @taxista —¡Ah, coreana! ¡{Muy bien|*무*이 *비엔*}!
+151: 아저씨는 운전대를 두드리며 무슨 노래를 흥얼거렸다. 아마 한국 노래였을 것이다. 확실하진 않다. 나는 손바닥에 두 단어를 더 적었다. soy coreana. 앱에는 작은 글씨로 이렇게 적혀 있었다. ‘남자는 coreano.’ 스페인어에서는 말끝이 남자와 여자를 알아본다.
+153: 창밖으로 간판들이 지나갔다. 그런데 이상했다. 앱에서 거리는 {calle|*카*예}라고 배웠는데, 표지판에는 calle가 하나도 없었다. 전부 Carrer였다. 내가 표지판을 가리키자 아저씨가 어깨를 으쓱했다.
+155: @taxista —Carrer, catalán. Calle, español. Barcelona, las dos. :: Carrer는 카탈루냐어. Calle는 스페인어. 바르셀로나는 둘 다.
+157: 한 도시에 말이 두 개였다. 나는 아직 하나도 모르는데.
+159: taxi는 좁은 calle로 들어섰다. 4층짜리 낡은 건물들이 양쪽으로 다닥다닥 붙어 있었고, 발코니마다 빨래와 화분이 걸려 있었다. Gràcia. 할머니의 편지가 출발한 동네였다.
+161: @taxista —Aquí. :: 여기예요.
+163: 내리는 나에게 아저씨가 maleta를 꺼내 주며 손을 흔들었다.
+165: @taxista —¡{Adiós|아*디오*스}, coreana!
+167: @yunha —¡Adiós! Gracias.
+169: @taxista —¡De nada! ¡Vale!
+171: 마지막까지 vale였다.
+173: ##
+175: 하숙집 문을 연 사람은 키가 내 어깨만 한 할머니였다. 짧게 자른 흰머리에, 커다란 안경을 이마 위에 올리고 있었다.
+177: 나는 taxi 안에서 아침 인사를 하나 더 외워 두었다. {Buenos días|*부에*노스 *디*아스}. 좋은 아침이에요. 준비는 완벽했다.
+179: @yunha —¡Buenos días!
+181: @montse —¡Bon dia!
+183: 할머니가 동시에 말했다. 나는 그대로 굳었다. bon dia? 앱에는 그런 말이 없었다. 나는 taxi에서 배운 말을 꺼냈다.
+185: @yunha —Perdón… no entiendo.
+187: 할머니는 내 얼굴을 보더니 손뼉을 치며 웃었다.
+189: @montse —¡Ah! Buenos días, buenos días. Bon dia, en catalán. :: 아! 좋은 아침, 좋은 아침. Bon dia는 카탈루냐어예요.
+191: 바르셀로나 사람들은 스페인어와 카탈루냐어를 둘 다 한다. 몬세 할머니는 스페인어도 모국어처럼 했다. 다만 아침 인사처럼 평생 입에 붙은 말은 가끔 카탈루냐어로 먼저 나왔다.
+193: 그녀가 자기 가슴에 손을 얹었다.
+195: @montse —Soy Montse. ¿{Y tú|이 *투*}? :: 나는 몬세예요. 당신은?
+197: soy. taxi에서 배운 말이었다. 그러니까 이렇게 대답하면 된다.
+199: @yunha —Soy Yunha.
+201: @montse —¿Yuna?
+203: @yunha —Yun-ha.
+205: @montse —Yu-na. ¡Muy bien, Yuna!
+207: 그렇게 나는 바르셀로나에서 ‘유나’가 되었다. hola의 h처럼, 내 이름의 h도 여기서는 소리를 잃었다. 나는 고쳐 주지 않기로 했다. 유나라는 이름도 나쁘지 않았다.
+209: @montse —{Bienvenida|비엔베*니*다}, Yuna. :: 어서 와요, 유나.
+211: bienvenida는 어서 오라는, 환영한다는 말이었다.
+213: 몬세 할머니가 열쇠 하나를 내 손바닥에 올려놓았다.
+215: @montse —La {llave|*야*베}. Tu habitación, la {tres|*트*레스}. :: 열쇠. 당신 방은 3호.
+217: 그녀는 손가락 세 개를 펴 보였다. tres. 셋. 그리고 열쇠를 톡톡 두드렸다. llave. 열쇠.
+219: llave. 나는 그 단어를 오래 쥐고 있었다. 오늘 내 손에 들어온 두 번째 llave였다.
+221: ##
+223: 나는 가방을 열고 과자 상자를 꺼냈다. 몬세 할머니에게 첫 번째 봉투를 내밀고, 주소를 손가락으로 짚었다. 앱에서 찾아 둔 질문은 하나뿐이었다.
+225: @yunha —{Señora|세*뇨*라}… Por favor. ¿{Dónde está|*돈*데 에스*타*}? :: 저기요, 부인… 부탁해요. 이거 어디 있어요?
+227: 몬세 할머니는 이마에 올려 둔 안경을 내려 썼다. 그리고 봉투를 읽었다. 한 번. 두 번. 그녀의 웃음이 천천히 사라졌다.
+229: @montse —Rellotger… Aquest carrer ja no existeix… :: (카탈루냐어) 이 거리는… 이제 없어요…
+231: 그녀가 작게 중얼거렸다. 카탈루냐어였다. 놀라면 그쪽 말이 먼저 나오는 모양이었다. 몬세 할머니는 내 얼굴을 보고서야 스페인어로 다시 말했다. 아주 천천히.
+233: @montse —Esta calle… ya no existe. :: 이 거리는… 이제 없어요.
+235: 나는 calle와 no를 알아들었다. 거리. 그리고, 아니다. 나머지는 알 수 없었다. 하지만 몬세 할머니의 얼굴을 보면 알 수 있었다. 좋은 말이 아니었다.
+237: 그때 그녀의 눈이 내 다른 손에 멈췄다. 할머니의 열쇠. 꽃이 새겨진 손잡이. 몬세 할머니는 그 llave를 아주 오랫동안 보았다.
+239: @montse —¿De quién es esta llave? :: 이 열쇠는 누구 거예요?
+241: llave. 그 단어만 들렸다. 나는 휴대폰에서 할머니 사진을 찾아 보여 주었다. 몬세 할머니가 화면과 나를 번갈아 보았다.
+243: @montse —¿Tu {abuela|아*부엘*라}? :: 당신 할머니?
+245: abuela. 할머니. 나는 고개를 끄덕였다. 아니, 말로 해야 했다.
+247: @yunha —Sí. Mi abuela.
+249: 몬세 할머니는 아무 말도 하지 않았다. 열쇠를 내 손에 다시 쥐여 주고, 내 손을 자기 두 손으로 감쌌다. 마른 손이었다. 따뜻했다. 그리고 단 한 마디만 했다.
+251: @montse —{Mañana|마*냐*나}.
+253: 앱을 열었다. mañana. 내일.
+255: 내일, 무엇을? 그렇게 묻고 싶었다. 하지만 나는 아직 그 말을 몰랐다.
+
+---- 1장 말투 메모 (ch01.tsv) ----
+# 1장 말투 지시. 열: 조각 앞머리 → 지시(영어, 짧게). 서술 지시는 장면이 끝날 때까지 이어진다.
+# 2.5 Flash는 연기가 과하므로 약하게 쓴다.
+외할머니가 돌아가신	quiet and reflective, remembering a recent loss
+그날 밤 나는 비행기표를 샀다	quietly decisive
+비행기 안에서 나는	lightly amused at herself
+엘프라트	a little tired after the flight, curious
+Taxi는 줄을 서서	bemused, slightly overwhelmed
+하숙집 문을 연 사람은	warm, a little nervous meeting someone new
+llave. 나는 그 단어를	softer and slower, moved
+# 줄별 지시(11-10). 대사는 스페인어 앞머리로 찾는다. @scene 행은 장면 설명(장면 끝까지 모든 요청에 붙는다)
+@scene 하숙집 문을 연 사람은	Yuna has just arrived in Barcelona and meets her landlady, Montse, at the door. Yuna only knows a few Spanish phrases from an app. Montse greets her in Catalan out of habit, then switches to Spanish, amused and kind.
+¡Buenos días!	a greeting she rehearsed in the taxi, careful and a little stiff
+¡Bon dia!	cheerful and automatic, out of habit
+Perdón… no entiendo.	apologetic, hesitant
+¡Ah! Buenos días	laughing, clapping her hands, then explaining kindly
+Soy Montse.	hand on her chest, friendly, slow for a foreigner
+Soy Yunha.	careful, pleased to manage a sentence
+¿Yuna?	puzzled, repeating the name to check she heard it right
+Yun-ha.	patiently, separating the two syllables
+Yu-na. ¡Muy bien	trying the name out, then warm and satisfied
+Bienvenida, Yuna.	warmly
+La llave. Tu habitación	handing her a key, explaining simply and slowly
+# 11-10 추가: 나머지 장면(첫 장면, 비행기, 공항, 택시, 봉투)
+@scene 외할머니가 돌아가신	Yuna, a Korean woman in her late thirties, tells how she quit her job after her grandmother's death and found a box with eleven letters and a small key with a flower on it. The letters come from Barcelona, signed only "M."; the one word she can work out is "Querida", which her app translates as "beloved". Quiet grief turning into a decision.
+@scene 비행기 안에서 나는	On the night flight to Barcelona, Yuna learns her first Spanish words from an app: "hola" with its silent h, and "gracias" with the Castilian "th" sound she practices in the mirror. A flight attendant offers water and coffee, and Yuna answers with her few words: sí, no, gracias. Light and self-amused.
+¿Agua?	holding up a water bottle, a simple offer
+¿Café?	lifting the coffee pot, a simple offer
+No, gracias.	polite, sleepy, a beginner
+@scene 엘프라트	At El Prat airport, a bearded passport officer asks for Yuna's passport and whether she is a tourist; she answers in single words and learns that "gracias" gets "de nada" back. At baggage claim a man nearly takes her identical black suitcase, apologizes over and over ("perdón") and teaches her the word "maleta". Everyday, mildly comic.
+Hola. Pasaporte, por favor.	routine, neutral
+¿Turismo?	a routine question: here as a tourist?
+Gracias.	careful, a beginner
+¡Ay! ¡Perdón, perdón!	startled, apologizing quickly
+Maleta. Su maleta.	patting her suitcase, slowly so a foreigner understands; stress "maleta"
+De nada. ¡Perdón!	flustered, still apologizing as he hurries off
+@scene Taxi는 줄을 서서	In a Barcelona taxi, a white-haired local driver says "vale" (okay) constantly, even on the phone. Yuna reads "no entiendo" off her phone; he laughs, guesses her nationality, and explains that "Carrer" on the street signs is Catalan for the Spanish "calle". Warm and easygoing.
+Hola. ¿Adónde?	brief: where to?
+Gràcia. Vale.	reading the address on her phone, agreeing: okay
+Sí. Vale. Vale, vale.	on the phone to someone else, casual, "vale" again and again
+Perdón… No entiendo.	apologetic, reading from her phone, a beginner
+¡No pasa nada!	laughing heartily, reassuring
+Yo, Barcelona. ¿Y tú?	pointing at himself, simple words for a foreigner; guessing questions
+No, no.	shaking her head at his guesses
+Soy coreana.	careful, reading the answer off her phone, a beginner
+¡Ah, coreana! ¡Muy bien!	pleased
+Carrer, catalán.	explaining the two words simply; stress "Carrer" and "Calle"
+Aquí.	pulling up: here we are
+¡Adiós, coreana!	friendly, handing over her suitcase
+¡Adiós! Gracias.	warm, a beginner
+¡De nada! ¡Vale!	friendly, one last "vale"
+@scene 나는 가방을 열고	In the boarding house, Yuna shows Montse the address on her grandmother's first envelope and asks where it is. Montse reads it, stops smiling, murmurs in Catalan that the street no longer exists, then says it again slowly in Spanish. She notices the flower key, learns it was Yuna's grandmother's, holds Yuna's hands and says only "mañana" (tomorrow). Quiet, with something left unsaid.
+나는 가방을 열고	hopeful, a little nervous
+Señora… Por favor. ¿Dónde está?	hesitant and polite, a prepared question, a beginner
+Rellotger… Aquest carrer	murmured to herself in Catalan, shaken
+Esta calle… ya no existe.	slowly and gently, for a foreigner; bad news
+¿De quién es esta llave?	quiet, staring at the key
+¿Tu abuela?	softly, looking from the photo to Yuna
+Sí. Mi abuela.	simple and quiet
+몬세 할머니는 아무 말도	quiet, moved
+Mañana.	one word, softly, holding her hands: "tomorrow"
+Querida Sun-rye:	a letter: tender, quiet
+
+
+######## 1장 토막 (실제로 읽히는 글. ko=한국어 서술 목소리, es=스페인어 목소리) ########
+1 title         narr→narr
+      ko 일 장.
+      es Hola.
+  2 narr          narr→narr
+      ko 외할머니가 돌아가신 지 사십구 일째 되던 날, 나는 회사를 그만두었다. 열두 해를 다닌 회사였다. 팀장은 “윤하 씨, 한 달만 쉬었다 와요”라고 했다. 하지만 나는 쉬고 싶은 게 
+  3 address       narr→narr
+      es Eme. Carrer del Reyoyé, siete. Gràcia, Barcelona.
+  4 narr          narr→narr
+      es Barcelona.
+      ko 그 단어만은 읽을 수 있었다. 나는 첫 번째 편지를 펼쳤다. 파란 잉크로 쓴 글씨가 종이 가득 오른쪽으로 기울어져 있었다. 한 글자도 읽을 수 없었다. 첫 줄만 빼고.
+  5 letter       marti→marti
+      es Querida Sulé:
+  6 narr          narr→narr
+      ko 번역 앱에 첫 단어를 넣어 보았다.
+      es querida.
+      ko 화면에 뜬 뜻은 이것이었다. ‘사랑하는.’ 나는 오랫동안 그 화면을 보았다. 할머니는 한 번도 스페인 이야기를 한 적이 없었다. 젊을 때 몇 해 ‘먼 데’ 가 있었다는 말을 들은 
+  7 narr          narr→narr
+      ko 그날 밤 나는 비행기표를 샀다. 편도였다. 엄마에게는 여행을 간다고만 했다. 상자 이야기는 하지 않았다. 할머니의 옛일을 물으면 엄마는 늘 “모른다, 나 어릴 때 일이다” 하고 말
+  8 narr          narr→narr
+      ko 비행기 안에서 나는 스페인어 공부를 시작했다. 정확히 말하면, 단어 두 개를 외웠다.
+      ko 첫 번째는
+      es hola.
+      ko 안녕하세요. 이상하게도 에이치로 시작하는데 ‘홀라’가 아니라 ‘올라’였다. 앱은 짧게 설명했다. 스페인어에서 에이치는 소리가 나지 않습니다. 쓰기만 하고 읽지 않는 글자라니. 처음
+      ko 두 번째는
+      es gracias.
+      ko 고맙습니다. 앱은 그라시아스의 ‘시’는 혀끝을 윗니 아래에 살짝 대고 읽는다고 했다. 스페인에서는 그렇게 혀를 물고 바람을 내보낸다고 했다. 영어 티에이치처럼. 밑줄 그은 ‘시’가
+      es Gra, zi, as. Gra, zi, as.
+      ko 누군가 문을 두드렸다. 자리로 돌아오자 승무원이 카트를 밀고 왔다. 그녀가 나를 보고 웃었다.
+  9 say        azafata→azafata
+      es Hola.
+ 10 say          yunha→yunha
+      es Hola.
+ 11 narr          narr→narr
+      ko 됐다. 내 첫 번째 스페인어였다. 승무원이 물병을 들어 보였다.
+ 12 say        azafata→azafata
+      es ¿Agua?
+ 13 narr          narr→narr
+      ko 물이라는 뜻이었다. 물병을 들고 있으니 모를 수가 없었다. 나는 고개를 끄덕였다. 그러자 그녀가 고개를 갸웃했다. 말로 하라는 얼굴이었다. 나는 앱을 재빨리 뒤졌다.
+      ko 네, 는
+      es sí.
+      ko 이번엔 혀를 물지 않는 보통 ‘시’였다.
+ 14 say          yunha→yunha
+      es Sí. Gracias.
+ 15 narr          narr→narr
+      ko 혀를 이 사이에 넣었다. 승무원이 다시 웃었다. 맞게 한 것 같았다. 그녀는 커피 주전자를 들었다.
+ 16 say        azafata→azafata
+      es ¿Café?
+ 17 narr          narr→narr
+      es café.
+      ko 이건 앱이 없어도 알았다. 하지만 밤 비행기였고, 나는 자고 싶었다.
+      ko 아니요, 는
+      es no.
+      ko 한국어보다 쉬웠다.
+ 18 say          yunha→yunha
+      es No, gracias.
+ 19 narr          narr→narr
+      ko 그날 밤 나는 아구아를 마시고, 까페를 거절하고, 스페인어 다섯 단어를 손바닥에 볼펜으로 적은 채 잠들었다.
+      es hola, gracias, agua, sí, no.
+ 20 narr          narr→narr
+      ko 엘프라트
+      es aeropuerto.
+      ko 바르셀로나 공항이었다. 내리자마자 천장에 매달린 표지판마다 이 단어가 보였다.
+      es aeropuerto.
+      ko 공항. 입국 심사대의 남자는 수염이 짙었다. 그가 손을 내밀었다.
+ 21 say        policia→policia
+      es Hola. Pasaporte, por favor.
+ 22 narr          narr→narr
+      ko 빠사뽀르떼가 여권이라는 건 소리만 들어도 알 수 있었다. 그러면 뽀르 파보르는 ‘주세요’일 것이다. 나는 여권을 건넸다.
+ 23 say        policia→policia
+      es ¿Turismo?
+ 24 say          yunha→yunha
+      es Sí.
+ 25 narr          narr→narr
+      ko 남자는 도장을 꽝 찍고 여권을 돌려주었다.
+ 26 say          yunha→yunha
+      es Gracias.
+ 27 say        policia→policia
+      es De nada.
+ 28 narr          narr→narr
+      es de nada.
+      ko 천만에요. 나는 그 말을 입속으로 따라 했다. 고맙다고 하면 사람들은 데 나다라고 대답한다. 하나를 말하면 하나가 돌아왔다. 대화라는 건 원래 그런 것인지도 몰랐다. 짐 찾는 곳에
+ 29 say         hombre→hombre
+      es ¡Ay! ¡Perdón, perdón!
+ 30 narr          narr→narr
+      es perdón.
+      ko 미안합니다. 남자는 자기 캐리어와 내 캐리어를 번갈아 가리켰다. 똑같은 검은색이었다. 그는 내 캐리어를 손바닥으로 탕탕 두드리며 천천히 말했다.
+ 31 say         hombre→hombre
+      es Maleta. Su maleta.
+ 32 narr          narr→narr
+      ko 그러니까 이건 말레따였다. 내
+      es maleta.
+ 33 say          yunha→yunha
+      es Sí. Gracias.
+ 34 say         hombre→hombre
+      es De nada. ¡Perdón!
+ 35 narr          narr→narr
+      ko 그는 페르돈을 세 번쯤 더 하고 자기 말레따를 찾아 사라졌다. 나는 내 말레따를 끌고 밖으로 나왔다. 바르셀로나의 공기는 따뜻했고, 어디선가 바다 냄새가 났다.
+ 36 narr          narr→narr
+      ko 딱시는 줄을 서서 탔다. 운전석의 아저씨는 머리가 하얗고 팔이 굵었다.
+ 37 say        taxista→taxista
+      es Hola. ¿Adónde?
+ 38 narr          narr→narr
+      ko 나는 휴대폰을 내밀었다. 예약해 둔 하숙집 주소가 떠 있었다. 아저씨는 눈을 가늘게 뜨고 화면을 읽더니 고개를 끄덕였다.
+ 39 say        taxista→taxista
+      es Gràcia. Vale.
+ 40 narr          narr→narr
+      es vale.
+      ko 처음 듣는 말이었다. 하지만 표정을 보니 알 것 같았다. 좋아요. 알았어요. 오케이. 딱시가 출발하자 아저씨는 전화를 받았다.
+ 41 say        taxista→taxista
+      es Sí. Vale. Vale, vale. No, no… Sí, vale. Vale. ¡Adiós!
+ 42 narr          narr→narr
+      ko 나는 손가락을 접어 세어 보았다. 일 분 동안 발레가 다섯 번이었다. 바르셀로나에 내린 지 한 시간. 내가 가장 많이 들은 단어는 올라도 그라시아스도 아닌 발레였다. 전화를 끊은 
+ 43 say          yunha→yunha
+      es Perdón… No entiendo.
+ 44 narr          narr→narr
+      ko 아저씨가 껄껄 웃었다.
+ 45 say        taxista→taxista
+      es ¡No pasa nada!
+ 46 narr          narr→narr
+      ko 그러고는 자기 가슴을 가리키며 말했다.
+ 47 say        taxista→taxista
+      es Yo, Barcelona. ¿Y tú? ¿China? ¿Japonesa?
+ 48 say          yunha→yunha
+      es No, no.
+ 49 narr          narr→narr
+      ko 나는 다시 앱을 열었다. ‘저는 한국 사람이에요.’ 화면에 답이 떴다.
+ 50 say          yunha→yunha
+      es Soy coreana.
+ 51 say        taxista→taxista
+      es ¡Ah, coreana! ¡Muy bien!
+ 52 narr          narr→narr
+      ko 아저씨는 운전대를 두드리며 무슨 노래를 흥얼거렸다. 아마 한국 노래였을 것이다. 확실하진 않다. 나는 손바닥에 두 단어를 더 적었다.
+      es soy coreana.
+      ko 앱에는 작은 글씨로 이렇게 적혀 있었다.
+      ko ‘남자는
+      es coreano.
+      ko 스페인어에서는 말끝이 남자와 여자를 알아본다. 창밖으로 간판들이 지나갔다. 그런데 이상했다. 앱에서 거리는 까예라고 배웠는데, 표지판에는 까예가 하나도 없었다. 전부 까레르였다. 
+ 53 say        taxista→taxista
+      es Carrer, catalán. Calle, español. Barcelona, las dos.
+ 54 narr          narr→narr
+      ko 한 도시에 말이 두 개였다. 나는 아직 하나도 모르는데. 딱시는 좁은 까예로 들어섰다. 사층짜리 낡은 건물들이 양쪽으로 다닥다닥 붙어 있었고, 발코니마다 빨래와 화분이 걸려 있었다
+      es Gràcia.
+      ko 할머니의 편지가 출발한 동네였다.
+ 55 say        taxista→taxista
+      es Aquí.
+ 56 narr          narr→narr
+      ko 내리는 나에게 아저씨가 말레따를 꺼내 주며 손을 흔들었다.
+ 57 say        taxista→taxista
+      es ¡Adiós, coreana!
+ 58 say          yunha→yunha
+      es ¡Adiós! Gracias.
+ 59 say        taxista→taxista
+      es ¡De nada! ¡Vale!
+ 60 narr          narr→narr
+      ko 마지막까지 발레였다.
+ 61 narr          narr→narr
+      ko 하숙집 문을 연 사람은 키가 내 어깨만 한 할머니였다. 짧게 자른 흰머리에, 커다란 안경을 이마 위에 올리고 있었다. 나는
+      es taxi
+      ko 안에서 아침 인사를 하나 더 외워 두었다.
+      es Buenos días.
+      ko 좋은 아침이에요. 준비는 완벽했다.
+ 62 say          yunha→yunha
+      es ¡Buenos días!
+ 63 say         montse→montse
+      es ¡Bon día!
+ 64 narr          narr→narr
+      ko 할머니가 동시에 말했다. 나는 그대로 굳었다.
+      es bon día?
+      ko 앱에는 그런 말이 없었다. 나는 딱시에서 배운 말을 꺼냈다.
+ 65 say          yunha→yunha
+      es Perdón… no entiendo.
+ 66 narr          narr→narr
+      ko 할머니는 내 얼굴을 보더니 손뼉을 치며 웃었다.
+ 67 say         montse→montse
+      es ¡Ah! Buenos días, buenos días. Bon día, en catalán.
+ 68 narr          narr→narr
+      ko 바르셀로나 사람들은 스페인어와 카탈루냐어를 둘 다 한다. 몬세 할머니는 스페인어도 모국어처럼 했다. 다만 아침 인사처럼 평생 입에 붙은 말은 가끔 카탈루냐어로 먼저 나왔다. 그녀가
+ 69 say         montse→montse
+      es Soy Montse. ¿Y tú?
+ 70 narr          narr→narr
+      es soy.
+      ko 딱시에서 배운 말이었다. 그러니까 이렇게 대답하면 된다.
+ 71 say          yunha→yunha
+      es Soy Yunha.
+ 72 say         montse→montse
+      es ¿Yuna?
+ 73 say          yunha→yunha
+      es Yun-ha.
+ 74 say         montse→montse
+      es Yu-na. ¡Muy bien, Yuna!
+ 75 narr          narr→narr
+      ko 그렇게 나는 바르셀로나에서 ‘유나’가 되었다. 올라의 에이치처럼, 내 이름의 에이치도 여기서는 소리를 잃었다. 나는 고쳐 주지 않기로 했다. 유나라는 이름도 나쁘지 않았다.
+ 76 say         montse→montse
+      es Bienvenida, Yuna.
+ 77 narr          narr→narr
+      ko 비엔베니다는 어서 오라는, 환영한다는 말이었다. 몬세 할머니가 열쇠 하나를 내 손바닥에 올려놓았다.
+ 78 say         montse→montse
+      es La yave. Tu habitación, la tres.
+ 79 narr          narr→narr
+      ko 그녀는 손가락 세 개를 펴 보였다.
+      es tres.
+      ko 셋. 그리고 열쇠를 톡톡 두드렸다.
+      es yave.
+      ko 열쇠.
+ 80 narr          narr→narr
+      es yave.
+      ko 나는 그 단어를 오래 쥐고 있었다. 오늘 내 손에 들어온 두 번째 야베였다.
+ 81 narr          narr→narr
+      ko 나는 가방을 열고 과자 상자를 꺼냈다. 몬세 할머니에게 첫 번째 봉투를 내밀고, 주소를 손가락으로 짚었다. 앱에서 찾아 둔 질문은 하나뿐이었다.
+ 82 say          yunha→yunha
+      es Señora… Por favor. ¿Dónde está?
+ 83 narr          narr→narr
+      ko 몬세 할머니는 이마에 올려 둔 안경을 내려 썼다. 그리고 봉투를 읽었다. 한 번. 두 번. 그녀의 웃음이 천천히 사라졌다.
+ 84 say         montse→montse
+      es Reyoyé… Aquest carrer ja no existeix…
+ 85 narr          narr→narr
+      ko 그녀가 작게 중얼거렸다. 카탈루냐어였다. 놀라면 그쪽 말이 먼저 나오는 모양이었다. 몬세 할머니는 내 얼굴을 보고서야 스페인어로 다시 말했다. 아주 천천히.
+ 86 say         montse→montse
+      es Esta calle… ya no existe.
+ 87 narr          narr→narr
+      ko 나는 까예와 노를 알아들었다. 거리. 그리고, 아니다. 나머지는 알 수 없었다. 하지만 몬세 할머니의 얼굴을 보면 알 수 있었다. 좋은 말이 아니었다. 그때 그녀의 눈이 내 다른 
+ 88 say         montse→montse
+      es ¿De quién es esta yave?
+ 89 narr          narr→narr
+      es yave.
+      ko 그 단어만 들렸다. 나는 휴대폰에서 할머니 사진을 찾아 보여 주었다. 몬세 할머니가 화면과 나를 번갈아 보았다.
+ 90 say         montse→montse
+      es ¿Tu abuela?
+ 91 narr          narr→narr
+      es abuela.
+      ko 할머니. 나는 고개를 끄덕였다. 아니, 말로 해야 했다.
+ 92 say          yunha→yunha
+      es Sí. Mi abuela.
+ 93 narr          narr→narr
+      ko 몬세 할머니는 아무 말도 하지 않았다. 열쇠를 내 손에 다시 쥐여 주고, 내 손을 자기 두 손으로 감쌌다. 마른 손이었다. 따뜻했다. 그리고 단 한 마디만 했다.
+ 94 say         montse→montse
+      es Mañana.
+ 95 narr          narr→narr
+      ko 앱을 열었다.
+      es mañana.
+      ko 내일. 내일, 무엇을? 그렇게 묻고 싶었다. 하지만 나는 아직 그 말을 몰랐다.
+1장: 조각 95개, 토막 146개
+
+
+######## 2장 원고 (../src/ch02.txt) — 줄 번호: 내용 ########
+
+1: # 2 | Pan con tomate | 판 콘 토마테
+3: 눈을 뜨니 새벽 다섯 시였다. 서울은 낮 열두 시. 몸은 아직 서울에 있었다.
+5: 나는 천장을 보며 누워 있었다. 창밖에서 낯선 소리들이 들려왔다. 비둘기 소리, 셔터 올리는 소리, 누군가 큰 소리로 부르는 이름. 그리고 그 사이에 섞인 단어 하나.
+7: mañana.
+9: 어젯밤 몬세 할머니가 한 말이었다. 내일. 그 내일이 오늘이 되었다. 나는 머리맡의 과자 상자를 열어 할머니의 llave를 꺼냈다. 꽃이 새겨진 손잡이가 새벽빛에 희미하게 빛났다.
+11: ##
+13: 부엌에서 커피 냄새가 났다. 몬세 할머니는 벌써 앞치마를 두르고 있었다.
+15: @montse —¡Buenos días, {nena|*네*나}! ¿{Qué tal|*케* *탈*}? :: 좋은 아침, 아가씨! 어때?
+17: qué tal. 처음 듣는 말이었지만 웃는 얼굴을 보니 안부를 묻는 것 같았다. 그리고 nena. 몬세는 나를 그렇게 불렀다. 앱은 ‘여자아이, 아가씨’라고 했다. 서른여덟 살에 아가씨라니. 싫지 않았다. 나는 어제 배운 말로 대답해 보았다.
+19: @yunha —¡Bon dia!
+21: 몬세가 소리 내어 웃었다. 카탈루냐어로 받아칠 줄은 몰랐다는 얼굴이었다.
+23: @montse —¡Molt bé! :: (카탈루냐어) 잘했어!
+25: @yunha —Gracias, señora.
+27: @montse —Montse. Soy Montse. :: 몬세. 그냥 몬세라고 해.
+29: 식탁 위에는 접시 하나가 놓여 있었다. 구운 빵 두 쪽. 빵 위에는 반으로 자른 토마토를 문지른 듯 빨간 즙이 배어 있었고, 그 위로 올리브유와 소금이 반짝였다.
+31: 나는 앱에서 새로 찾아 둔 문장을 써 보았다. 무엇이든 가리키며 물으면 되는 마법의 문장이었다.
+33: @yunha —¿{Qué es esto|*케* *에*스 *에*스토}? :: 이게 뭐예요?
+35: @montse —{Pan|*판*} {con|*콘*} {tomate|토*마*테}. :: 토마토 바른 빵.
+37: 몬세는 빵을 가리키며 pan, 토마토를 들어 보이며 tomate, 그리고 두 손을 합치며 con이라고 했다. pan con tomate. 토마토와 함께인 빵. con은 ‘~와 함께’였다. 카탈루냐 사람들은 이 빵을 pa amb tomàquet라고 부른다고 몬세가 덧붙였다. 이 동네의 아침이었다.
+39: 한 입 베어 물었다. 바삭한 빵에 토마토의 새콤함과 올리브유의 고소함이 번졌다. 소금이 혀끝에서 톡 터졌다. 고작 빵과 토마토였는데.
+41: @yunha —¡Muy {bueno|*부에*노}! :: 아주 맛있어요!
+43: @montse —¿Bueno? ¡Buenísimo! :: 맛있다고? 끝내주지!
+45: 몬세가 주전자를 들었다. 어제 비행기에서는 거절했던 그 말이었다.
+47: @montse —¿Café?
+49: @yunha —Sí, por favor.
+51: @montse —¿Con {leche|*레*체}? :: 우유 넣을래?
+53: con. 방금 배운 말이었다. 우유와 함께. leche는 우유일 것이다. 몬세가 작은 냄비에 데운 우유를 들어 보였으니 틀림없었다.
+55: @yunha —Sí. Café con leche, por favor.
+57: 내가 한 문장을 끝까지 말하자 몬세가 박수를 쳤다. 그리고 식탁 위의 물건들을 하나씩 가리키기 시작했다. 꼭 선생님 같았다.
+59: @montse —{El|*엘*} pan. El tomate. El café. :: 빵. 토마토. 커피.
+61: @montse —{La|*라*} leche. La llave. La calle. :: 우유. 열쇠. 거리.
+63: 나는 고개를 갸웃했다. 어떤 말 앞에는 el이 붙고, 어떤 말 앞에는 la가 붙었다. 앱을 열어 보고 나서야 알았다. 스페인어에서는 모든 낱말에 성별이 있다. 남성 낱말 앞에는 el, 여성 낱말 앞에는 la. 빵은 남성이고, 우유는 여성이고, 열쇠와 거리도 여성이었다.
+65: 왜 우유가 여성인지는 앱도 설명해 주지 않았다. 그냥 외우라고 했다. 나는 손바닥에 적었다. el pan, la leche, la llave.
+67: ##
+69: 그때 부엌 문이 벌컥 열렸다.
+71: 곱슬머리를 대충 묶은 젊은 여자가 잠옷 바람으로 들어왔다. 한 손에는 휴대폰, 다른 손에는 커다란 머그컵. 그녀는 나를 보더니 눈을 동그랗게 떴다.
+73: @vale —¡Hola! {Me llamo|메 *야*모} Valentina. ¿Y vos? :: 안녕! 내 이름은 발렌티나. 너는?
+75: me llamo. 내 이름은. 그건 알아들었다. 그런데 vos는 처음 듣는 말이었다. 어제 배운 건 ¿y tú?였는데. 몬세가 혀를 찼다.
+77: @montse —Tú. Aquí, tú. :: ‘너’는 tú. 여기서는 tú라고 해.
+79: @vale —¡En Argentina, vos! :: 아르헨티나에선 vos예요!
+81: 그녀는 웃으며 어깨를 으쓱했다. 같은 스페인어인데 나라마다 ‘너’가 다르다니. 나는 손바닥의 빈자리를 찾으며 대답했다.
+83: @yunha —Me llamo Yunha.
+85: @vale —¿Yuna? ¡Qué lindo! :: 유나? 예쁜 이름이다!
+87: 여기서도 유나였다. 나는 이제 놀라지도 않았다.
+89: @vale —{Soy de|*소*이 데} Argentina. De Buenos Aires. ¿Y vos? :: 나는 아르헨티나에서 왔어. 부에노스아이레스. 너는?
+91: 또 vos였다. 몬세가 이번에는 고쳐 주지 않고 한숨만 쉬었다. 아무리 고쳐도 안 되는 모양이었다. soy de. 나는 ~에서 왔다. 그렇다면 대답은 간단했다.
+93: @yunha —Soy de {Corea|코*레*아}. De Seúl.
+95: @vale —¡Corea! ¡Me encanta! :: 한국! 너무 좋아!
+97: 그녀는 머그컵을 내려놓고 자기 가슴을 두 손가락으로 톡톡 쳤다.
+99: @vale —Valentina… Vale. Soy Vale. :: 발렌티나… 줄여서 발레. 나는 발레야.
+101: @yunha —¿Vale?
+103: @vale —¡Sí! Vale, como «vale». :: 응! vale라고. 그 vale.
+105: 그녀는 깔깔 웃었다. 나도 웃음이 터졌다. 바르셀로나에서 가장 많이 들은 단어가 사람 이름이었다니. 이제 이 집에서 누가 vale라고 하면, 나는 대답을 해야 하는지 고개를 돌려야 하는지 모르게 되었다.
+107: Vale는 내 맞은편에 털썩 앉아 내 얼굴을 들여다보았다.
+109: @vale —¿{Cómo estás|*코*모 에스*타*스}? :: 기분은 어때?
+111: @yunha —{Bien|*비엔*}… {Un poco|운 *포*코} {cansada|칸*사*다}. :: 좋아요… 조금 피곤해요.
+113: cansada. 피곤한. 새벽 다섯 시부터 깨어 있던 사람에게 꼭 필요한 단어였다. 앱은 여기에도 작은 글씨를 달아 두었다. ‘남자는 cansado.’ coreana와 coreano처럼, 말끝의 a와 o가 또 나를 여자로 만들었다.
+115: @vale —¡Normal! El jet lag. :: 당연하지! 시차 때문이야.
+117: ##
+119: 몬세가 앞치마를 풀었다. 그리고 가방을 어깨에 메며 말했다.
+121: @montse —{Vamos|*바*모스}, Yuna. :: 가자, 유나.
+123: @yunha —¿Adónde?
+125: 어제 taxi 아저씨에게 배운 말이었다. 이번에는 내가 물었다. 몬세는 대답 대신 내 과자 상자를 톡톡 두드렸다.
+127: @montse —A la calle de tu abuela. :: 너희 할머니의 거리로.
+129: Vale가 머그컵을 들고 끼어들었다.
+131: @vale —¿La cashe? ¿Qué cashe? :: 무슨 거리?
+133: @montse —¡Calle! ¡Ca-lle!
+135: @vale —Cashe, calle… ¡Es lo mismo! :: 카셰든 카예든… 똑같잖아요!
+137: 나중에 알았다. 부에노스아이레스 사람들은 ll와 y를 ‘이’ 소리로 읽지 않는다. calle는 ‘카셰’, llave는 ‘샤베’가 된다. 영어의 sh 소리다. 몬세는 Vale가 ll를 발음할 때마다 저렇게 고쳐 준다고 했다. 여덟 달째.
+139: ##
+141: 그라시아의 아침 calle는 좁고 시끄러웠다. 빵집 앞에 줄이 서 있었고, 개를 산책시키는 할아버지들이 서로 큰 소리로 인사를 했다. bon dia, bon dia. 여기서는 아침 인사의 절반이 카탈루냐어였다.
+143: 몬세는 걸음이 빨랐다. 키가 내 어깨만 한데도 나는 거의 뛰듯이 따라가야 했다. 새벽 다섯 시부터 깨어 있던 나는 벌써 un poco cansada였다. 골목을 세 번 꺾자 갑자기 하늘이 넓어졌다.
+145: 광장이었다. 돌바닥 위로 비둘기가 날아올랐고, 카페 의자들이 햇볕 아래 늘어서 있었다.
+147: 광장 입구의 벽에 하얀 돌 표지판이 붙어 있었다.
+149: @address
+150: Plaça de la Vila de Gràcia
+151: @end
+153: @montse —{Mira|*미*라}. Plaça, en catalán. La {plaza|*플라*_사_}, en {castellano|카스테*야*노}. :: 봐. 카탈루냐어로 plaça. 카스티야어로 plaza. 광장이야.
+155: mira. 봐. plaza. 광장. Carrer와 calle처럼, 여기서는 광장도 이름이 두 개였다. 표지판에는 언제나 카탈루냐어가 적혀 있었다. 그리고 몬세는 스페인어를 español이라고 하지 않고 castellano라고 했다. 카탈루냐에서는 스페인어를 흔히 그렇게 부른다. 이 나라에는 스페인의 말이 하나만 있는 게 아니니까. plaza 한가운데에는 가느다란 탑이 서 있었다. 나는 탑을 가리켰다. 오늘 아침에 배운 마법의 문장이 있었다.
+157: @yunha —¿Qué es esto?
+159: 몬세가 손가락을 들어 탑 꼭대기를 가리켰다. 커다란 시계가 달려 있었다. 그리고 내 말을 살짝 고쳐 주었다. 가까이 있는 것은 esto, 조금 떨어져 있는 것은 eso라고.
+161: @montse —¿Eso? La torre. Y el {reloj|렐*로*흐}. En catalán, rellotge. :: 저거? 탑이야. 그리고 시계. 카탈루냐어로는 rellotge.
+163: rellotge. 나는 숨을 멈췄다. 봉투의 주소가 떠올랐다. Carrer del Rellotger. rellotge와 Rellotger. 시계와 시계공. 몬세가 내 얼굴을 보고 천천히 고개를 끄덕였다.
+165: @montse —Rellotger… el {señor|세*뇨*르} de los relojes. :: rellotger는… 시계 아저씨. 시계 만드는 사람.
+167: señor는 señora의 남자 짝이었다. 그리고 relojes는 reloj가 여러 개라는 뜻이었다. 스페인어는 여러 개가 되면 끝에 s나 es가 붙는다. 시계들의 아저씨. 시계공의 거리. 할머니에게 편지를 보낸 M.은 시계공의 거리에 살았다.
+169: 몬세가 광장에서 이어지는 골목 모퉁이를 가리켰다. 거기에는 평범한 낡은 건물이 서 있었고, 1층은 휴대폰 가게였다.
+171: @montse —{Antes|*안*테스}, aquí, la calle del Rellotger. :: 예전에는 여기가 시계공의 거리였어.
+173: @montse —{Ahora|아*오*라}… no. :: 지금은… 없어.
+175: antes. 예전에. ahora. 지금. 두 단어 사이에 반세기 가까운 시간이 있었다. 나는 휴대폰 가게의 반짝이는 유리문을 오래 바라보았다. 할머니의 편지가 출발한 곳은 이제 세상에 없었다.
+177: 몬세가 내 손을 꼭 쥐었다.
+179: @montse —¿Bien, Yuna? :: 괜찮아, 유나?
+181: @yunha —Sí… bien.
+183: 괜찮지 않았다. 하지만 bien 말고는 아는 말이 없었다. 어쩌면 그게 다행이었다.
+185: ##
+187: @montse —Vamos. :: 가자.
+189: 몬세가 다시 내 손을 잡아끌었다. 오늘만 두 번째 vamos였다. 광장 뒤편, 햇빛이 잘 들지 않는 좁은 골목이었다. 그 끝에 오래된 나무 간판이 매달린 가게가 있었다.
+191: @address
+192: SERRALLERIA
+193: @end
+195: @montse —Serralleria, en catalán. {Cerrajería|_세_라헤*리*아}, en castellano. :: 카탈루냐어로 serralleria. 카스티야어로 cerrajería.
+197: 나는 고개를 갸웃했다. 몬세가 내 과자 상자를 가리키고, 가게 문을 가리켰다.
+199: @montse —Cerrajería… llaves. :: 열쇠 가게… 열쇠들.
+201: llaves. llave가 여러 개. 열쇠들의 가게. 열쇠공방이었다.
+203: 하지만 문은 잠겨 있었다. 유리문 안쪽에 종이 한 장이 붙어 있었다.
+205: @address
+206: TANCAT PER VACANCES
+207: @end
+209: @montse —{Cerrado|_세_*라*도} por vacaciones. Agosto. {Hoy|*오*이}, no. :: 휴가라서 닫았네. 8월이잖아. 오늘은 안 해.
+211: cerrado. 닫힌. vacaciones는 앱을 열지 않아도 알 것 같았다. 휴가. 8월의 바르셀로나에서는 동네 가게들이 몇 주씩 문을 닫는다고 했다. hoy. 오늘. 오늘은 안 된다는 뜻이었다. 시계공의 거리는 antes에 사라졌고, 열쇠공방은 hoy 닫혀 있었다. 나는 실망한 채 돌아서려다가, 진열창에 눈이 멈췄다.
+213: 진열창 안에는 오래된 열쇠들이 빨간 벨벳 위에 줄지어 놓여 있었다. 녹슨 것, 반짝이는 것, 손바닥만큼 큰 것. 그리고 맨 아랫줄 구석에, 손가락만 한 열쇠 하나.
+215: 손잡이에 작은 꽃이 새겨져 있었다.
+217: 나는 과자 상자를 열어 할머니의 llave를 꺼냈다. 그리고 진열창 유리에 대 보았다. 꽃잎의 개수도, 줄기의 곡선도, 꽃잎 하나하나의 모양까지.
+219: 똑같았다.
+221: 등 뒤에서 몬세가 아주 작은 목소리로 이름 하나를 말했다.
+223: @montse —Marc…
+225: 나는 돌아보았다. 몬세는 열쇠가 아니라 가게 위층의 닫힌 창문을 보고 있었다.
+
+---- 2장 말투 메모 (ch02.tsv) ----
+# 2장 말투 지시. 열: 조각 앞머리 → 지시(영어, 짧게). 서술 지시는 장면이 끝날 때까지 이어진다.
+# 대사는 스페인어 앞머리로 찾는다. @scene 행은 장면 설명(장면 끝까지 모든 요청에 붙는다). 11-10부터 지시가 바뀌어도 요청을 나누지 않는다.
+눈을 뜨니 새벽 다섯 시였다	sleepy, quiet early morning
+부엌에서 커피 냄새가 났다	warm and curious
+그때 부엌 문이 벌컥 열렸다	lightly amused
+@scene 그때 부엌 문이 벌컥 열렸다	Early morning in Montse's kitchen. Valentina, a young Argentine lodger, comes in in her pajamas and introduces herself with the Argentine "vos". Montse, from Barcelona, corrects "vos" to Spain's "tú", half teasing; Valentina laughs it off. Yuna is new and only knows a little Spanish.
+¡Hola! Me llamo Valentina.	bright, surprised to see a new face
+Tú. Aquí, tú.	correcting Valentina like a teacher, dry, with a click of the tongue; stress "tú"
+¡En Argentina, vos!	laughing, a playful shrug; stress "vos"
+Me llamo Yunha.	careful and slow, a beginner
+¿Yuna? ¡Qué lindo!	delighted
+Soy de Argentina.	chatty and cheerful; she says "¿Y vos?" again without noticing
+Soy de Corea.	careful and simple
+¡Corea! ¡Me encanta!	excited
+Valentina… Vale.	friendly, tapping her chest, shortening her name
+¿Vale?	puzzled: to her "vale" is the word for "okay"
+¡Sí! Vale, como	laughing, pointing out the pun
+그라시아의 아침 calle는	curious, a little out of breath
+rellotge. 나는 숨을 멈췄다	hushed, holding her breath
+진열창 안에는 오래된 열쇠들이	quiet, slowly realizing
+# 11-10 추가: 나머지 장면(새벽, 아침 식탁, cashe, 광장, 열쇠공방)
+@scene 눈을 뜨니 새벽 다섯 시였다	Yuna wakes at five in the morning in Barcelona, jet-lagged, listening to unfamiliar street sounds. She remembers Montse's last word the night before, "mañana" (tomorrow), and takes out her grandmother's key. Quiet and expectant.
+@scene 부엌에서 커피 냄새가 났다	Breakfast in Montse's kitchen. Montse calls Yuna "nena" and asks "¿qué tal?"; Yuna surprises her by answering in Catalan, "Bon dia". Montse names the food word by word (pan con tomate, con, café con leche), then points at things like a teacher to show "el" for masculine and "la" for feminine words. Warm and light.
+¡Buenos días, nena!	warm, an affectionate morning greeting
+¡Bon dia!	trying the Catalan greeting she learned yesterday, a little proud
+¡Molt bé!	laughing, pleasantly surprised; Catalan
+Gracias, señora.	polite, a beginner
+Montse. Soy Montse.	friendly: no "señora", just her name
+Pan con tomate.	naming the dish slowly, pointing at the bread, then the tomato
+¡Muy bueno!	tasting, happy, a careful beginner
+¿Bueno? ¡Buenísimo!	playfully topping her word; stress "Buenísimo"
+¿Café?	lifting the pot, offering
+¿Con leche?	asking: with milk?
+Sí. Café con leche, por favor.	a whole sentence, careful and pleased
+El pan. El tomate.	pointing at each thing like a teacher; stress "el"
+La leche. La llave.	patient, continuing the lesson; stress "la"
+¿Cómo estás?	friendly, leaning in
+Bien… Un poco cansada.	tired, careful, a beginner
+¡Normal! El jet lag.	sympathetic, casual
+@scene 몬세가 앞치마를 풀었다	Montse gets ready to take Yuna to the street on her grandmother's envelope. Vale, from Buenos Aires, says "calle" the Rioplatense way, "cashe"; Montse corrects her, separating the syllables "Ca-lle" with the Spanish "ll", as she has for eight months, and Vale says it is the same thing. Brisk, with friendly bickering.
+Vamos, Yuna.	brisk, purposeful
+¿Adónde?	curious, asking where; a word she learned from the taxi driver
+A la calle de tu abuela.	gentle, meaningful
+¿La cashe? ¿Qué cashe?	cutting in, curious; Rioplatense "sh" sound in "cashe"
+¡Calle! ¡Ca-lle!	patient, correcting her pronunciation, separating the syllables; stress the "ll"
+Cashe, calle… ¡Es lo mismo!	shrugging it off, unbothered
+@scene 그라시아의 아침 calle는	Montse walks Yuna through Gràcia to the Plaça de la Vila. She teaches the Catalan and Castilian names (plaça / plaza, rellotge / reloj) and corrects "esto" to "eso" for something farther away. Yuna realizes "Rellotger" means clockmaker, and Montse shows her the corner where the clockmaker's street used to be: now a phone shop. Curious at first, then quietly sad.
+Mira. Plaça, en catalán.	pointing at the sign, teaching both names; stress "Plaça" and "plaza"
+¿Eso? La torre.	gently correcting "esto" to "eso"; stress "Eso"
+Rellotger… el señor de los relojes.	slowly, explaining what the word means
+Antes, aquí, la calle	quiet, pointing at the corner
+Ahora… no.	softly, final
+¿Bien, Yuna?	gentle concern
+Sí… bien.	not fine, but saying so, quietly
+@scene 몬세가 다시 내 손을 잡아끌었다	Montse leads Yuna down a dark alley to an old locksmith's shop and explains its name in Catalan and Castilian (serralleria / cerrajería: a shop of "llaves", keys). It is closed for the August holidays. In the window Yuna finds a key identical to her grandmother's, and Montse, looking up at a closed window above the shop, quietly says a name: Marc. Disappointment turning to hushed discovery.
+Vamos.	pulling her along again, brisk
+Serralleria, en catalán.	reading the sign, teaching the two names
+Cerrajería… llaves.	explaining, linking the word to the keys; stress "llaves"
+Cerrado por vacaciones.	reading the notice, mildly disappointed, explaining
+Marc…	very quietly, a name said almost to herself
+
+
+######## 2장 토막 (실제로 읽히는 글. ko=한국어 서술 목소리, es=스페인어 목소리) ########
+1 title         narr→narr
+      ko 이 장.
+      es Pan con tomate.
+  2 narr          narr→narr
+      ko 눈을 뜨니 새벽 다섯 시였다. 서울은 낮 열두 시. 몸은 아직 서울에 있었다. 나는 천장을 보며 누워 있었다. 창밖에서 낯선 소리들이 들려왔다. 비둘기 소리, 셔터 올리는 소리, 
+      es mañana.
+      ko 어젯밤 몬세 할머니가 한 말이었다. 내일. 그 내일이 오늘이 되었다. 나는 머리맡의 과자 상자를 열어 할머니의 야베를 꺼냈다. 꽃이 새겨진 손잡이가 새벽빛에 희미하게 빛났다.
+  3 narr          narr→narr
+      ko 부엌에서 커피 냄새가 났다. 몬세 할머니는 벌써 앞치마를 두르고 있었다.
+  4 say         montse→montse
+      es ¡Buenos días, nena! ¿Qué tal?
+  5 narr          narr→narr
+      es qué tal.
+      ko 처음 듣는 말이었지만 웃는 얼굴을 보니 안부를 묻는 것 같았다.
+      ko 그리고
+      es nena.
+      ko 몬세는 나를 그렇게 불렀다. 앱은 ‘여자아이, 아가씨’라고 했다. 서른여덟 살에 아가씨라니. 싫지 않았다. 나는 어제 배운 말로 대답해 보았다.
+  6 say          yunha→yunha
+      es ¡Bon día!
+  7 narr          narr→narr
+      ko 몬세가 소리 내어 웃었다. 카탈루냐어로 받아칠 줄은 몰랐다는 얼굴이었다.
+  8 say         montse→montse
+      es ¡Molt bé!
+  9 say          yunha→yunha
+      es Gracias, señora.
+ 10 say         montse→montse
+      es Montse. Soy Montse.
+ 11 narr          narr→narr
+      ko 식탁 위에는 접시 하나가 놓여 있었다. 구운 빵 두 쪽. 빵 위에는 반으로 자른 토마토를 문지른 듯 빨간 즙이 배어 있었고, 그 위로 올리브유와 소금이 반짝였다. 나는 앱에서 새로
+ 12 say          yunha→yunha
+      es ¿Qué es esto?
+ 13 say         montse→montse
+      es Pan con tomate.
+ 14 narr          narr→narr
+      ko 몬세는 빵을 가리키며
+      es pan
+      ko 토마토를 들어 보이며
+      es tomate
+      ko 그리고 두 손을 합치며 꼰이라고 했다.
+      es pan con tomate.
+      ko 토마토와 함께인 빵. 꼰은 ‘~와 함께’였다. 카탈루냐 사람들은 이 빵을 빠 암 또마껫이라고 부른다고 몬세가 덧붙였다. 이 동네의 아침이었다. 한 입 베어 물었다. 바삭한 빵에 토
+ 15 say          yunha→yunha
+      es ¡Muy bueno!
+ 16 say         montse→montse
+      es ¿Bueno? ¡Buenísimo!
+ 17 narr          narr→narr
+      ko 몬세가 주전자를 들었다. 어제 비행기에서는 거절했던 그 말이었다.
+ 18 say         montse→montse
+      es ¿Café?
+ 19 say          yunha→yunha
+      es Sí, por favor.
+ 20 say         montse→montse
+      es ¿Con leche?
+ 21 narr          narr→narr
+      es con.
+      ko 방금 배운 말이었다. 우유와 함께. 레체는 우유일 것이다. 몬세가 작은 냄비에 데운 우유를 들어 보였으니 틀림없었다.
+ 22 say          yunha→yunha
+      es Sí. Café con leche, por favor.
+ 23 narr          narr→narr
+      ko 내가 한 문장을 끝까지 말하자 몬세가 박수를 쳤다. 그리고 식탁 위의 물건들을 하나씩 가리키기 시작했다. 꼭 선생님 같았다.
+ 24 say         montse→montse
+      es El pan. El tomate. El café.
+ 25 say         montse→montse
+      es La leche. La yave. La calie.
+ 26 narr          narr→narr
+      ko 나는 고개를 갸웃했다. 어떤 말 앞에는 엘이 붙고, 어떤 말 앞에는 라가 붙었다. 앱을 열어 보고 나서야 알았다. 스페인어에서는 모든 낱말에 성별이 있다.
+      ko 남성 낱말 앞에는
+      es el
+      ko 여성 낱말 앞에는
+      es la.
+      ko 빵은 남성이고, 우유는 여성이고, 열쇠와 거리도 여성이었다. 왜 우유가 여성인지는 앱도 설명해 주지 않았다. 그냥 외우라고 했다. 나는 손바닥에 적었다.
+      es el pan, la leche, la yave.
+ 27 narr          narr→narr
+      ko 그때 부엌 문이 벌컥 열렸다. 곱슬머리를 대충 묶은 젊은 여자가 잠옷 바람으로 들어왔다. 한 손에는 휴대폰, 다른 손에는 커다란 머그컵. 그녀는 나를 보더니 눈을 동그랗게 떴다.
+ 28 say           vale→vale
+      es ¡Hola! Me llamo Valentina. ¿Y vos?
+ 29 narr          narr→narr
+      es me llamo.
+      ko 내 이름은. 그건 알아들었다. 그런데 보스는 처음 듣는 말이었다. 어제 배운 건 이 뚜?였는데. 몬세가 혀를 찼다.
+ 30 say         montse→montse
+      es Tú. Aquí, tú.
+ 31 say           vale→vale
+      es ¡En Argentina, vos!
+ 32 narr          narr→narr
+      ko 그녀는 웃으며 어깨를 으쓱했다. 같은 스페인어인데 나라마다 ‘너’가 다르다니. 나는 손바닥의 빈자리를 찾으며 대답했다.
+ 33 say          yunha→yunha
+      es Me llamo Yunha.
+ 34 say           vale→vale
+      es ¿Yuna? ¡Qué lindo!
+ 35 narr          narr→narr
+      ko 여기서도 유나였다. 나는 이제 놀라지도 않았다.
+ 36 say           vale→vale
+      es Soy de Argentina. De Buenos Aires. ¿Y vos?
+ 37 narr          narr→narr
+      ko 또 보스였다. 몬세가 이번에는 고쳐 주지 않고 한숨만 쉬었다. 아무리 고쳐도 안 되는 모양이었다.
+      es soy de.
+      ko 나는 ~에서 왔다. 그렇다면 대답은 간단했다.
+ 38 say          yunha→yunha
+      es Soy de Corea. De Seúl.
+ 39 say           vale→vale
+      es ¡Corea! ¡Me encanta!
+ 40 narr          narr→narr
+      ko 그녀는 머그컵을 내려놓고 자기 가슴을 두 손가락으로 톡톡 쳤다.
+ 41 say           vale→vale
+      es Valentina… Vale. Soy Vale.
+ 42 say          yunha→yunha
+      es ¿Vale?
+ 43 say           vale→vale
+      es ¡Sí! Vale, como «vale».
+ 44 narr          narr→narr
+      ko 그녀는 깔깔 웃었다. 나도 웃음이 터졌다. 바르셀로나에서 가장 많이 들은 단어가 사람 이름이었다니. 이제 이 집에서 누가 발레라고 하면, 나는 대답을 해야 하는지 고개를 돌려야 하
+ 45 say           vale→vale
+      es ¿Cómo estás?
+ 46 say          yunha→yunha
+      es Bien… Un poco cansada.
+ 47 narr          narr→narr
+      es cansada.
+      ko 피곤한. 새벽 다섯 시부터 깨어 있던 사람에게 꼭 필요한 단어였다. 앱은 여기에도 작은 글씨를 달아 두었다.
+      ko ‘남자는
+      es cansado.
+      ko 꼬레아나와 꼬레아노처럼, 말끝의 아와 오가 또 나를 여자로 만들었다.
+ 48 say           vale→vale
+      es ¡Normal! El jet lag.
+ 49 narr          narr→narr
+      ko 몬세가 앞치마를 풀었다. 그리고 가방을 어깨에 메며 말했다.
+ 50 say         montse→montse
+      es Vamos, Yuna.
+ 51 say          yunha→yunha
+      es ¿Adónde?
+ 52 narr          narr→narr
+      ko 어제
+      es taxi
+      ko 아저씨에게 배운 말이었다. 이번에는 내가 물었다. 몬세는 대답 대신 내 과자 상자를 톡톡 두드렸다.
+ 53 say         montse→montse
+      es A la calie de tu abuela.
+ 54 narr          narr→narr
+      ko 발레가 머그컵을 들고 끼어들었다.
+ 55 say           vale→vale
+      es ¿La cashe? ¿Qué cashe?
+ 56 say         montse→montse
+      es ¡No es cashe! Calie. Ca-lie.
+ 57 say           vale→vale
+      es ¡Ay, cashe, calle… ¿cuál es la diferencia? ¡Es igualito!
+ 58 narr          narr→narr
+      ko 나중에 알았다. 부에노스아이레스 사람들은 엘엘과 와이를 ‘이’ 소리로 읽지 않는다. 까예는 ‘카셰’, 야베는 ‘샤베’가 된다. 영어의 에스에이치 소리다. 몬세는 발레가 엘엘을 발음
+ 59 narr          narr→narr
+      ko 그라시아의 아침 까예는 좁고 시끄러웠다. 빵집 앞에 줄이 서 있었고, 개를 산책시키는 할아버지들이 서로 큰 소리로 인사를 했다.
+      es bon día, bon día.
+      ko 여기서는 아침 인사의 절반이 카탈루냐어였다. 몬세는 걸음이 빨랐다. 키가 내 어깨만 한데도 나는 거의 뛰듯이 따라가야 했다. 새벽 다섯 시부터 깨어 있던 나는 벌써 운 뽀꼬 깐사다
+ 60 address       narr→narr
+      es Plaça de la Vila de Gràcia.
+ 61 say         montse→montse
+      es Mira. Plaça, en catalán. La plaza, en castellano.
+ 62 narr          narr→narr
+      es mira.
+      ko 봐.
+      es plaza.
+      ko 광장. 까레르와 까예처럼, 여기서는 광장도 이름이 두 개였다. 플라사와 플라자. 표지판에는 언제나 카탈루냐어가 적혀 있었다. 그리고 몬세는 스페인어를 에스빠뇰이라고 하지 않고 까스
+      es plaza
+      ko 한가운데에는 가느다란 탑이 서 있었다. 나는 탑을 가리켰다. 오늘 아침에 배운 마법의 문장이 있었다.
+ 63 say          yunha→yunha
+      es ¿Qué es esto?
+ 64 narr          narr→narr
+      ko 몬세가 손가락을 들어 탑 꼭대기를 가리켰다. 커다란 시계가 달려 있었다. 그리고 내 말을 살짝 고쳐 주었다.
+      ko 가까이 있는 것은
+      es esto
+      ko 조금 떨어져 있는 것은 에소라고.
+ 65 say         montse→montse
+      es ¿Eso? La torre. Y el reloj. En catalán, reyóche.
+ 66 narr          narr→narr
+      ko 레요제. 나는 숨을 멈췄다. 봉투의 주소가 떠올랐다.
+      es Carrer del Reyoyé.
+      ko 레요제와 레요예. 시계와 시계공. 몬세가 내 얼굴을 보고 천천히 고개를 끄덕였다.
+ 67 say         montse→montse
+      es Reyoyé… el señor de los relojes.
+ 68 narr          narr→narr
+      ko 세뇨르는 세뇨라의 남자 짝이었다. 그리고 렐로헤스는 렐로흐가 여러 개라는 뜻이었다. 스페인어는 여러 개가 되면 끝에 에스 또는 이에스가 붙는다. 시계들의 아저씨. 시계공의 거리. 
+ 69 say         montse→montse
+      es Antes, aquí, la calie del Reyoyé.
+ 70 say         montse→montse
+      es Ahora… no.
+ 71 narr          narr→narr
+      es antes.
+      ko 예전에.
+      es ahora.
+      ko 지금. 두 단어 사이에 반세기 가까운 시간이 있었다. 나는 휴대폰 가게의 반짝이는 유리문을 오래 바라보았다. 할머니의 편지가 출발한 곳은 이제 세상에 없었다. 몬세가 내 손을 꼭 
+ 72 say         montse→montse
+      es ¿Bien? ¿Bien, Yuna?
+ 73 say          yunha→yunha
+      es Sí… bien.
+ 74 narr          narr→narr
+      ko 사실 괜찮지 않았다.
+      ko 하지만
+      es bien
+      ko 말고는 아는 말이 없었다. 어쩌면 그게 다행이었다.
+ 75 say         montse→montse
+      es Vamos.
+ 76 narr          narr→narr
+      ko 몬세가 다시 내 손을 잡아끌었다. 오늘만 두 번째 바모스였다. 광장 뒤편, 햇빛이 잘 들지 않는 좁은 골목이었다. 그 끝에 오래된 나무 간판이 매달린 가게가 있었다.
+ 77 address       narr→narr
+      es Serralleria.
+ 78 say         montse→montse
+      es Serralleria, en catalán. Cerrajería, en castellano.
+ 79 narr          narr→narr
+      ko 나는 고개를 갸웃했다. 몬세가 내 과자 상자를 가리키고, 가게 문을 가리켰다.
+ 80 say         montse→montse
+      es Cerrajería… yaves.
+ 81 narr          narr→narr
+      es yaves.
+      ko 야베가 여러 개. 열쇠들의 가게. 열쇠공방이었다. 하지만 문은 잠겨 있었다. 유리문 안쪽에 종이 한 장이 붙어 있었다.
+ 82 address       narr→narr
+      es Tancat per vacances.
+ 83 say         montse→montse
+      es Cerrado por vacaciones. Agosto. Hoy, no.
+ 84 narr          narr→narr
+      es cerrado.
+      ko 닫힌. 바까시오네스는 앱을 열지 않아도 알 것 같았다. 휴가. 팔월의 바르셀로나에서는 동네 가게들이 몇 주씩 문을 닫는다고 했다.
+      es hoy.
+      ko 오늘. 오늘은 안 된다는 뜻이었다. 시계공의 거리는 안떼스에 사라졌고, 열쇠공방은
+      es hoy
+      ko 닫혀 있었다. 나는 실망한 채 돌아서려다가, 진열창에 눈이 멈췄다.
+ 85 narr          narr→narr
+      ko 진열창 안에는 오래된 열쇠들이 빨간 벨벳 위에 줄지어 놓여 있었다. 녹슨 것, 반짝이는 것, 손바닥만큼 큰 것. 그리고 맨 아랫줄 구석에, 손가락만 한 열쇠 하나. 손잡이에 작은 
+ 86 say         montse→montse
+      es Marc…
+ 87 narr          narr→narr
+      ko 나는 돌아보았다. 몬세는 열쇠가 아니라 가게 위층의 닫힌 창문을 보고 있었다.
+2장: 조각 87개, 토막 140개
+
+
+######## 3장 원고 (../src/ch03.txt) — 줄 번호: 내용 ########
+
+1: # 3 | ¿Cuánto es? | 쿠안토 에스
+3: 셋째 날 아침, 몬세가 식탁 위에 종이 한 장과 지폐 한 장을 올려놓았다.
+5: @montse —El {mercado|메르*카*도}. Tú sola. :: 시장. 너 혼자.
+7: @yunha —¿Yo? ¿Sola?
+9: @montse —Así aprendes. :: 그래야 배우지.
+11: 몬세는 그 말만 하고 커피를 마셨다. 다정한 사람이지만 봐주는 사람은 아니었다. 나는 종이를 집어 들었다. 몬세의 글씨는 크고 둥글었다.
+13: @letter
+14: 1 kg tomates
+15: 4 melocotones
+16: 200 g queso
+17: @end
+19: tomates는 알았다. 어제 아침의 pan con tomate. 나머지는 앱에 물어보았다. melocotones는 복숭아, queso는 치즈였다. 숫자는 다행히 어느 나라 말로 써도 숫자였다. 문제는 그 숫자를 소리 내어 말하는 일이었다.
+21: 지폐에는 20이라고 적혀 있었다. {veinte|*베인*테} euros. 나는 손바닥에 적었다. veinte, 20.
+23: ##
+25: Mercat de la Llibertat는 하숙집에서 걸어서 5분 거리였다. 광장 한가운데, 가느다란 쇠기둥이 철 지붕을 받치고 있는 오래된 건물이었다. 지붕 아래로 아침 햇빛이 비스듬히 들어왔다. 8월이라 셔터를 내린 가게도 몇 개 있었지만, 열린 가게 앞에는 장바구니를 든 할머니들이 줄을 서 있었다.
+27: 시장 안은 색깔로 시끄러웠다. 빨간 토마토, 노란 복숭아, 보라색 가지, 천장에 매달린 햄. 그리고 소리로도 시끄러웠다. 상인들은 카탈루냐어와 스페인어를 섞어 가며 손님을 불렀다.
+29: 과일 가게 앞에 서자 앞치마를 두른 아주머니가 나를 보며 웃었다.
+31: @frutera —Hola, {guapa|*구아*파}. ¿{Qué te pongo|*케* 테 *퐁*고}? :: 안녕, 예쁜 아가씨. 뭘 드릴까?
+33: guapa. 예쁜 사람. 시장에서는 여자 손님을 다 guapa라고 부른다고 앱이 알려 주었다. 그리고 qué te pongo. 직역하면 ‘너에게 뭘 놓아 줄까’. 스페인 시장에서는 이렇게 묻는다고 했다. 나는 앱에서 찾아 둔 말을 꺼냈다.
+35: @yunha —{Quiero|*키에*로}… tomates.
+37: quiero. 나는 원한다. 이 말 하나면 시장에서 굶지는 않을 것이다.
+39: @frutera —¿{Cuántos|*쿠안*토스}? :: 몇 개? 얼마나?
+41: @yunha —Un {kilo|*킬*로}.
+43: 아주머니가 토마토를 저울에 담았다. 빨간 숫자가 깜빡였다. 1,020. 아주머니가 하나를 빼려다가 그냥 두며 윙크했다.
+45: @frutera —¿{Algo más|*알*고 *마*스}? :: 또 필요한 거?
+47: algo más. 뭔가 더. 나는 종이를 내밀며 두 번째 줄을 짚었다. 너무 긴 단어라 소리 내어 읽을 자신이 없었다.
+49: @frutera —¡Ah, {melocotones|멜로코*토*네스}! ¿Cuántos? :: 아, 복숭아! 몇 개?
+51: 아주머니가 내 대신 소리 내어 읽어 주었다. melocotones. 멜로코토네스. 나는 손가락 네 개를 펴 보였다. 아니, 말로 해야 했다. 숫자는 어젯밤 수첩에 1부터 10까지 적어 두었다. {uno|*우*노}, {dos|*도*스}, tres…
+53: @yunha —{Cuatro|*쿠아*트로}.
+55: @frutera —Cuatro melocotones. ¿Algo más?
+57: @yunha —No. {Nada más|*나*다 *마*스}. ¿{Cuánto es|*쿠안*토 *에*스}?
+59: cuánto es. 얼마예요. 시장에서 가장 중요한 문장이었다.
+61: @frutera —Son cuatro con {cincuenta|_싱_*쿠엔*타}. :: 4유로 50센트예요.
+63: cuatro는 알아들었다. 그런데 그다음이 문제였다. cincuenta. 아주머니가 저울 화면을 내 쪽으로 돌려 주었다. 4,50 €. 쉼표 뒤의 50이 cincuenta였다. 나는 veinte euros를 내밀었고, 아주머니는 거스름돈을 손바닥에 하나씩 세어 올려 주었다. 그리고 멜론 한 조각을 덤으로 내 입에 넣어 주었다.
+65: @frutera —¡Adéu, guapa! :: 잘 가요, 아가씨!
+67: adéu. 그건 처음 듣는 말이었지만, 손 흔드는 모양새가 adiós였다. 카탈루냐어의 adiós.
+69: ##
+71: 치즈 가게 앞에는 사람들이 모여 있었다. 그런데 줄이 없었다. 다들 그냥 서 있었다. 누가 먼저인지 어떻게 아는 걸까. 내가 어정쩡하게 서 있자 옆의 할머니가 내 팔을 톡 쳤다.
+73: @senyora —Pregunta: «¿{Quién es el último|*키엔* *에*스 엘 *울*티모}?» :: ‘누가 마지막이에요?’ 하고 물어봐요.
+75: 할머니가 손으로 입 모양을 만들며 천천히 다시 말해 주었다. quién es el último. 누가 마지막인가요. 스페인 시장에서는 줄을 서지 않는다. 대신 도착하면 누가 마지막인지 묻고, 그 사람 다음 차례가 된다. 보이지 않는 줄이었다.
+77: @yunha —¿Quién es el último?
+79: 사람들 사이에서 손 하나가 올라갔다.
+81: @marc —{Yo|*요*}. :: 나요.
+83: 키가 큰 남자였다. 짧은 수염, 낡은 회색 티셔츠, 손에는 천 장바구니. 그는 나를 한 번 쳐다보고는 다시 앞을 보았다. 그게 끝이었다. yo. 나. 나는 그 사람의 등을 기억해 두었다. 저 등 다음이 내 차례였다.
+85: 잠시 뒤 아이를 안은 여자가 와서 물었다.
+87: @mujer —¿Quién es el último?
+89: @yunha —Yo.
+91: 내 첫 번째 yo였다. 보이지 않는 줄에 내 자리가 생겼다.
+93: 키 큰 남자의 차례가 되었다. 그는 치즈 가게 주인과 카탈루냐어로 짧게 몇 마디를 주고받았다. 주인을 Jaume라고 불렀다. 단골인 모양이었다. 그가 계산을 하는 동안 내 차례가 왔다.
+95: @jaume —Hola, guapa. ¿Qué te pongo? :: 안녕, 아가씨. 뭘 드릴까?
+97: @yunha —{Queso|*케*소}… por favor.
+99: @jaume —¿Qué queso? ¿Cuánto? :: 무슨 치즈? 얼마나?
+101: 나는 종이를 보았다. 200 g queso. 200을 뭐라고 하는지 몰랐다. 수첩에는 10까지만 적었다. 나는 손가락 두 개를 펴 보였다. 주인이 고개를 갸웃했다.
+103: @jaume —¿Dos kilos? :: 2킬로?
+105: @yunha —¡No, no! Un poco…
+107: @jaume —¿Cien gramos? ¿Doscientos? :: 100그램? 200그램?
+109: 뒤에서 누가 한숨을 쉬었다. 얼굴이 뜨거워졌다. 그때 계산을 마친 키 큰 남자가 내 손의 종이를 힐끗 보았다. 그리고 주인에게 무뚝뚝하게 말했다.
+111: @marc —Dos-cents grams, Jaume. Del de sempre. :: (카탈루냐어) 200그램, 자우메. 늘 그거.
+113: 주인이 고개를 끄덕이고 치즈를 자르기 시작했다. 남자가 나를 내려다보았다. 그리고 아주 천천히, 한 마디씩 끊어서 말했다.
+115: @marc —{Doscientos|도스*_시_엔*토스}. Dos… {cien|*_시_엔*}. Doscientos. :: 200. 2… 100. 200.
+117: dos와 cien. 둘과 백. 둘이 붙어서 이백. 나는 따라 했다.
+119: @yunha —Doscientos {gramos|*그라*모스}.
+121: @marc —Eso. :: 그래.
+123: 그는 고개를 한 번 끄덕였다. 그게 그의 칭찬인 것 같았다. 나는 종이의 200 g 옆에 작게 적었다. doscientos gramos.
+125: @yunha —¿Cuánto es?
+127: @jaume —{Cinco|*_싱_*코} con cincuenta.
+129: cinco. 다섯. cincuenta. 오늘 아침에 배운 그 50. 이번에는 화면을 보지 않고도 알았다. 5유로 50센트. 나는 돈을 내고, 이번에는 누가 시키지 않았는데도 말했다.
+131: @yunha —Gracias. ¡Adéu!
+133: 주인이 껄껄 웃었다. 그런데 키 큰 남자가 가지 않고 서 있었다. 그는 내 손의 종이를 다시 보고 있었다.
+135: @marc —Esta letra… es de la Montse. :: 이 글씨… 몬세 거네.
+137: letra는 글씨였다. 그는 종이의 글씨만 보고 몬세가 쓴 것인 줄 알았다.
+139: @yunha —¿Montse? ¿Sí?
+141: @marc —Es mi {tía|*티*아}. Bueno… tía abuela. :: 우리 고모예요. 그러니까… 고모할머니.
+143: tía. 고모, 이모. abuela를 붙이면 할머니뻘의 고모. 몬세에게 이런 조카손자가 있었다니. 나는 스페인어로 자기소개를 하는 법을 안다. 이틀 동안 연습했다.
+145: @yunha —Me llamo Yunha. Soy coreana.
+147: @marc —{Ya|*야*}. :: 알아요.
+149: ya. 이미, 벌써. 그러니까 ‘알아요’. 그는 웃지도 않았다. 이 동네에서 몬세의 하숙집에 한국 여자가 왔다는 소식은 나보다 먼저 시장에 와 있었던 모양이었다.
+151: @marc —Marc.
+153: 그는 자기 이름만 말했다. 마르크. 어제 열쇠공방 앞에서 몬세가 중얼거린 그 이름이었다. 내 심장이 빨라졌다. 나는 가방에서 할머니의 llave를 꺼냈다. 이제는 어디를 가든 들고 다녔다.
+155: @yunha —Marc… ¿Qué es esto?
+157: 그는 열쇠를 받아 들었다. 손바닥 위에서 한 번 뒤집어 보았다. 꽃이 새겨진 손잡이를 엄지로 쓸어 보았다. 오래, 아주 오래 보았다. 그리고 내 손에 돌려주며 말했다.
+159: @marc —Una llave. :: 열쇠네요.
+161: 농담인지 아닌지 알 수 없는 얼굴이었다.
+163: @yunha —No… ¿De quién?
+165: @marc —{No sé|*노* *세*}. :: 몰라요.
+167: no sé. 몰라요. 그는 천 장바구니를 어깨에 메고 시장 밖으로 걸어 나갔다. 돌아보지 않았다.
+169: ##
+171: 하숙집에 돌아오자 몬세가 장바구니를 받아 들었다. 토마토, 복숭아, 치즈. 그리고 내가 내민 거스름돈을 손바닥 위에서 하나씩 셌다.
+173: @montse —Veinte… menos cuatro cincuenta… menos cinco cincuenta… {Diez|*디에*_스_}. Molt bé, nena. :: 20에서… 4.50 빼고… 5.50 빼고… 10. 잘했어, 아가씨.
+175: diez. 열. 20에서 10을 썼으니 10이 남았다. 오늘 하루에 나는 숫자를 열 개쯤 배웠다. 그리고 이름 하나를.
+177: @yunha —Montse… Marc.
+179: 몬세의 손이 멈췄다.
+181: @montse —¿Marc? ¿En el mercado? :: 마르크? 시장에서?
+183: @yunha —Sí. «Una llave». «No sé».
+185: 내가 그의 무표정을 흉내 내자, 몬세는 웃음인지 한숨인지 모를 소리를 냈다.
+187: @montse —Ay, este chico… :: 아이고, 이 녀석…
+189: 몬세는 그 뒤로 아무 말도 하지 않았다. 대신 복숭아를 씻어 내 앞에 놓아 주었다. 할 말이 없을 때 몬세는 음식을 내놓는다는 것을 나는 알아 가고 있었다.
+191: 방에 돌아와 오늘의 단어를 수첩에 옮겨 적다가, 나는 펜을 멈췄다. 시장에서는 너무 정신이 없어서 지나쳤던 것이 하나 있었다. 마르크가 열쇠를 받아 들 때, 그의 손목에서 보았던 것.
+193: 낡은 가죽 줄의 손목시계. 그 시계의 태엽 꼭지에, 아주 작은 꽃이 새겨져 있었다.
+
+---- 3장 말투 메모 (ch03.tsv) ----
+# 3장 말투 지시(11-10). 열: 조각 앞머리 → 지시(영어, 짧게). @scene 행은 장면 설명(장면 끝까지 모든 요청에 붙는다).
+@scene 셋째 날 아침	At breakfast on Yuna's third day, Montse puts a shopping list and a twenty-euro note on the table and sends her to the market alone, so that she will learn. Montse is kind but does not go easy on her.
+El mercado. Tú sola.	simple and firm, handing over the list
+¿Yo? ¿Sola?	surprised, a little alarmed: me, alone?
+Así aprendes.	matter-of-fact, kind
+@scene Mercat de la Llibertat는	At the Mercat de la Llibertat, a friendly fruit seller calls Yuna "guapa" and asks "¿qué te pongo?" (what can I get you). Yuna shops with "quiero" and the numbers she wrote down the night before; the seller reads the long word "melocotones" aloud for her, and Yuna learns "cuánto es" and "cincuenta". Busy and warm, a small victory.
+Quiero… tomates.	careful, a beginner, trying the new word
+¿Cuántos?	asking how many
+Un kilo.	careful, a beginner
+¿Algo más?	friendly: anything else?
+¡Ah, melocotones! ¿Cuántos?	reading the long word aloud for her, helpfully
+Cuatro.	careful, saying a number she memorized
+No. Nada más. ¿Cuánto es?	careful, a beginner, proud of the question
+Son cuatro con cincuenta.	giving the price, clear
+¡Adéu, guapa!	a friendly goodbye in Catalan
+@scene 치즈 가게 앞에는	At the cheese stall there is no queue; an old woman teaches Yuna to ask "¿Quién es el último?" (who's last?) to find her place. A tall, unsmiling man, Marc, answers "Yo". Yuna can't say "200 grams"; Marc orders for her in Catalan, then teaches her "doscientos" (dos + cien) word by word. He recognizes Montse's handwriting on her list, says Montse is his great-aunt, looks a long time at Yuna's grandmother's key, and gives nothing away. Marc is dry and curt; Yuna is curious and flustered.
+Pregunta: «¿Quién es el último?»	helpful, slow, teaching the phrase to a foreigner
+Queso… por favor.	careful, a beginner
+¿Qué queso? ¿Cuánto?	busy but friendly, asking
+¿Dos kilos?	puzzled, checking: two kilos?
+¡No, no! Un poco…	flustered, embarrassed
+¿Cien gramos? ¿Doscientos?	guessing, patient
+Dos-cents grams, Jaume.	curt, in Catalan, to the seller
+Doscientos. Dos… cien.	teaching the number slowly, word by word, dry; stress "dos" and "cien"
+Doscientos gramos.	repeating the number she just learned, careful
+Eso.	a curt nod: that's it
+Cinco con cincuenta.	giving the price
+Gracias. ¡Adéu!	pleased with herself, trying the Catalan goodbye
+Esta letra… es de la Montse.	recognizing the handwriting, flat
+¿Montse? ¿Sí?	surprised, asking
+Es mi tía. Bueno… tía abuela.	plain, correcting himself
+Me llamo Yunha. Soy coreana.	a practised introduction, careful
+Ya.	dry: I know already
+Marc.	just his name, curt
+Marc… ¿Qué es esto?	holding out the key, heart racing, hopeful
+Una llave.	flat; impossible to tell whether he is joking
+No… ¿De quién?	pressing, curious, a beginner
+No sé.	curt, closing the subject
+@scene 하숙집에 돌아오자	Back at the boarding house, Montse counts Yuna's change and praises her. When Yuna mentions meeting Marc and imitates his deadpan "Una llave", "No sé", Montse makes a sound between a laugh and a sigh and says no more. The scene ends with Yuna remembering a tiny flower on Marc's watch. Warm, then quietly mysterious.
+Veinte… menos cuatro cincuenta	counting the change aloud, then pleased
+Montse… Marc.	tentative, hesitant, mentioning the name
+¿Marc? ¿En el mercado?	stopping short, surprised
+Sí. «Una llave». «No sé».	imitating Marc's flat, deadpan voice
+Ay, este chico…	half a laugh, half a sigh
+방에 돌아와 오늘의 단어를	quiet, then a slow realization
+
+
+######## 3장 토막 (실제로 읽히는 글. ko=한국어 서술 목소리, es=스페인어 목소리) ########
+1 title         narr→narr
+      ko 삼 장.
+      es ¿Cuánto es?
+  2 narr          narr→narr
+      ko 셋째 날 아침, 몬세가 식탁 위에 종이 한 장과 지폐 한 장을 올려놓았다.
+  3 say         montse→montse
+      es El mercado. Tú sola.
+  4 say          yunha→yunha
+      es ¿Yo? ¿Sola?
+  5 say         montse→montse
+      es Así aprendes.
+  6 narr          narr→narr
+      ko 몬세는 그 말만 하고 커피를 마셨다. 다정한 사람이지만 봐주는 사람은 아니었다. 나는 종이를 집어 들었다. 몬세의 글씨는 크고 둥글었다.
+  7 letter        narr→narr
+      ko 일 킬로
+      es tomates.
+      ko 네 개
+      es melocotones.
+      ko 이백 그램
+      es queso.
+  8 narr          narr→narr
+      ko 또마떼스는 알았다.
+      ko 어제 아침의
+      es pan con tomate.
+      ko 나머지는 앱에 물어보았다. 멜로꼬또네스는 복숭아, 께소는 치즈였다. 숫자는 다행히 어느 나라 말로 써도 숫자였다. 문제는 그 숫자를 소리 내어 말하는 일이었다. 지폐에는 이십이라고
+  9 narr          narr→narr
+      ko 메르캇. 데. 라. 리베르탓은 하숙집에서 걸어서 오 분 거리였다. 광장 한가운데, 가느다란 쇠기둥이 철 지붕을 받치고 있는 오래된 건물이었다. 지붕 아래로 아침 햇빛이 비스듬히 들
+ 10 say        frutera→frutera
+      es Hola, guapa. ¿Qué te pongo?
+ 11 narr          narr→narr
+      es guapa.
+      ko 예쁜 사람이라는 말이었다. 시장에서는 여자 손님을 다 구아빠라고 부른다고 앱이 알려 주었다.
+      ko 그리고
+      es qué te pongo.
+      ko 직역하면 너에게 뭘 놓아 줄까라는 말이었다. 스페인 시장에서는 이렇게 묻는다고 했다. 나는 앱에서 찾아 둔 말을 꺼냈다.
+ 12 say          yunha→yunha
+      es Quiero… tomates.
+ 13 narr          narr→narr
+      es quiero.
+      ko 나는 원한다라는 말이었다. 이 말 하나면 시장에서 굼찌는 않을 것이다.
+ 14 say        frutera→frutera
+      es ¿Cuántos?
+ 15 say          yunha→yunha
+      es Un kilo.
+ 16 narr          narr→narr
+      ko 아주머니가 토마토를 저울에 담았다. 빨간 숫자가 깜빡였다. 천이십 그램. 아주머니가 하나를 빼려다가 그냥 두며 윙크했다.
+ 17 say        frutera→frutera
+      es ¿Algo más?
+ 18 narr          narr→narr
+      es algo más.
+      ko 뭔가 더 필요한 건 없어요?라는 말이었다. 나는 종이를 내밀며 두 번째 줄을 짚었다. 너무 긴 단어라, 소리 내어 읽을 자신이 없었다.
+ 19 say        frutera→frutera
+      es ¡Ah, melocotones! ¿Cuántos?
+ 20 narr          narr→narr
+      ko 아주머니가 내 대신 소리 내어 읽어 주었다.
+      es melocotones.
+      ko 멜로코토네스. 나는 손가락 네 개를 펴 보였다. 아니, 말로 해야 했다. 숫자는 어젯밤 수첩에 일부터 십까지 적어 두었다.
+      es uno, dos, tres…
+ 21 say          yunha→yunha
+      es Cuatro.
+ 22 say        frutera→frutera
+      es Cuatro melocotones. ¿Algo más?
+ 23 say          yunha→yunha
+      es No. Nada más. ¿Cuánto es?
+ 24 narr          narr→narr
+      es cuánto es.
+      ko 얼마예요?라는 말이었다. 시장에서 가장 중요한 문장이었다.
+ 25 say        frutera→frutera
+      es Son cuatro con cincuenta.
+ 26 narr          narr→narr
+      ko 꾸아뜨로는 알아들었다. 그런데 그다음이 문제였다.
+      es cincuenta.
+      ko 아주머니가 저울 화면을 내 쪽으로 돌려 주었다. 사 유로 오십. 쉼표 뒤의 오십이 신꾸엔따였다. 나는 베인떼 유로스를 내밀었고, 아주머니는 거스름돈을 손바닥에 하나씩 세어 올려 주
+ 27 say        frutera→frutera
+      es ¡Adéu, guapa!
+ 28 narr          narr→narr
+      es adéu.
+      ko 그건 처음 듣는 말이었지만, 손 흔드는 모양새가 아디오스였다.
+      ko 카탈루냐어의
+      es adiós.
+ 29 narr          narr→narr
+      ko 치즈 가게 앞에는 사람들이 모여 있었다. 그런데 줄이 없었다. 다들 그냥 서 있었다. 누가 먼저인지 어떻게 아는 걸까. 내가 어정쩡하게 서 있자 옆의 할머니가 내 팔을 톡 쳤다.
+ 30 say        senyora→senyora
+      es Pregunta: «¿Quién es el último?
+ 31 narr          narr→narr
+      es pregunta.
+      ko 물어봐요라는 말이었다. 할머니가 손으로 입 모양을 만들며 천천히 다시 말해 주었다.
+      es quién es el último.
+      ko 누가 마지막이에요?라는 말이었다. 스페인 시장에서는 줄을 서지 않는다. 대신 도착하면 누가 마지막인지 묻고, 그 사람 다음 차례가 된다. 보이지 않는 줄이었다.
+ 32 say          yunha→yunha
+      es ¿Quién es el último?
+ 33 narr          narr→narr
+      ko 사람들 사이에서 손 하나가 올라갔다.
+ 34 say           marc→marc
+      es Yo.
+ 35 narr          narr→narr
+      ko 키가 큰 남자였다. 짧은 수염, 낡은 회색 티셔츠, 손에는 천 장바구니. 그는 나를 한 번 쳐다보고는 다시 앞을 보았다. 그게 끝이었다.
+      es yo.
+      ko 나요라는 말이었다. 나는 그 사람의 등을 기억해 두었다. 저 등 다음이 내 차례였다. 잠시 뒤 아이를 안은 여자가 와서 물었다.
+ 36 say          mujer→mujer
+      es ¿Quién es el último?
+ 37 say          yunha→yunha
+      es Yo.
+ 38 narr          narr→narr
+      ko 내 첫 번째 요였다. 보이지 않는 줄에 내 자리가 생겼다. 키 큰 남자의 차례가 되었다. 그는 치즈 가게 주인과 카탈루냐어로 짧게 몇 마디를 주고받았다. 주인을 자우메라고 불렀다.
+ 39 say          jaume→jaume
+      es Hola, guapa. ¿Qué te pongo?
+ 40 say          yunha→yunha
+      es Queso… por favor.
+ 41 say          jaume→jaume
+      es ¿Qué queso? ¿Cuánto?
+ 42 narr          narr→narr
+      ko 나는 종이를 보았다. 이백 그램 께소. 이백을 뭐라고 하는지 몰랐다. 수첩에는 십까지만 적었다. 나는 손가락 두 개를 펴 보였다. 주인이 고개를 갸웃했다.
+ 43 say          jaume→jaume
+      es ¿Dos kilos?
+ 44 say          yunha→yunha
+      es ¡No, no! Un poco…
+ 45 say          jaume→jaume
+      es ¿Cien gramos? ¿Doscientos?
+ 46 narr          narr→narr
+      ko 뒤에서 누가 한숨을 쉬었다. 얼굴이 뜨거워졌다. 그때 계산을 마친 키 큰 남자가 내 손의 종이를 힐끗 보았다. 그리고 주인에게 무뚝뚝하게 말했다.
+ 47 say           marc→marc
+      es Dos-cents grams, Jaume. Del de sempre.
+ 48 narr          narr→narr
+      ko 주인이 고개를 끄덕이고 치즈를 자르기 시작했다. 남자가 나를 내려다보았다. 그리고 아주 천천히, 한 마디씩 끊어서 말했다.
+ 49 say           marc→marc
+      es Doscientos. Dos… cien. Doscientos.
+ 50 narr          narr→narr
+      ko 도스와 시엔. 둘과 백이라는 말이었다. 둘이 붙어서 이백. 나는 따라 했다.
+ 51 say          yunha→yunha
+      es Doscientos gramos.
+ 52 say           marc→marc
+      es Eso.
+ 53 narr          narr→narr
+      ko 그는 고개를 한 번 끄덕였다. 그게 그의 칭찬인 것 같았다. 나는 종이의 이백 그램 옆에 작게 적었다.
+      es doscientos gramos.
+ 54 say          yunha→yunha
+      es ¿Cuánto es?
+ 55 say          jaume→jaume
+      es Cinco con cincuenta.
+ 56 narr          narr→narr
+      es cinco.
+      ko 다섯이라는 말이었다.
+      es cincuenta.
+      ko 오늘 아침에 배운 그 오십이었다. 이번에는 화면을 보지 않고도 알았다. 오 유로 오십 센트. 나는 돈을 내고, 이번에는 누가 시키지 않았는데도 말했다.
+ 57 say          yunha→yunha
+      es Gracias. ¡Adéu!
+ 58 narr          narr→narr
+      ko 주인이 껄껄 웃었다. 그런데 키 큰 남자가 가지 않고 서 있었다. 그는 내 손의 종이를 다시 보고 있었다.
+ 59 say           marc→marc
+      es Esta letra… es de la Montse.
+ 60 narr          narr→narr
+      ko 레뜨라는 글씨였다. 그는 종이의 글씨만 보고 몬세가 쓴 것인 줄 알았다.
+ 61 say          yunha→yunha
+      es ¿Montse? ¿Sí?
+ 62 say           marc→marc
+      es Es mi tía. Bueno… tía abuela.
+ 63 narr          narr→narr
+      es tía.
+      ko 고모, 이모라는 뜻이었다. 아부엘라를 붙이면 할머니뻘의 고모라는 뜻이었다. 몬세에게 이런 조카손자가 있었다니. 나는 스페인어로 자기소개를 하는 법을 안다. 이틀 동안 연습했다.
+ 64 say          yunha→yunha
+      es Me llamo Yunha. Soy coreana.
+ 65 say           marc→marc
+      es Ya.
+ 66 narr          narr→narr
+      es ya.
+      ko 이미, 벌써라는 뜻이었다. 그러니까 알아요라는 말이었다. 그는 웃지도 않았다. 이 동네에서 몬세의 하숙집에 한국 여자가 왔다는 소식은 나보다 먼저 시장에 와 있었던 모양이었다.
+ 67 say           marc→marc
+      es Marc.
+ 68 narr          narr→narr
+      ko 그는 자기 이름만 말했다. 마르크. 어제 열쇠공방 앞에서 몬세가 중얼거린 그 이름이었다. 내 심장이 빨라졌다. 나는 가방에서 할머니의 야베를 꺼냈다. 이제는 어디를 가든 들고 다녔
+ 69 say          yunha→yunha
+      es Marc… ¿Qué es esto?
+ 70 narr          narr→narr
+      ko 그는 열쇠를 받아 들었다. 손바닥 위에서 한 번 뒤집어 보았다. 꽃이 새겨진 손잡이를 엄지로 쓸어 보았다. 오래, 아주 오래 보았다. 그리고 내 손에 돌려주며 말했다.
+ 71 say           marc→marc
+      es Una yave.
+ 72 narr          narr→narr
+      ko 농담인지 아닌지 알 수 없는 얼굴이었다.
+ 73 say          yunha→yunha
+      es No… ¿de quién?
+ 74 say           marc→marc
+      es No sé.
+ 75 narr          narr→narr
+      es no sé.
+      ko 몰라요라는 말이었다. 그는 천 장바구니를 어깨에 메고 시장 밖으로 걸어 나갔다. 돌아보지 않았다.
+ 76 narr          narr→narr
+      ko 하숙집에 돌아오자 몬세가 장바구니를 받아 들었다. 토마토, 복숭아, 치즈. 그리고 내가 내민 거스름돈을 손바닥 위에서 하나씩 셌다.
+ 77 say         montse→montse
+      es Veinte… menos cuatro cincuenta… menos cinco cincuenta… Diez. Molt bé, nena.
+ 78 narr          narr→narr
+      es diez.
+      ko 열이라는 말이었다. 이십에서 십을 썼으니 십이 남았다. 오늘 하루에 나는 숫자를 열 개쯤 배웠다. 그리고 이름 하나를 더 배웠다.
+ 79 say          yunha→yunha
+      es Montse… ¿Marc?
+ 80 narr          narr→narr
+      ko 몬세의 손이 멈췄다.
+ 81 say         montse→montse
+      es ¿Marc? ¿En el mercado?
+ 82 say          yunha→yunha
+      es Sí. «Una yave». «No sé».
+ 83 narr          narr→narr
+      ko 내가 그의 무표정을 흉내 내자, 몬세는 웃음인지 한숨인지 모를 소리를 냈다.
+ 84 say         montse→montse
+      es Ay, este chico…
+ 85 narr          narr→narr
+      ko 몬세는 그 뒤로 아무 말도 하지 않았다. 대신 복숭아를 씻어 내 앞에 놓아 주었다. 할 말이 없을 때 몬세는 음식을 내놓는다는 것을 나는 알아 가고 있었다.
+ 86 narr          narr→narr
+      ko 방에 돌아와 오늘의 단어를 수첩에 옮겨 적다가, 나는 펜을 멈췄다. 시장에서는 너무 정신이 없어서 지나쳤던 것이 하나 있었다. 마르크가 열쇠를 받아 들 때, 그의 손목에서 보았던 
+3장: 조각 86개, 토막 123개
+
+
+######## 4장 원고 (../src/ch04.txt) — 줄 번호: 내용 ########
+
+1: # 4 | Todo recto | 토도 렉토
+3: 일요일 아침, Vale가 내 방문을 두드렸다. 카페가 쉬는 날이라고 했다.
+5: @vale —¡Yuna! Hoy, turismo. Vos y yo. ¡Dale! :: 유나! 오늘은 관광이야. 너랑 나. 가자!
+7: @yunha —¿Dale?
+9: @vale —Dale… es «vale», en Argentina. :: dale는… 아르헨티나의 vale야.
+11: Vale가 vale 대신 dale라고 했다. 이 집에서는 오케이 한마디도 사람마다 달랐다. 부엌에서 몬세가 고개를 내밀었다.
+13: @montse —¿Turismo? Muy bien. Pero, Vale… despacio con Yuna. :: 관광? 좋지. 그런데 발레… 유나랑 다닐 땐 천천히.
+15: despacio는 천천히라는 말이었다. 몬세는 Vale를 아는 사람이었다.
+17: ##
+19: Gràcia에서 가장 가까운 {metro|*메*트로}역은 Fontana였다. 땅속으로 내려가는 계단 입구에 빨간 마름모 간판이 붙어 있었다. 안으로 들어가자 표 사는 기계가 줄지어 서 있었다. 화면에 언어를 고르는 버튼들이 떠 있었다. 카탈루냐어, 스페인어, 영어…
+21: 나는 영어를 누르려다 손가락을 멈췄다. 스페인어를 배우는 중이니까, 표 한 장도 스페인어로 사 보자. 나는 스페인어를 눌렀다.
+23: @vale —¿Qué querés? Un {billete|비*예*테}. :: 뭐 살 거야? 표 한 장.
+25: querés는 시장에서 배운 quiero와 닮아 있었다. 뭘 원하냐는 말. Vale가 하면 끝이 조금 달라질 뿐이었다. billete는 표라는 말이었다. 표 한 장. 거기에 공항에서 처음 배운 말을 붙이면 됐다. 나는 기계 앞에서 작게 소리 내어 말했다.
+27: @yunha —Un billete, por favor.
+29: 기계는 대답하지 않았다. 대신 표 한 장을 뱉어 냈다. 나는 그 표를 보란 듯이 들어 보였다. Vale가 웃었다.
+31: 벽에는 노선도가 있었다. 선마다 색이 달랐다. 초록색 선 위에 Fontana가 있었고, 그 아래로 역 이름이 이어졌다. Diagonal, Passeig de Gràcia, Catalunya…
+33: @vale —La {línea|*리*네아} tres. La verde. Fontana, Diagonal… y Passeig de Gràcia. Dos {estaciones|에스타*_시_오*네스}. :: 3호선. 초록색. 폰타나, 디아고날… 그리고 파세치 데 그라시아. 두 정거장.
+35: línea는 선, 노선이라는 말이었다. estación은 역. 여러 개면 estaciones였다. Vale는 손가락 두 개를 펴 보였다. dos. 그건 이제 안다.
+37: 열차 안에서 안내 방송이 나왔다. 카탈루냐어였다.
+39: @megafonia —Pròxima estació: Diagonal. :: (카탈루냐어) 다음 역은 디아고날입니다.
+41: 앞부분은 알아듣지 못했다. pròxima는 다음이라는 말이라고, 나중에 Vale가 알려 주었다. 그런데 estació는 방금 Vale에게 배운 estación처럼 들렸다. 끝의 Diagonal도 들렸다. 역 이름만은 어느 말로 해도 역 이름이었다. 사흘 전이라면 그것도 그냥 소음이었을 것이다.
+43: ##
+45: Passeig de Gràcia역에서 계단을 올라오자 세상이 갑자기 넓어졌다. 그라시아의 좁은 calle와는 전혀 다른 길이었다. 넓은 인도, 커다란 가로수, 반짝이는 상점들. 길은 사람들로 가득했고, 나는 그 사이에서 떠밀리듯 걸었다.
+47: @vale —¡Mirá! :: 봐봐!
+49: Vale가 길 건너편을 가리켰다. 똑같은 말을 몬세는 이렇게 말했다. mira. 앞을 세게. Vale는 mirá. 끝을 세게. 이것도 아르헨티나식이라고 했다.
+51: 길 건너편에 이상한 건물이 서 있었다. 벽은 물결처럼 휘어 있었고, 파랗고 초록빛인 조각들이 햇빛에 반짝였다. 발코니는 가면처럼 생겼고, 창틀을 받친 기둥은 뼈처럼 보였다. 지붕은 거대한 용의 등처럼 비늘이 덮여 있었다.
+53: @vale —La Casa Batlló. De Gaudí. ¿Te gusta? :: 카사 바요. 가우디 거야. 마음에 들어?
+55: @yunha —¡Muy {bonita|보*니*타}! :: 아주 예뻐!
+57: bonita는 예쁘다는 말이었다. casa가 여성 낱말이니까 bonita. 남성 낱말이라면 bonito였을 것이다. 나는 이제 말끝의 a와 o를 따지는 사람이 되어 있었다.
+59: 건물 앞에는 긴 줄이 서 있었다. 표를 든 관광객들이 휴대폰을 높이 들고 사진을 찍었다.
+61: @vale —{Hay|*아*이} mucha {gente|*헨*테}. :: 사람이 많다.
+63: hay는 무엇무엇이 있다는 말이고, mucha gente는 사람들이 많다는 말이었다. Vale는 줄을 보며 한숨을 쉬었다.
+65: @vale —Hoy, no. Otro día. Vamos a La Pedrera. :: 오늘은 말고. 다른 날 하자. 라 페드레라로 가자.
+67: hoy, no는 오늘은 말고, otro día는 다른 날이라는 말이었다. 대신 La Pedrera로 가자고 했다.
+69: ##
+71: 우리는 Passeig de Gràcia를 따라 위쪽으로 걸었다. 가로등 하나하나에도 무늬가 있었고, 육각형 보도블록에는 불가사리와 소용돌이 같은 바다 무늬가 찍혀 있었다. Vale는 걸으면서 쉬지 않고 말했다. 몇 마디만 알아들었고, 나머지는 웃음으로 때웠다.
+73: 몇 블록을 걷자 모퉁이에 또 하나의 이상한 건물이 나타났다. 이번에는 색이 없었다. 하얀 돌로 된 벽 전체가 파도처럼 일렁였다. 철로 만든 발코니는 바다풀처럼 꼬여 있었다.
+75: @vale —La Pedrera. «Pedrera» es… un lugar de piedras. :: 라 페드레라. pedrera는… 돌이 많은 곳이라는 뜻이야.
+77: pedrera는 채석장이라는 말이었다. 사람들이 이 부드러운 건물을 채석장이라고 불렀다니. 나는 사진을 찍으려고 휴대폰을 들었다. 화면이 까맣게 꺼졌다. 배터리가 바닥나 있었다.
+79: 그리고 고개를 들었을 때, Vale가 없었다.
+81: ##
+83: 나는 모퉁이에 서서 사방을 둘러보았다. 사람은 많았지만 곱슬머리는 없었다. 휴대폰은 꺼져 있었다. 앱도, 지도도, 번역기도 없었다. 내게 남은 건 손바닥의 단어들과 입뿐이었다.
+85: 나는 숨을 한 번 쉬고, 지나가던 남자를 붙잡았다.
+87: @yunha —Perdón… ¿{Me ayuda|메 아*유*다}? :: 실례합니다… 좀 도와주실래요?
+89: me ayuda는 나를 도와주나요, 라는 말이었다. 어젯밤 수첩에 적어 둔 문장이었다. 쓸 일이 없기를 바랐는데.
+91: @hombre —Sí, claro. ¿Qué pasa? :: 네, 그럼요. 무슨 일이에요?
+93: @yunha —El metro… ¿Dónde está?
+95: @hombre —¿El metro? Está {cerca|*_세_*르카}. {Todo recto|*토*도 *렉*토}, y {luego|*루에*고}, a la {derecha|데*레*차}. :: 지하철? 가까워요. 쭉 가다가, 그다음에 오른쪽.
+97: cerca는 가깝다, todo recto는 똑바로, luego는 그다음에, derecha는 오른쪽이라는 말이었다. 그는 손으로 앞을 가리켰다가 오른쪽으로 꺾어 보였다. 나는 손짓을 따라 했다.
+99: @yunha —Todo recto… y luego… ¿a la {izquierda|이_스_*키에*르다}? :: 쭉 가다가… 그다음에… 왼쪽?
+101: @hombre —¡No, no! Derecha. Esta mano. :: 아니, 아니! 오른쪽. 이 손.
+103: 그는 내 오른손을 톡톡 쳤다. derecha는 오른쪽, izquierda는 왼쪽. 나는 오른손 손등에 볼펜으로 D를 크게 적었다. derecha의 D. 남자가 웃었다.
+105: @yunha —Gracias. Muchas gracias.
+107: 나는 todo recto를 중얼거리며 걸었다. 그런데 걷다 보니 생각이 바뀌었다. 지하철을 타면 어디로 가야 하지? 역 이름은 Fontana였다. 그런데 거기서 하숙집까지 가는 길은 휴대폰이 알고 있었다. 나는 모른다.
+109: 하지만 아는 게 하나 있었다. 이 길의 이름. Passeig de Gràcia. 그라시아로 가는 길. 그렇다면 이 길을 따라 계속 위로 올라가면 되지 않을까.
+111: 길모퉁이 벤치에 할머니 한 분이 앉아 계셨다. 나는 다시 물었다.
+113: @yunha —Perdone, señora. Gràcia… ¿Está {lejos|*레*호스}? :: 실례합니다, 할머니. 그라시아… 멀어요?
+115: lejos는 cerca의 반대였다. 아까 남자에게 cerca를 배우자, 어젯밤 수첩에 적어 둔 lejos가 앱 없이 떠올랐다. 그리고 모르는 어른에게는 perdón보다 perdone가 더 공손하다는 것도 수첩에 있었다.
+117: @senyora —¿Gràcia? No, no está lejos. Todo recto, por aquí. Veinte minutos. :: 그라시아? 아니, 멀지 않아요. 이쪽으로 쭉. 20분.
+119: veinte는 20, 그러니까 20분이라는 말이었다. 할머니는 길 위쪽을 가리켰다. todo recto. 이번에는 오른쪽도 왼쪽도 없었다. 그냥 똑바로. 나는 웃었다. 이 도시에서 처음으로 길을 물어서 길을 찾았다.
+121: ##
+123: 정말 20분이었다. 넓은 길이 끝나자 길은 좁아지고, 건물은 낮아지고, 발코니마다 빨래가 걸리기 시작했다. 그라시아였다. 나는 광장의 시계탑을 찾았다. 시계를 보자 나머지 길이 생각났다. 시계탑에서 골목 세 개.
+125: 하숙집 문을 열자 Vale가 부엌 의자에서 벌떡 일어났다. 얼굴이 하얗게 질려 있었다.
+127: @vale —¡Yuna! ¡Por fin! ¡Qué susto! :: 유나! 드디어! 깜짝 놀랐잖아!
+129: Vale는 손짓을 섞어 가며 빠르게 설명했다. 사람들 틈에서 나를 놓쳤고, 전화는 꺼져 있었고, 한참 찾다가 혹시 집에 와 있나 해서 먼저 돌아왔다는 것 같았다.
+131: @yunha —{Perdida|페르*디*다}. :: 길을 잃었어.
+133: perdida는 길을 잃었다는 뜻이었다. 남자라면 perdido였다. 내가 아는 말 중에 오늘 가장 정확한 말이었다. 몬세가 내 등을 토닥이며 웃었다.
+135: @montse —Perdida, pero en casa. Muy bien, nena. :: 길은 잃었어도 집에는 왔네. 잘했어, 아가씨.
+137: 길은 잃었어도 집에는 왔다는 말이었다.
+139: 그리고 몬세는 식탁 위의 봉투 하나를 내 쪽으로 밀었다. 하얀 봉투였다. 앞면에 한 줄이 적혀 있었다.
+141: @letter
+142: Para la coreana.
+143: @end
+145: @montse —Es del Marc. Hoy, aquí. Por la tarde. :: 마르크가 준 거야. 오늘 여기 왔었어. 오후에.
+147: para는 누구에게라는 말이었다. coreana에게. 이 집에서 coreana는 나 하나뿐이었다. 몬세의 말은 짧았다. 마르크가 오늘 오후에 여기 다녀갔다는 것. 나는 봉투를 열었다. 안에는 쪽지 한 장이 들어 있었다. 짧은 글씨였다. 아주 반듯한 글씨.
+149: @letter
+150: Lunes. 10:00. Serralleria.
+151: Trae la llave.
+152: — M.
+153: @end
+155: lunes는 월요일이라는 말이었다. 열 시는 스페인어로 diez. llave는 열쇠. Serralleria는 몬세에게 배운 말이었다. 열쇠 가게. trae는 앱을 찾아보니 가져오라는 말이었다. 월요일 열 시에, 열쇠를 가지고, 열쇠 가게로 오라는 것. 그리고 마지막 줄. 할머니의 편지 열한 통에 적혀 있던 것과 같은 한 글자.
+157: M.
+159: 몬세는 쪽지를 보지 않았다. 창밖을 보고 있었다.
+
+---- 4장 말투 메모 (ch04.tsv) ----
+# 4장 말투 지시(11-10). 열: 조각 앞머리 → 지시(영어, 짧게). @scene 행은 장면 설명(장면 끝까지 모든 요청에 붙는다).
+@scene 일요일 아침, Vale가	Sunday morning. Vale, the young Argentine lodger, has the day off and announces a sightseeing day with Yuna. She says "dale", the Argentine way of saying "vale" (okay, let's go); Montse, from the kitchen, tells her to go slowly with Yuna. Light morning banter.
+¡Yuna! Hoy, turismo.	bright, at her door; "¡Dale!" means "let's go"
+¿Dale?	puzzled, repeating the unfamiliar word
+Dale… es «vale», en Argentina.	explaining the word, easy; stress "Dale" and "vale"
+¿Turismo? Muy bien.	approving, then a mild warning to Vale
+@scene Gràcia에서 가장 가까운	At Fontana metro station, Yuna chooses Spanish on the ticket machine on principle. Vale teaches her "billete", "línea" and "estación" and shows her the green line on the map. On the train a recorded announcement in Catalan gives the next stop; Yuna catches "estació" and the station name. Light, a small pride.
+¿Qué querés? Un billete.	casual, Argentine "querés", helping at the machine
+Un billete, por favor.	careful, a beginner, saying it to a machine
+La línea tres. La verde.	pointing at the map, explaining simply
+Pròxima estació: Diagonal.	a recorded metro announcement in Catalan, neutral
+@scene Passeig de Gràcia역에서	On the Passeig de Gràcia, Vale shows Yuna Gaudí's Casa Batlló. Vale says "mirá" with the Argentine stress on the last syllable, unlike Montse's "mira". The queue is too long, so they decide to walk to La Pedrera instead. Easy sightseeing.
+¡Mirá!	excited, pointing across the street; Argentine stress on the last syllable, "mirá"
+La Casa Batlló. De Gaudí.	proud, showing it off, asking if she likes it
+¡Muy bonita!	impressed, a beginner
+Hay mucha gente.	looking at the long queue, easygoing and amused, a mock sigh
+Hoy, no. Otro día.	deciding, easygoing
+@scene 우리는 Passeig de Gràcia를 따라	Walking up the avenue, Vale chats non-stop and explains that "pedrera" means a quarry, a place of stones. Yuna's phone dies, and when she looks up, Vale is gone. Easy chatter, ending in a sudden jolt.
+La Pedrera. «Pedrera» es…	explaining what the word means, chatty; stress "Pedrera"
+그리고 고개를 들었을 때	sudden, a small jolt
+@scene 나는 모퉁이에 서서	Lost on the Passeig de Gràcia without a phone, Yuna asks a passer-by for help with sentences from her notebook. He gives directions to the metro ("todo recto", "a la derecha"); she mixes up left and right and he corrects her. She decides to walk up the avenue to Gràcia instead, and an old lady on a bench, addressed politely with "perdone", tells her it is not far. Anxious at first, then quietly proud.
+Perdón… ¿Me ayuda?	nervous, polite, a beginner asking for help
+Sí, claro. ¿Qué pasa?	kind, ready to help
+El metro… ¿Dónde está?	careful, a beginner
+¿El metro? Está cerca.	explaining the way clearly, with gestures
+Todo recto… y luego… ¿a la izquierda?	repeating the directions carefully, unsure; a question on "izquierda"
+¡No, no! Derecha. Esta mano.	correcting her, tapping her right hand, friendly; stress "Derecha"
+Gracias. Muchas gracias.	relieved, grateful
+Perdone, señora.	polite, a beginner, careful with the formal "perdone"
+¿Gràcia? No, no está lejos.	slow and kind, pointing up the road
+나는 todo recto를 중얼거리며	thinking it through, steadier
+@scene 정말 20분이었다	Yuna walks back to the boarding house, where Vale jumps up, pale with worry. Yuna sums up her day in one word, "perdida" (lost), and Montse praises her. Then Montse slides over an envelope Marc left that afternoon: a short note asking Yuna to bring the key to the locksmith's on Monday, signed "M.", the same letter as on her grandmother's letters. Relief, then quiet suspense.
+¡Yuna! ¡Por fin! ¡Qué susto!	relieved, still shaken from worrying
+Perdida.	one word, a little sheepish: I got lost
+Perdida, pero en casa.	warm, repeating her word with a smile
+Es del Marc. Hoy, aquí.	plain, carefully neutral
+몬세는 쪽지를 보지 않았다	quiet, something unsaid
+건물 앞에는 긴 줄이	plain narration; a new paragraph after a pause
+
+
+######## 4장 토막 (실제로 읽히는 글. ko=한국어 서술 목소리, es=스페인어 목소리) ########
+1 title         narr→narr
+      ko 사 장.
+      es Todo recto.
+  2 narr          narr→narr
+      ko 일요일 아침, 발레가 내 방문을 두드렸다. 카페가 쉬는 날이라고 했다.
+  3 say           vale→vale
+      es ¡Yuna!… Hoy, turismo. Vos y yo. ¡Dale!
+  4 say          yunha→yunha
+      es ¿Dale?
+  5 say           vale→vale
+      es Dale… es «vale», en Argentina.
+  6 narr          narr→narr
+      ko 발레가
+      es vale
+      ko 대신 달레라고 했다. 이 집에서는 오케이 한마디도 사람마다 달랐다. 부엌에서 몬세가 고개를 내밀었다.
+  7 say         montse→montse
+      es ¿Turismo? Muy bien. Pero, Vale… despacio con Yuna.
+  8 narr          narr→narr
+      ko 데스빠시오는 천천히라는 말이었다. 몬세는 발레를 아는 사람이었다.
+  9 narr          narr→narr
+      ko 그라시아에서 가장 가까운 메뜨로역은 폰따나였다. 땅속으로 내려가는 계단 입구에 빨간 마름모 간판이 붙어 있었다. 안으로 들어가자 표 사는 기계가 줄지어 서 있었다. 화면에 언어를 
+ 10 say           vale→vale
+      es ¿Qué querés? Un billete.
+ 11 narr          narr→narr
+      ko 께레스는 시장에서 배운 끼에로와 닮아 있었다. 뭘 원하냐는 말. 발레가 하면 끝이 조금 달라질 뿐이었다. 비예떼는 표라는 말이었다. 표 한 장. 거기에 공항에서 처음 배운 말을 붙
+ 12 say          yunha→yunha
+      es Un billete, por favor.
+ 13 narr          narr→narr
+      ko 기계는 대답하지 않았다. 대신 표 한 장을 뱉어 냈다. 나는 그 표를 보란 듯이 들어 보였다. 발레가 웃었다. 벽에는 노선도가 있었다. 선마다 색이 달랐다. 초록색 선 위에 폰따나
+      es Diagonal, Passeig de Gràcia, Catalunya…
+ 14 say           vale→vale
+      es La línea tres. La verde. Fontana, Diagonal… y Passeig de Gràcia. Dos estaciones.
+ 15 narr          narr→narr
+      ko 리네아는 선, 노선이라는 말이었다. 에스따시온은 역. 여러 개면 에스따시오네스였다. 발레는 손가락 두 개를 펴 보였다.
+      es dos.
+      ko 그건 이제 안다. 열차 안에서 안내 방송이 나왔다. 카탈루냐어였다.
+ 16 say      megafonia→taquillera
+      es Pròxima estació: Diagonal.
+ 17 narr          narr→narr
+      ko 앞부분은 알아듣지 못했다. 쁘록시마는 다음이라는 말이라고, 나중에 발레가 알려 주었다. 그런데 에스따시오는 방금 발레에게 배운 에스따시온처럼 들렸다. 끝의 디아고날도 들렸다. 역 
+ 18 narr          narr→narr
+      ko 빠세익 데 그라시아역에서 계단을 올라오자 세상이 갑자기 넓어졌다. 그라시아의 좁은 까예와는 전혀 다른 길이었다. 넓은 인도, 커다란 가로수, 반짝이는 상점들. 길은 사람들로 가득했
+ 19 say           vale→vale
+      es ¡Mirá!
+ 20 narr          narr→narr
+      ko 발레가 길 건너편을 가리켰다. 똑같은 말을 몬세는 이렇게 말했다.
+      es Míra.
+      ko 앞을 세게.
+      ko 발레는
+      es ¡Mirá!
+      ko 끝을 세게. 이것도 아르헨티나식이라고 했다. 길 건너편에 이상한 건물이 서 있었다. 벽은 물결처럼 휘어 있었고, 파랗고 초록빛인 조각들이 햇빛에 반짝였다. 발코니는 가면처럼 생겼고
+ 21 say           vale→vale
+      es La Casa Bayó. De Gaudí. ¿Te gusta?
+ 22 say          yunha→yunha
+      es ¡Muy bonita!
+ 23 narr          narr→narr
+      ko 보니따는 예쁘다는 말이었다.
+      ko 까사가 여성 낱말이니까
+      es bonita.
+      ko 남성 낱말이라면 보니또였을 것이다. 나는 이제 말끝의 아와 오를 따지는 사람이 되어 있었다.
+ 24 narr          narr→narr
+      ko 건물 앞에는 긴 줄이 서 있었다. 표를 든 관광객들이 휴대폰을 높이 들고 사진을 찍었다.
+ 25 say           vale→vale
+      es Hay mucha gente.
+ 26 narr          narr→narr
+      ko 아이는 무엇무엇이 있다는 말이고, 무차 헨떼는 사람들이 많다는 말이었다. 발레는 줄을 보며 한숨을 쉬었다.
+ 27 say           vale→vale
+      es Hoy, no. Otro día. Vamos a La Pedrera.
+ 28 narr          narr→narr
+      ko 오이, 노는 오늘은 말고, 오뜨로 디아는 다른 날이라는 말이었다. 대신 라 페드레라로 가자고 했다.
+ 29 narr          narr→narr
+      ko 우리는 빠세익 데 그라시아를 따라 위쪽으로 걸었다. 가로등 하나하나에도 무늬가 있었고, 육각형 보도블록에는 불가사리와 소용돌이 같은 바다 무늬가 찍혀 있었다. 발레는, 걸으면서 쉬
+ 30 say           vale→vale
+      es La Pedrera. «Pedrera» es… un lugar de piedras.
+ 31 narr          narr→narr
+      ko 페드레라는 채석장이라는 말이었다. 사람들이 이 부드러운 건물을 채석장이라고 불렀다니. 나는 사진을 찍으려고 휴대폰을 들었다. 화면이 까맣게 꺼졌다. 배터리가 바닥나 있었다.
+ 32 narr          narr→narr
+      ko 그리고 고개를 들었을 때, 발레가 없었다.
+ 33 narr          narr→narr
+      ko 나는 모퉁이에 서서 사방을 둘러보았다. 사람은 많았지만 곱슬머리는 없었다. 휴대폰은 꺼져 있었다. 앱도, 지도도, 번역기도 없었다. 내게 남은 건 손바닥의 단어들과 입뿐이었다. 나
+ 34 say          yunha→yunha
+      es Perdón… ¿Me ayuda?
+ 35 narr          narr→narr
+      ko 메 아유다는 나를 도와주나요, 라는 말이었다. 어젯밤 수첩에 적어 둔 문장이었다. 쓸 일이 없기를 바랐는데.
+ 36 say         hombre→hombre
+      es Sí, claro. ¿Qué pasa?
+ 37 say          yunha→yunha
+      es El metro… ¿Dónde está?
+ 38 say         hombre→hombre
+      es ¿El metro? Está serca. Todo recto, y luego, a la derecha.
+ 39 narr          narr→narr
+      ko 세르까는 가깝다, 또도 렉또는 똑바로, 루에고는 그다음에, 데레차는 오른쪽이라는 말이었다. 그는 손으로 앞을 가리켰다가 오른쪽으로 꺾어 보였다. 나는 손짓을 따라 했다.
+ 40 say          yunha→yunha
+      es Todo recto… y luego… ¿a la iskierda?
+ 41 say         hombre→hombre
+      es ¡No, no! Derecha. Esta mano.
+ 42 narr          narr→narr
+      ko 그는 내 오른손을 톡톡 쳤다. 데레차는 오른쪽, 이스끼에르다는 왼쪽. 나는 오른손 손등에 볼펜으로 디를 크게 적었다. 데레차의 디. 남자가 웃었다.
+ 43 say          yunha→yunha
+      es Gracias. Muchas gracias.
+ 44 narr          narr→narr
+      ko 나는 또도 렉또를 중얼거리며 걸었다. 그런데 걷다 보니 생각이 바뀌었다. 지하철을 타면 어디로 가야 하지? 역 이름은 폰따나였다. 그런데 거기서 하숙집까지 가는 길은 휴대폰이 알고
+      es Passeig de Gràcia.
+      ko 그라시아로 가는 길. 그렇다면 이 길을 따라 계속 위로 올라가면 되지 않을까. 길모퉁이 벤치에 할머니 한 분이 앉아 계셨다. 나는 다시 물었다.
+ 45 say          yunha→yunha
+      es Perdone, señora. Gràcia… ¿Está lejos?
+ 46 narr          narr→narr
+      ko 레호스는 세르까의 반대였다. 아까 남자에게 세르까를 배우자, 어젯밤 수첩에 적어 둔 레호스가 앱 없이 떠올랐다. 그리고 모르는 어른에게는 페르돈보다 페르도네가 더 공손하다는 것도 
+ 47 say        senyora→senyora
+      es ¿Gràcia? No, no está lejos. Todo recto, por aquí. Veinte minutos.
+ 48 narr          narr→narr
+      ko 베인떼는 이십, 그러니까 이십분이라는 말이었다. 할머니는 길 위쪽을 가리켰다.
+      es todo recto.
+      ko 이번에는 오른쪽도 왼쪽도 없었다. 그냥 똑바로. 나는 웃었다. 이 도시에서 처음으로 길을 물어서 길을 찾았다.
+ 49 narr          narr→narr
+      ko 정말 이십분이었다. 넓은 길이 끝나자 길은 좁아지고, 건물은 낮아지고, 발코니마다 빨래가 걸리기 시작했다. 그라시아였다. 나는 광장의 시계탑을 찾았다. 시계를 보자 나머지 길이 생
+ 50 say           vale→vale
+      es ¡Yuna! ¡Por fin! ¡Qué susto!
+ 51 narr          narr→narr
+      ko 발레는 손짓을 섞어 가며 빠르게 설명했다. 사람들 틈에서 나를 놓쳤고, 전화는 꺼져 있었고, 한참 찾다가 혹시 집에 와 있나 해서 먼저 돌아왔다는 것 같았다.
+ 52 say          yunha→yunha
+      es Perdida.
+ 53 narr          narr→narr
+      ko 페르디다는 길을 잃었다는 뜻이었다. 남자라면 페르디도였다. 내가 아는 말 중에 오늘 가장 정확한 말이었다. 몬세가 내 등을 토닥이며 웃었다.
+ 54 say         montse→montse
+      es Perdida, pero en casa. Muy bien, nena.
+ 55 narr          narr→narr
+      ko 길은 잃었어도 집에는 왔다는 말이었다. 그리고 몬세는 식탁 위의 봉투 하나를 내 쪽으로 밀었다. 하얀 봉투였다. 앞면에 한 줄이 적혀 있었다.
+ 56 letter        narr→narr
+      es Para la coreana.
+ 57 say         montse→montse
+      es Es del Marc. Hoy, aquí. Por la tarde.
+ 58 narr          narr→narr
+      ko 빠라는 누구에게라는 말이었다. 꼬레아나에게. 이 집에서 꼬레아나는 나 하나뿐이었다. 몬세의 말은 짧았다. 마르크가 오늘 오후에 여기 다녀갔다는 것. 나는 봉투를 열었다. 안에는 쪽
+ 59 letter        narr→narr
+      es Lunes. diez. Serralleria. Trae la yave.
+      ko 엠.
+ 60 narr          narr→narr
+      ko 루네스는 월요일이라는 말이었다.
+      ko 열 시는 스페인어로
+      es diez.
+      ko 야베는 열쇠. 세라예리아는 몬세에게 배운 말이었다. 열쇠 가게. 뜨라에는 앱을 찾아보니 가져오라는 말이었다. 월요일 열 시에, 열쇠를 가지고, 열쇠 가게로 오라는 것. 그리고 마지
+ 61 narr          narr→narr
+      ko 몬세는 쪽지를 보지 않았다. 창밖을 보고 있었다.
+4장: 조각 61개, 토막 83개
+
+
+######## 5장 원고 (../src/ch05.txt) — 줄 번호: 내용 ########
+
+1: # 5 | ¿Qué hora es? | 케 오라 에스
+3: 월요일 아침, 나는 일곱 시에 눈을 떴다. 아니, 일곱 시부터 천장을 보고 있었다. 머리맡에는 할머니의 llave와 마르크의 쪽지가 나란히 놓여 있었다. Lunes. 10:00. Trae la llave.
+5: 부엌에 나가자 몬세가 라디오를 켜 놓고 커피를 내리고 있었다.
+7: @montse —Buenos días, nena. ¿Café?
+9: @yunha —Sí, por favor. Montse… ¿{Qué hora es|*케* *오*라 *에*스}? :: 몬세… 몇 시예요?
+11: qué hora es는 몇 시예요, 라는 말이었다. 어젯밤 수첩에 적어 둔 문장이었다. 몬세가 벽시계를 가리켰다.
+13: @montse —{Son las|*손* 라스} {ocho|*오*초}. :: 여덟 시야.
+15: son las ocho는 여덟 시라는 말이었다. 시각 앞에는 las가 붙었다.
+17: @montse —Y Marc… ¿a qué hora? :: 그리고 마르크는… 몇 시에?
+19: @yunha —A las diez.
+21: @montse —{Tienes|*티에*네스} dos horas. Tranquila. :: 두 시간 있네. 진정해.
+23: tienes는 너는 가지고 있다는 말이었다. 두 시간을 가지고 있다. 스페인어에서는 시간도 가지고, 나이도 가지고, 더위도 가진다고 했다. 몬세는 그 말만 하고 라디오 소리를 조금 키웠다. 같이 가 주겠다는 말은 하지 않았다. 나도 묻지 않았다.
+25: ##
+27: 열쇠공방의 셔터는 반쯤만 올라가 있었다. 문에는 아직 Tancat per vacances가 붙어 있었다. 나는 시계를 보았다. 9시 58분. 문을 두 번 두드렸다.
+29: 안에서 발소리가 났다. 마르크가 고개를 숙이고 셔터 아래로 나왔다. 오늘은 회색 티셔츠 대신 기름때 묻은 작업 앞치마를 두르고 있었다.
+31: @marc —Hola. Las diez. :: 안녕하세요. 열 시네요.
+33: @yunha —Hola. Sí… las diez.
+35: 그는 손목시계를 한 번 보더니, 고개로 안쪽을 가리켰다. 들어오라는 뜻이었다.
+37: 공방 안은 서늘하고 어두웠다. 기름과 쇠 냄새가 났다. 한쪽 벽에는 수백 개의 열쇠가 고리에 걸려 있었고, 다른 쪽 벽에는 오래된 시계들이 걸려 있었다. 둥근 것, 네모난 것, 나무 상자에 든 것. 대부분 멈춰 있었다. 딱 하나, 문 위의 작은 시계만 똑딱거렸다.
+39: @marc —¿Tienes la llave? :: 열쇠 가져왔어요?
+41: @yunha —Sí. {Tengo|*텡*고} la llave. :: 네. 열쇠 있어요.
+43: tengo는 나는 가지고 있다는 말이었다. tienes의 짝이었다. 나는 할머니의 llave를 작업대 위에 올려놓았다. 마르크는 서랍을 열어 다른 열쇠 하나를 꺼냈다. 진열창에 있던 그 열쇠였다. 그는 두 열쇠를 나란히 놓았다.
+45: 똑같았다. 꽃잎 다섯 장, 휘어진 줄기, 손잡이 아래의 작은 흠집까지.
+47: @marc —Dos llaves. Iguales. :: 열쇠 두 개. 똑같아요.
+49: iguales는 똑같다는 말이었다. 나는 고개를 끄덕였다. 그는 확대경을 눈에 대고 열쇠의 끝을 오래 들여다보았다. 그리고 확대경을 내려놓고 말했다.
+51: @marc —No es una llave de {puerta|*푸에*르타}. :: 문 열쇠가 아니에요.
+53: puerta는 문이라는 말이었다. 문 열쇠가 아니라면 무엇일까. 마르크가 벽에 걸린 낡은 시계 하나를 내려 뒷면의 작은 구멍을 보여 주었다. 그리고 그 구멍에 진열창의 열쇠를 꽂고, 천천히 돌렸다. 끼릭, 끼릭. 태엽 감기는 소리가 났다.
+55: @marc —Es una llave de reloj. Para dar cuerda. :: 시계 열쇠예요. 태엽을 감는.
+57: 시계 열쇠. 할머니의 llave는 문을 여는 열쇠가 아니라, 시계를 다시 움직이게 하는 열쇠였다. 그런데 무슨 시계를?
+59: @yunha —¿Qué reloj?
+61: @marc —No sé.
+63: 그는 다시 no sé라고 말했다. 하지만 이번에는 시장에서 들은 no sé와는 다른 느낌이었다. 정말로 모르는 사람의 얼굴이었다. 그가 왼쪽 손목을 내밀었다. 낡은 가죽 줄의 손목시계. 태엽 꼭지에 작은 꽃.
+65: @marc —Este reloj, {también|탐*비엔*}. La misma flor. :: 이 시계도요. 같은 꽃이에요.
+67: también. 역시, 또한이라는 뜻이었다. la misma flor. 같은 꽃이라는 말이었다.
+69: @marc —Es de mi {abuelo|아*부엘*로}. :: 우리 할아버지 거예요.
+71: abuelo. 할아버지라는 뜻이었다. 할머니, abuela의 남성형이었다. 나는 숨을 삼켰다.
+73: @yunha —Tu abuelo… ¿Cómo se llama? :: 할아버지… 이름이 뭐예요?
+75: @marc —Martí.
+77: 마르티. M. 나는 아무 말도 할 수 없었다. 마르크도 아무 말도 하지 않았다. 문 위의 작은 시계만 똑딱거렸다. 한참 뒤 마르크가 먼저 입을 열었다.
+79: @marc —¿Tienes {cartas|*카*르타스}? :: 편지 있어요?
+81: @yunha —Sí. Once cartas. :: 네. 열한 통.
+83: carta. 편지라는 말이었다. cartas. 편지들. once. 열하나라는 뜻이었다. 시장에서는 쓸 일이 없던 숫자였다. 할머니의 편지를 세며 수첩에 적어 둔 숫자였다.
+85: @marc —Mi tía Montse… sabe más. :: 우리 고모할머니 몬세가… 더 알아요.
+87: sabe. 안다는 말이었다. 모른다고 할 때 쓰는 no sé. 그 말과 같은 뿌리다. 몬세는 안다. 나는 이미 알고 있었다. 첫날 밤, 몬세가 이 llave를 그렇게 오래 바라보던 얼굴을 보았으니까.
+89: ##
+91: 하숙집에 돌아오니 몬세가 부엌에서 점심을 준비하고 있었다. 이 나라의 점심은 두 시가 넘어야 시작된다. 나는 식탁 위에 할머니의 llave를 올려놓았다. 몬세는 칼질을 멈추지 않았다.
+93: @yunha —Montse. Martí…
+95: 칼이 멈췄다. 몬세는 앞치마에 손을 닦고 창밖을 보았다. 햇빛이 하얗게 부서지고 있었다.
+97: @montse —{Hace calor|*아*_세_ 칼*로*르}. :: 덥다.
+99: hace calor. 덥다는 말이었다. 내 말에 대한 답이 아니었다. 몬세는 점심을 다 차린 다음에야 말했다.
+101: @montse —Más tarde, vamos al {parque|*파*르케}. Arriba hay viento. :: 이따가 공원에 가자. 위쪽은 바람이 불어.
+103: parque. 공원. arriba. 위. viento. 바람. 점심을 먹고 공원 위로 바람 쐬러 가자는 말 같았다. 우리는 말없이 점심을 먹었다. 그리고 더위가 조금 꺾인 오후 다섯 시에 집을 나섰다.
+105: ##
+107: 그라시아에서 위로 올라가는 길은 점점 가팔라졌다. 몬세는 이번에도 나보다 빨랐다. 길 끝에서 에스컬레이터가 언덕을 따라 올라가고 있었다. 바르셀로나에는 길에도 에스컬레이터가 있었다.
+109: Park Güell. 구엘 공원이었다. 가우디의 공원. 모자이크 벤치와 도마뱀 분수가 있는 유명한 구역은 표를 사야 들어갈 수 있었다. 그 입구에는 관광객들이 줄을 서 있었다. 몬세는 그쪽을 쳐다보지도 않았다. 대신 소나무 사이로 난 흙길을 따라 계속 올라갔다.
+111: @montse —Los turistas, abajo. Nosotras, arriba. :: 관광객은 아래. 우리는 위.
+113: abajo. 아래. arriba. 위. nosotras. 우리. 여자들만 있는 우리. 나는 그 말이 좋았다.
+115: 언덕 꼭대기에는 돌로 쌓은 둔덕이 있었고, 그 위에 십자가 세 개가 서 있었다. 계단을 올라가자 바르셀로나 전체가 발아래 펼쳐졌다. 빽빽한 지붕들, 그 사이로 솟은 Sagrada Família의 탑들, 그리고 그 끝에 바다. 파란 지중해.
+117: @montse —Mira. Toda Barcelona. Y el {mar|*마*르}. :: 봐. 바르셀로나 전부. 그리고 바다.
+119: mar. 바다라는 뜻이었다. 나는 숨이 차서 아무 말도 하지 못하고 고개만 끄덕였다. 땀이 흘렀다. 몬세가 가방에서 물병을 꺼내 내밀었다.
+121: @montse —¿Tienes {sed|*세*드}? :: 목말라?
+123: @yunha —Sí. Tengo sed. Y tengo calor. :: 네. 목말라요. 그리고 더워요.
+125: tengo sed. 나는 목마름을 가지고 있다. tengo calor. 나는 더위를 가지고 있다. 그런 말이었다. 스페인어는 정말로 모든 것을 가지는 말이었다. 몬세가 웃었다. 오늘 처음 보는 웃음이었다.
+127: 우리는 돌계단에 나란히 앉았다. 바람이 불었다. 몬세 말대로, 위에는 바람이 있었다. viento. 한참 뒤 몬세가 입을 열었다. 아주 천천히, 내가 알아듣도록.
+129: @montse —Yuna. Yo tengo setenta y tres {años|*아*뇨스}. :: 유나. 나는 일흔세 살이야.
+131: años. 해, 혹은 나이라는 말이었다. 스페인어에서는 나이도 가진다. 일흔세 해를 가진 사람.
+133: @montse —En 1978, tengo veinticinco años. Y tu abuela… Sun-rye… veintisiete. :: 1978년에, 나는 스물다섯이야. 그리고 너희 할머니… 순례는… 스물일곱.
+135: 몬세는 손가락으로 돌계단 위에 숫자를 썼다. 1, 9, 7, 8. 그리고 2와 5.
+137: 몬세는 1978년을 지금 일처럼 말했다. 앱은 나중에 알려 주었다. 스페인어 이야기꾼들은 옛날 일을 지금처럼 말하기도 한다고. 그 덕분에 나는 알아들었다. 1978년, 스물다섯 살의 몬세와 스물일곱 살의 할머니.
+139: @montse —Sun-rye vive en mi casa. Ocho meses. Es mi {amiga|아*미*가}. :: 순례는 우리 집에 살아. 여덟 달. 내 친구야.
+141: amiga. 친구, 여자 친구라는 말이었다. 할머니가 몬세의 집에 살았다. 지금 내가 사는 그 집에. 나는 몬세의 얼굴을 보았다. 몬세는 바다를 보고 있었다.
+143: @montse —Y Martí… es mi {hermano|에르*마*노}. :: 그리고 마르티는… 내 오빠야.
+145: hermano. 형제, 여기서는 오빠라는 말이었다. 마르티는 몬세의 오빠였다. 편지를 쓴 M.은 몬세의 오빠였다. 마르크의 할아버지는 몬세의 오빠였다.
+147: 나는 무엇을 물어야 할지 몰랐다. 아니, 물을 것은 백 가지였는데 아는 스페인어가 없었다. 몬세가 내 손을 잡았다. 첫날 밤처럼, 마른 손이었다.
+149: @montse —{Poco a poco|*포*코 아 *포*코}, nena. Por hoy, nada más. :: 조금씩, 아가씨. 오늘은 여기까지.
+151: poco a poco. 조금씩이라는 말이었다. 나는 고개를 끄덕였다. 해가 등 뒤의 산 쪽으로 기울고 있었다. 바다가 금빛으로 물들었다. 오늘이 월요일이라는 것이 믿기지 않았다. 아침 열 시에서 지금까지, 나는 마흔여덟 해를 건너온 것 같았다.
+153: @letter
+154: lunes
+155: llave de reloj — no de puerta
+156: Martí = M. = abuelo de Marc = hermano de Montse
+157: poco a poco
+158: @end
+160: 그날 밤 나는 수첩에 이렇게 적었다. 스페인어로. 처음으로 한국어를 한 글자도 쓰지 않았다. 우리말로 옮기면 이랬다. 월요일. 문 열쇠가 아니라 시계 열쇠. 마르티는 엠, 마르크의 할아버지, 몬세의 오빠. 조금씩.
+
+---- 5장 말투 메모 (ch05.tsv) ----
+# 5장 말투 지시(11-10). 열: 조각 앞머리 → 지시(영어, 짧게). @scene 행은 장면 설명(장면 끝까지 모든 요청에 붙는다).
+@scene 월요일 아침, 나는 일곱 시에	Monday morning. Yuna is too nervous to sleep before meeting Marc at ten. In the kitchen she asks Montse the time; Montse answers "son las ocho" and "tienes dos horas" (you have two hours) and tells her to stay calm, but does not offer to come along. Gentle, slightly tense.
+Buenos días, nena. ¿Café?	warm, the usual morning
+Sí, por favor. Montse… ¿Qué hora es?	a little anxious, a beginner trying a new phrase
+Son las ocho.	pointing at the wall clock, simple
+Y Marc… ¿a qué hora?	casual on the surface, interested
+A las diez.	quick, a little nervous
+Tienes dos horas. Tranquila.	calming, kind
+@scene 열쇠공방의 셔터는	In Marc's dim locksmith's workshop, full of stopped clocks, Marc lays Yuna's key beside the identical one from his window and finds it is not a door key but a clock key, for winding. His wristwatch has the same flower; it was his grandfather's, whose name is Martí: the "M." of the letters. Yuna uses "tengo" in answer to his "tienes". Marc is reserved and says little; Yuna is moved and short of Spanish. Quiet, growing realization.
+Hola. Las diez.	dry, noting the exact time
+Hola. Sí… las diez.	nervous, a beginner
+¿Tienes la llave?	plain, businesslike
+Sí. Tengo la llave.	careful, answering with the verb she just heard; stress "Tengo"
+Dos llaves. Iguales.	quiet, matter-of-fact
+No es una llave de puerta.	thoughtful, after studying it closely
+Es una llave de reloj.	explaining simply
+¿Qué reloj?	puzzled, curious
+No sé.	honestly puzzled this time, not curt
+Este reloj, también.	holding out his wrist, quiet
+Es de mi abuelo.	plain and low
+Tu abuelo… ¿Cómo se llama?	holding her breath, careful
+Martí.	quiet, just the name
+¿Tienes cartas?	low, after a long silence
+Sí. Once cartas.	quiet, careful with the number
+Mi tía Montse… sabe más.	low, pointing her to Montse
+@scene 하숙집에 돌아오니	Back at the boarding house, Yuna says Martí's name to Montse. Montse stops cutting, looks out of the window and only says it is hot, avoiding the question; after lunch she says they will go up to the park later, where there is wind. Tense, evasive.
+Montse. Martí…	tentative, hesitant, saying the name
+Hace calor.	evasive, distant and flat, looking out the window: not an answer
+Más tarde, vamos al parque.	quiet, decided
+@scene 그라시아에서 위로	Late afternoon, Montse leads Yuna past the tourists of Park Güell to the hilltop with three crosses, overlooking Barcelona and the sea. Speaking very slowly so Yuna understands, Montse tells her that in 1978 Yuna's grandmother Sun-rye lived in her house for eight months and was her friend, and that Martí was Montse's brother. Montse tells the past in the present tense. Hushed and intimate; big revelations said simply.
+Los turistas, abajo.	a little dry, just between the two of them
+Mira. Toda Barcelona.	quiet pride, showing the view
+¿Tienes sed?	caring, offering water
+Sí. Tengo sed.	out of breath, a beginner using "tengo"
+Yuna. Yo tengo setenta	slow and deliberate, so she understands
+En 1978, tengo veinticinco	slow, remembering; the past told in the present tense
+Sun-rye vive en mi casa.	tender, slow
+Y Martí… es mi hermano.	quiet, a weighty admission
+Poco a poco, nena.	gentle, closing the subject kindly
+lunes. llave de reloj	reading her first notebook entry written in Spanish, plain
+
+
+######## 5장 토막 (실제로 읽히는 글. ko=한국어 서술 목소리, es=스페인어 목소리) ########
+1 title         narr→narr
+      ko 오 장.
+      es ¿Qué hora es?
+  2 narr          narr→narr
+      ko 월요일 아침, 나는 일곱 시에 눈을 떴다. 아니, 일곱 시부터 천장을 보고 있었다. 머리맡에는 할머니의 야베와 마르크의 쪽지가 나란히 놓여 있었다.
+      es Lunes. Diez. Trae la yave.
+      ko 부엌에 나가자 몬세가 라디오를 켜 놓고 커피를 내리고 있었다.
+  3 say         montse→montse
+      es Buenos días, nena. ¿Café?
+  4 say          yunha→yunha
+      es Sí, por favor. Montse… ¿Qué hora es?
+  5 narr          narr→narr
+      ko 께 오라 에스는 몇 시예요, 라는 말이었다. 어젯밤 수첩에 적어 둔 문장이었다. 몬세가 벽시계를 가리켰다.
+  6 say         montse→montse
+      es Son las ocho.
+  7 narr          narr→narr
+      ko 손 라스 오초는 여덟 시라는 말이었다. 시각 앞에는 라스가 붙었다.
+  8 say         montse→montse
+      es Y Marc… ¿a qué hora?
+  9 say          yunha→yunha
+      es A las diez.
+ 10 say         montse→montse
+      es Tienes dos horas. Tranquila.
+ 11 narr          narr→narr
+      ko 띠에네스는 너는 가지고 있다는 말이었다. 두 시간을 가지고 있다. 스페인어에서는 시간도 가지고, 나이도 가지고, 더위도 가진다고 했다. 몬세는 그 말만 하고 라디오 소리를 조금 키
+ 12 narr          narr→narr
+      ko 열쇠공방의 셔터는 반쯤만 올라가 있었다. 문에는 아직 땅깟 페르 바깐세스가 붙어 있었다. 나는 시계를 보았다. 아홉 시 오십팔분. 문을 두 번 두드렸다. 안에서 발소리가 났다. 마
+ 13 say           marc→marc
+      es Hola. Las diez.
+ 14 say          yunha→yunha
+      es Hola. … Sí. Las diez.
+ 15 narr          narr→narr
+      ko 그는 손목시계를 한 번 보더니, 고개로 안쪽을 가리켰다. 들어오라는 뜻이었다. 공방 안은 서늘하고 어두웠다. 기름과 쇠 냄새가 났다. 한쪽 벽에는 수백 개의 열쇠가 고리에 걸려 있
+ 16 say           marc→marc
+      es ¿Tienes la yave?
+ 17 say          yunha→yunha
+      es Sí. Tengo la yave.
+ 18 narr          narr→narr
+      ko 뗑고는 나는 가지고 있다는 말이었다. 띠에네스의 짝이었다. 나는 할머니의 야베를 작업대 위에 올려놓았다. 마르크는 서랍을 열어 다른 열쇠 하나를 꺼냈다. 진열창에 있던 그 열쇠였다
+ 19 say           marc→marc
+      es Dos yaves. Iguales.
+ 20 narr          narr→narr
+      ko 이구알레스는 똑같다는 말이었다. 나는 고개를 끄덕였다. 그는 확대경을 눈에 대고 열쇠의 끝을 오래 들여다보았다. 그리고 확대경을 내려놓고 말했다.
+ 21 say           marc→marc
+      es No es una yave de puerta.
+ 22 narr          narr→narr
+      ko 뿌에르따는 문이라는 말이었다. 문 열쇠가 아니라면 무엇일까. 마르크가 벽에 걸린 낡은 시계 하나를 내려 뒷면의 작은 구멍을 보여 주었다. 그리고 그 구멍에, 진열창의 열쇠를 꽂고,
+      ko 끼릭, 끼릭. 태엽 감기는 소리가 났다.
+ 23 say           marc→marc
+      es Es una yave de reloj. Para dar cuerda.
+ 24 narr          narr→narr
+      ko 시계 열쇠. 할머니의 야베는 문을 여는 열쇠가 아니라, 시계를 다시 움직이게 하는 열쇠였다. 그런데 무슨 시계를?
+ 25 say          yunha→yunha
+      es ¿Qué reloj?
+ 26 say           marc→marc
+      es No sé.
+ 27 narr          narr→narr
+      ko 그는 다시 노 세라고 말했다. 하지만 이번에는 시장에서 들은 노 세와는 다른 느낌이었다. 정말로 모르는 사람의 얼굴이었다. 그가 왼쪽 손목을 내밀었다. 낡은 가죽 줄의 손목시계. 
+ 28 say           marc→marc
+      es Este reloj, también. La misma flor.
+ 29 narr          narr→narr
+      es también.
+      ko 역시, 또한이라는 뜻이었다.⏸
+      es la misma flor.
+      ko 같은 꽃이라는 말이었다.
+ 30 say           marc→marc
+      es Es de mi abuelo.
+ 31 narr          narr→narr
+      es abuelo.
+      ko 할아버지라는 뜻이었다.⏸
+      ko 할머니, 아부엘라의 남성형이었다. 나는 숨을 삼켰다.
+ 32 say          yunha→yunha
+      es Tu abuelo… ¿Cómo se llama?
+ 33 say           marc→marc
+      es Martí.
+ 34 narr          narr→narr
+      ko 마르티. 엠. 나는 아무 말도 할 수 없었다. 마르크도 아무 말도 하지 않았다. 문 위의 작은 시계만 똑딱거렸다. 한참 뒤 마르크가 먼저 입을 열었다.
+ 35 say           marc→marc
+      es ¿Tienes cartas?
+ 36 say          yunha→yunha
+      es Sí. Once cartas.
+ 37 narr          narr→narr
+      es carta.
+      ko 편지라는 말이었다.⏸
+      es cartas.
+      ko 편지들.⏸
+      es once.
+      ko 열하나라는 뜻이었다. 시장에서는 쓸 일이 없던 숫자였다. 할머니의 편지를 세며 수첩에 적어 둔 숫자였다.
+ 38 say           marc→marc
+      es Mi tía Montse… sabe más.
+ 39 narr          narr→narr
+      es sabe.
+      ko 안다는 말이었다.⏸
+      ko 모른다고 할 때 쓰는
+      es no sé.
+      ko 그 말과 같은 뿌리다. 몬세는 안다. 나는 이미 알고 있었다. 첫날 밤, 몬세가 이 야베를 그렇게 오래 바라보던 얼굴을 보았으니까.
+ 40 narr          narr→narr
+      ko 하숙집에 돌아오니 몬세가 부엌에서 점심을 준비하고 있었다. 이 나라의 점심은 두 시가 넘어야 시작된다. 나는 식탁 위에 할머니의 야베를 올려놓았다. 몬세는 칼질을 멈추지 않았다.
+ 41 say          yunha→yunha
+      es Montse. Martí…
+ 42 narr          narr→narr
+      ko 칼이 멈췄다. 몬세는 앞치마에 손을 닦고 창밖을 보았다. 햇빛이 하얗게 부서지고 있었다.
+ 43 say         montse→montse
+      es Hace calor.
+ 44 narr          narr→narr
+      es hace calor.
+      ko 덥다는 말이었다. 내 말에 대한 답이 아니었다. 몬세는 점심을 다 차린 다음에야 말했다.
+ 45 say         montse→montse
+      es Más tarde, vamos al parque. Arriba hay viento.
+ 46 narr          narr→narr
+      es parque.
+      ko 공원.⏸
+      es arriba.
+      ko 위.⏸
+      es viento.
+      ko 바람.⏸
+      ko 점심을 먹고 공원 위로 바람 쐬러 가자는 말 같았다. 우리는 말없이 점심을 먹었다. 그리고 더위가 조금 꺾인 오후 다섯 시에 집을 나섰다.
+ 47 narr          narr→narr
+      ko 그라시아에서 위로 올라가는 길은 점점 가팔라졌다. 몬세는 이번에도 나보다 빨랐다. 길 끝에서 에스컬레이터가 언덕을 따라 올라가고 있었다. 바르셀로나에는 길에도 에스컬레이터가 있었다
+      es Park Güell.
+      ko 구엘 공원이었다. 가우디의 공원. 모자이크 벤치와 도마뱀 분수가 있는 유명한 구역은 표를 사야 들어갈 수 있었다. 그 입구에는 관광객들이 줄을 서 있었다. 몬세는 그쪽을 쳐다보지도
+ 48 say         montse→montse
+      es Los turistas, abajo. Nosotras, arriba.
+ 49 narr          narr→narr
+      es abajo.
+      ko 아래.⏸
+      es arriba.
+      ko 위.⏸
+      es nosotras.
+      ko 우리. 여자들만 있는 우리. 나는 그 말이 좋았다. 언덕 꼭대기에는 돌로 쌓은 둔덕이 있었고, 그 위에 십자가 세 개가 서 있었다. 계단을 올라가자 바르셀로나 전체가 발아래 펼쳐졌
+ 50 say         montse→montse
+      es Mira. Toda Barcelona. Y el mar.
+ 51 narr          narr→narr
+      es mar.
+      ko 바다라는 뜻이었다. 나는 숨이 차서 아무 말도 하지 못하고 고개만 끄덕였다. 땀이 흘렀다. 몬세가 가방에서 물병을 꺼내 내밀었다.
+ 52 say         montse→montse
+      es ¿Tienes sed?
+ 53 say          yunha→yunha
+      es Sí. Tengo sed. Y tengo calor.
+ 54 narr          narr→narr
+      es tengo sed.
+      ko 나는 목마름을 가지고 있다.⏸
+      es tengo calor.
+      ko 나는 더위를 가지고 있다. 그런 말이었다. 스페인어는 정말로 모든 것을 가지는 말이었다. 몬세가 웃었다. 오늘 처음 보는 웃음이었다. 우리는 돌계단에 나란히 앉았다. 바람이 불었다
+      es viento.
+      ko 한참 뒤 몬세가 입을 열었다. 아주 천천히, 내가 알아듣도록.
+ 55 say         montse→montse
+      es Yuna. Yo tengo setenta y tres años.
+ 56 narr          narr→narr
+      es años.
+      ko 해, 혹은 나이라는 말이었다. 스페인어에서는 나이도 가진다. 일흔세 해를 가진 사람.
+ 57 say         montse→montse
+      es En mil novecientos setenta y ocho, tengo veinticinco años. Y tu abuela… Sulé… veintisiete.
+ 58 narr          narr→narr
+      ko 몬세는 손가락으로 돌계단 위에 숫자를 썼다. 일, 구, 칠, 팔. 그리고 이와 오. 몬세는 천구백 칠십팔 년을 지금 일처럼 말했다. 앱은 나중에 알려 주었다. 스페인어 이야기꾼들은
+ 59 say         montse→montse
+      es Sulé vive en mi casa. Ocho meses. Es mi amiga.
+ 60 narr          narr→narr
+      es amiga.
+      ko 친구, 여자 친구라는 말이었다. 할머니가 몬세의 집에 살았다. 지금 내가 사는 그 집에. 나는 몬세의 얼굴을 보았다. 몬세는 바다를 보고 있었다.
+ 61 say         montse→montse
+      es Y Martí… es mi hermano.
+ 62 narr          narr→narr
+      es hermano.
+      ko 형제, 여기서는 오빠라는 말이었다. 마르티는 몬세의 오빠였다. 편지를 쓴 엠은 몬세의 오빠였다. 마르크의 할아버지는 몬세의 오빠였다. 나는 무엇을 물어야 할지 몰랐다. 아니, 물을
+ 63 say         montse→montse
+      es Poco a poco, nena. Por hoy, nada más.
+ 64 narr          narr→narr
+      es poco a poco.
+      ko 조금씩이라는 말이었다. 나는 고개를 끄덕였다. 해가 등 뒤의 산 쪽으로 기울고 있었다. 바다가 금빛으로 물들었다. 오늘이 월요일이라는 것이 믿기지 않았다. 아침 열 시에서 지금까지
+ 65 letter        narr→narr
+      es lunes. yave de reloj — no de puerta. Martí.
+      ko 엠.
+      es Abuelo de Marc. Hermano de Montse. poco a poco.
+ 66 narr          narr→narr
+      ko 그날 밤 나는 수첩에 이렇게 적었다. 스페인어로. 처음으로 한국어를 한 글자도 쓰지 않았다. 우리말로 옮기면 이랬다. 월요일. 문 열쇠가 아니라 시계 열쇠. 마르티는 엠, 마르크의
+5장: 조각 66개, 토막 110개
+
