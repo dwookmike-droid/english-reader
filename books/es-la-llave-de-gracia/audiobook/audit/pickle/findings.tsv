@@ -201,3 +201,42 @@
 25	67	22-1	17	하	Hola, Yuna.	받아쓰기 "Hola, Juna"(0.875)	코드	시드 재선택
 25	9	4-1	18	하	Tengo miedo.	1.97초(기대 0.86초)	코드	시드 재선택
 25	11	5-1	18	하	Ya lo sé, che. Por eso te lo pregunto.	5.88초(기대 2.71초)	코드	시드 재선택
+26	183	57-3	13	중	si	낱말 하나가 0.47초(기대 0.14초, 3.36배) 토막	읽기	si라고 썼다. 아주 작은 말. 글자 두 개.	⟦ko:시라고 썼다. 아주 작은 말. 글자 두 개.⟧
+26	183	57-10	13	중	ra	어미 "ra"가 "DRA"(0.8)로 읽히고 0.54초(기대 0.14초)	원고	… 두 번째처럼 si 뒤에 ‘라’로 끝나는 모양이 오면, 그 일은 더 멀리 있다.
+26	111	18-1	17	상	No es ciencia.	받아쓰기 "es ciencia."(0.90). "No"가 빠져 뜻이 뒤집힌다	읽기	No es ciencia.	⟦es:No es ciencia.⟧
+26	27	9-1	18	중	Vale.	1.53초(기대 0.36초, 4.25배)	코드	시드 재선택
+26	103	34-1	18	중	Vale.	1.53초(기대 0.36초)	코드	시드 재선택
+26	87	29-1	17	중	Si lo ves desde aquí, no parece Gaudí.	받아쓰기 "Si lo veste hasta aquí"(0.867)	코드	시드 재선택
+26	3	1-2	18	하	Si te quedas.	점수 1.0, 1.31초로 끝이 끊김(abrupt)	코드	시드 재선택
+26	177	56-2	17	하	배가 조금 비뚤게 갔다.	받아쓰기 "빗돌게 같다"(0.92)	코드	시드 재선택
+27	81	23-1	21	상	그런데 나는 이 학년 때 그만뒀어.	스페인어 "en el segundo año"는 2학년이다. "이 학년"은 뜻이 틀렸다	원고	그런데 나는 이 학년 때, 그러니까 2학년 때 그만뒀어.
+27	83	23-1	21	상	그런데 이 학년 때 그만두었다고 했다.	같은 오류(2학년)	원고	그런데 2학년 때 그만두었다고 했다.
+27	77	23-1	17	상	Estudiaba medicina en Buenos Aires. Mis viejos estaban re orgullosos. «Nuestra hija, la doctora».	받아쓰기에서 앞 두 문장이 사라지고 뒷부분만 남는다(0.85). 발레의 사연이 통째로 빠진다	읽기	Estudiaba medicina en Buenos Aires.	⟦es:Estudiaba medicina en Buenos Aires.⟧
+27	53	16-1	18	중	No. Tenemos teléfono. Pero hoy, no.	5.01초(기대 2.5초)	코드	시드 재선택
+27	27	8-1	18	중	A perdernos.	2.83초(기대 0.86초, 3.29배)	코드	시드 재선택
+27	25	7-1	18	중	¿Adónde?	7번 만에 통과	코드	시드 재선택
+27	63	18-5	17	하	발레는 아주 자신 있게 길을 골랐고	받아쓰기 "발렌은"(0.89)	코드	시드 재선택
+27	173	43-1	20	중	Si ya hablás mejor que yo.	받아쓰기 "hablas"(1.0인데 미달). 아르헨티나형이 스페인어형으로 바뀐다	코드	시드 재선택
+28	49	16-4	16	상	«Para S. — M. — Barcelona, 1978»	받아쓰기 "Para SM. Barcelona. 1978"(0.75). 시계판 명문의 낱자가 사라진다	읽기	«Para S. — M. — Barcelona, 1978»	⟦ko:«Para 에스. — 엠. — Barcelona, 1978»⟧
+28	195	54-10	17	상	llegó, salió.	받아쓰기 "Diego salió"(0.842). 동사가 사람 이름이 된다	읽기	llegó, salió.	⟦ko:예고, 살리오.⟧
+28	53	17-1	17	중	Hola, vell. Hola, viejo.	받아쓰기 "Hola, Bel"(0.875)	읽기	Hola, vell. Hola, viejo.	⟦es:Hola, vell. Hola, viejo.⟧
+28	127	34-9	18	중	Tic. Tac. Tic. Tac.	3.5초(기대 1.36초)	코드	시드 재선택
+28	173	45-1	17	중	¿Marc?	받아쓰기 "Mac"(0.857)	코드	시드 재선택
+28	15	5-1	17	하	Alfajores. De una tienda argentina de Sant Antoni.	받아쓰기 "San Antonio"(0.988, 미달)	코드	시드 재선택
+28	25	8-4	18	하	Joan siempre llevaba paraguas.	2.47초(기대 2.14초), 끝이 끊김	코드	시드 재선택
+29	25	9-9	5	상	와	한 글자가 1.58초(기대 0.15초, 10.5배). 감탄사 "와~"로 들린다	읽기	몬세와 발레와 공항의 절반 앞에서.	⟦ko:몬세와 발레와 공항의 절반 앞에서.⟧
+29	99	37-1	18	중	Si no volvés, te mato. …	12.31초(기대 9.57초), 끝이 끊김	코드	시드 재선택
+29	105	40-1	18	중	Dale.	2.54초(기대 0.36초, 7.06배)	코드	시드 재선택
+29	83	33-1	17	중	Ves amb compte, nena. Ten cuidado.	받아쓰기에서 카탈루냐어 첫 문장이 빠지고 "Ten cuidado"부터 시작한다(0.91)	읽기	Ves amb compte, nena. Ten cuidado.	⟦es:Ves amb compte, nena. Ten cuidado.⟧
+29	183	67-1	18	하	¿Agua? ¿Café?	점수 1.0, 1.31초로 끝이 끊김	코드	시드 재선택
+29	25	10-6	16	중	Gràcia. Vale	받아쓰기 "Gracias. Vale"(0.90). 첫날 택시 장면을 되짚는 대목	코드	시드 재선택
+29	123	46-1	18	하	Marc, no puedo…	2.09초(기대 1.07초)	코드	시드 재선택
+30	27	9-1	17	상	Annyeonghaseyo.	받아쓰기 "Añón, gaseyo"(0.833). 마르크의 한국어 인사가 뭉개진다	읽기	Annyeonghaseyo.	⟦ko:안녕하세요.⟧
+30	129	29-7	5	상	와	한 글자가 1.58초(10.5배)	읽기	(앞 토막과 합친다)
+30	117	33-2	13	중	th	낱자 "th"가 0.82초(기대 0.14초, 5.86배)	원고	그 여자는 혀를 이 사이에 넣고 gracias를 완벽하게 소리 냈다. 티에이치 소리였다.
+30	15	7-4	17	중	일흔네 살이었고, 배의 선장처럼 명령을 내렸다.	받아쓰기 "이른데 살이 없고"(0.79)	읽기	일흔네 살이었고, 배의 선장처럼 명령을 내렸다.	⟦ko:일흔네 살이었고, 배의 선장처럼 명령을 내렸다.⟧
+30	47	14-3	17	중	쉰두 살의 여자와 일흔네 살의 여자. 마흔아홉 해 만이었다.	받아쓰기 "순두 살… 74살… 49 해"(0.851)	코드	시드 재선택
+30	73	23-4	16	중	«Para S. — M. — Barcelona, 1978»	받아쓰기 "Para S. M. Barcelona, 1978"(0.77)	읽기	«Para S. — M. — Barcelona, 1978»	⟦ko:«Para 에스. — 엠. — Barcelona, 1978»⟧
+30	133	39-1	17	중	(일기 한 토막)	0.699, 받아쓰기에서 마지막 두 문장이 빠진다	원고	일기를 문장마다 ‖로 나눈다
+30	17	5-1	17	하	Es precioso.	받아쓰기 끝에 "Es"(0.91). 1.89초	코드	시드 재선택
+30	23	8-4	18	하	hola, gracias, perdón.	2.03초, 끝이 끊김	코드	시드 재선택
