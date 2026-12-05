@@ -214,7 +214,7 @@
 
 | 후보 | 구간 | 배우는 말 |
 |---|---|---|
-| 웨얼야커민프럼 | 심사관 "Born in Queens" ~ "Where. Are. You. Coming. From?" | 연음 듣기 |
+| 웨얼야커민프럼 | 심사관 "Born in New York" ~ "Where. Are. You. Coming. From?" | 연음 듣기 |
 | 32년 걸린 여행 | "how long were you away" ~ "Welcome home" | how long, Welcome home |
 | You good? | Jamaica 역, 헤드폰 여자 | Does this train stop at…? / You good? |
 | Nice to meet you, too | 손님이 먼저 말해 버림 | too로 돌려주기 |
