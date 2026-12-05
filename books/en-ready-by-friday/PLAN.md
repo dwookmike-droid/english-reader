@@ -91,7 +91,7 @@
 ### 1부 Drop-off — 도착
 | 장 | 날짜 | 장소 | 이야기 | 익히는 것 | 들리는 영어 |
 |---|---|---|---|---|---|
-| 1 Welcome Home | 10/21 목 | JFK 입국심사 → AirTrain → Jamaica → LIRR → Woodside → 61 St–Woodside에서 7호선 → 46 St–Bliss St, Sunnyside 아치 | 미국 여권 줄에 선 지수. 심사관의 "Welcome home."에 아무 말도 못 한다. Jamaica 역 안내판에서 Woodside에 서는 열차를 찾느라 헤맨다. 7호선 고가에서 처음 보는 맨해튼. 깁스한 외삼촌, 2층 원룸 | 입국 질문(Where are you coming from? How long…?), Excuse me, Is this…? | Whereya comin' from? |
+| 1 Welcome Home | 10/21 목 | JFK 입국심사 → AirTrain → Jamaica → LIRR → Woodside → 61 St–Woodside에서 7호선 → 46 St–Bliss St, Sunnyside 아치 | 미국 여권 줄에 선 지수. 심사관의 "Welcome home."에 아무 말도 못 한다. Jamaica 역 안내판에서 Woodside에 서는 열차를 찾느라 헤맨다. 7호선 고가에서 처음 보는 맨해튼. 깁스한 외삼촌, 2층 삼촌 집 작은 방 | 입국 질문(Where are you coming from? How long…?), Excuse me, Is this…? | Whereya comin' from? |
 | 2 Ticket, Please | 10/22 금 | Han's Cleaners *(가상)* 카운터 | 카운터 첫날. 영수증, 번호, 요일. "Jesus?" → "Sue". 로사와 발레리아. 외삼촌의 규칙: No ticket, no clothes | 숫자, 요일, drop off / pick up, When can I pick it up? Ready by Friday | Whatsyer name? |
 | 3 Check the Pockets | 10/23 토 | 가게 뒷방, 미청구 옷걸이 | 주머니 확인 규칙. 남색 양복(D. Russo) 안에서 결혼반지. 전화를 걸지만 음성사서함. 옷걸이 맨 끝의 회색 코트 No. 4417. 외삼촌: "그건 만지지 마." | Is this yours? 소유격, there is/are, 음성사서함 남기기 | Lemme see. |
 | 4 The Ring | 10/25 월 | 가게, Skillman Avenue | 러소 씨가 반지를 일부러 두고 왔다고 한다. 지수는 양복의 새 수선 자국을 보고 사정을 짐작한다(돌아가신 아버지의 반지, 끼지도 버리지도 못함). 지수가 양복 안에 작은 속주머니를 달아 준다 | 감정 말하기, I don't want to…, Why don't you…? (제안) | Ya know what? |
@@ -106,7 +106,7 @@
 | 9 Two Navy Suits | 11/5 금 | 가게, 7호선 | 똑같은 남색 양복 두 벌이 바뀌었다. 한 사람은 면접, 한 사람은 장례식. 지수가 치수와 주머니 속 물건으로 주인을 가린다 | 비교(longer, bigger, the same as), 묘사 | Gotta go. |
 | 10 Grand Central | 11/5 금 | 맨해튼 Grand Central, 미드타운, 우드사이드 | 면접 시간에 맞춰 양복을 들고 맨해튼으로. 길을 잃고 묻고 뛴다. 돌아와 장례식 양복도 제때 전한다 | 길 묻기, 전치사, 시간(in twenty minutes) | Over there, ya see it? |
 | 11 Library Card | 11/9 화 | 퀸스 공공도서관 Sunnyside 분관 | 마커스의 도서관(43-06 Greenpoint Ave). 도서관 카드 만들기(주소 증명). 마커스가 퀸스 도서관의 무료 영어 회화 모임을 알려 준다(중급 이상 대상, 지수는 '아직'이라며 망설인다). 1999년 영수증 얘기를 꺼내자 마커스가 관심을 보인다 | Wh-의문문, Could you…?, 서류 낱말 | Whaddaya need? |
-| 12 Notice | 11/12 금 | 2층 원룸, 우편함 | 외삼촌 우편물 더미에서 임대 종료 통지(서명 Kevin Cho). 외삼촌: "가게 일에 상관 마." | 공문 읽기(lease, expire, notice), What does … mean? | — |
+| 12 Notice | 11/12 금 | 2층 삼촌 집 작은 방, 우편함 | 외삼촌 우편물 더미에서 임대 종료 통지(서명 Kevin Cho). 외삼촌: "가게 일에 상관 마." | 공문 읽기(lease, expire, notice), What does … mean? | — |
 
 ### 3부 Alterations — 옛날 이야기
 | 장 | 날짜 | 장소 | 이야기 | 익히는 것 | 들리는 영어 |
