@@ -1,0 +1,133 @@
+seg	piece	who	voice	lang	pass	score	sec	expect	mode	seed	tries	text	heard	key
+1	1	narr	narr1	ko	True	1.0	1.37	0.77	plain	7	1	이십구장.	29장	08b57b9c1729b455
+1	2	narr	yunha	es	True	1.0	0.83	0.86	plain	7	1	Hasta luego.	Hasta luego.	cbd31f77ba58dcac
+2	1	narr	narr1	ko	True	0.988	7.32	7.23	plain	7	1	십일월 이십일 금요일 아침 일곱 시, 마르크가 공방 승합차를 몬세의 집 앞에 세웠다.	십일월 이십일 금요일 아침 일곱시 마르크가 공방 승합차를 문세의 집 앞에 세웠다.	a91c750d7f9a4936
+2	2	narr	yunha	es	True	0.993	10.02	12.57	plain	7	1	El viernes veinte de noviembre, a las siete de la mañana, Marc aparcó delante de la puerta con la furgoneta del taller. No era la de Martí. Esa se había roto hacía muchos años.	El viernes 20 de noviembre a las 7 de la mañana, Mark aparcó delante de la puerta con la furgoneta del taller. No era la de Martí. Esa se había roto hacía muchos años.	2127df82149ce89a
+2	3	narr	narr1	ko	True	1.0	2.15	1.54	plain	7	1	옆면에 파란 글씨로	옆면에 파란 글씨로	45bd5124ffeaf74c
+2	4	narr	yunha	es	True	0.929	1.39	1.14	plain	11	2	Serrallería Puig	Serragería Puig.	18f22389cec37e8c
+2	5	narr	narr1	ko	True	1.0	14.31	14.46	plain	7	1	이라고 적힌 하얀 승합차였다. 푸치 열쇠점. 그래도 여행 가방과 외투를 들고 올라탈 때 나는 그 다른 차를 생각했다. 칠월의 어느 밤. 열이 나는 아이와 노래하던 여자.	이라고 적힌 하얀 승합차였다. 푸치 열쇠점. 그래도 여행 가방과 외투를 들고 올라탈 때 나는 그 다른 차를 생각했다. 7월의 어느 밤. 열이 나는 아이와 노래하던 여자.	3cb099b4d3ddfdd0
+3	1	marc	marc	es	True	1.0	1.24	0.79	plain	7	1	¿Todo bien?	Todo bien.	c43a08f01c22d769
+4	1	yunha	yunha	es	True	1.0	0.91	0.71	plain	7	1	Todo bien.	Todo bien.	72a68871be0b1ce1
+5	1	narr	narr1	ko	True	1.0	10.0	9.38	plain	7	1	몬세는 아직 밤인데도 선글라스를 쓰고 핸드백을 든 채 앞자리에 탔다. 발레와 나는 뒷자리에 바짝 붙어 앉았다.	몬세는 아직 밤인데도 선글라스를 쓰고 핸드백을 든 채 앞자리에 탔다. 발레와 나는 뒷자리에 바짝 붙어 앉았다.	fce466e888676d8b
+5	2	narr	yunha	es	True	1.0	6.12	6.79	plain	7	1	Vale y yo, en el asiento de atrás, con la maleta a los pies y una caja de herramientas al lado.	Vale y yo, en el asiento de atrás con la maleta a los pies y una caja de herramientas al lado.	d386ba68ec43aaec
+6	1	vale	vale	es	True	1.0	3.05	1.79	plain	11	2	Tío, esto huele a aceite.	Tío, esto huele a aceite.	2fb6b7c9e3fb3e31
+7	1	marc	marc	es	True	1.0	3.71	2.86	plain	11	2	Es una furgoneta de trabajo, no un taxi.	Es una furgoneta de trabajo, no un taxi.	d4be2ae0650b521f
+8	1	vale	vale	es	True	1.0	3.6	2.5	plain	23	5	Ya sé, tío. Era un comentario, che.	Ya sé, tío. Era un comentario. Che.	c71e839a3bb39cf8
+9	1	narr	narr1	ko	True	1.0	1.22	1.08	plain	7	1	나는 웃었다.	나는 웃었다.	2ce4e4a28158ab3d
+9	2	narr	yunha	es	True	1.0	0.5	0.29	carrier	11	2	tío.	tío.	85bf0d20198966ee
+9	3	narr	narr1	ko	True	1.0	3.02	3.54	plain	7	1	발레가 카페 종업원들에게서 배운 말이었다.	발레가 카페 종업원들에게서 배운 말이었다.	93948466e4985452
+9	4	narr	narr1	ko	True	1.0	1.56	0.92	plain	7	1	이제 발레는	이제 발레는	91acfe5b62394125
+9	5	narr	yunha	es	True	1.0	0.37	0.21	carrier	7	1	che	Che.	097231864a1d5477
+9	6	narr	narr1	ko	True	1.0	1.23	1.38	plain	7	1	만 쓰지 않았다.	만 쓰지 않았다.	157a2f0cfa2bffb4
+9	7	narr	narr1	ko	True	1.0	1.01	1.08	plain	7	1	한 문장 안에	한 문장 안에	fc0e62b2d18cb8bc
+9	8	narr	yunha	es	True	1.0	0.37	0.21	carrier	7	1	che	Che.	097231864a1d5477
+9	9	narr	narr1	ko	True	1.0	1.58	0.15	carrier	7	1	와	와	4703e65c33374ecb
+9	10	narr	yunha	es	True	1.0	0.5	0.21	carrier	11	2	tío	tío.	4dda86e9864177b1
+9	11	narr	narr1	ko	True	1.0	4.73	5.08	plain	7	1	를 같이 썼다. 몬세는 그게 두 나라에 대한 범죄라고 했다.	를 같이 썼다. 몬세는 그게 두 나라에 대한 범죄라고 했다.	d02bd0a6044da033
+10	1	narr	yunha	es	True	1.0	3.12	2.57	plain	7	1	Salimos de Gràcia por calles vacías.	Salimos de Gracia por calles vacías.	ef5d4d320f6f11ad
+10	2	narr	narr1	ko	True	0.991	14.78	14.77	plain	7	1	디아고날을 지나, 탑과 꺼진 분수가 있는 에스파냐 광장을 지나, 공단 사이로 바다를 향해 길게 뻗은 도로를 달렸다. 우리 뒤쪽, 도시 쪽 하늘이 분홍빛으로 물들기 시작했다.	디아고나를 지나 탑과 꺼진 분수가 있는 에스파냐 광장을 지나 공단 사이로 바다를 향해 길게 뻗은 도로를 달렸다. 우리 뒤쪽 도시쪽 하늘이 분홍빛으로 물들기 시작했다.	ee5508f3f671f777
+10	3	narr	yunha	es	True	1.0	3.71	3.71	plain	7	1	El cielo empezaba a ponerse rosa detrás de nosotros.	El cielo empezaba a ponerse rosa detrás de nosotros.	f6300b7fdc61320e
+10	4	narr	narr1	ko	True	1.0	3.9	3.69	plain	7	1	석 달 반 전, 나는 이 길을 거꾸로 왔다.	석 달 반 전 나는 이 길을 거꾸로 왔다.	07346afd304aa76a
+10	5	narr	narr1	ko	True	1.0	1.78	1.69	plain	7	1	흰머리의 택시 기사가	흰머리의 택시기사가	6567a533924879c7
+10	6	narr	yunha	es	True	0.952	1.7	0.86	plain	7	1	Gràcia. Vale	Gracias. Vale.	f5e58ac4c2883bab
+10	7	narr	narr1	ko	True	1.0	6.2	7.23	plain	7	1	라고 하고는 쉬지 않고 떠들던 택시를 타고. 나는 손바닥에 다섯 단어를 적고 있었고,	라고 하고는 쉬지 않고 떠들던 택시를 타고 나는 손바닥에 다섯 단어를 적고 있었고	92b906d2f3ae26c7
+10	8	narr	yunha	es	True	1.0	0.63	0.29	carrier	7	1	vale	Vale.	0d9e09647d572965
+10	9	narr	narr1	ko	True	1.0	2.05	2.15	plain	7	1	가 무슨 뜻인지도 몰랐다.	가 무슨 뜻인지도 몰랐다.	5d7ec14e8ee80149
+11	1	narr	yunha	es	True	1.0	2.44	1.79	carrier	11	4	Ahora sabía muchas cosas.	Ahora sabía muchas cosas.	3ffe5046b3767545
+11	2	narr	narr1	ko	True	1.0	1.93	2.0	plain	7	1	지금은 많은 걸 알았다.	지금은 많은 걸 알았다.	ac52a6c069e358b1
+11	3	narr	yunha	es	True	1.0	0.63	0.29	carrier	7	1	vale	Vale.	0d9e09647d572965
+11	4	narr	narr1	ko	True	1.0	11.04	11.08	plain	7	1	는 ‘네’이고, ‘좋아’이고, ‘알았어’이고, ‘그만’이고, ‘알아’이고, 마르크가 나를 보지 않고 말할 때는 ‘사랑해’라는 것.	는 내이고 좋아이고 알았어 이고 그만 이고 알아 이고 마르크가 나를 보지 않고 말할 때는 사랑해 라는 것	040fa8edeb13abd2
+11	5	narr	yunha	es	True	1.0	0.92	0.36	carrier	7	1	venga	Venga.	094bfb3858069277
+11	6	narr	narr1	ko	True	0.945	5.72	5.85	plain	7	1	는 ‘가자’이고, ‘힘내’이고, ‘서둘러’이고, ‘울지 마’라는 것.	자, 가자이고 힘내이고 서둘러이고 울지 마라는 것.	db756b50a5c2476d
+11	7	narr	yunha	es	True	1.0	0.5	0.21	carrier	11	2	tío	tío.	4dda86e9864177b1
+11	8	narr	narr1	ko	True	0.98	8.01	9.08	plain	7	1	가 늘 삼촌인 건 아니라는 것. 아무나일 때도 있다. 사전이 아니라 사람들 입속에 있는 말들이 있다는 것.	가늘 삼촌인 건 아니라는 것. 아무나 할 때도 있다. 사전이 아니라 사람들 입속에 있는 말들이 있다는 것.	4bc2d2f07a349b31
+11	9	narr	yunha	es	True	1.0	3.99	5.21	plain	7	1	Hay palabras que no están en el diccionario, sino en la boca de la gente.	Hay palabras que no están en el diccionario, sino en la boca de la gente.	ce099b1a6b8dc07d
+12	1	marc	marc	es	True	1.0	1.79	1.43	plain	11	2	Venga, que llegamos.	¡Venga, que llegamos!	0d6245f00a7c7180
+13	1	narr	narr1	ko	True	1.0	9.44	9.54	plain	7	1	엘프라트 공항이 앞에 나타났다. 유리와 강철로 된 거대한 건물 뒤로, 잠든 새들처럼 하얀 비행기들이 서 있었다.	엘프라트 공항이 앞에 나타났다. 유리와 강철로 된 거대한 건물 뒤로 잠든 새들처럼 하얀 비행기들이 서 있었다.	e546836b335e0a26
+13	2	narr	yunha	es	True	1.0	4.07	3.14	carrier	7	3	Los aviones, blancos, como pájaros dormidos.	Los aviones, blancos como pájaros dormidos.	72a37dbdb2d561b7
+14	1	narr	yunha	es	True	1.0	5.88	6.29	plain	7	1	En el mostrador, la chica de la aerolínea me pidió el pasaporte. Yo se lo di sin pensar.	En el mostrador, la chica de la aerolínea me pidió el pasaporte. Yo se lo di sin pensar.	c12b2cc05e77314c
+15	1	azafata	azafata	es	True	1.0	1.28	1.29	carrier	7	3	¿Viaja usted sola?	¿Viaja usted sola?	2f24e2638e0a93fe
+16	1	yunha	yunha	es	True	1.0	0.53	0.21	plain	7	4	Sí.	Sí.	6e90b4443947d44c
+17	1	azafata	azafata	es	True	1.0	1.63	1.5	plain	11	2	¿Factura esta maleta?	Factura esta maleta.	32f028ebcaa01c37
+18	1	yunha	yunha	es	True	1.0	3.66	2.71	plain	7	1	Sí, esta. La pequeña la llevo conmigo.	Sí, esta. La pequeña la llevo conmigo.	1da23cc641f21346
+19	1	narr	yunha	es	True	1.0	1.5	1.5	plain	11	2	¿factura esta maleta?	Factura esta maleta.	2413c25b6c353d3c
+19	2	narr	narr1	ko	True	1.0	4.07	4.46	plain	7	1	지난여름이었다면 한 단어도 못 알아들었을 질문이었다.	지난 여름이었다면 한 단어도 못 알아들었을 질문이었다.	754f928889946057
+20	1	azafata	azafata	es	True	0.995	9.4	9.71	plain	23	5	Vale. Barcelona–Seúl, directo. Tiene usted también el vuelo de vuelta, el ocho de enero. ¿Quiere que le dé ya un asiento para la vuelta?	Vale. Barcelona, Seuel, directo. Tiene usted también el vuelo de vuelta. El 8 de enero quiere que le dé ya un asiento para la vuelta.	65280cc6c971be1c
+21	1	narr	yunha	es	True	1.0	0.65	0.64	carrier	11	2	el vuelo.	el vuelo.	c8a888eec3e6d249
+21	2	narr	narr1	ko	True	1.0	4.19	3.08	plain	7	1	항공편. 직원이 화면을 보며 말했다.	항공편. 직원이 화면을 보며 말했다.	784c1077bcd227fd
+22	1	yunha	yunha	es	True	0.947	2.11	1.86	plain	7	1	Sí, por favor. Ventanilla.	Sí, por favor. Mentanilla.	c559b1a402933e65
+23	1	azafata	azafata	es	True	1.0	2.92	3.0	plain	7	1	¿Ventanilla? Para ver Barcelona al llegar.	Ventanilla para ver Barcelona al llegar.	f61b08ad2153b7f9
+24	1	yunha	yunha	es	True	1.0	0.73	0.5	carrier	23	3	Eso es.	Eso es.	40dbb342b9be7ad1
+25	1	narr	narr1	ko	True	1.0	1.11	1.08	plain	7	1	직원이 웃으며	직원이 웃으며	ae1bd46e42691758
+25	2	narr	yunha	es	True	1.0	1.88	1.57	plain	7	1	la tarjeta de embarque	La tarjeta de embarque.	e7e5ba3bb620ec1e
+25	3	narr	narr1	ko	True	0.98	8.76	8.62	plain	7	1	를 건네주었다. 탑승권. 돌아오는 탑승권은 서울에서 받지만, 자리는 벌써 창가로 정해 두었다고 했다.	를 건네주었다. 탑승권. 돌아오는 탑승권은 서울에서 봤지만 자리는 벌써 창가로 정해두었다고 했다.	0c974af7245e5d72
+25	4	narr	yunha	es	True	1.0	3.01	3.29	plain	7	1	Guardé la tarjeta de embarque en el pasaporte.	Guardé la tarjeta de embarque en el pasaporte.	636d12d212005629
+25	5	narr	narr1	ko	True	1.0	6.51	6.0	plain	7	1	나는 탑승권을 여권에 끼우고, 그 뒤에 잘 접은 돌아오는 표를 넣었다.	나는 탑승권을 여권에 끼우고 그 뒤에 잘 접은 돌아오는 표를 넣었다.	7ffd1f15c62a8b1e
+26	1	narr	narr1	ko	True	0.994	13.62	15.08	plain	7	1	몬세는 꾹 다문 입으로 모든 걸 지켜보고 있었다. 승합차에서부터 거의 아무 말도 하지 않았다. 보안 검색대 앞에서 몬세가 핸드백을 열고 꽃무늬 종이로 싼 작은 꾸러미를 꺼냈다.	몬세는 꿉다문 입으로 모든 걸 지켜보고 있었다. 승합차에서부터 거의 아무 말도 하지 않았다. 보안검색대 앞에서 몬세가 핸드백을 열고 꽃무늬 종이로 싼 작은 꾸러미를 꺼냈다.	f676a753fe20e9c8
+27	1	montse	montse	es	True	1.0	3.09	2.21	plain	7	1	Para tu madre. Ábrelo con ella.	para tu madre, ábrelo con ella.	f5b8e7ae5dd03268
+28	1	yunha	yunha	es	True	1.0	1.0	0.57	carrier	7	1	¿Qué es?	¿Qué es?	4d2f18ab0dd75c2f
+29	1	montse	montse	es	True	0.979	17.19	13.43	plain	7	1	La postal. La de tu abuela. «Gracias, Montse. Kwaenchanayo». La he tenido en mi mesita diecisiete años. Ahora tiene que volver a casa un rato. Pero me la traes de vuelta, ¿eh? Es prestada.	La postal. La de tu abuela. Gracias, Monse. Juan Chanayo. La he tenido en mi mesita 17 años. Ahora tiene que volver a casa un rato. Pero me la traes de vuelta. ¿Eh? Es prestada.	6fcdd3b8ddd545ae
+30	1	narr	narr1	ko	True	1.0	2.09	2.31	plain	7	1	몬세가 내 손을 꼭 쥐었다.	몬세가 내 손을 꼭 쥐었다.	17bfe8eeb79c0f11
+31	1	yunha	yunha	es	True	0.977	2.49	2.0	plain	7	1	Te la traigo. Te lo prometo.	Te las traigo. Te lo prometo.	b68cd58a4c3a76bc
+32	1	narr	yunha	es	True	1.0	4.31	4.36	plain	7	1	Después me abrazó. Olía a jabón y a café, como el primer día.	Después me abrazó. Olía a jabón y a café, como el primer día.	0832e524ae630119
+32	2	narr	narr1	ko	True	0.961	7.03	6.92	plain	7	1	몬세는 내 귀에 아주 작게 카탈루냐어로 한마디를 하고, 이어서 스페인어로 말했다.	몬세는 내 귀에 아주 작게 카탈로니아어로 한마디를 하고 이어서 스페인어로 말했다.	b8eff8d0eb27e14e
+33	1	montse	montse	es	True	0.911	12.51	9.57	plain	7	1	Ves amb compte, nena. Ten cuidado. Y no me digas adiós. Yo, a la gente que quiero que vuelva, no le digo adiós. Le digo «hasta luego».	Ten cuidado y no me digas adiós. Yo, a la gente que quiero que vuelva, no le digo adiós. Le digo. Hasta luego.	d113ce25796f5a99
+34	1	yunha	yunha	es	True	0.968	1.47	1.43	plain	7	1	Hasta luego, Montse.	Hasta luego, Monse.	f17e98c0c705713d
+35	1	montse	montse	es	True	1.0	1.78	1.29	plain	11	2	Hasta luego, nena.	Hasta luego, nena.	418117c5733941ba
+36	1	narr	narr1	ko	True	1.0	5.38	4.77	plain	7	1	발레가 나를 어찌나 세게 안았는지 발이 땅에서 떨어졌다.	발레가 나를 어찌나 세게 안았는지 발이 땅에서 떨어졌다.	8d5878e653e28e5f
+37	1	vale	vale	es	False	1.0	12.31	9.57	carrier	7	3	Si no volvés, te mato. Si volvés, también, un poco, por hacerme llorar en un aeropuerto. Traeme algo coreano. Lo más picante que haya.	Si no volvés, te mato. Si volvés, también un poco por hacerme llorar en un aeropuerto. Tráeme algo coreano. Lo más picante que haya.	38c9ae05e1094317
+38	1	narr	narr1	ko	True	0.952	2.87	2.46	plain	7	1	발레는 소매로 얼굴을 닦았다.	발렌은 소매로 얼굴을 닦았다.	4a5d728bf0894aed
+39	1	yunha	yunha	es	True	1.0	0.52	0.36	carrier	7	1	Vale.	vale	f2f97b8615ae8f10
+40	1	vale	vale	es	False	1.0	2.54	0.36	carrier	7	1	Dale.	Dale.	e5e513072422a53c
+41	1	yunha	yunha	es	True	1.0	0.52	0.36	carrier	7	1	Vale.	vale	f2f97b8615ae8f10
+42	1	vale	vale	es	True	1.0	1.52	1.07	plain	11	2	¡Dale, te dije!	Dale, te dije.	dfe62e208012894b
+43	1	narr	narr1	ko	True	1.0	6.48	6.92	plain	7	1	우리 둘은 여행 가방을 든 사람들 한가운데서, 바보 둘처럼 눈이 젖은 채 웃었다.	우리 둘은 여행 가방을 든 사람들 한가운데서 바보 둘처럼 눈이 젖은 채 웃었다.	678fe23d09a37c99
+43	2	narr	yunha	es	True	1.0	5.68	5.43	plain	7	1	Marc esperó hasta el final. Tenía las manos en los bolsillos de la chaqueta.	Marc esperó hasta el final. Tenía las manos en los bolsillos de la chaqueta.	98766381a854c975
+43	3	narr	narr1	ko	True	1.0	9.43	9.23	plain	7	1	몬세와 발레가 출발 전광판을 보는 척하며 조금 물러나자, 마르크가 한 손을 꺼냈다. 손에 손목시계가 있었다.	몬세와 발레가 출발 전광판을 보는 척하며 조금 물러나자 마르크가 한 손을 꺼냈다. 손에 손목시계가 있었다.	fb7349b0a6172980
+43	4	narr	yunha	es	True	1.0	1.43	1.43	plain	7	1	Un reloj de pulsera.	Un reloj de pulsera.	ccbfea2626b79490
+43	5	narr	narr1	ko	True	1.0	4.42	5.23	plain	7	1	오래된 강철 시계에, 아직 뻣뻣한 새 가죽 줄이 달려 있었다.	오래된 강철 시계에 아직 뻣뻣한 새 가죽줄이 달려 있었다.	707237adf2c52aaa
+44	1	marc	marc	es	True	1.0	10.36	7.86	plain	7	1	Es el mío. Bueno, era de mi abuelo. Después, mío. Le he puesto correa nueva. La vieja no aguantaba otro viaje.	Es el mío. Bueno, era de mi abuelo. Después, mío. Le he puesto correa nueva. La vieja no aguantaba otro viaje.	b348a74146903c73
+45	1	narr	yunha	es	True	1.0	2.66	1.21	plain	23	5	Lo cogí. Lo giré.	Lo cogí. Lo giré.	8058278b53d107a5
+45	2	narr	narr1	ko	True	0.992	10.5	10.92	plain	7	1	용두에 아주 작은, 꽃잎 다섯 장의 꽃이 있었다. 시장에서 마르크가 이백이라고 말하는 법을 가르쳐 줄 때 손목에서 본 시계였다.	용도에 아주 작은 꽃잎 다섯 장의 꽃이 있었다. 시장에서 마르크가 200이라고 말하는 법을 가르쳐 줄 때 손목에서 본 시계였다.	a3b999dcd9833db5
+46	1	yunha	yunha	es	True	0.952	2.09	1.07	plain	7	1	Marc, no puedo…	Mac. No puedo.	894d7c6800df055b
+47	1	marc	marc	es	True	1.0	8.54	7.79	plain	7	1	Sí puedes. Para que cuentes los días. Lleva la hora de Barcelona. No lo cambies. Así sabrás qué hora es aquí.	Sí, puedes. Para que cuentes los días. Lleva la hora de Barcelona. No lo cambies. Así sabrás qué hora es aquí.	cb8493ec8c23cc74
+48	1	narr	yunha	es	True	1.0	3.8	4.14	carrier	11	4	Me lo puso él mismo en la muñeca. Sus dedos estaban fríos.	Me lo puso él mismo en la muñeca. Sus dedos estaban fríos.	9152a7648bc988e6
+49	1	yunha	yunha	es	True	1.0	2.56	2.07	plain	7	1	¿Y tú qué reloj vas a llevar?	Y tú, que reloj vas a llevar.	011f0b9a0f85fba0
+50	1	marc	marc	es	True	0.99	4.49	4.43	plain	7	1	Tengo uno muy grande en el sótano. Da la hora con una canción.	Tengo uno muy grande en el sótano. Dale ahora con una canción.	5ad6a06322fc8b17
+51	1	narr	narr1	ko	True	1.0	10.97	10.92	plain	7	1	마르크가 나에게 입을 맞췄다. 몬세와 발레와 공항의 절반 앞에서. 호수에서처럼 짧은 입맞춤이었다. 하지만 그렇게 짧지는 않았다.	마르크가 나에게 입을 맞췄다. 몬세와 발레와 공항의 절반 앞에서 호수에서처럼 짧은 입맞춤이었다. 하지만 그렇게 짧지는 않았다.	9bbee87078373403
+52	1	marc	marc	es	True	1.0	3.12	2.0	plain	7	1	Venga. Que pierdes el avión.	Venga, que pierdes el avión.	74faa5da47c5a3f8
+53	1	narr	narr1	ko	True	1.0	2.03	2.0	plain	7	1	목소리가 조금 이상했다.	목소리가 조금 이상했다.	77dde45423e21b7b
+54	1	yunha	yunha	es	True	0.929	1.4	1.29	plain	7	1	Hasta luego, Marc.	Hasta luego. Mark.	e59c923ae2d05a9b
+55	1	marc	marc	es	True	1.0	4.79	3.5	plain	7	1	Hasta luego, Yuna. Ocho de enero. Cuatro y media.	Hasta luego, Yuna, 8 de enero, 4 y media.	053f1125bb3c88ae
+56	1	yunha	yunha	es	True	1.0	1.49	1.07	plain	23	5	Cuatro y media.	cuatro y media.	0936b47e9d2f392a
+57	1	narr	narr1	ko	True	0.976	3.55	3.69	plain	7	1	보안 검색대를 지나 한 번 뒤를 돌아보았다.	보안 검색대를 지난 번 뒤를 돌아보았다.	330f1b4981effed6
+57	2	narr	yunha	es	True	1.0	1.31	1.71	plain	7	1	Me di la vuelta una vez.	Me di la vuelta una vez.	bb0d5acabe07b13c
+57	3	narr	narr1	ko	True	1.0	15.78	17.38	plain	7	1	멀리 유리 너머에 세 사람이 아직 서 있었다. 핸드백을 든 몬세. 두 팔을 흔들며 뛰는 발레. 주머니에 손을 넣고 가만히 서 있는 마르크. 나는 시계를 찬 손목을 들어 올렸다. 마르크가 한 손을 들었다.	멀리 유리 너머에 세 사람이 아직 서 있었다. 핸드백을 든 몬세, 두 팔을 흔들며 뛰는 발레, 주머니에 손을 넣고 가만히 서 있는 마르크. 나는 시계를 찬 손목을 들어 올렸다. 마르크가 한 손을 들었다.	723c0e729b458024
+57	4	narr	yunha	es	True	1.0	4.56	4.43	plain	7	1	En el control de pasaportes había un policía joven, con barba.	En el control de pasaportes había un policía joven, con barba.	40218d507e2421ee
+57	5	narr	narr1	ko	True	1.0	2.9	2.62	plain	7	1	내 여권을 보고, 나를 보았다.	내 여권을 보고 나를 보았다.	07c922f6543dbabb
+58	1	policia	policia	es	True	1.0	1.45	1.57	plain	7	1	¿Vuelve usted a Corea?	Vuelve usted a Corea.	c3dabbacf821b3c8
+59	1	yunha	yunha	es	True	1.0	4.87	3.71	plain	7	1	Sí. Bueno… a ver a mi madre. Y vuelvo aquí en enero.	Sí. Bueno, a ver a mi madre. Y vuelvo aquí en enero.	61fcf4fdb31ee048
+60	1	narr	narr1	ko	True	1.0	3.73	4.0	plain	7	1	경찰관이 여권에 찍힌 체류 연장 도장을 보았다.	경찰관이 여권에 찍힌 체류 연장 도장을 보았다.	4efb251a7d8fd3e8
+61	1	policia	policia	es	True	1.0	1.88	1.5	plain	11	2	Ah, ¿vive usted aquí?	¡Ah! ¡Vive usted aquí!	b2b13d4ffd514781
+62	1	narr	narr1	ko	True	1.0	4.48	4.92	plain	7	1	나는 잠깐 생각했다. 그렇게 물어본 사람은 아무도 없었다.	나는 잠깐 생각했다. 그렇게 물어본 사람은 아무도 없었다.	ecae26c8ac8a69d3
+63	1	yunha	yunha	es	True	1.0	4.76	4.43	plain	7	1	Todavía no. En enero, con visado. Pero mi casa está en Gràcia.	¿Todavía no? En enero, con visado. Pero mi casa está en gracia.	388173b3066066cc
+64	1	narr	narr1	ko	True	1.0	2.44	2.62	plain	7	1	경찰관이 눈썹을 올리고 웃었다.	경찰관이 눈썹을 올리고 웃었다.	46bec9758b180017
+65	1	policia	policia	es	True	1.0	2.41	1.79	plain	7	1	Pues hasta luego, vecina.	Pues hasta luego, vecina.	8853568c54921942
+66	1	narr	narr1	ko	True	1.0	3.68	3.85	plain	7	1	비행기 안에서 승무원이 카트를 밀고 지나갔다.	비행기 안에서 승무원이 카트를 밀고 지나갔다.	c7a34fa05645b653
+67	1	azafata	azafata	es	False	1.0	1.31	0.93	plain	7	1	¿Agua? ¿Café?	Agua, café.	95091d18c9b60450
+68	1	yunha	yunha	es	True	1.0	8.16	7.21	plain	11	2	Un café con leche, por favor. Y agua, gracias. ¿Me puede dar también una manta? Hace un poco de frío.	Un café con leche, por favor. Y agua, gracias. ¿Me puede dar también una manta? Hace un poco de frío.	33b976613bce0e22
+69	1	azafata	azafata	es	True	1.0	2.91	2.79	plain	7	1	Claro que sí. Ahora mismo se la traigo.	Claro que sí. Ahora mismo se la traigo.	a5ebddd80c588167
+70	1	narr	yunha	es	True	1.0	2.33	2.0	plain	11	2	Me la trajo con una sonrisa.	Me la trajo con una sonrisa.	10f8622df8f5ac6c
+70	2	narr	narr1	ko	True	1.0	5.86	5.38	plain	7	1	나는 다른 승무원을 생각했다. 팔월에 나에게 물을 권했던, 내가	나는 다른 승무원을 생각했다. 8월에 나에게 물을 권했던 내가.	ac1750a44000e525
+70	3	narr	yunha	es	True	1.0	1.75	0.79	plain	7	1	sí, gracias	Sí, gracias.	6adc5c66e9600712
+70	4	narr	narr1	ko	True	1.0	7.64	7.69	plain	7	1	밖에 말하지 못했던 승무원. 같은 사람은 아니었지만, 그 사람에게도 고맙다고 하고 싶었다.	밖에 말하지 못했던 승무원. 같은 사람은 아니었지만 그 사람에게도 고맙다고 하고 싶었다.	f493d3d5d81b454d
+71	1	narr	yunha	es	True	1.0	5.45	6.5	plain	37	7	El avión despegó hacia el mar y después giró. Barcelona se hizo pequeña debajo de nosotros.	El avión despegó hacia el mar y después giró. Barcelona se hizo pequeña debajo de nosotros.	135a7e9bdd441959
+71	2	narr	narr1	ko	True	1.0	12.85	12.46	plain	7	1	바다, 항구, 사그라다 파밀리아의 탑들, 티비다보 산. 그 많은 지붕들 사이 어딘가에, 고양이가 있는 마당이 있었다. 빨래가 널린 옥상이 있었다.	바다 항구 사그라다, 파밀리아의 탑들, 티비다보산, 그 많은 지붕들 사이 어딘가에 고양이가 있는 마당이 있었다. 빨래가 널린 옥상이 있었다.	1cb78eb9d32df34b
+71	3	narr	yunha	es	True	1.0	2.61	2.0	plain	11	2	Una azotea con ropa tendida.	Una azotea con ropa tendida.	b099bed2b29b23b7
+71	4	narr	narr1	ko	True	0.965	10.69	10.46	plain	7	1	그리고 지하실에, 몇 분 뒤면 한국 노래로 열한 시를 알릴 시계가 있었다. 손목의 마르크 시계를 보았다. 바르셀로나 시간.	그리고 지하실에 몇 분 뒤면 항공 노래로 11시를 알릴 시계가 있었다. 손목에 마르크 시계를 보았다. 바르셀로나 시간	9dc1dbfa6472111b
+71	5	narr	yunha	es	True	1.0	1.16	1.29	plain	7	1	Hora de Barcelona.	Hora de Barcelona.	5b2412e99845f0ff
+71	6	narr	narr1	ko	True	0.994	14.87	15.69	plain	7	1	비행기 창밖으로 바다가 반짝였다. 석 달 반 전 나는 이 도시에 편도표 한 장과 다섯 단어를 들고 왔다. 이제 나는 돌아올 표와, 다섯 단어로는 다 적을 수 없는 것들을 들고 떠난다.	비행기 창 밖으로 바다가 반짝였다. 석 달 반 전 나는 이 도시에 편두표 한 장과 다섯 단어를 들고 왔다. 이제 나는 돌아올 표와 다섯 단어로는 다 적을 수 없는 것들을 들고 떠난다.	14594545f2590ebb
+72	1	narr	yunha	es	True	1.0	6.53	6.86	plain	7	1	Saqué un bolígrafo y escribí en la palma de la mano, como en agosto. Aunque ya no lo necesitaba.	Saqué un bolígrafo y escribí en la palma de la mano como en agosto, aunque ya no lo necesitaba.	f38c628135bacf0e
+72	2	narr	narr1	ko	True	1.0	3.6	2.62	plain	7	1	다시 다섯 단어. 아니, 여섯.	다시 다섯 단어 아니 여섯	323dfef20e6abdf5
+73	1	narr	yunha	es	True	1.0	3.62	2.79	plain	11	2	vale. venga. tío. hasta luego. volveré.	¿Vale? Venga, tío. Hasta luego. Volveré.	a76220f43763ecd9
+74	1	narr	yunha	es	True	0.994	53.85	50.71	plain	7	1	Viernes, veinte de noviembre. Aeropuerto de El Prat. Hoy tomo el avión. Marc nos ha llevado en la furgoneta del taller. «Vale», «venga», «tío»: las palabras de la calle. ¿Factura esta maleta? Sí. Ventanilla, para la vuelta. Tengo la tarjeta de embarque. La de la vuelta, en Seúl. A Montse: gracias por todo. Montse me ha dado la postal de mi abuela. Para mi madre. «Es prestada». Vale: «Si no volvés, te mato». Me voy, aunque quiero quedarme. Llamaré a Marc desde Corea. Tenemos una cita: el ocho de enero. Marc me ha dado el reloj de su abuelo. Un reloj de pulsera con una flor en la corona. Hora de Barcelona. El policía: «Hasta luego, vecina». Anoche no pude dormir. No me gusta decir adiós. Montse tampoco.	Viernes 20 de noviembre. Aeropuerto del Prat. Hoy tomo el avión. Marc nos ha llevado en la furgoneta del taller. Vale. Venga, tío, las palabras de la calle. ¿Factura esta maleta? Sí. Ventanilla para la vuelta. Tengo la tarjeta de embarque. La de la vuelta en Seúl. Amons. Gracias por todo. Monse me ha dado la postal de mi abuela. Para mi madre. Es prestada. Vale. Si no volvés te mato. Me voy, aunque quiero quedarme. Llamaré a Marc desde Corea. Tenemos una cita. El 8 de enero. Marc me ha dado el reloj de su abuelo. Un reloj de pulsera con una flor en la corona. Hora de Barcelona. El policía hasta luego, vecina. Anoche no pude dormir. No me gusta decir adiós. Montse tampoco.	187a1793c728c782

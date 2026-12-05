@@ -1,0 +1,99 @@
+seg	piece	who	voice	lang	pass	score	sec	expect	mode	seed	tries	text	heard	key
+1	1	narr	narr1	ko	True	1.0	1.25	0.62	plain	7	1	이십장.	20장	99b0ee31d5492e96
+1	2	narr	yunha	es	True	1.0	0.88	0.79	plain	11	2	Volveremos.	Volveremos.	3e32ed59b21d191d
+2	1	narr	narr1	ko	True	0.971	3.94	3.23	plain	7	1	토요일 아침, 우리는 산츠 역에 갔다.	토요일 아침 우리는 산치역에 갔다.	f28e2eaeb4e49a08
+2	2	narr	yunha	es	False	1.0	3.36	3.86	plain	7	1	El sábado por la mañana fuimos a la estación de Sants.	El sábado por la mañana fuimos a la estación de Sants.	8b13582c22a12292
+2	3	narr	narr1	ko	True	1.0	10.37	9.85	plain	7	1	크고 현대적인 역이었다. 전광판과 여행 가방을 든 사람들로 가득했다. 이번에는 내가 표를 샀다. 기계를 쓰지 않고.	크고 현대적인 역이었다. 전광판과 여행 가방을 든 사람들로 가득했다. 이번에는 내가 표를 샀다. 기계를 쓰지 않고.	b47ff808b70afe35
+2	4	narr	yunha	es	True	1.0	4.38	4.57	plain	7	1	Esta vez compré yo los billetes, en la taquilla. en la taquilla.	Esta vez compré yo los billetes en la taquilla. En la taquilla.	122468f158742af9
+2	5	narr	narr1	ko	True	1.0	1.0	0.92	plain	7	1	매표소에서.	매표소에서	f7136877f6eb7362
+3	1	yunha	yunha	es	True	0.975	4.34	3.79	plain	7	1	Dos billetes para Sitges, por favor. De ida y vuelta.	Dos billetes para SITJES, por favor, de ida y vuelta.	8e1dc379afaf43bf
+4	1	taquillera	taquillera	es	True	1.0	4.49	4.57	plain	7	1	¿Para hoy? El próximo sale a las diez y cuarto, por la vía seis.	Para hoy, el próximo sale a las 10 y cuarto por la vía 6.	7f44abf2935fa676
+5	1	yunha	yunha	es	True	1.0	1.37	0.93	plain	11	2	¿Y la vuelta?	y la vuelta	75c6b7b92cf16c30
+6	1	taquillera	taquillera	es	True	1.0	3.41	3.5	plain	11	2	Cuando quieran. El billete vale para todo el día.	Cuando quieran, el billete vale para todo el día.	efdef3e1dff677b5
+7	1	yunha	yunha	es	True	1.0	2.48	2.36	carrier	11	4	Gracias. Volveremos por la tarde.	Gracias. Volveremos por la tarde.	54437f62e7f33e08
+8	1	narr	yunha	es	True	1.0	2.73	2.71	plain	7	1	de ida y vuelta, el próximo, y cuarto.	De ida y vuelta, el próximo y cuarto.	356f938673788eab
+8	2	narr	narr1	ko	True	0.978	7.88	8.31	plain	7	1	매표소 직원의 말을 나는 다 알아들었다. 그리고 지난주에 배운 미래형을 처음으로 내 입으로 썼다.	매표소 직원의 말을 나는 다 알아들었다. 그리고 지난주에 배운 미래형을 처음으로 네이블로 썼다.	6ec2086c7a580572
+9	1	narr	narr1	ko	True	1.0	6.91	7.08	plain	7	1	마르크가 나를 보더니 눈썹을 올렸다. 아무 말도 하지 않았다. 말할 필요가 없었다.	마르크가 나를 보더니 눈썹을 올렸다. 아무 말도 하지 않았다. 말할 필요가 없었다.	1637dcd6ccaae55d
+9	2	narr	narr1	ko	True	0.95	2.06	1.54	plain	7	1	우리는 육번 선로의	우리는 육번 선로에	0cefe22468601a0d
+9	3	narr	yunha	es	True	1.0	0.59	0.36	plain	7	4	andén	Anden.	25f965e7fbb5ec5b
+9	4	narr	narr1	ko	True	1.0	2.32	2.0	plain	7	1	으로 내려갔다. 승강장.	으로 내려갔다. 승강장	f327bdb7ab413288
+9	5	narr	narr1	ko	True	1.0	0.92	0.62	plain	7	1	전광판에	전광판에	d8488e74a819fc3f
+9	6	narr	yunha	es	False	1.0	0.82	0.43	plain	7	4	Sitges	Sitges.	89df76760e5781d3
+9	7	narr	narr1	ko	True	1.0	5.08	5.08	plain	7	1	열 시 십오 분이라고 떠 있었다. 열 시 십오 분 전이었다.	10시 15분이라고 떠 있었다. 10시 15분 전이었다.	288d1a5f15da80cf
+9	8	narr	yunha	es	True	1.0	1.78	1.93	plain	7	1	Eran las diez menos cuarto.	Eran las 10 menos cuarto.	a24cdc7ce37b1b9e
+9	9	narr	narr1	ko	True	1.0	1.78	1.38	plain	7	1	시간은 충분했다.	시간은 충분했다.	4bb565464415036e
+10	1	narr	yunha	es	True	1.0	0.96	0.5	carrier	7	1	El tren	El tren.	55c6718c6bdd417d
+10	2	narr	narr1	ko	True	0.968	4.86	4.62	plain	7	1	은 도시를 빠져나와 몇 분 만에 바다에 닿았다. 기차.	은도실을 빠져나와 몇 분 만에 바다에 닿았다. 기차	19a447fbf18ba74b
+10	3	narr	narr1	ko	True	0.905	2.27	2.0	plain	7	1	선로는 산과 바다 사이,	솔로는 산과 바다 사이	aa3d70b3db898a86
+10	4	narr	yunha	es	True	1.0	0.94	0.57	carrier	7	1	la costa	La costa.	1388e6b1b2936bd3
+10	5	narr	narr1	ko	True	1.0	2.65	2.15	plain	7	1	를 따라 이어졌다. 해안.	를 따라 이어졌다. 해안	2ea9bd9fdf945056
+10	6	narr	yunha	es	True	1.0	3.81	3.93	plain	7	1	Las vías iban por la costa, entre la montaña y el agua.	Las vías iban por la costa, entre la montaña y el agua.	7b4fe1ad3767875a
+10	7	narr	narr1	ko	True	1.0	13.72	13.54	plain	7	1	기차는 가끔 어두운 터널로 들어갔다가, 갑자기 다시 빛 속으로 나왔다. 하얀 바위 옆으로, 파랗고 아주 파란 바다 옆으로. 나는 아이처럼 창에 얼굴을 붙였다.	기차는 가끔 어두운 터널로 들어갔다가 갑자기 다시 빛 속으로 나왔다. 하얀 바위 옆으로 파랗고 아주 파란 바다 옆으로. 나는 아이처럼 창에 얼굴을 붙였다.	14b7103ff66f7490
+11	1	marc	marc	es	True	1.0	3.74	1.86	plain	7	1	¿Qué harás con el péndulo?	¿Qué harás con el péndulo?	092deb17fc42ed97
+12	1	yunha	yunha	es	True	1.0	3.76	3.64	carrier	7	3	¿Yo? Lo llevaré a casa en mis brazos. Como un bebé.	Yo lo llevaré a casa en mis brazos, como un bebé.	d339a862d168e15b
+13	1	marc	marc	es	True	1.0	1.29	0.79	plain	7	1	Pesa mucho.	Pesa mucho.	7d5a59e1091799a0
+14	1	yunha	yunha	es	True	1.0	1.9	1.71	plain	7	1	Entonces lo llevarás tú.	Entonces, lo llevarás tú.	cd29b435e3c9d56a
+15	1	narr	narr1	ko	True	0.875	0.77	0.62	plain	7	1	마르크의	마르크에	64db4b715351c89a
+15	2	narr	yunha	es	True	1.0	0.7	0.64	carrier	11	4	qué harás	¿Qué harás?	f5864e345787fb8b
+15	3	narr	narr1	ko	True	1.0	4.07	3.69	plain	7	1	에 나는 농담으로 답했다. 마르크가 웃었다.	에나는 농담으로 답했다. 마르크가 웃었다.	16384287fc8e3315
+15	4	narr	yunha	es	True	1.0	1.3	0.86	plain	7	1	Marc se rio.	Marc se rió.	91edef0b88143c56
+15	5	narr	narr1	ko	True	0.993	14.67	12.77	plain	7	1	마르크는 갈수록 더 자주 웃었다. 나는 몬세가 시계의 꽃을 세던 것처럼, 마르크의 웃음을 세기 시작했다. 열한 시가 조금 못 되어 시체스에 도착했다.	마르크는 갈수록 더 자주 웃었다. 나는 몬세가 시계에 꽃을 세던 것처럼 마르크의 웃음을 새기 시작했다. 열한 시가 조금 못되어 시체스에 도착했다.	50a3645926c047ec
+15	6	narr	yunha	es	True	1.0	5.39	3.86	plain	11	2	Era un pueblo blanco al lado del mar. un pueblo blanco	Era un pueblo blanco al lado del mar. Un pueblo blanco.	b41a3894fabeca47
+15	7	narr	narr1	ko	True	0.985	22.11	21.54	plain	7	1	바닷가의 하얀 마을. 하얀 집, 좁은 골목, 발코니마다 꽃. 해변 산책로 끝 바위 위에는 금빛 돌로 된 성당이 바다를 보고 서 있었다. 조안은 성당 뒤 작은 골목에 살았다. 초록 문에 종이 달린 집이었다. 마르크가 종을 쳤다. 한참 뒤에 문이 열렸다.	바닷가의 하얀 마을. 하얀 집, 좁은 골목, 발코니마다 꽃. 해변 산책로 끝 바위 위에는 금빛 돌로 된 성당이 바다를 보고 서 있었다. 조하는 성당 뒤 작은 골목에 살았다. 초록 문에 종이 달린 집이었다. 마르크가 종을 쳤다. 한참 뒤에 문이 열렸다.	4c045611c9ecf799
+16	1	narr	narr1	ko	True	0.978	7.92	8.15	plain	7	1	조안은 아주 작고 아주 나이 든 사람이었다. 머리는 솜처럼 하얬고, 커다란 안경을 쓰고 있었다.	조안은 아주 작고 아주 나이 든 사람이었다. 머리는 솜처럼 하얗고 커다란 안경을 쓰고 있었다.	548bf8705931a6d4
+16	2	narr	yunha	es	False	1.0	2.44	1.93	plain	7	1	Llevaba unas gafas enormes.	Llevaba unas gafas enormes.	57c04e19d7d6176a
+16	3	narr	narr1	ko	True	1.0	10.78	10.92	plain	7	1	더운 날씨인데도 털조끼를 입고 있었다. 조안은 마르크를 껴안고 카탈루냐어로 아주 빠르게 말했다. 그러고는 나를 오래 바라보았다.	더운 날씨인데도 털조끼를 입고 있었다. 조안은 마르크를 껴안고 카탈루냐어로 아주 빠르게 말했다. 그러고는 나를 오래 바라보았다.	21e57262ac3c09cb
+17	1	joan	joan	es	True	1.0	2.09	1.21	plain	7	1	Tú eres la nieta.	¡Tú eres la nieta!	d167d16eeb23f261
+18	1	narr	narr1	ko	True	1.0	3.34	2.62	plain	7	1	물음이 아니었다. 스페인어였다.	물음이 아니었다. 스페인어였다.	124147b8f24a5f5a
+19	1	yunha	yunha	es	True	1.0	2.29	1.36	plain	7	1	Sí. Me llamo Yunha.	Sí, me llamo Yunha.	fb1b7dd7578a1d2d
+20	1	joan	joan	es	True	0.982	3.14	2.71	plain	7	1	Yuna. Tienes sus ojos. Los de la foto.	Yuna tiene sus ojos, los de la foto.	098521934d301f0e
+21	1	narr	narr1	ko	True	1.0	2.89	3.23	plain	7	1	모두가 그렇듯 조안도 유나라고 불렀다.	모두가 그렇듯 조안도 유나라고 불렀다.	6fe05c1d04d71c86
+22	1	yunha	yunha	es	True	1.0	0.95	0.71	carrier	7	1	¿Qué foto?	¿Qué foto?	566332d33cd6d221
+23	1	joan	joan	es	True	0.99	10.17	9.21	plain	7	1	Martí tenía una foto de tu abuela en el taller. Pequeña, en blanco y negro, encima del banco de trabajo. Muchos años. Pasa, pasa.	Martí tenía una foto de tu abuela en el taller, pequeña, en blanco y negro, encima del banco de trabajo. Mucho año. Pasa, pasa.	8654a36fa7974265
+24	1	narr	narr1	ko	True	1.0	14.28	14.62	plain	7	1	집 전체가 공방이었다. 벽마다 시계가 걸려 있었다. 뻐꾸기시계, 추시계, 회중시계, 시계판 없는 시계, 시계 없는 시계판. 모두가 동시에 똑딱거렸지만, 똑같이는 아니었다.	집 전체가 공방이었다. 벽마다 시계가 걸려있었다. 뻐꾸기 시계, 추시계, 회중시계, 시계판 없는 시계, 시계 없는 시계판, 모두가 동시에 똑딱거렸지만 똑같이는 아니었다.	dd832f44c4ec3713
+24	2	narr	yunha	es	True	0.909	1.69	1.5	plain	11	2	Todos hacían tic-tac.	Todos hacían picta.	3c9f487eea40582d
+24	3	narr	narr1	ko	True	0.976	12.83	12.92	plain	7	1	귀뚜라미 숲 한가운데 서 있는 것 같았다. 조안이 장을 열고 파란 천에 싸인 긴 꾸러미를 꺼냈다. 그것을 아주 조심스럽게 탁자에 내려놓고 천을 풀었다.	귀뚜람이 수판 가운데 서 있는 것 같았다. 조안이 장을 열고 파란 천에 쌓인 긴 꾸러미를 꺼냈다. 그것을 아주 조심스럽게 탁자에 내려놓고 천을 풀었다.	23406479e95e423b
+25	1	narr	narr1	ko	True	1.0	1.35	0.77	plain	7	1	진자였다.	진자였다.	451f7fa4f5e5ec44
+25	2	narr	yunha	es	True	1.0	0.86	0.79	plain	7	1	El péndulo.	El péndulo.	f4cbe8894b8cd959
+25	3	narr	narr1	ko	True	0.967	13.11	13.23	plain	7	1	긴 쇠막대 끝에 손바닥만 한 둥근 놋쇠 원반이 달려 있었다. 조안이 닦아 두어서 작은 달처럼 빛났다. 원반 가운데에는 꽃이 새겨져 있었다. 꽃잎 다섯 장.	긴 쇠 막대 끝에 손바닥만 한 둥근 누쇠 원반이 달려있었다. 조안이 닦아두어서 작은 달처럼 빛났다. 원반 가운데에는 꽃이 새겨져 있었다. 꽃잎 5장	cda10715ea298de3
+26	1	joan	joan	es	True	1.0	11.53	10.71	plain	7	1	Lo he guardado durante dieciocho años. Martí me dijo: «Si algún día viene alguien con la yave, se lo darás». Pensé: nadie va a venir. Pero has venido.	lo he guardado durante 18 años. Martí me dijo, si algún día viene alguien con la llave, se lo darás. Pensé, nadie va a venir, pero has venido.	c1d408c4936f0244
+27	1	narr	narr1	ko	True	1.0	4.16	4.46	plain	7	1	조안이 내 손에 진자를 얹어 주었다. 아주 무거웠다.	조안이 내 손에 진자를 얹어주었다. 아주 무거웠다.	a0b73a186237e655
+27	2	narr	yunha	es	True	1.0	1.08	0.93	plain	7	1	Pesaba mucho.	Pesaba mucho.	fc9e838892f2b9db
+27	3	narr	narr1	ko	True	1.0	1.58	1.69	plain	7	1	마르크 말이 맞았다.	마르크 말이 맞았다.	f8bc218799649343
+27	4	narr	yunha	es	True	0.929	1.42	1.21	plain	7	1	Marc tenía razón.	Mark tenía razón.	ec9b96bfe9a03f07
+28	1	yunha	yunha	es	True	1.0	0.7	0.57	carrier	11	2	Gracias.	Gracias.	ff3894916f9a9c17
+29	1	narr	narr1	ko	True	1.0	3.81	4.0	plain	7	1	다른 말은 할 수가 없었다. 어느 나라 말로도.	다른 말은 할 수가 없었다. 어느 나라 말로도.	7745e503ce39e4e1
+30	1	narr	narr1	ko	True	0.978	24.15	24.77	plain	7	1	조안이 낡은 주전자로 커피를 끓였다. 우리는 똑딱 소리에 둘러싸여 부엌에 앉았다. 조안은 말이 많았다. 스페인어와 카탈루냐어로, 가끔은 한 문장 안에서 두 말을 섞어 가며. 마르티와 함께한 젊은 날, 둘이 같이 고친 시계들, 시체스의 축제들. 그러다 별일 아니라는 듯이 한 가지를 말했다.	조안이 낡은 주전자로 커피를 끓였다. 우리는 똑딱 소리에 둘러싸여 부엌에 앉았다. 조안은 말이 많았다. 스페인어와 카탈로니아여로 가끔은 한 문장 안에서 두 말을 섞어가며 마르티와 함께한 젊은 날, 둘이 같이 고친 시계들, 시체스의 축제들. 그러다 별일 아니라는 듯이 한 가지를 말했다.	b628b2ba32ad9388
+31	1	joan	joan	es	True	1.0	14.11	10.86	plain	7	1	Martí y yo trabajamos juntos en Las Palmas, ¿sabes? En el setenta y cuatro. Unos meses, en una relojería del puerto. Hacía una calor… Quina calor, noia.	Martí y yo trabajamos juntos en Las Palmas, ¿sabes? En el 74. Unos meses en una relojería del puerto. Hacía una calor, quina calor, noia.	0d589e2eec0957e7
+32	1	narr	narr1	ko	True	1.0	3.98	4.0	plain	7	1	나는 그대로 굳었다. 커피잔이 공중에서 멈췄다.	나는 그대로 굳었다 커피 잔이 공중에서 멈췄다	ca4344e05a5e998c
+32	2	narr	yunha	es	True	1.0	2.24	2.0	plain	7	1	Mi taza se quedó en el aire.	Mi taza se quedó en el aire.	eefae1ddc7d1ac89
+33	1	yunha	yunha	es	True	1.0	5.41	3.79	plain	23	5	¿En Las Palmas? ¿En mil novecientos setenta y cuatro?	En Las Palmas, en 1974,	d9c77d9e2c743e3f
+34	1	joan	joan	es	True	1.0	15.59	15.21	plain	7	1	Sí, sí. En el setenta y cuatro. Él se quedó más tiempo que yo. Le gustaba la isla. Había mucho trabajo: los marineros de los barcos, coreanos, japoneses, compraban relojes en el puerto. Había muchos coreanos allí.	Sí, sí, en el 74, él se quedó más tiempo que yo. Le gustaba la isla. Había mucho trabajo. Los marineros de los barcos, coreanos, japoneses, compraban relojes en el puerto. Había muchos coreanos allí.	3b5e73355f4ece31
+35	1	narr	narr1	ko	True	1.0	5.54	4.62	plain	7	1	엄마는 라스팔마스에서 태어났다. 천구백칠십오년 이월에.	엄마는 라스팔마스에서 태어났다. 1975년 2월에	886c704fc6de4e66
+35	2	narr	yunha	es	True	1.0	5.32	5.43	plain	7	1	Mi madre nació en Las Palmas. En febrero de mil novecientos setenta y cinco.	Mi madre nació en Las Palmas, en febrero de 1975.	b8338a7fb8e91837
+35	3	narr	narr1	ko	True	0.978	6.99	6.62	plain	7	1	나는 아무 말도 하지 않았다. 마르크가 나를 보았다. 조안은 계속 이야기했다.	나는 아무 말도 하지 않았다. 마르크가 나를 보았다. 조아는 계속 이야기했다.	2dd994fceb23637e
+36	1	joan	joan	es	True	1.0	9.19	9.36	plain	7	1	Y luego, cuando ella vino a Barcelona con la niña… Martí estaba loco por esa niña. La llamaba «mi niña». La quería como a una hija.	Y luego, cuando ella vino a Barcelona con la niña, Martí estaba loco por esa niña. La llamaba Mi Niña. La quería como a una hija.	378e29d8a69122d1
+37	1	narr	yunha	es	True	1.0	2.28	1.86	plain	7	1	Señor Puig, señora e hija.	Señor Puig, señora e hija.	3e66b74bcb6ffdb7
+37	2	narr	narr1	ko	True	1.0	1.59	1.23	plain	7	1	사진사의 봉투.	사진사의 봉투	2c7d516f84d317f9
+37	3	narr	yunha	es	True	1.0	0.71	0.57	carrier	23	3	Mi niña.	mi niña.	a09540a3eceb679c
+37	4	narr	narr1	ko	True	0.962	16.94	16.46	plain	7	1	라스팔마스, 천구백칠십사년. 엄마, 천구백칠십오년 이월. 단어들이 머릿속에서 돌기 시작했다. 티비다보의 비행기처럼. 그런데 땅으로 돌아오지 않았다. 아니야. 그럴 리가 없었다. 마르티는 썼다.	라스팔마스 1974년. 엄마 1975년 2월. 단어들이 머릿속에서 돌기 시작했다. TV다 뭐해 비행기처럼. 그런데 땅으로 돌아오지 않았다. 아니야. 그럴 리가 없었다. 마르티는 썼다.	f99b51ecf3a5cd8d
+37	5	narr	yunha	es	True	0.986	3.12	3.43	plain	7	1	desde el día en que llegaste al patio de Montse.	desde el día en que llegaste al patio de Monse.	478810f90d0fa26b
+37	6	narr	narr1	ko	True	0.996	18.68	18.31	plain	7	1	네가 몬세의 마당에 온 그날부터. 천구백칠십팔년에. 첫날은 천구백칠십팔년이었다. 그런데 왜 할머니는 바르셀로나의 그 많은 집 중에서, 하필 마르티의 여동생 집으로 왔을까? 아니면 첫날은 천구백칠십팔년이 아니었을까?	내가 몬세의 마당에 온 그날부터 1978년의 첫날은 1978년이었다. 그런데 왜 할머니는 바르셀로나의 그 많은 집 중에서 하필 마르티의 여동생 집으로 왔을까? 아니면 첫날은 1978년이 아니었을까?	8c17d99066c3ab56
+37	7	narr	yunha	es	True	1.0	2.83	3.14	plain	7	1	¿O no fue en mil novecientos setenta y ocho?	¿O no fue en 1978?	3087e299fd8788e9
+38	1	joan	joan	es	True	1.0	2.94	2.86	plain	7	1	¿Estás bien, Yuna? Te has puesto blanca.	¿Estás bien, Yuna? ¿Te has puesto blanca?	02b5c3d53f6abdc1
+39	1	yunha	yunha	es	True	1.0	1.85	1.14	plain	7	1	Sí. Es el calor.	Sí, es el calor.	5e20f4b6d1f8ef4c
+40	1	narr	narr1	ko	True	0.995	8.58	9.08	plain	7	1	돌아오는 기차에서 진자는 파란 천에 싸여 내 무릎 위에 있었다. 바다는 이제 오른쪽에 있었고, 회색이었다.	돌아오는 기차에서 진자는 파란 천에 쌓여 내 무릎 위에 있었다. 바다는 이제 오른쪽에 있었고 회색이었다.	8f8992306a8c68a2
+40	2	narr	yunha	es	False	1.0	2.54	2.5	plain	7	1	El mar estaba a la derecha, y gris.	El mar estaba a la derecha y gris.	5349ae1b02e1669c
+40	3	narr	narr1	ko	True	1.0	2.14	2.46	plain	7	1	마르크는 시계 이야기를 했다.	마르크는 시계 이야기를 했다.	c09cf72a32113c26
+41	1	marc	marc	es	True	1.0	14.37	10.93	plain	7	1	El lunes limpiaré la máquina. Después colgaré el péndulo y lo ajustaré. Necesitaré dos semanas. Quizás tres. Volveremos a Sitges para enseñárselo a Joan.	El lunes limpiaré la máquina. Después colgaré el péndulo y lo ajustaré. Necesitaré dos semanas, quizás tres. Volveremos a Sitges para enseñárselo a Joan.	045fa0804870c728
+42	1	narr	narr1	ko	True	0.986	25.27	23.38	plain	7	1	나는 듣고 있지 않았다. 천 밑에서 손가락으로 세고 있었다. 마르크는 보지 못했다. 천구백칠십오년 이월. 거꾸로 세었다. 일월, 십이월, 십일월… 아홉 달. 천구백칠십사년 오월. 마르티가 몇 월에 라스팔마스에 갔는지 나는 몰랐다. 조안은 말하지 않았다. 나도 묻지 않았다.	나는 듣고 있지 않았다. 천밑에서 손가락으로 세고 있었다. 마르크는 보지 못했다. 1975년 2월 거꾸로 세었다. 1월, 12월, 11월, 9달. 1974년 5월. 마르티가 몇 월에 라스팔마스에 갔는지 나는 몰랐다. 조안은 말하지 않았다. 나도 묻지 않았다.	3fd9276e555af8ac
+42	2	narr	yunha	es	True	1.0	1.87	1.64	plain	7	1	No sabía el mes exacto.	No sabía el mes exacto.	4e944e7a985d4fbc
+42	3	narr	narr1	ko	True	1.0	1.24	1.23	plain	7	1	답이 무서웠다.	답이 무서웠다.	4b397c74d0976fc8
+42	4	narr	yunha	es	True	1.0	1.54	2.0	plain	11	2	Tenía miedo de la respuesta.	Tenía miedo de la respuesta.	4bc609b8f4691b67
+42	5	narr	narr1	ko	True	1.0	2.26	2.0	plain	7	1	마침내 마르크가 물었다.	마침내 마르크가 물었다.	b2af93bd642f3671
+43	1	marc	marc	es	True	0.923	2.85	1.36	plain	7	1	Yuna. ¿Qué te pasa?	Juna, ¿qué te pasa?	8935e40b79bbb15e
+44	1	yunha	yunha	es	True	1.0	2.2	1.43	plain	7	1	Nada. Estoy cansada.	Nada. Estoy cansada.	aacd6264b7f25359
+45	1	narr	narr1	ko	True	1.0	2.7	2.92	plain	7	1	처음으로 마르크에게 거짓말을 했다.	처음으로 마르크에게 거짓말을 했다.	cd8835deee3d558f
+45	2	narr	yunha	es	True	1.0	1.9	2.36	plain	7	1	Era la primera vez que le mentía.	Era la primera vez que le mentía.	19dbabaecfa1043f
+45	3	narr	narr1	ko	True	0.995	16.32	16.77	plain	7	1	마르크도 알았다. 얼굴을 보니 알았다. 그래도 더 묻지 않았다. 나는 창밖의 회색 바다를 보았다. 할머니 눈을 닮은 부산의 엄마를 생각했다. 그리고 다른 것을 생각했다. 생각하고 싶지 않은 것을.	마르크도 알았다. 얼굴을 보니 알았다. 그래도 더 묻지 않았다. 나는 창밖에 회색 바다를 보았다. 할머니 눈을 닮은 부산의 엄마를 생각했다. 그리고 다른 것을 생각했다. 생각하고 싶지 않은 것을.	554192ec5e0fd58b
+46	1	narr	yunha	es	True	0.999	48.77	50.79	carrier	11	4	Sábado, tres de octubre. Hemos ido a Sitges, un pueblo blanco al lado del mar. He comprado los billetes yo sola, en la taquilla. Andén seis, a las diez y cuarto. Entiendo a Joan más o menos. Joan me ha dicho: «Tú eres la nieta». Nos ha dado el péndulo. Tiene una flor en el centro. Pesa mucho. Marc colgará el péndulo. Lo ajustará. ¿Funcionará? Por supuesto. En dos o tres semanas, el reloj funcionará. Joan ha dicho: «Martí y yo trabajamos en Las Palmas. En el setenta y cuatro». Mi madre nació en Las Palmas. En febrero de mil novecientos setenta y cinco. Joan ha dicho: «La quería como a una hija». No he preguntado el mes. Tengo miedo. Marc me ha preguntado: «¿Qué te pasa?». Le he mentido. Por primera vez.	Sábado, 3 de octubre. Hemos ido a Sitges, un pueblo blanco al lado del mar. He comprado los billetes yo sola, en la taquilla. Anden seis a las diez y cuarto. Entiendo a Joan, más o menos. Joan me ha dicho, tú eres la nieta. Nos ha dado el péndulo. Tiene una flor en el centro. Pesa mucho. Mar colgará el péndulo. Lo ajustará. ¿Funcionará? Por supuesto. En dos o tres semanas el reloj funcionará. Joan ha dicho, Martí y yo trabajamos en Las Palmas, en el 74. Mi madre nació en Las Palmas, en febrero de 1975. Joan ha dicho, la quería como a una hija. No he preguntado el mes. Tengo miedo. Marc me ha preguntado. ¿Qué te pasa? Le he mentido, por primera vez.	cf5a9e37c2fa3df8

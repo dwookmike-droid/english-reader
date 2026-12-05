@@ -1,0 +1,106 @@
+seg	piece	who	voice	lang	pass	score	sec	expect	mode	seed	tries	text	heard	key
+1	1	narr	narr1	ko	True	1.0	0.83	0.46	carrier	7	1	구장.	구장	64c0cef8a100b27f
+1	2	narr	yunha	es	True	1.0	1.71	1.43	plain	7	1	Me levanto temprano.	Me levanto temprano.	3dcbe26080b1925c
+2	1	narr	narr1	ko	True	1.0	3.29	3.69	plain	7	1	목요일 아침, 몬세가 커피를 따르며 물었다.	목요일 아침 몬세가 커피를 따르며 물었다.	6705529685adedae
+3	1	montse	montse	es	True	1.0	2.42	2.36	plain	7	1	¡Qué temprano, nena! ¿No duermes?	¡Qué temprano, nena! ¡No duermes!	fc31287bde20606e
+4	1	yunha	yunha	es	True	1.0	3.73	3.5	plain	7	1	No. Me levanto a las seis… y no puedo dormir más.	No, me levanto a las seis y no puedo dormir más.	57dc8a4ec2205f63
+5	1	narr	narr1	ko	True	1.0	9.87	10.46	plain	7	1	이렇게 일찍 일어났느냐고, 잠을 못 자느냐는 말이었다. 나는 여섯 시면 눈이 떠지고, 그다음에는 더 잘 수가 없다고 했다.	이렇게 일찍 일어났느냐고 잠을 못 자느냐는 말이었다. 나는 6시면 눈이 떠지고 그 다음에는 더 잘 수가 없다고 했다.	8105daf03f3982d8
+5	2	narr	yunha	es	True	1.0	0.79	0.79	plain	7	1	me levanto.	Me levanto.	9f1da306ea5858e3
+5	3	narr	narr1	ko	True	1.0	2.1	2.15	plain	7	1	나는 일어난다는 뜻이었다.	나는 일어난다는 뜻이었다.	005b9538b36200d4
+5	4	narr	narr1	ko	True	0.997	29.25	29.23	plain	7	1	그런데 이상했다. 레반따르는 ‘들어 올리다’였다. 그러니까 메 레반또는 ‘나를 들어 올린다’. 스페인어에서는 일어나는 것도 나 자신을 들어 올리는 일이었다. 메 야모도 그랬다. ‘나를 부른다’. 내 이름은 내가 나를 부르는 소리였다. 몬세가 웃으며 손짓으로 하루를 이어 보였다. 일어나는 시늉 다음에 씻는 시늉, 옷 입는 시늉, 눕는 시늉.	그런데 이상했다. 레반따르는 들어 올리다였다. 그러니까 메 레반도는 나를 들어 올린다. 스페인어에서는 일어나는 것도 나 자신을 들어 올리는 일이었다. 메 야모도 그랬다. 나를 부른다. 내 이름은 내가 나를 부르는 소리였다. 몬세가 웃으며 손짓으로 하루를 이어 보였다. 일어나는 시늉 다음에 씻는 시늉, 옷 입는 시늉, 눕는 시늉.	968ddfd0d3ba7865
+5	5	narr	yunha	es	True	1.0	3.23	2.21	plain	7	1	me ducho, me visto, me acuesto.	Me ducho, me visto, me acuesto.	df5095e3fca6bd3f
+5	6	narr	narr1	ko	True	1.0	6.64	5.85	plain	7	1	씻는다, 옷을 입는다, 잠자리에 눕는다. 그렇게 세 개를 더 배웠다.	씻는다 옷을 입는다 잠자리에 눕는다 그렇게 세 개를 더 배웠다.	cb2aeb421a1a26a9
+6	1	montse	montse	es	True	0.969	2.64	3.14	plain	7	1	¿Por qué no duermes? ¿Por las cajas de Marc?	¿Por qué no duermes? ¿Por las cajas de Mark?	584822d31f4a8901
+7	1	narr	narr1	ko	True	0.985	5.58	5.85	plain	7	1	마르크의 상자 때문에 못 자느냐는 것이었다. 몬세는 다 알고 있었다.	마르크의 상자 때문에 못 자느냐는 것이었다. 문세는 다 알고 있었다.	f33cb79737a65a81
+7	2	narr	yunha	es	True	0.963	1.5	1.21	plain	7	1	Montse sabe todo.	Monse sabe todo.	0b60abd501e58a4a
+7	3	narr	narr1	ko	True	0.988	14.69	14.46	plain	7	1	이 동네에서는 무엇이든 몬세에게 먼저 도착했다. 어제 일도 그랬다. 카드는 발레의 전화로 정지시켰고, 여권은 방에 있었고, 당장 쓸 돈은 몬세가 봉투에 넣어 빌려주었다.	이 동네에서는 무엇이든 문세에게 먼저 도착했다. 어제 일도 그랬다. 카드는 발레의 전화로 정지시켰고 여권은 방에 있었고 당장 쓸 돈은 문세가 봉투에 넣어 빌려주었다.	fefff3a0f33eb6c8
+8	1	narr	narr1	ko	True	1.0	10.76	10.77	plain	7	1	공방 문은 여전히 반쯤만 열려 있었다. 마르크는 작업대 위에 휴대폰 하나를 올려놓았다. 단추가 달린 아주 오래된 휴대폰이었다.	공방문은 여전히 반쯤만 열려 있었다. 마르크는 작업대 위에 휴대폰 하나를 올려놓았다. 단추가 달린 아주 오래된 휴대폰이었다.	8342138949686ec0
+9	1	marc	marc	es	True	1.0	3.87	2.36	plain	7	1	Para ti. Es viejo, pero funciona.	Para ti es viejo, pero funciona.	1582ae27ff218703
+10	1	yunha	yunha	es	True	1.0	2.25	1.64	plain	7	1	Gracias. Es… muy viejo.	Gracias. Es muy viejo.	c39b761a17425952
+11	1	marc	marc	es	True	1.0	1.97	1.79	carrier	7	3	Como todo en este taller.	como todo en este taller.	235e783568ba7e23
+12	1	narr	yunha	es	True	1.0	0.86	0.57	carrier	7	1	para ti.	para ti.	9b803c01fc244aed
+12	2	narr	narr1	ko	True	1.0	3.86	4.15	plain	7	1	내 거라는 말이었다. 오래됐지만 잘 된다고 했다.	내 거라는 말이었다. 오래됐지만 잘된다고 했다.	6ae7ea4c8c93a9d4
+12	3	narr	yunha	es	True	1.0	0.77	0.64	plain	7	1	funciona.	¿Funciona?	478c9581e7f7a842
+12	4	narr	narr1	ko	True	1.0	31.55	33.54	plain	7	1	성당 계단에서 할아버지 시계를 두고 그가 했던 말이었다. 내가 아주 오래됐다고 하자, 이 공방에 있는 건 다 그렇다고 했다. 그는 무표정했다. 나는 웃었다. 작업대 서랍에서 서류 봉투 하나가 반쯤 삐져나와 있었다. 내 눈길을 본 마르크가 무릎으로 서랍을 밀어 닫았다. 나는 눈을 돌렸다. 그리고 그가 작업대 옆에 쌓아 둔 것을 보았다. 먼지 쌓인 나무상자 세 개. 뚜껑 하나가 열려 있었다.	성당 계단에서 할아버지 시계를 두고 그가 했던 말이었다. 내가 아주 오래됐다고 하자 이 공방에 있는 건 다 그렇다고 했다. 그는 무표정했다. 나는 웃었다. 작업대 서랍에서 서류 봉투 하나가 반쯤 삐져나와 있었다. 내 눈길을 본 마르크가 무릎으로 서랍을 밀어 닫았다. 나는 눈을 돌렸다. 그리고 그가 작업대 옆에 쌓아둔 것을 보았다. 먼지 쌓인 나무 상자 세 개, 뚜껑 하나가 열려있었다.	85cf16c189b3eebf
+13	1	marc	marc	es	True	1.0	2.66	2.21	plain	7	1	Esta noche he abierto una caja.	Esta noche he abierto una caja.	447a131e45bd3242
+14	1	narr	narr1	ko	True	1.0	2.48	2.31	plain	7	1	상자 하나를 열었다고 했다.	상자 하나를 열었다고 했다.	f6e0d10e267590d3
+14	2	narr	narr1	ko	True	1.0	1.08	0.92	plain	7	1	그런데 그는	그런데 그는	d4de8fe5608e70c5
+14	3	narr	yunha	es	True	1.0	0.89	0.71	plain	7	1	esta noche	Esta noche.	8d2567332443c2c9
+14	4	narr	narr1	ko	True	1.0	20.1	20.0	plain	7	1	오늘 밤이라고 했다. 그가 말한 건 어젯밤 일이었는데. 나중에 알았다. 스페인 사람들은 아침에 말할 때 방금 지나간 밤도 ‘오늘 밤’이라고 부른다. 아직 오늘에 속한 밤이니까. 마르크는 밤새 잠을 자지 않은 것 같았다. 눈이 빨갰다.	오늘 밤이라고 했다. 그가 말한 건 어젯밤 일이었는데. 나중에 알았다. 스페인 사람들은 아침에 말할 때 방금 지나간 밤도 오늘 밤이라고 부른다. 아직 오늘에 속한 밤이니까. 마르크는 밤새 잠을 자지 않은 것 같았다. 눈이 빨갰다.	8e3c06573fe63a9b
+15	1	narr	narr1	ko	True	1.0	22.84	22.31	plain	7	1	상자 안에는 시계 부품이 가득했다. 톱니바퀴, 태엽, 유리 덮개, 바늘. 그리고 그 아래에 낡은 가죽 장부 한 권. 마르크가 장부를 펼쳤다. 줄마다 날짜와 이름과 금액이 적혀 있었다. 마르티의 오른쪽으로 기운 글씨였다. 마르크가 한 페이지에서 손가락을 멈췄다.	상자 안에는 시계 부품이 가득했다. 톱니바퀴, 태엽, 유리덮개, 바늘. 그리고 그 아래에 낡은 가죽 장부 한 권. 마르크가 장부를 펼쳤다. 줄마다 날짜와 이름과 금액이 적혀있었다. 마르티의 오른쪽으로 기운 글씨였다. 마르크가 한 페이지에서 손가락을 멈췄다.	4a5549ace7eaf99d
+16	1	narr	yunha	es	True	0.983	5.6	5.57	plain	7	1	Octubre mil novecientos setenta y ocho — Reloj de pie. Para es. — No se vende.	Octubre 1978. Reloj de pie. ¿Parais? No se vende.	ed691fd736d26b2b
+17	1	narr	yunha	es	True	1.0	2.29	0.93	plain	7	1	reloj de pie.	Reloj de pie.	48a9411af5362847
+17	2	narr	narr1	ko	True	0.983	13.67	14.0	plain	67	1	서 있는 시계, 그러니까 사람 키만 한 괘종시계였다. 받을 사람 자리에는 이름 첫 글자만 적혀 있었다. 에스에게. 그리고 맨 끝에는 큰 글씨로 이렇게 적혀 있었다.	서 있는 시계, 그러니까 사람 키만한 괴종시계였다. 받을 사람 자리에는 이름 첫 글자만 적혀 있었다. S에게. 그리고 맨 끝에는 큰 글씨로 이렇게 적혀 있었다.	58397fa558f20fe3
+17	3	narr	yunha	es	True	1.0	1.07	0.86	plain	7	1	no se vende.	No se vende.	b080317f0d352bfa
+17	4	narr	narr1	ko	True	1.0	1.77	2.0	plain	7	1	팔지 않는다는 뜻이었다.	팔지 않는다는 뜻이었다.	6862909cb65b2be7
+18	1	yunha	yunha	es	True	0.923	1.33	0.71	carrier	7	1	Es… ¿Sulé?	es su ley	717efeab425ea2bf
+19	1	marc	marc	es	True	1.0	2.47	1.29	plain	7	1	No sé. Pero… «Es».	No sé, pero es.	c62ea1b70ee6ffd3
+20	1	narr	narr1	ko	True	0.956	17.33	19.54	plain	11	2	마르크도 모른다고 했다. 하지만 내게는 분명했다. 에스는 순례, 할머니 이름의 첫 글자였다. 마르티는 천구백 칠십팔년 시월에 에스를 위한 괘종시계를 만들었다. 팔지 않는 시계. 그리고 할머니에게는 그 시계의 태엽 열쇠가 남았다.	마르크도 모른다고 했다. 하지만 내게는 분명했다. S는 술래, 할머니 이름의 첫 글자였다. 마르틴은 1978년 10월에 S를 위한 괴종시계를 만들었다. 팔지 않는 시계. 그리고 할머니에게는 그 시계의 태엽 열쇠가 남았다.	59f2e1c3f224c0a2
+21	1	yunha	yunha	es	True	1.0	2.12	1.79	plain	7	1	¿Y el reloj? ¿Dónde está?	¿Y el reloj dónde está?	8b2ae9b1fa151402
+22	1	marc	marc	es	True	1.0	6.03	5.0	plain	7	1	En esta caja, no. Solo piezas. Y un reloj de pie… no cabe en una caja.	En esta caja, no, solo piezas. Y un reloj de pie. No cabe en una caja.	922c1a2862bcc2d5
+23	1	narr	narr1	ko	True	0.994	14.64	16.0	plain	7	1	시계가 어디 있느냐고 묻자, 이 상자에는 부품뿐이라고 했다. 사람 키만 한 시계가 상자에 들어갈 리도 없었다. 마르크는 장부를 덮었다. 그리고 손목시계를 보더니 연장 가방을 집어 들었다.	시계가 어디 있냐고 묻자 이 상자에는 부품뿐이라고 했다. 사람 키만한 시계가 상자에 들어갈 리도 없었다. 마르크는 장부를 덮었다. 그리고 손목 시계를 보더니 연장 가방을 집어들었다.	37599cb9be50a97e
+24	1	marc	marc	es	True	1.0	6.58	4.21	plain	7	1	Ahora tengo trabajo. En el Born. Una puerta vieja. ¿Vienes?	Ahora tengo trabajo. En el Born, una puerta vieja. ¿Vienes?	3ba65d742d7d180b
+25	1	yunha	yunha	es	True	1.0	2.28	1.0	plain	7	1	¿Yo? ¿Por qué?	Yo? ¿Por qué?	445c334558b34220
+26	1	marc	marc	es	True	1.0	4.35	3.29	plain	7	1	Necesito ayuda. Y tú… necesitas tomar el aire.	Necesito ayuda. Y tú necesitas tomar el aire.	5172ae48d2c6a402
+27	1	narr	narr1	ko	True	0.983	7.29	8.15	plain	7	1	보른에 오래된 문을 고치러 가는데 같이 가자는 것이었다. 왜 나냐고 묻자 그는 두 가지를 댔다.	보르네 오래된 문을 고치러 가는데 같이 가자는 것이었다. 왜 나냐고 묻자 그는 두 가지를 댔다.	d135fa3ce6086936
+27	2	narr	yunha	es	True	1.0	1.26	1.07	plain	7	1	necesito ayuda.	Necesito ayuda.	1d366e7e89730c8f
+27	3	narr	narr1	ko	True	1.0	5.34	6.31	plain	7	1	자기는 도움이 필요하다는 말이었다. 그리고 나는 바람을 좀 쐬어야 한다고.	자기는 도움이 필요하다는 말이었다. 그리고 나는 바람을 좀 쐬어야 한다고.	0753c608f2ac4ad0
+28	1	narr	narr1	ko	True	0.983	34.18	34.62	plain	7	1	보른은 고딕 지구 바로 옆 동네였다. 고딕 지구처럼 길이 좁았다. 작은 공방과 옷가게와 바들이 좁은 골목에 다닥다닥 붙어 있었다. 마르크는 베스파를 세우고 연장 가방을 멨다. 일하러 간 곳은 오래된 아파트의 거대한 나무 대문이었다. 열쇠 구멍이 내 주먹만 했다. 문 앞에서 할머니 한 분이 우리를 기다리고 있었다. 마르크는 할머니와 카탈루냐어로 인사를 나누고, 무릎을 꿇고 앉아 자물쇠를 뜯기 시작했다.	보루는 고딕지구 바로 옆 동네였다. 고딕지구처럼 길이 좁았다. 작은 공방과 옷가게와 바들이 좁은 골목에 다닥다닥 붙어 있었다. 마르크는 베스파를 세우고 연장 가방을 먼다. 일하러 간 곳은 오래된 아파트의 거대한 나무 대문이었다. 열쇠 구멍이 내 주먹만 했다. 문 앞에서 할머니 한 분이 우리를 기다리고 있었다. 마르크는 할머니와 카탈루니아어로 인사를 나누고 무릎을 꿇고 앉아 자물쇠를 뜯기 시작했다.	5265f8630da8ec06
+29	1	marc	marc	es	True	1.0	2.55	1.71	plain	7	1	Yuna. El destornillador.	Yuna, el destornillador.	d4372a98dbf97832
+30	1	yunha	yunha	es	True	1.0	2.4	0.86	plain	11	1	¿El… el qué?	El, el que.	000ac5a6b8351bd6
+31	1	narr	narr1	ko	True	0.974	7.7	8.31	plain	7	1	그는 연장 가방 쪽을 턱으로 가리키고, 손으로 돌리는 시늉을 했다. 나는 드라이버를 찾아 건넸다.	그는 연장 가방 쪽을 턱으로 가리키고 손으로 돌리는 신용을 했다. 나는 드라이버를 찾아 건넸다.	b11ca7025bad965b
+31	2	narr	yunha	es	True	1.0	1.09	1.07	plain	7	1	destornillador.	destornillador.	8d8657c810b10a4e
+31	3	narr	narr1	ko	True	1.0	6.12	5.38	plain	7	1	드라이버였다. 이렇게 긴 단어가 이렇게 작은 연장의 이름이라니.	드라이버였다. 이렇게 긴 단어가 이렇게 작은 연장의 이름이라니.	df2b0c4c353a53fe
+32	1	narr	narr1	ko	True	1.0	2.85	3.23	plain	7	1	한 시간 동안 나는 마르크의 조수였다.	한 시간 동안 나는 마르크의 조수였다.	e1b5dea37d00f9a8
+32	2	narr	yunha	es	True	1.0	1.24	0.57	carrier	7	1	martillo	Martillo.	80f1dda3352b9c23
+32	3	narr	narr1	ko	True	1.0	1.3	0.46	carrier	7	1	망치.	망치	1e189a8da0d6e522
+32	4	narr	yunha	es	True	1.0	0.79	0.43	carrier	11	2	aceite	Aceite.	b368ee693bf27681
+32	5	narr	narr1	ko	True	1.0	0.87	0.46	carrier	7	1	기름.	기름	1beee2b8d60056e9
+32	6	narr	yunha	es	True	1.0	0.72	0.57	carrier	7	1	tornillo	tornillo.	6c02d7af382736ad
+32	7	narr	narr1	ko	True	1.0	17.94	18.46	plain	7	1	나사. 그가 단어를 말하면 나는 그것을 찾아 건넸다. 시장에서 숫자를 배웠듯이, 문 앞에서 연장 이름을 배웠다. 마르크는 천천히 일했다. 손은 크고 차분했다. 일하는 동안 마르크가 물었다. 시선은 자물쇠에 둔 채로.	나사. 그가 단어를 말하면 나는 그것을 찾아 건넸다. 시장에서 숫자를 배웠듯이 문 앞에서 연장 이름을 배웠다. 마르크는 천천히 일했다. 손은 크고 차분했다. 일하는 동안 마르크가 물었다. 시선은 자물쇠에 둔 채로.	01354ec3bccdeb41
+33	1	marc	marc	es	True	1.0	3.3	1.93	plain	7	1	¿Y tú? ¿Qué haces en Corea?	¿Y tú? ¿Qué haces en Corea?	03c53d970c581e68
+34	1	yunha	yunha	es	True	1.0	4.92	3.64	plain	11	2	No tengo trabajo. Antes, en una oficina. Doce años.	No tengo trabajo. Antes, en una oficina. 12 años.	06ef0a1d95bc9175
+35	1	narr	narr1	ko	True	0.973	8.69	9.54	plain	7	1	한국에서 무슨 일을 하느냐는 물음이었다. 지금은 일이 없다고, 전에는 사무실에 열두 해 있었다고 나는 대답했다.	한국에서 무슨 일을 하느냐는 물음이었다. 지금은 일이 없다고, 전에는 사무실의 열도에 있었다고 나는 대답했다.	901a666ec051b9a5
+36	1	marc	marc	es	True	1.0	3.39	2.29	plain	11	2	¿Y cómo es un día en la oficina?	Y cómo es un día en la oficina.	95d129d5d4349dcc
+37	1	narr	narr1	ko	True	1.0	10.6	9.69	plain	7	1	사무실에서의 하루는 어떠냐고 그가 물었다. 나는 머릿속에서 문장을 만들었다. 오늘 아침 몬세에게 배운 그 말들로.	사무실에서의 하루는 어떠냐고 그가 물었다. 나는 머릿속에서 문장을 만들었다. 오늘 아침 몬세에게 배운 그 말들로	10068dd0a22b0138
+38	1	yunha	yunha	es	True	1.0	10.04	7.64	plain	7	1	Me levanto a las seis. Me ducho. Me visto. Tomo el metro. Trabajo. Trabajo. Trabajo. Y me acuesto a la una.	Me levanto a las seis. Me ducho. Me visto. Tomo el metro. Trabajo. Trabajo. Trabajo. Y me acuesto a la una.	454c10b2a9dbb5e0
+39	1	narr	narr1	ko	True	1.0	26.32	27.85	plain	7	1	여섯 시에 일어나 씻고, 옷을 입고, 지하철을 타고, 일하고, 일하고, 또 일하고, 새벽 한 시에 눕는 하루. 소리 내어 말하고 보니, 내 하루를 말하는 문장은 온통 나를 일으키고, 나를 씻기고, 나를 눕히는 말이었다. 그런데 정작 나를 위한 일은 하나도 없었다. 마르크가 손을 멈췄다. 그리고 처음으로 나를 똑바로 보았다.	6시에 일어나 씻고 옷을 입고 지하철을 타고 일하고 일하고 또 일하고 새벽 1시에 눕는 하루. 소리내어 말하고 보니 내 하루를 말하는 문장은 온통 나를 일으키고 나를 씻기고 나를 눕히는 말이었다. 그런데 정작 나를 위한 일은 하나도 없었다. 마르크가 손을 멈췄다. 그리고 처음으로 나를 똑바로 보았다.	02f0d0f1395179d6
+40	1	marc	marc	es	True	1.0	1.22	0.64	carrier	7	1	¿Y ahora?	Y ahora...	9dabce61cfedbef2
+41	1	yunha	yunha	es	True	1.0	4.77	4.29	plain	7	1	Ahora… me levanto, desayuno pan con tomate y busco un reloj.	Ahora me levanto. Desayuno pan con tomate y busco un reloj.	c9bdb9c356d82bbc
+42	1	narr	narr1	ko	True	1.0	20.58	20.0	plain	7	1	그럼 지금은 어떠냐는 물음에, 나는 그렇게 대답했다. 일어나서, 토마토 빵을 먹고, 시계를 찾는다. 그것이 지금의 내 하루였다. 마르크가 웃었다. 소리 없이, 입꼬리만. 축제 전날 밤, 내 삐뚤어진 물고기를 보고 웃던 그 웃음이었다.	그럼 지금은 어떠냐는 물음에 나는 그렇게 대답했다. 일어나서 토마토 빵을 먹고 시계를 찾는다. 그것이 지금의 내 하루였다. 마르크가 웃었다. 소리 없이 입꼬리만. 축제 전날 밤 내 삐뚤어진 물고기를 보고 웃던 그 웃음이었다.	337e70e7d40db3bf
+43	1	marc	marc	es	True	1.0	0.76	0.43	carrier	11	2	Mejor.	mejor.	47fad6cf14c59e9b
+44	1	narr	yunha	es	True	1.0	0.55	0.43	carrier	11	2	mejor.	mejor.	0f2d81431471deac
+44	2	narr	narr1	ko	True	1.0	5.12	5.38	plain	7	1	그게 더 낫다는 한마디였다. 그는 다시 자물쇠로 고개를 숙였다.	그게 더 낫다는 한마디였다. 그는 다시 자물쇠로 고개를 숙였다.	3c6d1f772c590d95
+45	1	narr	narr1	ko	True	1.0	10.94	11.38	plain	7	1	일을 마치자 할머니가 우리에게 차가운 레몬 음료를 한 잔씩 주었다. 나는 수첩을 꺼내 어젯밤 적어 둔 문장을 마르크에게 보여 주었다.	일을 마치자 할머니가 우리에게 차가운 레몬 음료를 한 잔씩 주었다. 나는 수첩을 꺼내 어젯밤 적어둔 문장을 마르크에게 보여주었다.	a85cea0eda618cb9
+46	1	yunha	yunha	es	True	1.0	2.68	2.36	plain	79	1	Santa María del Mar… ¿Está cerca?	Santa María del Mar, ¿está cerca?	17b352dc3325ebb5
+47	1	narr	narr1	ko	True	0.987	6.7	6.62	plain	7	1	가까우냐고 물었다. 세르까는 길을 잃었던 날, 지하철을 물으며 배운 말이었다.	가까우냐고 물었다. 세르카는 길을 잃었던 날 지하철을 물으며 배운 말이었다.	ac2dc63caad44502
+47	2	narr	narr1	ko	True	1.0	5.67	5.38	plain	7	1	마르크가 수첩을 보고, 나를 보았다. 그리고 길 끝을 가리켰다.	마르크가 수첩을 보고 나를 보았다. 그리고 길 끝을 가리켰다.	9de2598c392b1353
+48	1	marc	marc	es	True	1.0	2.29	1.21	plain	7	1	Muy cerca. Vamos.	Muy cerca. ¡Vamos!	d62e80cbfba6e795
+49	1	narr	narr1	ko	True	0.997	44.03	45.38	plain	7	1	정말 가까웠다. 길 끝에 높은 돌벽이 서 있었다. 장식이 거의 없는, 단단하고 단순한 돌의 성당이었다. 산타마리아 델마르, 바다의 성모 마리아 성당이었다. 옛날 이 동네의 뱃사람과 짐꾼들이 돌을 하나하나 날라 지었다고 마르크가 짧게 말해 주었다. 성당을 올려다보며 어젯밤 일을 떠올렸다. 휴대폰이 없어서 번역 앱 대신 몬세의 낡은 사전을 빌려 첫 번째 편지를 한 줄씩 들여다보았다. 대부분은 여전히 알 수 없었다. 하지만 짧은 한 줄만은 읽을 수 있었다. 일요일, 열한 시, 그리고 성당 이름. 사전에서 찾은 단어는 셋뿐이었다.	정말 가까웠다. 길 끝에 높은 돌벽이 서 있었다. 장식이 거의 없는 단단하고 단순한 돌의 성당이었다. 산타마리아 델마르 바다의 성모 마리아 성당이었다. 옛날 이 동네의 뱃사람과 짐꾼들이 돌을 하나하나 날라 지었다고 마레크가 짧게 말해 주었다. 성당을 올려다보며 어젯밤 일을 떠올렸다. 휴대폰이 없어서 번역 앱 대신 몬세의 낡은 사전을 빌려 첫 번째 편지를 한 줄씩 들여다보았다 대부분은 여전히 알 수 없었다 하지만 짧은 한 줄만은 읽을 수 있었다 일요일 11시 그리고 성당 이름 사전에서 찾은 단어는 세 뿐이었다	c727de715f4b0197
+50	1	marti	marti	es	True	1.0	3.83	3.36	plain	7	1	El domingo, a las once, en Santa María del Mar.	el domingo a las 11 en Santa María del Mar.	25829f1763737248
+51	1	narr	narr1	ko	True	1.0	8.57	7.54	plain	67	1	일요일, 열한 시, 산타마리아 델마르에서. 온세는 할머니의 편지를 세며 배운 열하나였다.	일요일 11시 산타마리아 델마르에서 온세는 할머니의 편지를 세며 배운 열하나였다.	39b5c5174aa56429
+51	2	narr	narr1	ko	True	1.0	8.85	8.15	plain	7	1	약속이었을까. 천구백 칠십팔년의 어느 일요일, 열한 시. 누군가 이 문 앞에 서 있었을 것이다.	약속이었을까 1978년의 어느 일요일 11시 누군가 이 문 앞에 서 있었을 것이다	d4eaf3dfd35bf7d0
+52	1	narr	narr1	ko	True	0.991	40.06	39.38	plain	7	1	안으로 들어가자 서늘한 공기가 우리를 감쌌다. 천장은 아득하게 높았고, 가느다란 돌기둥 몇 개가 멀찍이 떨어져 서 있어 안이 텅 빈 듯 넓었다. 등 뒤, 정문 위의 둥근 스테인드글라스 창으로 오후의 빛이 들어와 바닥에 색깔을 흩뿌렸다. 빨강, 파랑, 노랑. 축제 때 내가 할머니들에게 외워 대던 색깔들이었다. 아주 조용했다. 너무 조용해서 내 숨소리가 들렸다. 나는 맨 뒤 의자에 앉았다. 마르크가 내 옆에 앉았다. 우리는 한참 동안 아무 말도 하지 않았다.	안으로 들어가자 서늘한 공기가 우리를 감쌌다. 천장은 아득하게 높았고 가느다란 돌기둥 몇 개가 멀찍이 떨어져 서 있어 안이 텅 빈 듯 넓었다. 등 뒤 정문 위에 둥근 스테인드 글라스 창으로 오후에 빛이 들어와 바닥에 색깔을 흩뿌렸다. 빨강, 파랑, 노랑. 축제 때 내가 할머니들에게 외워대던 색깔들이었다. 아주 조용했다. 너무 조용해서 내 손소리가 들렸다. 나는 맨 뒤의자에 앉았다. 마르크가 내 옆에 앉았다. 우리는 한참 동안 아무 말도 하지 않았다.	8eea908ebc5c9e48
+53	1	yunha	yunha	es	True	1.0	5.02	2.86	plain	7	1	Mi abuela… aquí. Un domingo. A las once.	mi abuela aquí un domingo a las once	d249590ca36fd1c5
+54	1	marc	marc	es	True	1.0	1.23	0.86	carrier	7	3	Y mi abuelo.	Y mi abuelo.	11084abcc633e922
+55	1	narr	narr1	ko	True	1.0	4.74	5.23	plain	7	1	할머니만이 아니라 그의 할아버지도 여기 왔을 거라는 말이었다.	할머니만이 아니라 그의 할아버지도 여기 왔을 거라는 말이었다.	3f50d5cfd4c2e862
+55	2	narr	yunha	es	True	0.95	2.22	1.86	plain	7	1	Marc no habla. Yo tampoco.	Mark no habla. Yo tampoco.	c992550a534f7efd
+55	3	narr	narr1	ko	True	1.0	16.6	16.31	plain	7	1	마르크도 나도 말이 없었다. 스테인드글라스의 빛이 바닥 위에서 천천히 움직였다. 시계처럼. 그날 밤 나는 스페인어로 일기를 적었다. 오늘 배운, 나를 씻기고 입히고 눕히는 말들을 써 보았다.	마르크도 나도 말이 없었다. 스테인드 글라스의 빛이 바닥 위에서 천천히 움직였다. 시계처럼. 그날 밤 나는 스페인어로 일기를 적었다. 오늘 배운 나를 씻기고 입히고 눕히는 말들을 써보았다.	9a378f3c27ad7ee2
+56	1	narr	yunha	es	True	1.0	5.51	4.71	plain	11	2	Jueves. Me levanto a las seis. Me ducho, me visto y voy al taller.	Jueves. Me levanto a las seis. Me ducho, me visto y voy al taller.	1bd5c5e935d7e9de
+57	1	narr	narr1	ko	True	1.0	6.77	5.85	plain	7	1	목요일. 나는 여섯 시에 일어난다. 씻고, 옷을 입고, 공방에 간다.	목요일, 나는 6시에 일어난다. 씻고 옷을 입고 공방에 간다.	2debfa09082637ea
+58	1	narr	yunha	es	True	1.0	7.48	5.71	carrier	23	6	Marc dice: «Necesito ayuda». Yo trabajo con él. Tornillos, tornillos, tornillos.	Marc dice, necesito ayuda. Yo trabajo con él. Tornillos, tornillos, tornillos.	85b76fe17b28a62b
+59	1	narr	narr1	ko	True	1.0	8.31	7.23	plain	7	1	마르크가 말한다. ‘도움이 필요해요.’ 나는 그와 함께 일한다. 나사, 나사, 나사.	마르크가 말한다. 도움이 필요해요. 나는 그와 함께 일한다. 나사 나사 나사.	5128c884fc0258f4
+60	1	narr	yunha	es	True	1.0	3.38	2.57	plain	7	1	Marc me da un móvil viejo. Funciona.	Marc me da un móvil viejo. Funciona.	87a3af6492552c2e
+61	1	narr	narr1	ko	True	1.0	4.78	4.15	plain	7	1	마르크가 나에게 오래된 휴대폰을 준다. 잘 된다.	마르크가 나에게 오래된 휴대폰을 준다. 잘된다.	a282b83949eaa239
+62	1	narr	yunha	es	True	1.0	6.28	4.14	plain	7	1	En la caja: un libro. «Reloj de pie. Para es. No se vende.	En la caja, un libro. Reloj de pie. Para es, no se vende.	e308e95d978be2d4
+63	1	narr	narr1	ko	True	0.914	6.55	5.85	plain	37	1	상자 안에는 장부 한 권. ‘괘종시계. 이니셜 에스에게. 팔지 않음.	상자 안에는 장부 한 권, 괴종식의 이니셜 S에게 팔지 않음.	0165f19303326b1b
+64	1	narr	yunha	es	True	0.982	6.72	5.21	plain	7	1	Trabajo con Marc en el Born. Aprendo: destornillador, martillo, tornillo.	Trabajo con Mark en el Born. Aprendo. Destornillador, martillo, tornillo.	0891dabb960e558c
+65	1	narr	narr1	ko	True	0.974	6.06	5.54	plain	7	1	나는 마르크와 보른에서 일한다. 드라이버, 망치, 나사를 배운다.	나는 마르크와 보르네에서 일한다. 드라이버, 망치, 나사를 배운다.	1c8106d45c692298
+66	1	narr	yunha	es	True	0.986	2.94	3.5	plain	7	1	Marc me pregunta: «¿Cómo es un día en la oficina?	Marca me pregunta, ¿cómo es un día en la oficina?	95edab32d53b8c89
+67	1	narr	narr1	ko	True	1.0	4.51	4.62	plain	7	1	마르크가 나에게 묻는다. ‘사무실에서의 하루는 어때요?	마르크가 나에게 묻는다 사무실에서의 하루는 어때요	e7c4d047951c447b
+68	1	narr	yunha	es	True	1.0	2.89	2.86	plain	7	1	Hoy he visto Santa Maria del Mar con él.	Hoy he visto Santa María del Mar con él.	ec7dac31bed55158
+69	1	narr	narr1	ko	True	1.0	4.7	4.15	plain	7	1	오늘 나는 그와 함께 산타마리아 델마르를 보았다.	오늘 나는 그와 함께 산타마리아, 델마르를 보았다.	42c0a5494df22dff
+70	1	narr	yunha	es	True	1.0	3.75	3.14	plain	7	1	Santa Maria del Mar. El domingo, a las once.	Santa María del Mar, el domingo a las 11.	d5f8edb69e81940e
+71	1	narr	narr1	ko	True	1.0	4.14	3.23	plain	7	1	산타마리아 델마르. 일요일, 열한 시.	산타마리아 델마르 일요일 11시	a3b8f522428f0ca3
+72	1	narr	yunha	es	True	1.0	4.93	4.43	plain	11	2	Esta noche me acuesto temprano. Mañana me levanto tarde. O no.	Esta noche me acuesto temprano. Mañana me levanto tarde. O no.	7354ac154f957b38
+73	1	narr	narr1	ko	True	1.0	5.78	5.08	plain	7	1	오늘 밤은 일찍 잔다. 내일은 늦게 일어난다. 아니면 말고.	오늘 밤은 일찍 잔다. 내일은 늦게 일어난다. 아니면 말고.	7283c9a977d91c28

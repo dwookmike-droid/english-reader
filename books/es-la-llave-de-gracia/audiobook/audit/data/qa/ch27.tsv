@@ -1,0 +1,111 @@
+seg	piece	who	voice	lang	pass	score	sec	expect	mode	seed	tries	text	heard	key
+1	1	narr	narr1	ko	True	1.0	1.44	0.77	plain	7	1	이십칠장.	27장	78a7d37dfe8bda70
+1	2	narr	yunha	es	True	1.0	1.11	0.93	carrier	11	4	El laberinto.	El laberinto.	7f10eb757879e3da
+2	1	narr	narr1	ko	True	1.0	3.23	3.08	plain	7	1	월요일 밤, 엄마에게서 전화가 왔다.	월요일 밤 엄마에게서 전화가 왔다.	d60a1a448f1b6c26
+2	2	narr	yunha	es	True	1.0	2.21	2.86	plain	7	1	El lunes por la noche me llamó mi madre.	El lunes por la noche me llamó mi madre.	c3353ae87e0a07e1
+2	3	narr	narr1	ko	True	1.0	12.39	11.38	plain	7	1	영상 통화였다. 바르셀로나에 온 뒤로 처음이었다. 부산은 화요일 아침이었다. 엄마는 출근할 때 입는 재킷을 입고, 늘 그렇듯 바빴다.	영상통화였다. 바르셀로나에 온 뒤로 처음이었다. 부산은 화요일 아침이었다. 엄마는 출근할 때 입는 재킷을 입고 늘 그렇듯 바빴다.	7fed1e6c4678face
+2	4	narr	yunha	es	True	1.0	1.9	1.86	plain	7	1	Tenía prisa, como siempre.	Tenía prisa, como siempre.	2c60b499dc93940c
+2	5	narr	narr1	ko	True	1.0	7.16	6.92	plain	7	1	사진 속 아저씨 얘기, 몬세 할머니한테 전했어?» «응. 할머니가 눈물을 닦았어.	사진 속 아저씨 얘기 몬세 할머니한테 전했어? 응. 할머니가 눈물을 닦았어.	75c3a282ca07b67f
+3	1	narr	narr1	ko	True	0.992	16.83	16.46	plain	7	1	엄마는 말이 없었다. 그러다 할머니가 그랬던 것처럼 카메라에 얼굴을 바짝 대고 나를 보았다. «윤하야. 거기서 행복하면 엄마는 그걸로 됐어. 근데 얼굴은 한번 보자. 엄마 혼자 김장하기 싫다.	엄마는 말이 없었다. 그러다 할머니가 그랬던 것처럼 카메라에 얼굴을 바짝 대고 나를 보았다. 유나야, 거기서 행복하면 엄마는 그걸로 됐어. 근데 얼굴은 한번 보자. 엄마 혼자 김장하기 싫다.	f123c50bf480481d
+4	1	narr	narr1	ko	True	1.0	1.22	1.08	plain	7	1	나는 웃었다.	나는 웃었다.	2ce4e4a28158ab3d
+4	2	narr	yunha	es	True	1.0	0.73	0.5	plain	11	5	Me reí.	Mereí.	739fead8a49d3ffe
+4	3	narr	narr1	ko	True	1.0	11.66	11.69	plain	7	1	그런데 전화를 끊고 나서, 까맣게 꺼진 화면을 오래 바라보았다. 부산의 엄마. 그리고 호수의 배 위에서 ‘남는다면’이라고 말하던 마르크.	그런데 전화를 끊고 나서 까맣게 꺼진 화면을 오래 바라보았다. 부산의 엄마, 그리고 호수의 배 위에서 남는다면이라고 말하던 마르크.	c2c418ec9b5eee43
+4	4	narr	yunha	es	True	1.0	6.17	4.64	plain	7	1	Mi madre, en Busan. Y Marc, en una barca, diciendo: si te quedas.	Mi madre en Busan y Marc en una barca, diciendo, si te quedas.	73414c1262ff58cc
+4	5	narr	narr1	ko	True	1.0	9.82	9.08	plain	7	1	어떻게 해야 할지 몰랐다. 그리고 나는 어떻게 해야 할지 모를 때 아무것도 하지 않는다. 그게 내 특기다.	어떻게 해야 할지 몰랐다. 그리고 나는 어떻게 해야 할지 모를 때 아무것도 하지 않는다. 그게 내 특기다.	27daf1f2e5927e50
+4	6	narr	yunha	es	True	1.0	1.42	1.36	plain	7	1	Es mi especialidad.	Es mi especialidad.	81617870535239dc
+5	1	narr	narr1	ko	True	0.969	5.82	6.31	plain	7	1	화요일 아침 아홉 시, 발레가 지하철 표 두 장을 들고 내 방에 들어왔다.	화요일 아침 9시 발레가 지하철표 2장을 들고 내 방에 들어왔다.	9912e494c6a0ebef
+6	1	vale	vale	es	True	1.0	3.81	3.71	carrier	7	3	Hoy no tengo clase y vos no tenés excusa. Nos vamos.	Hoy no tengo clase y vos no tenés excusa. ¡Nos vamos!	a980767ebb79254c
+7	1	yunha	yunha	es	True	1.0	1.17	0.57	plain	37	7	¿Adónde?	¿Adónde?	d5a7c3a1f9aef11a
+8	1	vale	vale	es	True	1.0	2.83	0.86	plain	7	1	A perdernos.	A perdernos.	8c90a87ee0735bac
+9	1	narr	narr1	ko	True	1.0	5.72	6.0	plain	7	1	우리는 초록색 노선을 타고 거의 끝까지, 산자락의 문데트 역까지 갔다.	우리는 초록색 노선을 타고 거의 끝까지 산자락의 문데트역까지 갔다.	f760ab14c737680d
+9	2	narr	yunha	es	True	1.0	3.31	3.29	plain	7	1	Fuimos en la línea verde, casi hasta el final.	Fuimos en la línea verde casi hasta el final.	825db923ee59ca74
+9	3	narr	narr1	ko	True	1.0	0.96	0.77	plain	7	1	문데트에서	문데트에서.	c2a08dba45697ae1
+9	4	narr	yunha	es	True	1.0	0.59	0.36	plain	7	4	andén	Anden.	25f965e7fbb5ec5b
+9	5	narr	narr1	ko	True	0.988	8.55	7.38	plain	7	1	을 나와 자전거 경기장 옆을 지나 철문 앞에 도착했다. 문 뒤에 오래된 정원이 있었다.	을라와 자전거 경기장 옆을 지나 철문 앞에 도착했다. 문 뒤에 오래된 정원이 있었다.	5de194344c06c8d1
+10	1	narr	yunha	es	True	0.95	1.68	1.86	plain	7	1	Parc del Laberint d'Horta.	Parc del Laberín Torta.	41aee33953e68f48
+11	1	narr	narr1	ko	True	0.984	6.78	5.85	plain	7	1	오르타 미로 공원. 발레가 입장료를 냈다. 화요일은 무료가 아니었다.	오루타 미로공원. 발레가 입장료를 냈다. 화요일은 무료가 아니었다.	ae798073a75c1339
+12	1	vale	vale	es	True	0.994	18.99	14.14	plain	11	2	El Laberinto de Horta. El jardín más viejo de Barcelona. Lo hizo un marqués, hace más de doscientos años, para pasear y divertirse. Y en el centro hay un laberinto de verdad. Con paredes de árboles.	El laberinto de Horta, el jardín más viejo de Barcelona. Lo hizo un marqués hace más de 200 años para pasear y divertirse. Ah, y en el centro hay un laberinto de verdad, con paredes de árboles.	c64549e79d014d7c
+13	1	narr	narr1	ko	True	0.943	24.98	26.62	plain	7	1	우리는 오래된 궁전 앞을 지나, 돌계단과 조각상과 연못이 있는 계단식 정원을 올라갔다. 위에서 아래의 미로가 내려다보였다. 높은 초록 벽들이 아주 정확하게 다듬어져 완벽한 무늬를 그리고 있었다. 사이프러스라고 발레가 알려 주었다. 입구의 돌에는 옛 장면이 새겨져 있었다. 한 여자가 남자에게 실을 건네는 장면.	우리는 오래된 궁전 앞을 지나 돌계단과 조각상과 연못이 있는 계단식 정원을 올라갔다. 위에서 아래의 미로가 내려다 보였다. 높은 초록벽들이 아주 정확하게 다듬어져 완벽한 무늬를 그리고 있었다. 사이프러스라고 발레가 알려주었다. 입구의 돌에는 옛 장면이 새겨져 있었다. 한 여자가 남자에게 시를 건네는 장면.	1302ffb1b784fdf0
+14	1	vale	vale	es	True	1.0	13.45	9.64	plain	37	7	Ariadna y Teseo. Ella le dio un hilo para salir del laberinto. Si Teseo no hubiera tenido el hilo, se habría quedado allí para siempre.	Ariadna y Teseo. Ella le dio un hilo para salir del laberinto. Si Teseo no hubiera tenido el hilo, ¿se habría quedado allí para siempre?	43ac6ddb59c70d15
+15	1	yunha	yunha	es	True	1.0	2.44	1.93	plain	7	1	¿Y nosotras? ¿Tenemos hilo?	Y nosotras tenemos hilo.	f21644833e21659d
+16	1	vale	vale	es	False	1.0	5.01	2.5	plain	7	1	No. Tenemos teléfono. Pero hoy, no.	No. Tenemos teléfono, pero hoy no.	d7b669679d3fdfa3
+17	1	narr	narr1	ko	True	1.0	4.38	4.62	plain	7	1	발레가 내 손에서 휴대폰을 빼앗아 자기 가방에 넣었다.	발레가 내 손에서 휴대폰을 빼앗아 자기 가방에 넣었다.	a8676c67afa5eee9
+18	1	narr	narr1	ko	True	1.0	2.7	3.08	plain	7	1	미로 안에 들어가자 세상이 사라졌다.	미로 안에 들어가자 세상이 사라졌다.	f20f7cff774f3f86
+18	2	narr	yunha	es	True	1.0	3.2	3.07	carrier	11	4	Dentro del laberinto, el mundo desapareció.	Dentro del laberinto, el mundo desapareció.	bee5e23073379c76
+18	3	narr	narr1	ko	True	0.995	18.0	18.0	plain	7	1	우리 키보다 높은 초록 벽과, 오른쪽으로, 왼쪽으로, 다시 오른쪽으로 꺾이는 흙길뿐이었다. 사이프러스와 젖은 흙 냄새가 났다. 가까이에서 다른 사람들 목소리가 들렸지만, 아무도 보이지 않았다. 처음에는 웃었다.	우리 키보다 높은 초록 벽과 오른쪽으로 왼쪽으로 다시 오른쪽으로 꺾이는 흙일 뿐이었다. 사이프러스와 젖은 흙냄새가 났다. 가까이에서 다른 사람들 목소리가 들렸지만 아무도 보이지 않았다. 처음에는 웃었다.	49f57816d80c1942
+18	4	narr	yunha	es	True	1.0	2.18	1.79	carrier	7	3	Al principio nos reíamos.	Al principio nos reíamos.	f51cc77ac9ddba86
+18	5	narr	narr1	ko	True	0.97	4.46	4.31	plain	7	1	발레는 아주 자신 있게 길을 골랐고, 매번 틀렸다.	발렌은 아주 자신있게 길을 골랐고 매번 틀렸다.	336ba75c5803761e
+19	1	vale	vale	es	True	1.0	4.9	2.5	plain	37	7	Por acá. No, por allá. No, por acá.	¿Por acá? No. ¿Por allá? No. ¿Por acá?	356b3c15a16ea77b
+20	1	narr	narr1	ko	True	0.979	3.4	4.0	plain	7	1	돌 벤치가 있는 구석에서 발레가 갑자기 앉았다.	돌벤치가 있는 고석에서 발레가 갑자기 앉았다.	5ecb53c0526c96c5
+21	1	vale	vale	es	True	0.994	7.66	7.43	carrier	11	4	¿Te acordás de la azotea? ¿Cuando te dije que le escondí algo a mi familia dos años, en la misma ciudad?	¿Te acordás de la azotea? Y, ¿cuándo te dije que le escondí algo a mi familia dos años, en la misma ciudad?	fb3568e2426a94c5
+22	1	yunha	yunha	es	True	1.0	0.58	0.21	carrier	7	1	Sí.	Sí.	8af2a3e84a7cff23
+23	1	vale	vale	es	True	0.85	36.77	27.29	plain	7	1	Estudiaba medicina en Buenos Aires. Mis viejos estaban re orgullosos. «Nuestra hija, la doctora». Y yo, en el segundo año, lo dejé. No podía más. Odiaba la sangre, odiaba los exámenes, odiaba todo. Me puse a estudiar diseño, a escondidas. Durante dos años les dije que iba a la facultad de medicina. Les mentía cada domingo, en la comida familiar. Con la carne del asado en la boca.	Y yo, en el segundo año, lo dejé. No podía más. Odiaba la sangre, odiaba los exámenes, odiaba todo. Me puse a estudiar diseño, a escondidas. Durante dos años, les dije que iba a la facultad de medicina. Les mentía cada domingo en la comida familiar, con la carne del asado en la boca.	f915857377da8a5d
+24	1	yunha	yunha	es	True	1.0	1.24	0.86	plain	7	1	¿Y qué pasó?	¿Y qué pasó?	80653490059e4ec5
+25	1	vale	vale	es	True	1.0	31.08	24.29	plain	7	1	Mi vieja lo descubrió. Por una amiga suya, en el súper. Lloró una semana. Después me dijo: «Ojalá me lo hubieras dicho antes. Me habría enojado igual, pero solo un día». ¿Entendés? Lo peor no fue dejar medicina. Lo peor fueron los dos años de mentiras. Me arrepiento de eso. Me arrepiento de no habérselo dicho el primer día. Del resto, no.	Mi vieja lo descubrió. Por una amiga suya, en el súper. Lloró una semana. Después me dijo, ojalá me lo hubieras dicho antes. Me habría enojado igual. Pero solo un día. ¿Entendés? Lo peor no fue dejar medicina. Lo peor fueron los dos años de mentiras. Me arrepiento de eso. Me arrepiento de no haberselo dicho el primer día. Del resto, no.	92f94021a0330f36
+26	1	narr	narr1	ko	True	1.0	8.72	7.85	plain	7	1	발레는 웃었지만 눈이 반짝였다. 나는 마르크에게 두려워하며 거짓말하던 내 세 주를 생각했다.	발레는 웃었지만 눈이 반짝였다. 나는 마르크에게 두려워하며 거짓말하던 내 세주를 생각했다.	08c56bd35764af44
+27	1	vale	vale	es	True	1.0	9.05	7.0	plain	11	2	Por eso estoy acá. Por eso vine a Barcelona. Para hacer lo que yo quiero, sin esconderme de nadie.	Por eso estoy acá. Por eso vine a Barcelona. Para hacer lo que yo quiero sin esconderme de nadie.	4207530ee73ad71d
+28	1	narr	narr1	ko	True	1.0	3.3	3.23	plain	7	1	발레가 일어나 내 어깨를 가볍게 쳤다.	발레가 일어나 내 어깨를 가볍게 쳤다.	d09aa9ab84dc7543
+29	1	vale	vale	es	True	1.0	9.41	8.0	plain	7	1	Ahora, perdete. En serio. Yo me voy por la izquierda. Nos vemos en el centro. O en la salida. O en Buenos Aires.	Ahora, perdete. En serio. Yo me voy por la izquierda. Nos vemos en el centro o en la salida. O en Buenos Aires.	9867a54d07d7610f
+30	1	narr	narr1	ko	True	1.0	3.21	3.23	plain	7	1	그리고 발레는 초록 벽 뒤로 사라졌다.	그리고 발레는 초록 벽 뒤로 사라졌다.	def6dce668cf132f
+31	1	narr	narr1	ko	True	1.0	1.48	1.54	plain	7	1	나는 혼자 남았다.	나는 혼자 남았다.	a43cd892def1e518
+31	2	narr	yunha	es	True	1.0	8.39	7.07	plain	7	1	Me quedé sola. Probé un camino. Terminaba en una pared. Probé otro. Volví al mismo banco de piedra.	Me quedé sola. Probé un camino. Terminaba en una pared. Probé otro. Volví al mismo banco de piedra.	5360157fcf73bf2b
+31	3	narr	narr1	ko	True	1.0	1.94	2.0	plain	7	1	세 번째 길도 벽이었다.	세 번째 길도 벽이었다.	dac628ea1abc245d
+31	4	narr	yunha	es	True	1.0	2.23	2.0	plain	11	2	Empecé a caminar más rápido.	Empecé a caminar más rápido.	bfd2844dfbbae8e6
+31	5	narr	narr1	ko	True	0.986	6.5	6.15	plain	7	1	다른 사람들의 목소리가 점점 멀어졌다. 머리 위의 하늘은 회색 네모였다.	다른 사람들의 목소리가 점점 멀어졌다. 머리 위에 하늘은 회색 네모였다.	43d423932d867f34
+31	6	narr	yunha	es	True	1.0	2.51	2.29	carrier	11	4	El cielo era un rectángulo gris.	El cielo era un rectángulo gris.	5599fd4f597c000b
+31	7	narr	narr1	ko	True	1.0	2.24	2.0	plain	7	1	생각했다. 길을 잃었다.	생각했다. 길을 잃었다.	c111dd12cd2a3f3c
+31	8	narr	yunha	es	True	1.0	1.02	1.0	plain	7	1	Estoy perdida.	Estoy perdida.	71897f03ab8a3e55
+31	9	narr	narr1	ko	True	1.0	11.3	10.92	plain	7	1	아무것도 모르던 그 일요일, 파세치 데 그라시아에서 발레를 놓치고 혼자 돌아와 처음 쓴 말이었다. 그리고 몬세의 말이 떠올랐다.	아무것도 모르던 그 일요일 파세치대 그라시아에서 발레를 놓치고 혼자 돌아와 처음 쓴 말이었다. 그리고 몬세의 말이 떠올랐다.	297d611fc9f155b7
+31	10	narr	yunha	es	True	1.0	1.53	1.57	carrier	11	4	Perdida, pero en casa.	Perdida, pero en casa.	562017c059afcc84
+31	11	narr	narr1	ko	True	1.0	2.43	2.62	plain	7	1	길을 잃어도, 집에 있는 거야.	길을 잃어도 집에 있는 거야.	8216cc010ccecbea
+32	1	narr	narr1	ko	True	1.0	2.83	2.31	plain	7	1	나는 멈췄다. 숨을 쉬었다.	나는 멈췄다. 숨을 쉬었다.	14357c635e3ae0f8
+32	2	narr	yunha	es	True	1.0	2.17	1.21	plain	11	2	Me paré. Respiré.	Me paré. Respiré.	9664ecfd724c8b38
+32	3	narr	narr1	ko	True	1.0	12.51	13.38	plain	7	1	그리고 마침내 모든 것을 생각했다. 늘 하던 것처럼 하나씩 차례로가 아니라, 미로처럼 한꺼번에. 여기 남아서 엄마를 다시 보지 않는다면 나는 후회할 것이다.	그리고 마침내 모든 것을 생각했다. 늘 하던 것처럼 하나씩 차례로가 아니라 미로처럼 한꺼번에. 여기 남아서 엄마를 다시 보지 않는다면 나는 후회할 것이다.	ded7f966d7092a43
+32	4	narr	yunha	es	True	1.0	1.07	1.07	plain	7	1	Me arrepentiré.	Me arrepentiré.	100635c08c15d00c
+32	5	narr	narr1	ko	True	1.0	17.16	20.77	plain	7	1	안다. 엄마는 기다릴 것이다. 마르티가 할머니를 기다렸던 것처럼. 나는 누구도 평생 나를 기다리게 하고 싶지 않다. 그런데 떠나서 돌아오지 않는다면, 그때도 후회할 것이다. 할머니처럼 될 것이다. 이 도시를 떠나 다시는 돌아오지 않은 할머니.	안다. 엄마는 기다릴 것이다. 마르티가 할머니를 기다렸던 것처럼 나는 누구도 평생 나를 기다리게 하고 싶지 않다. 그런데 떠나서 돌아오지 않는다면 그때도 후회할 것이다. 할머니처럼 될 것이다. 이 도시를 떠나 다시는 돌아오지 않은 할머니.	9e66c8991fe79e9c
+32	6	narr	yunha	es	True	1.0	2.23	2.43	plain	7	1	Ojalá ella hubiera vuelto una vez.	Ojalá ella hubiera vuelto una vez.	0ccdbd7de2b4f2d3
+32	7	narr	narr1	ko	True	1.0	9.4	9.54	plain	7	1	한 번만이라도 돌아왔더라면. 두 사람이 이야기라도 나눴더라면. 그리고 마르크… 나는 할머니처럼 되고 싶지 않다.	한 번만이라도 돌아왔더라면, 두 사람이 이야기라도 나눴더라면, 그리고 마르크 나는 할머니처럼 되고 싶지 않다.	682f769f4f70ef23
+32	8	narr	yunha	es	True	1.0	1.22	1.36	plain	11	2	No quiero ser ella.	No quiero ser ella.	5bd1303aed944006
+33	1	narr	narr1	ko	True	1.0	7.74	7.54	plain	7	1	둘 중 하나를 고를 필요가 없었다. 그게 내가 보지 못한 것이었다. 다른 출구가 있었다.	둘 중 하나를 고를 필요가 없었다. 그게 내가 보지 못한 것이었다. 다른 출구가 있었다.	d15eae5fcd2a966b
+33	2	narr	yunha	es	True	1.0	1.23	1.29	plain	7	1	Había otra salida.	había otra salida.	5317e06356a5f72d
+33	3	narr	narr1	ko	True	0.995	15.8	16.77	plain	7	1	더 일찍 보았으면 좋았을 것이다. 그래도 지금 보이고 있었다. 엄마를 보러 갈 것이다. 할머니와 해마다 그랬던 것처럼 엄마와 김장을 할 것이다. 서울의 집을 정리할 것이다. 그리고 돌아올 것이다.	더 일찍 보았으면 좋았을 것이다. 그래도 지금 보이고 있었다. 엄마를 보러 갈 것이다. 할머니와 해마다 그랬던 것처럼 엄마와 긴장을 할 것이다. 서울의 집을 정리할 것이다. 그리고 돌아올 것이다.	315237b70a30a1a1
+33	4	narr	yunha	es	True	1.0	2.92	2.43	plain	7	1	Iría a ver a mi madre. Y volvería.	Iría a ver a mi madre y volvería.	b5a68e4721df8d0e
+33	5	narr	narr1	ko	True	1.0	4.23	4.15	plain	7	1	왕복 표를 끊어서. 이번에는 돌아오는 표와 함께.	왕복표를 끊어서 이번에는 돌아오는 표와 함께	a5cee5a6e8454629
+33	6	narr	yunha	es	True	1.0	1.54	1.5	plain	7	1	Esta vez, con vuelta.	Esta vez con vuelta.	63d5a7217834f13f
+33	7	narr	narr1	ko	True	1.0	3.9	3.85	plain	7	1	하지만 엄마는 멀리 부산에 혼자 남을 것이다.	하지만 엄마는 멀리 부산에 혼자 남을 것이다.	440950957ad71206
+33	8	narr	yunha	es	True	1.0	3.68	3.64	plain	37	7	Pero mi madre se quedaría sola en Busan, muy lejos.	Pero mi madre se quedaría sola en Busan, muy lejos.	7d9c556e2cdec282
+33	9	narr	narr1	ko	True	1.0	9.85	9.08	plain	7	1	그건 고칠 수 없는 일이었다. 시계로도, 열쇠로도. 나는 그걸 안고 사는 법을 배워야 할 것이다. 엄마도.	그건 고칠 수 없는 일이었다. 시계로도, 열쇠로도. 나는 그걸 안고 사는 법을 배워야 할 것이다. 엄마도	446af12df3e67b54
+33	10	narr	yunha	es	True	1.0	2.38	2.43	carrier	7	3	No lo pensé más. Empecé a caminar.	No lo pensé más. Empecé a caminar.	966fda54e87954ec
+33	11	narr	narr1	ko	True	1.0	7.04	4.62	plain	7	1	오른쪽. 왼쪽. 벽. 뒤로. 다시 왼쪽. 실은 없었다.	오른쪽, 왼쪽, 벽, 뒤로, 다시 왼쪽. 실은 없었다.	a80040dc08cccd7f
+33	12	narr	yunha	es	True	1.0	1.15	1.0	plain	11	2	No tenía hilo.	No tenía hilo.	3c8fdfc063b6fed7
+33	13	narr	narr1	ko	True	1.0	5.25	5.69	plain	7	1	그래도 더 좋은 게 있었다. 내가 어디로 가고 싶은지 이제 알았다.	그래도 더 좋은 게 있었다. 내가 어디로 가고 싶은지 이제 알았다.	62324a04ce536841
+33	14	narr	yunha	es	True	1.0	2.53	2.36	plain	11	2	Y de repente, el camino se abrió.	Y de repente, el camino se abrió.	51a3f8885819195f
+33	15	narr	narr1	ko	True	0.991	13.37	14.77	plain	7	1	그리고 갑자기 길이 열렸다. 둥근 빈터. 한가운데 기둥 위에 날개 달린 소년의 조각상이 있었다. 손에 활을 든 벌거벗은 아이가, 길 잃은 모든 사람을 보고 웃는 것 같았다.	그리고 갑자기 길이 열렸다. 둥근 빈터, 한가운데 기둥 위에 날개 달린 소년의 조각상이 있었다. 손에 화를 든 벌거벗은 아이가 길 잃은 모든 사람을 보고 웃는 것 같았다.	1b396af6eca14b97
+34	1	vale	vale	es	True	1.0	6.7	4.86	plain	7	1	Eros. El amor. Está en el centro del laberinto. Qué casualidad, ¿no?	Eros, el amor, está en el centro del laberinto. Qué casualidad, ¿no?	d2f507b49e423c1b
+35	1	narr	narr1	ko	True	1.0	6.13	6.46	plain	7	1	등 뒤에서 들린 목소리는 발레였다. 머리카락에 사이프러스 잎이 붙어 있었다.	등 뒤에서 들린 목소리는 발레였다. 머리카락에 사이프러스 잎이 붙어 있었다.	a25033a9c764b1e6
+36	1	vale	vale	es	True	1.0	7.52	5.5	plain	11	2	Me perdí de verdad. Pero de verdad, eh. Tres veces en el mismo banco. ¿Y vos?	Me perdí de verdad, pero de verdad, ¿eh? Tres veces en el mismo banco. ¿Y vos?	b65cbf4b91ffc677
+37	1	yunha	yunha	es	True	1.0	2.82	2.79	plain	7	1	Yo también. Y ya sé lo que voy a hacer.	Yo también y ya sé lo que voy a hacer.	4f231ac48fed553f
+38	1	narr	narr1	ko	True	1.0	2.57	2.62	plain	11	2	나는 발레를 아주 꽉 껴안았다.	나는 발레를 아주 꽉 껴안았다.	d85e3b3a8e7bbba0
+39	1	narr	narr1	ko	True	0.978	3.9	4.0	plain	7	1	그날 밤 나는 발레의 컴퓨터로 비행기표를 샀다.	그날 밤 나는 발레 컴퓨터로 비행기 표를 샀다.	1e3e29b42f4777eb
+39	2	narr	yunha	es	True	1.0	2.99	2.71	plain	7	1	Esa noche compré un billete. Era caro.	Esa noche compré un billete. Era caro.	5182effb6516e1e7
+39	3	narr	narr1	ko	True	1.0	8.6	7.23	plain	7	1	바르셀로나–서울, 십일월 이십일 금요일. 서울–바르셀로나, 일월 팔일 금요일. 왕복.	바르셀로나 서울 11월 20일 금요일 서울 바르셀로나 1월 8일 금요일 왕복	79e15bea5473589c
+39	4	narr	yunha	es	True	1.0	1.55	0.93	plain	7	1	Ida y vuelta.	Ida y vuelta.	560ec2ecbab4fcbb
+39	5	narr	narr1	ko	True	1.0	2.17	2.46	plain	7	1	버튼을 누를 때 손이 떨렸다.	버튼을 누를 때 손이 떨렸다.	1e6b2f9182b44a16
+39	6	narr	yunha	es	True	1.0	2.48	2.0	plain	7	1	Vale aplaudió desde la cama.	Vale aplaudió desde la cama.	693fc7420cfe8394
+40	1	vale	vale	es	True	1.0	8.79	5.64	plain	7	1	¿Y los papeles? Vos llegaste en agosto. Ya te pasaste de los noventa días, ¿no?	¿Y los papeles? ¿Vos llegaste en agosto? Ya te pasaste de los 90 días, ¿no?	735ad1d068a2e1ef
+41	1	yunha	yunha	es	True	1.0	19.71	20.14	plain	23	5	No me he pasado. En octubre, Montse me llevó a la oficina de Extranjería. Me dieron una prórroga, hasta finales de noviembre, por los papeles de mi abuela. Y en Seúl voy a pedir un visado de estudiante. Ya me he apuntado a una escuela de idiomas, aquí en Gràcia, para enero. Un año.	No me he pasado. En octubre, Montse me llevó a la oficina de extranjería. Me dieron una prórroga, hasta finales de noviembre, por los papeles de mi abuela. Y en Seúl voy a pedir un visado de estudiante. Ya me he apuntado a una escuela de idiomas aquí en Gracia, para enero, un año.	2a4a5604a2f8c611
+42	1	narr	narr1	ko	True	1.0	3.84	4.46	plain	7	1	나는 수첩에 끼워 둔 접힌 종이를 꺼내 보여 주었다.	나는 수첩에 끼워둔 접힌 종이를 꺼내 보여주었다.	211c4bbc654f2674
+43	1	vale	vale	es	False	1.0	4.06	3.29	plain	7	1	¡Una escuela! ¿Vos? Si ya hablás mejor que yo.	Una escuela. ¿Vos? Si ya hablas mejor que yo.	069ecffd3a3421ad
+44	1	yunha	yunha	es	True	1.0	3.15	1.43	carrier	7	3	Tú hablas argentino.	Tú hablas argentino.	2383f37ef4864e13
+45	1	vale	vale	es	True	0.978	6.52	4.5	carrier	11	4	Eso no es un idioma, es una actitud. ¿Se lo vas a decir a Marc?	Eso no es un idioma. Es una actitud. ¿Se lo vas a decir a Mark?	2efb3668a748b5e3
+46	1	yunha	yunha	es	True	1.0	5.64	4.07	plain	7	1	El miércoles. En el santo de su abuelo. A todos a la vez.	el miércoles, en el santo de su abuelo. A todos a la vez.	f2879e623eb12e97
+47	1	vale	vale	es	False	1.0	1.55	1.07	plain	11	2	¿Y si se enoja?	Y si se enoja...	46205a73d983521a
+48	1	yunha	yunha	es	True	1.0	3.18	3.36	plain	7	1	No se va a enojar. Y si se enoja, se le pasará.	No se va a enojar y si se enoja, se le pasará.	af1e28a9b230e67c
+49	1	narr	narr1	ko	True	1.0	6.02	6.92	plain	7	1	잠들기 전에 수첩을 펼쳤다. 그날 새로 배운 문장들을 모두 적고 오래 바라보았다.	잠들기 전에 수첩을 펼쳤다. 그날 새로 배운 문장들을 모두 적고 오래 바라보았다.	4b200f670437ca21
+49	2	narr	yunha	es	True	1.0	1.03	1.0	plain	7	1	me arrepentiré	me arrepentiré.	809a62a0eb1d61ac
+49	3	narr	narr1	ko	True	1.0	7.15	7.38	plain	7	1	는 아직 피할 수 있는 후회였고, 이미 지나가 바꿀 수 없는 일을 말하는 문장에는 모두	는 아직 피할 수 있는 후회였고 이미 지나가 바꿀 수 없는 일을 말하는 문장에는 모두	480e641ae82d8969
+49	4	narr	yunha	es	False	0.667	0.52	0.36	carrier	7	1	haber	A ver...	e717e13af8852e60
+49	5	narr	narr1	ko	True	1.0	7.57	6.92	plain	7	1	가 들어 있었다. 이미 닫힌 문처럼. 그런데 그날의 마지막 문장은 그렇지 않았다.	가 들어있었다. 이미 닫힌 문처럼. 그런데 그날의 마지막 문장은 그렇지 않았다.	3f81dc86024d47ac
+49	6	narr	yunha	es	True	1.0	0.69	0.57	carrier	7	1	volveré.	Volveré.	66b89d36ba05c00f
+49	7	narr	narr1	ko	True	1.0	1.02	1.23	plain	7	1	돌아올 것이다.	돌아올 것이다.	c3b0f5a1c314fd9c
+50	1	narr	yunha	es	True	1.0	45.77	43.64	plain	7	1	Martes, diez de noviembre. Anoche me llamó mi madre. Quiere ver mi cara. Laberinto de Horta. Paredes de cipreses. Ariadna le dio un hilo a Teseo. Vale dejó medicina y lo escondió dos años. «Me arrepiento de eso. Del resto, no». ¿Cuál es el camino? No lo sé. Me he perdido sola. No importa. «Perdida, pero en casa». Si me quedo sin ver a mi madre, me arrepentiré. Si me voy y no vuelvo, también. Había otra salida. En el centro: Eros. El amor. Qué casualidad. He comprado un billete de ida y vuelta. veinte de noviembre – ocho de enero. Visado de estudiante. Escuela de idiomas en Gràcia, un año. Volveré pronto.	martes 10 de noviembre anoche me llamó mi madre quiere ver mi cara laberinto de horta paredes de cipreses ariadna le dio un hilo a teseo vale dejó medicina y lo escondió dos años me arrepiento de eso del resto no ¿Cuál es el camino? No lo sé. Me he perdido sola. No importa. Perdida, pero en casa. Si me quedo sin ver a mi madre, me arrepentiré. Si me voy y no vuelvo, también. Había otra salida. En el centro, Eros. El amor. ¡Qué casualidad! He comprado un billete de ida y vuelta. 20 de noviembre, 8 de enero. Visado de estudiante, Escuela de Idiomas en Gracia. Un año. Volveré pronto.	4423228887d04e67

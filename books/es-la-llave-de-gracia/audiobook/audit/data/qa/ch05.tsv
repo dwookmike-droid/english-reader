@@ -1,0 +1,111 @@
+seg	piece	who	voice	lang	pass	score	sec	expect	mode	seed	tries	text	heard	key
+1	1	narr	narr1	ko	True	1.0	1.07	0.46	carrier	7	1	오장.	5장	b3ab035429f995e1
+1	2	narr	yunha	es	True	1.0	1.02	0.93	plain	11	2	¿Qué hora es?	¿Qué hora es?	73a62020bf3c602c
+2	1	narr	narr1	ko	True	1.0	12.99	12.62	plain	7	1	월요일 아침, 나는 일곱 시에 눈을 떴다. 아니, 일곱 시부터 천장을 보고 있었다. 머리맡에는 할머니의 야베와 마르크의 쪽지가 나란히 놓여 있었다.	월요일 아침 나는 7시에 눈을 떴다. 아니 7시부터 천장을 보고 있었다. 머리맡에는 할머니의 야베와 마르크의 쪽지가 나란히 놓여 있었다.	13e87003f1100116
+2	2	narr	yunha	es	True	1.0	3.75	1.86	plain	7	1	Lunes. Diez. Trae la yave.	LUNES 10. Trae la llave	99a9848954c047b9
+2	3	narr	narr1	ko	True	0.982	5.02	5.23	plain	7	1	부엌에 나가자 몬세가 라디오를 켜 놓고 커피를 내리고 있었다.	부엌에 나가자 문세가 라디오를 켜놓고 커피를 내리고 있었다.	0e5772442757546c
+3	1	montse	montse	es	True	1.0	2.22	1.79	carrier	7	3	Buenos días, nena. ¿Café?	Buenos días, nena. ¿Café?	6edd08b2fc00a847
+4	1	yunha	yunha	es	True	0.98	3.15	2.57	plain	7	1	Sí, por favor. Montse… ¿Qué hora es?	Sí, por favor, monte. ¿Qué hora es?	4e40b82cfdfeb5a3
+5	1	narr	narr1	ko	True	1.0	8.94	9.08	plain	7	1	께 오라 에스는 몇 시예요, 라는 말이었다. 어젯밤 수첩에 적어 둔 문장이었다. 몬세가 벽시계를 가리켰다.	깨오라 에스는 몇 시예요? 라는 말이었다. 어젯밤 수첩에 적어둔 문장이었다. 몬세가 벽시계를 가리켰다.	b0700020ef0f7ade
+6	1	montse	montse	es	True	1.0	1.41	0.93	plain	11	2	Son las ocho.	Son las 8.	58b5279a5a273edf
+7	1	narr	narr1	ko	True	0.984	5.71	5.69	plain	7	1	손 라스 오초는 여덟 시라는 말이었다. 시각 앞에는 라스가 붙었다.	손나스 5초는 8시라는 말이었다. 시각 앞에는 라스가 붙었다.	d1dc1464d19b1a27
+8	1	montse	montse	es	True	0.923	1.81	1.43	plain	7	1	Y Marc… ¿a qué hora?	Y Mark, ¿a qué hora?	dfbbdaef7fe58d7b
+9	1	yunha	yunha	es	True	1.0	0.97	0.79	plain	7	1	A las diez.	Alas diez.	44e533fc6289914b
+10	1	montse	montse	es	True	1.0	2.77	2.0	plain	11	2	Tienes dos horas. Tranquila.	Tienes dos horas. Tranquila.	1fe8ec79c25239ec
+11	1	narr	narr1	ko	True	0.963	17.17	20.77	plain	7	1	띠에네스는 너는 가지고 있다는 말이었다. 두 시간을 가지고 있다. 스페인어에서는 시간도 가지고, 나이도 가지고, 더위도 가진다고 했다. 몬세는 그 말만 하고 라디오 소리를 조금 키웠다. 같이 가 주겠다는 말은 하지 않았다. 나도 묻지 않았다.	TNS는 너는 가지고 있다는 말이었다. 두 시간을 가지고 있다. 스페인어에서는 시간도 가지고 나이도 가지고 더위도 가진다고 했다. 온세는 그 말만 하고 라디오 소리를 조금 키웠다. 가치가 주겠다는 말은 하지 않았다. 나도 묻지 않았다.	74038009d7cd9892
+12	1	narr	narr1	ko	True	0.987	24.55	24.77	plain	7	1	열쇠공방의 셔터는 반쯤만 올라가 있었다. 문에는 아직 땅깟 페르 바깐세스가 붙어 있었다. 나는 시계를 보았다. 아홉 시 오십팔분. 문을 두 번 두드렸다. 안에서 발소리가 났다. 마르크가 고개를 숙이고 셔터 아래로 나왔다. 오늘은 회색 티셔츠 대신 기름때 묻은 작업 앞치마를 두르고 있었다.	열쇠공방의 셔터는 반쯤만 올라가 있었다. 문에는 아직 땅카페르바칸세스가 붙어있었다. 나는 시계를 보았다. 9시 58분. 문을 두 번 두드렸다. 안에서 발소리가 났다. 마르크가 고개를 숙이고 셔터 아래로 나왔다. 오늘은 회색 티셔츠 대신 기름때 묻은 작업 앞치마를 두르고 있었다.	221fc02c0a48ac1d
+13	1	marc	marc	es	True	1.0	1.77	1.07	plain	7	1	Hola. Las diez.	Hola, las 10.	ecaf7b97701b64b6
+14	1	yunha	yunha	es	True	1.0	2.35	1.5	plain	7	1	Hola. … Sí. Las diez.	Hola. Sí, las diez.	8551086bdd09f3a7
+15	1	narr	narr1	ko	True	0.994	28.93	29.38	plain	7	1	그는 손목시계를 한 번 보더니, 고개로 안쪽을 가리켰다. 들어오라는 뜻이었다. 공방 안은 서늘하고 어두웠다. 기름과 쇠 냄새가 났다. 한쪽 벽에는 수백 개의 열쇠가 고리에 걸려 있었고, 다른 쪽 벽에는 오래된 시계들이 걸려 있었다. 둥근 것, 네모난 것, 나무 상자에 든 것. 대부분 멈춰 있었다. 딱 하나, 문 위의 작은 시계만 똑딱거렸다.	그는 손목시계를 한 번 보더니 고개로 안쪽을 가리켰다. 들어오라는 뜻이었다. 공방 안은 서늘하고 어두웠다. 기름과 쇠냄새가 났다. 한쪽 벽에는 수백 개의 열쇠가 고리에 걸려있었고 다른 쪽 벽에는 오래된 시계들이 걸려있었다. 동근 것, 네모난 것, 나무 상자에 든 것, 대부분 멈춰있었다. 딱 하나 문 위에 작은 시계만 똑딱거렸다.	04d5bb636c601675
+16	1	marc	marc	es	True	1.0	1.93	1.14	plain	11	2	¿Tienes la yave?	¿Tienes la llave?	4057de2fabb2a8a6
+17	1	yunha	yunha	es	True	1.0	2.17	1.29	plain	7	1	Sí. Tengo la yave.	Sí, tengo la llave.	f3b65512b2487009
+18	1	narr	narr1	ko	True	0.969	25.62	24.46	plain	7	1	뗑고는 나는 가지고 있다는 말이었다. 띠에네스의 짝이었다. 나는 할머니의 야베를 작업대 위에 올려놓았다. 마르크는 서랍을 열어 다른 열쇠 하나를 꺼냈다. 진열창에 있던 그 열쇠였다. 그는 두 열쇠를 나란히 놓았다. 똑같았다. 꽃잎 다섯 장, 휘어진 줄기, 손잡이 아래의 작은 흠집까지.	퀭고는 나는 가지고 있다는 말이었다. DNS의 짝이었다. 나는 할머니의 야베를 작업대 위에 올려놓았다. 마르크는 서랍을 열어 다른 열쇠 하나를 꺼냈다. 진열창에 있던 그 열쇠였다. 그는 두 열쇠를 나란히 놓았다. 똑같았다. 꽃잎 다섯 장, 휘어진 줄기, 손잡이 아래의 작은 함집까지.	5b21484b01b6f1a2
+19	1	marc	marc	es	True	1.0	2.53	1.36	plain	7	1	Dos yaves. Iguales.	Dos llaves iguales.	69395c153d065eb3
+20	1	narr	narr1	ko	True	0.993	13.68	12.46	plain	7	1	이구알레스는 똑같다는 말이었다. 나는 고개를 끄덕였다. 그는 확대경을 눈에 대고 열쇠의 끝을 오래 들여다보았다. 그리고 확대경을 내려놓고 말했다.	이고 알레스는 똑같다는 말이었다. 나는 고개를 끄덕였다. 그는 확대경을 눈에 대고 열쇠의 끝을 오래 들여다보았다. 그리고 확대경을 내려놓고 말했다.	eaf6fc42fb6ff344
+21	1	marc	marc	es	True	1.0	2.33	1.79	plain	7	1	No es una yave de puerta.	no es una llave de puerta.	39a87777e7a68630
+22	1	narr	narr1	ko	True	0.995	17.58	16.77	carrier	23	1	뿌에르따는 문이라는 말이었다. 문 열쇠가 아니라면 무엇일까. 마르크가 벽에 걸린 낡은 시계 하나를 내려 뒷면의 작은 구멍을 보여 주었다. 그리고 그 구멍에, 진열창의 열쇠를 꽂고, 천천히 돌렸다.	뿌에르타는 문이라는 말이었다. 문 열쇠가 아니라면 무엇일까? 마르크가 벽에 걸린 낡은 시계 하나를 내려 뒷면의 작은 구멍을 보여주었다. 그리고 그 구멍에 진열창의 열쇠를 꽂고 천천히 돌렸다.	644b3ea54a978abf
+22	2	narr	narr1	ko	True	1.0	3.54	3.38	plain	7	1	끼릭, 끼릭. 태엽 감기는 소리가 났다.	끼릭끼릭 태엽 감기는 소리가 났다.	057668133e9776c6
+23	1	marc	marc	es	True	1.0	3.65	2.71	plain	11	2	Es una yave de reloj. Para dar cuerda.	es una llave de reloj para dar cuerda.	da214e83be38b2e9
+24	1	narr	narr1	ko	True	1.0	9.41	9.69	plain	7	1	시계 열쇠. 할머니의 야베는 문을 여는 열쇠가 아니라, 시계를 다시 움직이게 하는 열쇠였다. 그런데 무슨 시계를?	시계 열쇠 할머니의 야베는 문을 여는 열쇠가 아니라 시계를 다시 움직이게 하는 열쇠였다. 그런데 무슨 시계를	71dd30d0376ab33f
+25	1	yunha	yunha	es	True	1.0	1.02	0.79	plain	37	1	¿Qué reloj?	¿Qué reloj?	c9ccffe63060c9e5
+26	1	marc	marc	es	True	1.0	0.89	0.43	plain	7	1	No sé.	No sé.	729aee22c6e593e0
+27	1	narr	narr1	ko	True	0.985	15.65	17.23	plain	7	1	그는 다시 노 세라고 말했다. 하지만 이번에는 시장에서 들은 노 세와는 다른 느낌이었다. 정말로 모르는 사람의 얼굴이었다. 그가 왼쪽 손목을 내밀었다. 낡은 가죽 줄의 손목시계. 태엽 꼭지에 작은 꽃.	그는 다시 노쇠라고 말했다. 하지만 이번에는 시장에서 들은 노쇠와는 다른 느낌이었다. 정말로 모르는 사람의 얼굴이었다. 그가 왼쪽 손목을 내밀었다. 낡은 가죽줄의 손목시계. 태엽 꼭지의 작은 꽃.	e5989a6065fe03ce
+28	1	marc	marc	es	True	1.0	3.53	2.5	plain	7	1	Este reloj, también. La misma flor.	Este reloj también la misma flor.	0f0e52e4cbb25f18
+29	1	narr	yunha	es	True	1.0	0.77	0.57	carrier	11	2	también.	también.	889e8358d991bc57
+29	2	narr	narr1	ko	True	1.0	2.23	2.31	plain	7	1	역시, 또한이라는 뜻이었다.	역시 또한이라는 뜻이었다.	353dc80a5540a0d5
+29	3	narr	yunha	es	True	1.0	1.12	1.0	plain	7	1	la misma flor.	la misma flor.	6b1862d6c955f328
+29	4	narr	narr1	ko	True	1.0	1.69	2.0	plain	7	1	같은 꽃이라는 말이었다.	같은 꽃이라는 말이었다.	78a550b1b43a064d
+30	1	marc	marc	es	True	1.0	2.17	1.14	plain	7	1	Es de mi abuelo.	Es de mi abuelo.	12568c2cab60d3b7
+31	1	narr	yunha	es	True	1.0	0.65	0.5	carrier	7	1	abuelo.	Abuelo.	3365b8082a08ad54
+31	2	narr	narr1	ko	True	1.0	1.52	1.85	plain	7	1	할아버지라는 뜻이었다.	할아버지라는 뜻이었다.	c52e569c95f042af
+31	3	narr	narr1	ko	True	1.0	5.16	4.46	plain	7	1	할머니, 아부엘라의 남성형이었다. 나는 숨을 삼켰다.	할머니, 아부엘라의 남성형이었다. 나는 숨을 삼켰다.	86a5086757deba77
+32	1	yunha	yunha	es	True	1.0	2.02	1.86	carrier	11	4	Tu abuelo… ¿Cómo se llama?	Tu abuelo, como se llama?	77de98c558fc3a66
+33	1	marc	marc	es	True	1.0	0.84	0.43	carrier	7	1	Martí.	Martí.	aaa67820da342910
+34	1	narr	narr1	ko	True	0.977	12.99	12.92	plain	7	1	마르티. 엠. 나는 아무 말도 할 수 없었다. 마르크도 아무 말도 하지 않았다. 문 위의 작은 시계만 똑딱거렸다. 한참 뒤 마르크가 먼저 입을 열었다.	마르티, M. 나는 아무 말도 할 수 없었다. 마르크도 아무 말도 하지 않았다. 문 위에 작은 시계만 똑딱거렸다. 한참 뒤 마르크가 먼저 입을 열었다.	faf86d9670c25b5d
+35	1	marc	marc	es	True	1.0	1.99	1.07	plain	7	1	¿Tienes cartas?	¿Tienes cartas?	5d7980c45d4312c7
+36	1	yunha	yunha	es	True	1.0	1.91	1.14	plain	7	1	Sí. Once cartas.	Sí, once cartas.	de377eb976f609ff
+37	1	narr	yunha	es	True	1.0	0.7	0.43	carrier	7	1	carta.	carta.	ec9f37925d8220dd
+37	2	narr	narr1	ko	True	1.0	1.76	1.54	plain	7	1	편지라는 말이었다.	편지라는 말이었다.	f0dc8ed5e4c6e3a0
+37	3	narr	yunha	es	True	1.0	0.73	0.5	carrier	11	2	cartas.	Cartas.	a999c7bc0cde2b80
+37	4	narr	narr1	ko	True	1.0	1.02	0.62	plain	7	1	편지들.	편지들	701e4e92215bb60d
+37	5	narr	yunha	es	True	1.0	1.44	0.36	carrier	7	1	once.	Once.	99ab51fb291db42d
+37	6	narr	narr1	ko	True	1.0	9.5	8.92	plain	7	1	열하나라는 뜻이었다. 시장에서는 쓸 일이 없던 숫자였다. 할머니의 편지를 세며 수첩에 적어 둔 숫자였다.	열하나라는 뜻이었다. 시장에서는 쓸 일이 없던 숫자였다. 할머니의 편지를 세며 수첩에 적어둔 숫자였다.	c2c1baf500710a82
+38	1	marc	marc	es	True	0.971	2.99	1.71	plain	7	1	Mi tía Montse… sabe más.	mi tía Monse sabe más.	87b6948189bac10e
+39	1	narr	yunha	es	True	1.0	0.62	0.36	carrier	7	1	sabe.	Sabe.	130ede88e9dc0c7c
+39	2	narr	narr1	ko	True	1.0	1.26	1.38	plain	7	1	안다는 말이었다.	안다는 말이었다.	3f3c5587f9446f4f
+39	3	narr	narr1	ko	True	1.0	1.74	1.69	plain	7	1	모른다고 할 때 쓰는	모른다고 할 때 쓰는	d21f613f9d6ff507
+39	4	narr	yunha	es	True	1.0	0.91	0.43	carrier	7	1	no sé.	No sé.	dbe3fb50ff274464
+39	5	narr	narr1	ko	True	0.987	11.25	11.23	plain	7	1	그 말과 같은 뿌리다. 몬세는 안다. 나는 이미 알고 있었다. 첫날 밤, 몬세가 이 야베를 그렇게 오래 바라보던 얼굴을 보았으니까.	그 말과 같은 뿔이다. 몬세는 안다. 나는 이미 알고 있었다. 첫날 밤 몬세가 이 야베를 그렇게 오래 바라보던 얼굴을 보았으니까.	83e2f92de227258b
+40	1	narr	narr1	ko	True	1.0	15.24	15.23	plain	7	1	하숙집에 돌아오니 몬세가 부엌에서 점심을 준비하고 있었다. 이 나라의 점심은 두 시가 넘어야 시작된다. 나는 식탁 위에 할머니의 야베를 올려놓았다. 몬세는 칼질을 멈추지 않았다.	하숙집에 돌아오니 몬세가 부엌에서 점심을 준비하고 있었다. 이 나라의 점심은 2시가 넘어야 시작된다. 나는 식탁 위에 할머니의 야배를 올려놓았다. 몬세는 칼질을 멈추지 않았다.	144585c3466a54b5
+41	1	yunha	yunha	es	True	1.0	1.69	1.0	plain	11	2	Montse. Martí…	Montse, Martí.	2774e78be27264ae
+42	1	narr	narr1	ko	True	1.0	8.66	7.54	plain	7	1	칼이 멈췄다. 몬세는 앞치마에 손을 닦고 창밖을 보았다. 햇빛이 하얗게 부서지고 있었다.	칼이 멈췄다. 몬세는 앞치마에 손을 닦고 창밖을 보았다. 햇빛이 하얗게 부서지고 있었다.	29fffc5e4ef05f4e
+43	1	montse	montse	es	True	1.0	1.0	0.79	plain	7	1	Hace calor.	Hace calor.	0b798183242cbdb2
+44	1	narr	yunha	es	True	1.0	0.87	0.79	plain	7	1	hace calor.	Hace calor.	03a918e4484868b8
+44	2	narr	narr1	ko	True	1.0	7.72	7.54	plain	7	1	덥다는 말이었다. 내 말에 대한 답이 아니었다. 몬세는 점심을 다 차린 다음에야 말했다.	덥다는 말이었다. 내 말에 대한 답이 아니었다. 몬세는 점심을 다 차린 다음에야 말했다.	336d9743244a2936
+45	1	montse	montse	es	True	1.0	3.13	3.29	plain	7	1	Más tarde, vamos al parque. Arriba hay viento.	Más tarde vamos al parque. Arriba hay viento.	eaa8d3538b01efce
+46	1	narr	yunha	es	True	0.923	0.56	0.5	carrier	7	1	parque.	¿Para qué?	c969a6633c3af7fe
+46	2	narr	narr1	ko	True	1.0	0.68	0.46	carrier	11	2	공원.	공원	8bf6a3892381402d
+46	3	narr	yunha	es	True	1.0	0.62	0.5	carrier	7	1	arriba.	Arriba.	3a18c6624c98392d
+46	4	narr	narr1	ko	True	1.0	0.43	0.31	carrier	11	2	위.	위	02300fc783587f16
+46	5	narr	yunha	es	True	1.0	0.67	0.5	carrier	7	1	viento.	viento.	db0c344b639ff8d7
+46	6	narr	narr1	ko	True	1.0	1.28	0.46	carrier	7	1	바람.	바람	e2da41faca5706c6
+46	7	narr	narr1	ko	True	1.0	11.84	11.85	plain	7	1	점심을 먹고 공원 위로 바람 쐬러 가자는 말 같았다. 우리는 말없이 점심을 먹었다. 그리고 더위가 조금 꺾인 오후 다섯 시에 집을 나섰다.	점심을 먹고 공원 위로 바람 쐬러 가자는 말 같았다. 우리는 말없이 점심을 먹었다. 그리고 더위가 조금 꺾인 오후 5시에 집을 나섰다.	9a90bf9ad3dcf3a3
+47	1	narr	narr1	ko	True	1.0	14.93	15.54	plain	7	1	그라시아에서 위로 올라가는 길은 점점 가팔라졌다. 몬세는 이번에도 나보다 빨랐다. 길 끝에서 에스컬레이터가 언덕을 따라 올라가고 있었다. 바르셀로나에는 길에도 에스컬레이터가 있었다.	그라시아에서 위로 올라가는 길은 점점 가팔라졌다. 몬세는 이번에도 나보다 빨랐다. 길 끝에서 에스컬레이터가 언덕을 따라 올라가고 있었다. 바르셀로나에는 길에도 에스컬레이터가 있었다.	dbc038d66e43f198
+47	2	narr	yunha	es	True	1.0	1.05	0.79	plain	11	2	Park Güell.	Park Güell.	917b7b51912dca25
+47	3	narr	narr1	ko	True	1.0	21.18	20.46	plain	7	1	구엘 공원이었다. 가우디의 공원. 모자이크 벤치와 도마뱀 분수가 있는 유명한 구역은 표를 사야 들어갈 수 있었다. 그 입구에는 관광객들이 줄을 서 있었다. 몬세는 그쪽을 쳐다보지도 않았다. 대신 소나무 사이로난 흙길을 따라 계속 올라갔다.	구엘 공원이었다. 가우디의 공원. 모자이크 벤치와 도마뱀 분수가 있는 유명한 구역은 표를 사야 들어갈 수 있었다. 그 입구에는 관광객들이 줄을 서 있었다. 몬세는 그쪽을 쳐다보지도 않았다. 대신 소나무 사이로 난 흙길을 따라 계속 올라갔다.	3d9bead97ad0c8b4
+48	1	montse	montse	es	True	1.0	3.23	2.71	plain	7	1	Los turistas, abajo. Nosotras, arriba.	Los turistas abajo, nosotras arriba.	2077069e9abcd9ae
+49	1	narr	yunha	es	True	1.0	0.82	0.43	carrier	7	1	abajo.	abajo	c51f04098faa15da
+49	2	narr	narr1	ko	True	1.0	0.71	0.46	carrier	7	1	아래.	아래	99a37e0a56b22ab7
+49	3	narr	yunha	es	True	1.0	0.62	0.5	carrier	7	1	arriba.	Arriba.	3a18c6624c98392d
+49	4	narr	narr1	ko	True	1.0	0.43	0.31	carrier	11	2	위.	위	02300fc783587f16
+49	5	narr	yunha	es	True	1.0	1.23	0.64	plain	7	1	nosotras.	Nosotras.	81b0257cb1445ff8
+49	6	narr	narr1	ko	True	0.992	24.83	24.0	plain	7	1	우리. 여자들만 있는 우리. 나는 그 말이 좋았다. 언덕 꼭대기에는 돌로 쌓은 둔덕이 있었고, 그 위에 십자가 세 개가 서 있었다. 계단을 올라가자 바르셀로나 전체가 발아래 펼쳐졌다. 빽빽한 지붕들, 그 사이로 솟은 사그라다 파밀리아의 탑들, 그리고 그 끝에 바다. 파란 지중해.	우리, 여자들만 있는 우리. 나는 그 말이 좋았다. 언덕 꼭대기에는 돌로 쌓은 돈덕이 있었고, 그 위에 십자가 세 개가 서 있었다. 계단을 올라가자 바르셀로나 전체가 발 아래 펼쳐졌다. 빽빽한 지붕들, 그 사이로 솟은 사그라다, 파밀리아의 탑들, 그리고 그 끝의 바다. 파란 지중해.	3485f8a3907763d4
+50	1	montse	montse	es	True	1.0	2.79	2.21	plain	7	1	Mira. Toda Barcelona. Y el mar.	Mira, toda Barcelona y el mar.	7981f3b5498cbc88
+51	1	narr	yunha	es	True	1.0	0.77	0.29	carrier	7	1	mar.	Mar.	db6efa4d34e53bfa
+51	2	narr	narr1	ko	True	1.0	11.97	11.08	plain	7	1	바다라는 뜻이었다. 나는 숨이 차서 아무 말도 하지 못하고 고개만 끄덕였다. 땀이 흘렀다. 몬세가 가방에서 물병을 꺼내 내밀었다.	바다라는 뜻이었다. 나는 숨이 차서 아무 말도 하지 못하고 고개만 끄덕였다. 땀이 흘렀다. 몬세가 가방에서 물병을 꺼내 내밀었다.	a5ce48fd98fedeec
+52	1	montse	montse	es	True	0.941	1.75	0.86	plain	11	2	¿Tienes sed?	tiene sed	ae9ee1a8e975a115
+53	1	yunha	yunha	es	True	1.0	2.94	2.07	plain	7	1	Sí. Tengo sed. Y tengo calor.	Sí, tengo sed y tengo calor.	250f787c9d406be4
+54	1	narr	yunha	es	True	1.0	0.68	0.71	plain	11	2	tengo sed.	Tengo sed.	3405079c3307d4ed
+54	2	narr	narr1	ko	True	1.0	1.94	2.31	plain	7	1	나는 목마름을 가지고 있다.	나는 목마름을 가지고 있다	96d975a0f2a94563
+54	3	narr	yunha	es	True	1.0	1.15	0.86	plain	7	1	tengo calor.	Tengo calor.	1141a2f99a8b280e
+54	4	narr	narr1	ko	True	1.0	18.06	18.77	plain	7	1	나는 더위를 가지고 있다. 그런 말이었다. 스페인어는 정말로 모든 것을 가지는 말이었다. 몬세가 웃었다. 오늘 처음 보는 웃음이었다. 우리는 돌계단에 나란히 앉았다. 바람이 불었다. 몬세 말대로, 위에는 바람이 있었다.	나는 더위를 가지고 있다. 그런 말이었다. 스페인어는 정말로 모든 것을 가지는 말이었다. 몬세가 웃었다. 오늘 처음 보는 웃음이었다. 우리는 돌계단에 나란히 앉았다. 바람이 불었다. 몬세 말대로 위에는 바람이 있었다.	cd873ba6ab78c91b
+54	5	narr	yunha	es	True	1.0	0.67	0.5	carrier	7	1	viento.	viento.	db0c344b639ff8d7
+54	6	narr	narr1	ko	True	0.983	5.19	5.23	plain	7	1	한참 뒤 몬세가 입을 열었다. 아주 천천히, 내가 알아듣도록.	한참 뒤 문세가 입을 열었다. 아주 천천히 내가 알아듣도록.	90fcc17a04deb384
+55	1	montse	montse	es	True	1.0	2.98	2.5	plain	7	1	Yuna. Yo tengo setenta y tres años.	Yuna, yo tengo 73 años.	4d0dd15c340ede24
+56	1	narr	yunha	es	True	1.0	0.67	0.36	carrier	7	1	años.	años.	1656f1ccddec4fc6
+56	2	narr	narr1	ko	True	0.981	7.99	7.23	plain	7	1	해, 혹은 나이라는 말이었다. 스페인어에서는 나이도 가진다. 일흔세 해를 가진 사람.	해 혹은 나이라는 말이었다. 스페인어에서는 나이도 가진다. 이른 새 해를 가진 사람.	9005cddcba0a422c
+57	1	montse	montse	es	True	0.986	6.01	6.43	plain	7	1	En mil novecientos setenta y ocho, tengo veinticinco años. Y tu abuela… Sulé… veintisiete.	En 1978 tengo 25 años y tu abuela, Zulé, 27.	f642a0704c323e56
+58	1	narr	narr1	ko	True	0.939	27.11	26.62	plain	7	1	몬세는 손가락으로 돌계단 위에 숫자를 썼다. 일, 구, 칠, 팔. 그리고 이와 오. 몬세는 천구백 칠십팔 년을 지금 일처럼 말했다. 앱은 나중에 알려 주었다. 스페인어 이야기꾼들은 옛날 일을 지금처럼 말하기도 한다고. 그 덕분에 나는 알아들었다. 천구백 칠십팔 년, 스물다섯 살의 몬세와 스물일곱 살의 할머니.	몬세는 손가락으로 돌 계단 위에 숫자를 썼다. 1, 9, 7, 8. 그리고 2와 5. 몬세는 1978년을 지금 일처럼 말했다. 앱은 나중에 알려주었다. 스페인어 이야기꾼들은 옛날 일을 지금처럼 말하기도 한다고 그 덕분에 나는 알아들었다. 1978년 25살의 몬세와 27살의 할머니.	3eb744b1db50b21c
+59	1	montse	montse	es	True	1.0	3.8	3.29	plain	7	1	Sulé vive en mi casa. Ocho meses. Es mi amiga.	Sule vive en mi casa. Ocho meses. Es mi amiga.	83ef3a8f06e5ad77
+60	1	narr	yunha	es	True	1.0	0.85	0.43	carrier	11	2	amiga.	Amiga	ce3bd43ba2f5c97b
+60	2	narr	narr1	ko	True	1.0	12.51	12.46	plain	7	1	친구, 여자 친구라는 말이었다. 할머니가 몬세의 집에 살았다. 지금 내가 사는 그 집에. 나는 몬세의 얼굴을 보았다. 몬세는 바다를 보고 있었다.	친구, 여자친구라는 말이었다. 할머니가 몬세의 집에 살았다. 지금 내가 사는 그 집에. 나는 몬세의 얼굴을 보았다. 몬세는 바다를 보고 있었다.	3c188f42eef96b6a
+61	1	montse	montse	es	True	0.97	1.87	1.64	plain	7	1	Y Martí… es mi hermano.	Martí es mi hermano.	7a7ef26be4539e03
+62	1	narr	yunha	es	True	1.0	0.68	0.57	carrier	7	1	hermano.	Hermano.	6d5b3345d7ee80ac
+62	2	narr	narr1	ko	True	0.992	26.18	24.0	plain	7	1	형제, 여기서는 오빠라는 말이었다. 마르티는 몬세의 오빠였다. 편지를 쓴 엠은 몬세의 오빠였다. 마르크의 할아버지는 몬세의 오빠였다. 나는 무엇을 물어야 할지 몰랐다. 아니, 물을 것은 백 가지였는데 아는 스페인어가 없었다. 몬세가 내 손을 잡았다. 첫날 밤처럼, 마른 손이었다.	형제, 여기서는 오빠라는 말이었다. 마르티는 몬세의 오빠였다. 편지를 쓴 M은 몬세의 오빠였다. 마르크의 할아버지는 몬세의 오빠였다. 나는 무엇을 물어야 할지 몰랐다. 아니, 물을 것은 100가지였는데 아는 스페인어가 없었다. 몬세가 내 손을 잡았다. 첫날 밤처럼 마른 손이었다.	596cb88b0eca759b
+63	1	montse	montse	es	True	1.0	3.07	2.64	plain	7	1	Poco a poco, nena. Por hoy, nada más.	Poco a poco, nena, por hoy, nada más.	4ab0b61d11fbfeed
+64	1	narr	yunha	es	True	1.0	0.85	0.86	plain	7	1	poco a poco.	poco a poco.	4063c592d7932a19
+64	2	narr	narr1	ko	True	0.953	19.19	18.92	plain	7	1	조금씩이라는 말이었다. 나는 고개를 끄덕였다. 해가 등 뒤의 산 쪽으로 기울고 있었다. 바다가 금빛으로 물들었다. 오늘이 월요일이라는 것이 믿기지 않았다. 아침 열 시에서 지금까지, 나는 마흔여덟 해를 건너온 것 같았다.	조금씩이라는 말이었다. 나는 고개를 끄덕였다. 해가 등 뒤에 산쪽으로 기울고 있었다. 바다가 금빛으로 물들었다. 오늘이 월요일이라는 것이 믿기지 않았다. 아침 10시에서 지금까지 나는 48해를 건너온 것 같았다.	18fc2a2542e0bd63
+65	1	narr	yunha	es	True	1.0	4.2	3.07	plain	7	1	lunes. yave de reloj — no de puerta. Martí.	Lunes. Llave de reloj, no de puerta. Martí.	57a95d57a6c99673
+65	2	narr	narr1	ko	True	1.0	0.63	0.31	plain	23	6	엠.	엠	74bb4d2e813fe6ca
+65	3	narr	yunha	es	True	1.0	3.67	3.36	carrier	7	3	Abuelo de Marc. Hermano de Montse. poco a poco.	Abuelo de Marc. Hermano de Montse. Poco a poco.	cbb429a6032f1e3e
+66	1	narr	narr1	ko	True	0.982	19.73	18.31	plain	7	1	그날 밤 나는 수첩에 이렇게 적었다. 스페인어로. 처음으로 한국어를 한 글자도 쓰지 않았다. 우리말로 옮기면 이랬다. 월요일. 문 열쇠가 아니라 시계 열쇠. 마르티는 엠, 마르크의 할아버지, 몬세의 오빠. 조금씩.	그날 밤 나는 수첩에 이렇게 적었다. 스페인어로. 처음으로 한국어를 한 글자도 쓰지 않았다. 우리말로 옮기면 이랬다. 월요일. 문 열쇠가 아니라 시계 열쇠. 마르틴은 M. 마르크의 할아버지. 몬세의 오빠. 조금씩.	a082e004e2ef2df4

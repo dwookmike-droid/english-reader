@@ -1,0 +1,85 @@
+seg	piece	who	voice	lang	pass	score	sec	expect	mode	seed	tries	text	heard	key
+1	1	narr	narr1	ko	True	1.0	1.06	0.77	plain	7	1	이십일장.	이십일장	5c1c0ce27e6a3dbc
+1	2	narr	yunha	es	True	1.0	1.28	1.43	plain	7	1	Ojalá no sea verdad.	Ojalá no sea verdad.	0da7f7562ee59fe1
+2	1	narr	narr1	ko	True	0.929	1.33	1.38	plain	7	1	한 주가 지났다.	한 주까지 났다.	4c468700c308b23b
+2	2	narr	yunha	es	True	1.0	1.42	1.14	plain	11	2	Pasó una semana.	Pasó una semana.	94341e7658fd7ca5
+2	3	narr	narr1	ko	True	1.0	14.24	13.38	plain	7	1	마르크는 밤마다 지하실에서 진자와 씨름했다. 나는 내려가지 않았다. 피곤하다고, 공부해야 한다고, 엄마에게 편지를 써야 한다고 했다. 마르크는 묻지 않았다.	마르크는 밤마다 지하실에서 진자와 씨름했다. 나는 내려가지 않았다. 피곤하다고 공부해야 한다고 엄마에게 편지를 써야 한다고 했다. 마르크는 묻지 않았다.	1bc45a48266315b3
+2	4	narr	yunha	es	True	1.0	1.26	1.21	plain	7	1	Él no preguntaba.	Él no preguntaba.	289a2d680e968503
+2	5	narr	narr1	ko	True	1.0	12.7	12.0	plain	7	1	그래도 날마다 나를 조금씩 더 오래 보았다. 일요일, 마르크가 몬세의 집 앞에서 나를 기다리고 있었다. 베스파 없이, 손에 하얀 꽃을 들고.	그래도 날마다 나를 조금씩 더 오래 보았다. 일요일 마르크가 몬세의 집 앞에서 나를 기다리고 있었다. 베스파 없이 손에 하얀 꽃을 들고	966195196f05b862
+2	6	narr	yunha	es	True	1.0	2.08	2.5	plain	7	1	Con unas flores blancas en la mano.	con unas flores blancas en la mano.	13716b02f2016f51
+3	1	marc	marc	es	True	1.0	2.35	2.29	plain	7	1	Quiero que conozcas a mi abuelo.	quiero que conozcas a mi abuelo.	93a352f7a23d0c9b
+4	1	yunha	yunha	es	True	1.0	1.0	0.93	plain	11	2	¿A tu abuelo?	A tu abuelo?	37a0fa8e07c403b6
+5	1	marc	marc	es	True	1.0	6.75	5.64	plain	7	1	Está en el cementerio. En el Poblenou. Nunca te lo he pedido. Te lo pido ahora.	Está en el cementerio, en el Poblenou. Nunca te lo he pedido. Te lo pido ahora.	7ad076981d5c33c9
+6	1	narr	narr1	ko	True	1.0	0.8	0.62	plain	7	1	마르크는	마르크는	29069ae8dd9363f8
+6	2	narr	yunha	es	True	1.0	0.86	1.0	carrier	11	4	quiero conocer	Quiero conocer.	fdf8aeb0bcf760e1
+6	3	narr	narr1	ko	True	1.0	1.16	1.69	plain	7	1	이라고 하지 않았다.	이라고 하지 않았다.	4b15bc25919fb11c
+6	4	narr	yunha	es	True	1.0	1.55	1.36	plain	11	2	quiero que conozcas	Quiero que conozcas.	328205e8b728beff
+6	5	narr	narr1	ko	True	0.992	10.84	11.23	plain	7	1	이라고 했다. 남이 무언가를 하기를 바랄 때 뒤의 동사는 다른 옷을 입고, 있는 일 대신 바라는 일을, 아니면 두려운 일을 말한다.	이라고 했다. 남이 무언가를 하기를 바랄 때 뒤에 동사는 다른 옷을 입고 있는 일 대신 바라는 일을 아니면 두려운 일을 말한다.	00c543616da02eda
+6	6	narr	yunha	es	True	1.0	0.66	0.5	carrier	7	1	conocer	Conocer.	f713f923b0d4d8be
+6	7	narr	narr1	ko	True	1.0	0.49	0.15	carrier	7	1	는	는	01785d9ba7884ad4
+6	8	narr	yunha	es	True	1.0	0.89	0.64	plain	11	2	conozcas.	Conozcas.	85bc127931779413
+6	9	narr	narr1	ko	True	1.0	1.98	2.0	plain	7	1	싫다고 할 수가 없었다.	싫다고 할 수가 없었다.	dbd93e854540a7f4
+6	10	narr	yunha	es	True	1.0	1.64	1.5	carrier	7	3	No pude decir que no.	No pude decir que no.	517f31fbafecdf6d
+7	1	narr	narr1	ko	True	1.0	4.63	5.54	plain	7	1	포블레노우 묘지는 바다 가까이, 옛 공장들이 있던 동네에 있었다.	포블레노우 묘지는 바다 가까이 옛 공장들이 있던 동네에 있었다.	93f6054e376d28e6
+7	2	narr	yunha	es	True	1.0	3.24	3.79	plain	11	2	Fuimos en un autobús hasta el barrio de las fábricas.	Fuimos en un autobús hasta el barrio de las fábricas.	ef3b52fcb6b08bee
+7	3	narr	narr1	ko	True	1.0	5.71	5.54	plain	7	1	밖에서는 높은 담과 돌로 된 문만 보였다. 안은 하나의 도시였다.	밖에서는 높은 담과 돌로 된 문만 보였다. 안은 하나의 도시였다.	87a2b1d0e8aa75c9
+7	4	narr	yunha	es	True	1.0	1.71	1.86	plain	11	2	Por dentro era una ciudad.	Por dentro era una ciudad.	09463b0f62508d6c
+7	5	narr	narr1	ko	True	0.986	15.27	16.92	plain	7	1	곧은 길, 나무들, 그리고 길 양쪽으로 높이 솟은 벽. 벽에는 작은 대리석 창이 사오 층으로 빼곡히 쌓여 있었다. 창마다 이름 하나, 날짜 두 개, 그리고 가끔 꽃이 있었다. 우리는 천천히 걸었다.	고등길, 나무들, 그리고 길 양쪽으로 높이 솟은 벽. 벽에는 작은 대리석창이 사오 층으로 빼곡히 쌓여 있었다. 창마다 이름 하나, 날짜 두 개, 그리고 가끔 꽃이 있었다. 우리는 천천히 걸었다.	14eb893e1cbc52f2
+7	6	narr	yunha	es	True	1.0	1.61	1.5	plain	7	1	Caminábamos despacio.	Caminábamos despacio.	2b27468d075e2ac9
+7	7	narr	narr1	ko	True	1.0	5.1	4.31	plain	7	1	사람은 거의 없었다. 새소리와 우리 발소리뿐이었다.	사람은 거의 없었다. 새소리와 우리 발소리 뿐이었다.	e6e7326db924ac6a
+8	1	marc	marc	es	True	1.0	11.49	9.07	plain	7	1	Mi abuela está en otro sitio. Con su familia. Murió cuando mi padre tenía tres años. Mi abuelo quiso estar aquí. Cerca del mar.	Mi abuela está en otro sitio, con su familia. Murió cuando mi padre tenía tres años. Mi abuelo quiso estar aquí, cerca del mar.	8893616c0c65d934
+9	1	yunha	yunha	es	True	0.971	2.98	1.64	plain	7	1	¿Por qué cerca del mar?	¿Por qué cerca del mar? D.	eb0343109d3f953e
+10	1	narr	narr1	ko	True	1.0	5.18	4.92	plain	7	1	마르크가 나를 보았다. 마르크에게는 너무 쉬운 질문이었다.	마르크가 나를 보았다. 마르크에게는 너무 쉬운 질문이었다.	00c18df3142c3a3b
+11	1	marc	marc	es	True	1.0	1.29	0.86	carrier	7	3	Ya lo sabes.	Ya lo sabes.	91448127c646eaa0
+12	1	narr	narr1	ko	True	1.0	7.08	5.69	plain	7	1	그랬다. 나는 알고 있었다. 배 때문에. 항구 때문에. 섬 때문에.	그랬다. 나는 알고 있었다. 배 때문에, 항구 때문에, 섬 때문에.	300305f5f79a1ed8
+12	2	narr	yunha	es	True	1.0	3.24	2.93	plain	7	1	Por el barco. Por el puerto. Por la isla.	Por el barco. Por el puerto. Por la isla.	8ac815dabeaa3b90
+12	3	narr	narr1	ko	True	0.984	11.6	12.0	plain	7	1	우리는 사이프러스가 서 있는 길의 벽 앞에서 멈췄다. 마르크가 아래에서부터 줄을 셌다. 세 번째 줄. 마르크가 회색 대리석 묘비를 가리켰다.	우리는 사이프러스가 서 있는 길의 벽 앞에서 멈췄다. 마르크가 아래에서부터 줄을 셌다. 세 번째 줄. 마르크가 회색 대리성 요비를 가리켰다.	51488172f8c95a74
+13	1	narr	yunha	es	True	0.981	4.94	4.93	plain	7	1	Martí puig I Ferrer. mil novecientos cuarenta y ocho — dos mil nueve.	Martí Puig y Ferrer, 1948-2009	d961e742882bd912
+14	1	narr	narr1	ko	True	1.0	7.04	6.31	plain	7	1	날짜 아래, 세월에 거의 지워진 작은 꽃이 새겨져 있었다. 꽃잎 다섯 장.	날짜 아래 세월에 거의 지워진 작은 꽃이 새겨져 있었다. 꽃잎 다섯 장.	6269de0a9e8d2376
+14	2	narr	yunha	es	False	1.0	2.91	2.29	plain	7	1	Una flor pequeña. Cinco pétalos.	Una flor pequeña, cinco pétalos.	967c0b705dbb3f55
+14	3	narr	narr1	ko	True	1.0	4.48	4.31	plain	7	1	작은 쇠 꽃병에는 아직 싱싱한 장미가 꽂혀 있었다.	작은 쇠꽃병에는 아직 싱싱한 장미가 꽂혀 있었다.	45b11659d98ccfbc
+15	1	marc	marc	es	True	0.977	8.44	7.71	plain	7	1	Montse viene cada domingo. Desde hace diecisiete años. Nunca falla. Ha venido esta mañana, antes del vermut.	Montse viene cada domingo, desde hace 17 años. Nunca falla. Ha venido esta mañana antes del Bermud.	8ee0ac8cfadea3d1
+16	1	narr	narr1	ko	True	1.0	11.28	11.23	plain	7	1	마르크가 가져온 하얀 꽃을 장미 옆에 놓았다. 나는 조금 뒤에 서 있었다. 두 손을 주머니에 넣고. 한쪽 주머니에는 열쇠가 있었다.	마르크가 가져온 하얀 꽃을 장미 옆에 놓았다. 나는 조금 뒤에 서 있었다. 두 손을 주머니에 넣고 한쪽 주머니에는 열쇠가 있었다.	b10b41b4d6c6f305
+17	1	marc	marc	es	True	0.963	6.27	3.93	plain	7	1	Avi. Aquesta és la Yuna. La néta de la Sulé. Ha vingut.	Ah vi, aquesta es la lluna, la neta de la Sule. Ah vingut.	5297618d2b5bb604
+18	1	narr	narr1	ko	True	0.882	4.71	4.15	plain	7	1	마르크는 돌에게 카탈루냐어로, 아주 작게 말했다.	마르크는 도레게 카탈로니아여로 아주 작게 말했다.	ef96e9cb26ca3057
+18	2	narr	yunha	es	True	1.0	3.7	3.0	plain	7	1	Esta es Yuna. La nieta de Sulé. Ha venido.	Esta es Yuna, la nieta de Sule. Ha venido.	8690138e2899b72f
+18	3	narr	narr1	ko	True	0.935	5.05	5.54	plain	7	1	나는 다 알아들었다. 카탈루냐어는 더 이상 나에게 벽이 아니었다.	나는 다 알아들었다. 카탈로니아오는 더 이상 나에게 벽이 아니었다.	8dfe4e021dc14abf
+19	1	narr	narr1	ko	True	0.884	9.95	7.85	plain	7	1	나는 날짜를 보았다. 천구백사십팔. 천구백칠십팔년에 서른 살. 천구백칠십사년에 스물여섯 살.	나는 날짜를 보았다. 1948, 1978년에 30살, 1974년에 26살.	69930ef075dafc02
+19	2	narr	yunha	es	True	1.0	3.28	3.71	plain	7	1	Veintiséis años en mil novecientos setenta y cuatro.	26 años en 1974.	3ed2c253edb94f6b
+19	3	narr	narr1	ko	True	1.0	9.99	6.77	plain	7	1	조안의 말이 머릿속으로 돌아왔다. 칠십사 년에. 라스팔마스. 내 아이. 딸처럼.	조안의 말이 머릿속으로 돌아왔다 칠십 사년에 라스팔마스 내 아이 딸처럼	f46deb9f7aa89b63
+19	4	narr	yunha	es	True	1.0	5.36	4.36	plain	11	2	En el setenta y cuatro. Las Palmas. Mi niña. Como a una hija.	En el 74. Las palmas. Mi niña. Como a una hija.	6f120ebec9298676
+20	1	narr	yunha	es	True	1.0	1.28	1.43	plain	7	1	Ojalá no sea verdad.	Ojalá no sea verdad.	0da7f7562ee59fe1
+20	2	narr	narr1	ko	True	1.0	14.17	15.38	plain	7	1	그게 사실이 아니기를. 날짜가 맞지 않기를. 나는 그 말을 처음으로 이해했다. 스페인어가 몇백 년 동안 간직해 온 말. 오래전 아랍어로는 ‘신이 원하신다면’이라는 뜻이었다고 한다.	그게 사실이 아니기를 날짜가 맞지 않기를 나는 그 말을 처음으로 이해했다. 스페인어가 몇백 년 동안 간직해온 말 오래전 아랍어로는 신이 원하신다면 이라는 뜻이었다고 한다.	5ed2a2b3d07178c5
+20	3	narr	yunha	es	True	1.0	0.62	0.43	carrier	7	1	Ojalá.	Ojalá.	4a357dfeafcc71a8
+21	1	yunha	yunha	es	True	1.0	2.96	2.0	plain	7	1	¿Tu abuelo tuvo otros hijos?	tu abuelo tuvo otros hijos	154d102506c0e097
+22	1	narr	narr1	ko	True	0.987	7.37	7.38	plain	7	1	내 목소리가 이상하게 들렸다. 그 고요 속에서 너무 컸다. 마르크가 놀라서 돌아보았다.	내 목소리가 이상하게 들였다. 그 고요 속에서 너무 컸다. 마르크가 놀라서 돌아보았다.	ab29f96b421a43ce
+23	1	marc	marc	es	True	1.0	5.11	3.0	plain	7	1	¿Otros hijos? No. Solo mi padre. ¿Por qué?	¿Otros? ¿Hijos? No, solo mi padre. ¿Por qué?	473bead4c3d4d232
+24	1	yunha	yunha	es	True	1.0	0.76	0.64	carrier	7	1	Por nada.	Por nada.	e5cebb5778547310
+25	1	marc	marc	es	True	0.75	0.69	0.36	carrier	11	2	Yuna.	Juna.	9571da44a7527397
+26	1	yunha	yunha	es	True	0.909	1.36	1.07	plain	7	1	Por nada, Marc.	Por nada, Mark.	7806a2968deda254
+27	1	narr	narr1	ko	True	0.971	5.14	4.92	plain	7	1	마르크는 오래 나를 보았다. 그러고는 다시 묘비를 보았다.	마르크는 올해 나를 보았다. 그러고는 다시 묘비를 보았다.	e808d7084fed74da
+28	1	marc	marc	es	True	1.0	11.03	10.64	plain	7	1	Espero que esté contento. Contento de que estés aquí. De que tengas su reloj. Espero que lo sepa, de alguna manera. Ojalá nos mire desde algún sitio.	Espero que esté contento. Contento de que estés aquí. De que tengas su reloj. Espero que lo sepa de alguna manera. Ojalá nos mire desde algún sitio.	006659548e6eed31
+29	1	narr	narr1	ko	True	1.0	7.8	8.31	plain	7	1	또 바람의 옷을 입은 동사였다. 마르크는 할아버지에게 좋은 것들을 바랐다. 그리고 나는 생각했다.	또 바람의 옷을 입은 동사였다. 마르크는 할아버지에게 좋은 것들을 바랐다. 그리고 나는 생각했다.	d1006fa3ef417ee8
+29	2	narr	yunha	es	True	1.0	2.45	2.71	carrier	23	6	ojalá su abuelo no sea también el mío.	Ojalá su abuelo no sea también el mío.	81fff945397aacc1
+29	3	narr	narr1	ko	True	1.0	3.67	4.0	plain	7	1	그의 할아버지가 내 할아버지이기도 하지 않기를.	그의 할아버지가 내 할아버지이기도 하지 않기를	3d017a1e212f100f
+30	1	narr	narr1	ko	True	1.0	8.69	8.0	plain	7	1	마르크가 벙커에서처럼 내 손 쪽으로 손을 뻗었다. 나는 한 걸음 물러섰다. 생각할 틈도 없이.	마르크가 벙커에서처럼 내 손쪽으로 손을 뻗었다. 나는 한 걸음 물러섰다. 생각할 틈도 없이.	2a9a0db12177d8d9
+30	2	narr	yunha	es	True	1.0	1.52	1.21	carrier	23	6	Di un paso atrás.	Di un paso atrás.	01da9ab976bfeed3
+30	3	narr	narr1	ko	True	1.0	25.63	25.38	plain	7	1	내 손은 주머니 속에서 열쇠를 쥐고 있었다. 마르크가 천천히 손을 내렸다. 아무 말도 하지 않았다. 그래도 나는 마르크의 얼굴을 보았다. 똑똑히 보았다. 자기가 뭘 잘못했는지 모르는 사람의 얼굴이었다. 왜 물러섰는지 나도 설명할 수 없었다. 아니, 설명할 수 있었다. 그래서 더 말할 수 없었다.	내 손은 주머니 속에서 열쇠를 쥐고 있었다. 마르크가 천천히 손을 내렸다. 아무 말도 하지 않았다. 그래도 나는 마르크의 얼굴을 보았다. 똑똑히 보았다. 자기가 뭘 잘못했는지 모르는 사람의 얼굴이었다. 왜 물러섰는지 나도 설명할 수 없었다. 아니, 설명할 수 있었다. 그래서 더 말할 수 없었다.	89cb31f11080cbfc
+31	1	narr	narr1	ko	True	1.0	9.02	7.08	plain	7	1	우리는 걸어서 아주 가까운 보가텔 해변까지 갔다. 바다는 회색이었고 파도가 작았다.	우리는 걸어서 아주 가까운 보가텔 해변까지 갔다. 바다는 회색이었고 파도가 작았다.	0525d3477e9d2c45
+31	2	narr	yunha	es	True	1.0	3.39	2.71	carrier	11	4	El mar estaba gris, con olas pequeñas.	El mar estaba gris con olas pequeñas.	e561cbac62f8540a
+31	3	narr	narr1	ko	True	1.0	12.54	12.46	plain	7	1	우리는 벤치에 서로 멀찍이 떨어져 앉았다. 리베르타트 시장 이후 처음으로, 우리는 서로에게 할 말이 없었다. 마침내 마르크가 바다를 보며 말했다.	우리는 벤치에 서로 멀찍이 떨어져 앉았다. 리베르타트 시장 이후 처음으로 우리는 서로에게 할 말이 없었다. 마침내 마르크가 바다를 보며 말했다.	a5cafab4e1c1c91e
+32	1	marc	marc	es	True	1.0	6.12	4.57	plain	7	1	El péndulo ya está colgado. Falta ajustarlo. Una semana, quizás.	El péndulo ya está colgado. Falta ajustarlo. Una semana, quizás.	32b1c9ae3b591a9a
+33	1	yunha	yunha	es	True	1.0	0.5	0.36	carrier	7	1	Bien.	Bien.	46aca62c92f21a3e
+34	1	marc	marc	es	True	1.0	7.08	5.21	plain	7	1	Quiero que estés cuando funcione. Tú tienes que darle cuerda. Es tu yave.	Quiero que estés cuando funcione. Tú tienes que darle cuerda. Es tu llave.	74bd3e928ec01958
+35	1	yunha	yunha	es	True	1.0	0.52	0.21	carrier	7	1	Sí.	Sí.	d86bc7cf8bb3aa72
+36	1	marc	marc	es	True	1.0	6.82	5.0	plain	7	1	Yuna, no sé qué te pasa. Pero tengo miedo de que no me lo digas nunca.	Yuna, no sé qué te pasa, pero tengo miedo de que no me lo digas nunca.	5a430b793da00e64
+37	1	narr	yunha	es	True	1.0	1.56	1.36	plain	7	1	tengo miedo de que.	¿Tengo miedo de qué?	80db8716c580d6ab
+37	2	narr	narr1	ko	True	1.0	8.81	8.62	plain	7	1	또다시 그 모양이었다. 마르크도 무서워하고 있었다. 나를, 아니면 나 때문에. 어느 쪽인지는 몰랐다.	또다시 그 모양이었다. 마르크도 무서워하고 있었다. 나를 아니면 나 때문에. 어느 쪽인지는 몰랐다.	2df8d74d7d6bdb43
+38	1	yunha	yunha	es	True	1.0	2.97	2.43	plain	7	1	Te lo diré. Pronto. Te lo prometo.	Te lo diré. Pronto te lo prometo.	a9320ffa8c47cb9e
+39	1	narr	narr1	ko	True	1.0	1.47	1.54	plain	7	1	거짓말은 아니었다.	거짓말은 아니었다.	d7c763a8c6239d3a
+39	2	narr	yunha	es	True	1.0	1.39	1.07	plain	7	1	No era mentira.	No era mentira.	642b49a6901881f7
+39	3	narr	narr1	ko	True	1.0	1.69	2.15	plain	7	1	그렇다고 사실도 아니었다.	그렇다고 사실도 아니었다.	801ac5f6916f8fda
+40	1	narr	narr1	ko	True	1.0	8.73	8.77	plain	7	1	그날 밤 나는 발레의 컴퓨터로 엄마에게 편지를 썼다. 아주 간단한 부탁 하나. 엄마의 출생증명서 사진.	그날 밤 나는 발레의 컴퓨터로 엄마에게 편지를 썼다. 아주 간단한 부탁 하나. 엄마의 출생증명서 사진.	966bb07e860c9db6
+40	2	narr	yunha	es	True	1.0	2.61	2.64	plain	11	2	Una foto de su partida de nacimiento.	Una foto de su partida de nacimiento.	0c61413bdeffff62
+40	3	narr	narr1	ko	True	1.0	10.25	9.85	plain	7	1	여기서 서류 처리에 필요하다고 했다. 엄마에게 한 첫 거짓말이었다. 마르크에게는 이제 몇 번째인지 셀 수도 없었다.	여기서 서류 처리에 필요하다고 했다. 엄마에게 한 첫 거짓말이었다. 마르크에게는 이제 몇 번째인지 셀 수도 없었다.	bcffa20f571fad79
+41	1	narr	yunha	es	True	0.99	49.64	50.5	carrier	7	3	Domingo, once de octubre. Hemos ido al cementerio de Poblenou. Martí está en una pared de mármol, cerca del mar. mil novecientos cuarenta y ocho a dos mil nueve. Yo estaba mirando el mar. No podía mirar a Marc. Montse lleva flores cada domingo, desde hace diecisiete años. Marc ha dicho: «Quiero que conozcas a mi abuelo». «Espero que esté contento». Yo he pensado: «Ojalá no sea verdad». Marc ha querido darme la mano. Yo no. Pobre Marc. Marc tiene miedo de que no se lo diga nunca. Yo tengo miedo de decírselo. No es mentira: es miedo. ¿Cuándo nació mi madre? ¿Es mi madre su hija? He pedido a mi madre su partida de nacimiento. Pronto lo voy a saber. Ojalá: una palabra muy vieja para un deseo muy nuevo.	Domingo, 11 de octubre. Hemos ido al cementerio de Poblenó. Martí está en una pared de mármol cerca del mar, 1948 a 2009. Yo estaba mirando el mar. No podía mirar a Marc. Montse lleva flores cada domingo, desde hace 17 años. Marc ha dicho, quiero que conozcas a mi abuelo. Espero que esté contento. Yo he pensado. Ojalá no sea verdad. Marc ha querido darme la mano. Yo no. Pobre Mark. Mark tiene miedo de que no se lo diga nunca. Yo tengo miedo de decírselo. No es mentira, es miedo. ¿Cuándo nació mi madre? ¿Es mi madre su hija? He pedido a mi madre su partida de nacimiento. Pronto lo voy a saber. Ojalá una palabra muy vieja para un deseo muy nuevo.	e81c72ccf19f3ccb

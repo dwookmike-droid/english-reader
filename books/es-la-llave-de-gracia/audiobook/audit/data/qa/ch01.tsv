@@ -1,0 +1,210 @@
+seg	piece	who	voice	lang	pass	score	sec	expect	mode	seed	tries	text	heard	key
+1	1	narr	narr1	ko	True	1.0	1.24	0.46	carrier	7	1	일장.	1장	69ee059471398333
+1	2	narr	yunha	es	True	1.0	0.51	0.36	carrier	7	1	Hola.	Hola.	3287c9622030abb4
+2	1	narr	narr1	ko	True	0.978	62.22	61.54	plain	7	1	외할머니가 돌아가신 지 사십구 일째 되던 날, 나는 회사를 그만두었다. 열두 해를 다닌 회사였다. 팀장은 “윤하 씨, 한 달만 쉬었다 와요”라고 했다. 하지만 나는 쉬고 싶은 게 아니었다. 어디로든 가고 싶었다. 다만 그곳이 어디인지 몰랐다. 그곳을 알려 준 것은 할머니의 상자였다. 장롱 맨 아래 칸, 겨울 이불 밑에 납작한 과자 상자 하나가 있었다. 뚜껑을 열자 오래된 종이 냄새가 났다. 안에는 편지 열한 통과 열쇠 하나가 들어 있었다. 열쇠는 내 손가락만 했고, 생각보다 무거웠다. 손잡이에는 작은 꽃이 새겨져 있었다. 우리 집 어느 문에도 맞지 않는 열쇠였다. 편지 봉투에는 처음 보는 우표가 붙어 있었다. 받는 사람은 박순례. 할머니의 이름이었다. 보내는 사람 자리에는 주소 두 줄과 알파벳 하나뿐이었다.	외할머니가 돌아가신 지 49일째 되던 날 나는 회사를 그만두었다. 열두 해를 다닌 회사였다. 수해를 다닌 회사였다. 팀장은 유나 씨 한 달만 쉬었다 와요 라고 했다. 하지만 나는 쉬고 싶은 게 아니었다. 어디로든 가고 싶었다. 다만 그곳이 어디인지 몰랐다. 그곳을 알려준 것은 할머니의 상자였다. 장롱 맨 아래 칸 겨울 이불 밑에 납작한 과자 상자 하나가 있었다. 뚜껑을 열자 오래된 종이 냄새가 났다. 안에는 편지 열한 통과 열쇠 하나가 들어있었다. 열쇠는 내 손가락만 했고 생각보다 무거웠다. 손잡이에는 작은 꽃이 새겨져 있었다. 우리 집 어느 문에도 맞지 않는 열쇠였다. 편지 봉투에는 처음 보는 우표가 붙어 있었다. 받는 사람은 박술래, 할머니의 이름이었다. 보내는 사람 자리에는 주소 두 줄과 알파벳 하나뿐이었다.	c1795830c62c9435
+3	1	narr	yunha	es	True	0.987	5.85	3.5	plain	11	2	Eme. Carrer del Reyoyé, siete. Gràcia, Barcelona.	M. Carrera del Reyoyé, 7. Gracia, Barcelona.	7989b2a83bf1a27e
+4	1	narr	yunha	es	True	1.0	0.86	0.71	plain	7	1	Barcelona.	Barcelona.	f08df071c96ff28d
+4	2	narr	narr1	ko	True	1.0	14.97	14.31	plain	7	1	그 단어만은 읽을 수 있었다. 나는 첫 번째 편지를 펼쳤다. 파란 잉크로 쓴 글씨가 종이 가득 오른쪽으로 기울어져 있었다. 한 글자도 읽을 수 없었다. 첫 줄만 빼고.	그 단어만은 읽을 수 있었다. 나는 첫 번째 편지를 펼쳤다. 파란 잉크로 쓴 글씨가 종이 가득 오른쪽으로 기울어져 있었다. 한 글자도 읽을 수 없었다. 첫 줄만 빼고	6790cb946550b8bc
+5	1	marti	marti	es	True	0.909	1.71	0.93	plain	7	1	Querida Sulé:	Querida Zulé.	e37701a23df4795a
+6	1	narr	narr1	ko	True	1.0	2.78	2.92	plain	7	1	번역 앱에 첫 단어를 넣어 보았다.	번역 앱에 첫 단어를 넣어보았다.	98fef8cf1b2c81b6
+6	2	narr	yunha	es	True	1.0	0.62	0.57	carrier	7	1	querida.	Querida.	2a1f3d3dc97fb8bd
+6	3	narr	narr1	ko	True	1.0	18.15	20.62	plain	7	1	화면에 뜬 뜻은 이것이었다. ‘사랑하는.’ 나는 오랫동안 그 화면을 보았다. 할머니는 한 번도 스페인 이야기를 한 적이 없었다. 젊을 때 몇 해 ‘먼 데’ 가 있었다는 말을 들은 게 전부였다. 먼 데가 어디냐고 물으면 할머니는 웃기만 했다.	화면에 뜬 뜻은 이것이었다. 사랑하는. 나는 오랫동안 그 화면을 보았다. 할머니는 한 번도 스페인 이야기를 한 적이 없었다. 젊을 때 몇 해 먼데 가 있었다는 말을 들은 게 전부였다. 먼데가 어디냐고 물으면 할머니는 웃기만 했다.	32647357e7ce773d
+7	1	narr	narr1	ko	True	1.0	3.61	3.54	plain	7	1	그날 밤 나는 비행기표를 샀다. 편도였다.	그날 밤 나는 비행기표를 샀다. 편도였다.	3ffabdb6542212c6
+8	1	narr	narr1	ko	True	1.0	6.68	7.23	plain	7	1	비행기 안에서 나는 스페인어 공부를 시작했다. 정확히 말하면, 단어 두 개를 외웠다.	비행기 안에서 나는 스페인어 공부를 시작했다. 정확히 말하면 단어 두 개를 외웠다.	60cb8d9f0de87de7
+8	2	narr	narr1	ko	True	1.0	1.04	0.77	plain	7	1	첫 번째는	첫 번째는	90fb6d0c1babde69
+8	3	narr	yunha	es	True	1.0	0.83	0.36	carrier	7	1	hola.	Hola.	9bc8be45d1d6041f
+8	4	narr	narr1	ko	True	0.968	17.58	20.31	plain	7	1	안녕하세요. 이상하게도 에이치로 시작하는데 ‘홀라’가 아니라 ‘올라’였다. 앱은 짧게 설명했다. 스페인어에서 에이치는 소리가 나지 않습니다. 쓰기만 하고 읽지 않는 글자라니. 처음부터 마음에 들었다. 나도 그런 글자 같은 기분이었으니까.	안녕하세요. 이상하게도 H로 시작하는데 홀라가 아니라 올라였다. 앱은 짧게 설명했다. 스페인어에서 H는 소리가 나지 않습니다. 쓰기만 하고 읽지 않는 글자라니. 처음부터 마음에 들었다. 나도 그런 글자 같은 기분이었으니까.	dcef7cf6bd529388
+8	5	narr	narr1	ko	True	1.0	0.88	0.77	plain	7	1	두 번째는	두 번째는	9582634d1d73fd7e
+8	6	narr	yunha	es	True	1.0	1.0	0.57	carrier	7	1	gracias.	Gracias.	e5e0429ddb719676
+8	7	narr	narr1	ko	True	0.914	1.43	1.38	plain	7	1	고맙습니다. 앱은	고맙습니다. 에븐	fc6b0eb6790b7e20
+8	8	narr	yunha	es	True	1.0	1.0	0.5	carrier	7	1	gracias	Gracias.	2077a57b208e60b8
+8	9	narr	narr1	ko	True	0.943	19.8	19.08	plain	7	1	의 ‘시’는 혀끝을 윗니 아래에 살짝 대고 읽는다고 했다. 스페인에서는 그렇게 혀를 물고 바람을 내보낸다고 했다. 영어 티에이치처럼. 밑줄 그은 ‘시’가 그 소리였다. 나는 비행기 화장실 거울 앞에서 혀를 내밀고 연습했다.	와우이, 시, 혀끝을 윗니 아래에 살짝 대고 읽는다고 했다. 스페인에서는 그렇게 혀를 물고 바람을 내보낸다고 했다. 영어 TH처럼 밑줄 그은 시가 그 소리였다. 나는 비행기 화장실 거울 앞에서 혀를 내밀고 연습했다.	4f83015e011cbd19
+8	10	narr	yunha	es	False	0.571	3.65	1.79	plain	7	1	Gra, zi, as. Gra, zi, as.	GRACIAS	ac8289c9fc91d3dc
+8	11	narr	narr1	ko	True	1.0	8.4	8.0	plain	7	1	누군가 문을 두드렸다. 자리로 돌아오자 승무원이 카트를 밀고 왔다. 그녀가 나를 보고 웃었다.	누군가 문을 두드렸다. 자리로 돌아오자 승무원이 카트를 밀고 왔다. 그녀가 나를 보고 웃었다.	5ea57763afcc256a
+9	1	azafata	azafata	es	True	1.0	0.63	0.36	carrier	7	1	Hola.	¡Hola!	c9bbc347ee1ee0c4
+10	1	yunha	yunha	es	True	1.0	0.6	0.36	carrier	7	1	Hola.	Hola.	088e46028c2985e8
+11	1	narr	narr1	ko	True	1.0	5.41	5.38	plain	7	1	됐다. 내 첫 번째 스페인어였다. 승무원이 물병을 들어 보였다.	됐다. 내 첫 번째 스페인어였다. 승무원이 물병을 들어보였다.	dd9b2576493ddc6f
+12	1	azafata	azafata	es	True	1.0	0.59	0.43	carrier	11	2	¿Agua?	¿Agua?	7d845ce44a6edb3b
+13	1	narr	narr1	ko	True	1.0	13.77	14.15	plain	7	1	물이라는 뜻이었다. 물병을 들고 있으니 모를 수가 없었다. 나는 고개를 끄덕였다. 그러자 그녀가 고개를 갸웃했다. 말로 하라는 얼굴이었다. 나는 앱을 재빨리 뒤졌다.	물이라는 뜻이었다. 물병을 들고 있으니 모를 수가 없었다. 나는 고개를 끄덕였다. 그러자 그녀가 고개를 갸웃했다. 말로 하라는 얼굴이었다. 나는 앱을 재빨리 뒤졌다.	0414e1048c17be45
+13	2	narr	narr1	ko	True	1.0	0.75	0.62	carrier	7	1	네, 는	내는	0835b50aa50eeb28
+13	3	narr	yunha	es	True	1.0	0.5	0.21	carrier	7	1	sí.	Sí.	e589658ac75f5224
+13	4	narr	narr1	ko	True	1.0	3.7	3.38	plain	7	1	이번엔 혀를 물지 않는 보통 ‘시’였다.	이번엔 혀를 물지 않는 보통 시였다.	51eb07247c63644a
+14	1	yunha	yunha	es	True	1.0	1.89	0.86	plain	7	1	Sí. Gracias.	Sí. Gracias.	ecc73f9dd6eeb7af
+15	1	narr	narr1	ko	True	1.0	8.91	8.46	plain	7	1	혀를 이 사이에 넣었다. 승무원이 다시 웃었다. 맞게 한 것 같았다. 그녀는 커피 주전자를 들었다.	혀를 이 사이에 넣었다. 승무원이 다시 웃었다. 맞게 한 것 같았다. 그녀는 커피 주전자를 들었다.	86462c4526225f9e
+16	1	azafata	azafata	es	True	1.0	0.6	0.43	carrier	7	1	¿Café?	Café.	8fafda1775c30e53
+17	1	narr	yunha	es	True	1.0	0.56	0.36	carrier	7	1	café.	Café.	706ebaf6b1c12dcb
+17	2	narr	narr1	ko	True	1.0	6.39	5.85	plain	7	1	이건 앱이 없어도 알았다. 하지만 밤 비행기였고, 나는 자고 싶었다.	이건 앱이 없어도 알았다. 하지만 밤 비행기였고 나는 자고 싶었다.	54fed4e8f929a28a
+17	3	narr	narr1	ko	True	1.0	1.15	0.92	plain	7	1	아니요, 는	아니요 는.	593b37328f7268d0
+17	4	narr	yunha	es	True	1.0	0.6	0.21	carrier	11	2	no.	No.	9f17953002b93f15
+17	5	narr	narr1	ko	True	1.0	1.53	1.54	plain	7	1	한국어보다 쉬웠다.	한국어보다 쉬웠다.	48d1c8d4606c2d8e
+18	1	yunha	yunha	es	True	1.0	1.57	0.86	carrier	7	3	No, gracias.	No. Gracias.	f2c3d120776d41b2
+19	1	narr	narr1	ko	True	1.0	1.4	1.08	plain	7	1	그날 밤 나는	그날 밤 나는	a5ce7591055822d3
+19	2	narr	yunha	es	True	1.0	0.83	0.29	carrier	7	1	agua	agua	5d73c9a731a140cc
+19	3	narr	narr1	ko	True	1.0	1.47	0.92	plain	7	1	를 마시고,	를 마시고	6cd62b307c41bbe4
+19	4	narr	yunha	es	True	1.0	0.56	0.29	carrier	7	1	café	Café.	0f47f929e591b434
+19	5	narr	narr1	ko	True	1.0	5.83	6.15	plain	7	1	를 거절하고, 스페인어 다섯 단어를 손바닥에 볼펜으로 적은 채 잠들었다.	를 거절하고 스페인어 다섯 단어를 손바닥에 볼펜으로 적은 채 잠들었다.	5b96490768e50b11
+19	6	narr	yunha	es	True	1.0	3.72	2.0	plain	7	1	hola, gracias, agua, sí, no.	Hola. Gracias. Agua. Sí. No.	fec397913406effc
+20	1	narr	narr1	ko	True	0.889	0.95	0.62	plain	7	1	엘프라트	헬프라트.	8087688f46819bda
+20	2	narr	yunha	es	True	1.0	0.83	0.79	plain	7	1	aeropuerto.	aeropuerto.	9bdd133d96760ffa
+20	3	narr	narr1	ko	True	1.0	6.57	6.62	plain	7	1	바르셀로나 공항이었다. 내리자마자 천장에 매달린 표지판마다 이 단어가 보였다.	바르셀로나 공항이었다. 내리자마자 천장에 매달린 표지판마다 이 단어가 보였다.	bad0f836073df767
+20	4	narr	yunha	es	True	1.0	0.83	0.79	plain	7	1	aeropuerto.	aeropuerto.	9bdd133d96760ffa
+20	5	narr	narr1	ko	True	1.0	6.17	5.54	plain	7	1	공항. 입국 심사대의 남자는 수염이 짙었다. 그가 손을 내밀었다.	공항. 입국 심사대의 남자는 수염이 짙었다. 그가 손을 내밀었다.	25ec928caf190756
+21	1	policia	policia	es	True	1.0	1.89	1.93	plain	7	1	Hola. Pasaporte, por favor.	Hola, pasaporte, por favor.	d7d92d68311497ed
+22	1	narr	yunha	es	True	1.0	0.85	0.64	plain	11	2	pasaporte	Pasaporte.	12974a4ec2b31499
+22	2	narr	narr1	ko	True	1.0	3.51	4.0	plain	7	1	가 여권이라는 건 소리만 들어도 알 수 있었다.	가 여권이라는 건 소리만 들어도 알 수 있었다.	f5a8496c5cec09b1
+22	3	narr	narr1	ko	True	1.0	0.71	0.46	carrier	7	1	그러면	그러면	5d17f2ec3cc28d9d
+22	4	narr	yunha	es	True	1.0	0.8	0.64	plain	7	1	por favor	Por favor.	88c8320eed042845
+22	5	narr	narr1	ko	True	0.961	3.61	3.85	plain	7	1	는 ‘주세요’일 것이다. 나는 여권을 건넸다.	주세요일 것이다. 나는 여권을 건넸다.	ae9a0dac833bfd60
+23	1	policia	policia	es	True	1.0	0.68	0.64	carrier	7	1	¿Turismo?	Turismo.	12a6842fb5c199f2
+24	1	yunha	yunha	es	True	1.0	0.62	0.21	carrier	7	1	Sí.	Sí.	d4d305e98f080f4a
+25	1	narr	narr1	ko	True	1.0	3.9	3.54	plain	7	1	남자는 도장을 꽝 찍고 여권을 돌려주었다.	남자는 도장을 꽝 찍고 여권을 돌려주었다.	1f1bda74a41fb67f
+26	1	yunha	yunha	es	True	1.0	0.59	0.57	carrier	7	1	Gracias.	Gracias.	1a11dd159b5211d4
+27	1	policia	policia	es	True	1.0	0.72	0.57	carrier	7	1	De nada.	De nada.	dcf6e7ed881f173f
+28	1	narr	yunha	es	True	1.0	0.65	0.57	carrier	7	1	de nada.	De nada.	b86a249a72223844
+28	2	narr	narr1	ko	True	1.0	3.79	3.85	plain	7	1	천만에요. 나는 그 말을 입속으로 따라 했다.	천만에요. 나는 그 말을 입속으로 따라했다.	8f7b3848a8d606f4
+28	3	narr	narr1	ko	True	1.0	2.22	1.85	plain	7	1	고맙다고 하면 사람들은	고맙다고 하면 사람들은	561719f69f7f6fd2
+28	4	narr	yunha	es	True	1.0	0.65	0.5	carrier	7	1	de nada	De nada.	be1be20af6c6613f
+28	5	narr	narr1	ko	True	1.0	15.01	16.31	plain	7	1	이라고 대답한다. 하나를 말하면 하나가 돌아왔다. 대화라는 건 원래 그런 것인지도 몰랐다. 짐 찾는 곳에서 한 남자가 내 캐리어를 끌고 가려 했다. 내가 손잡이를 붙잡자 그가 화들짝 놀랐다.	이라고 대답한다. 하나를 말하면 하나가 돌아왔다. 대화라는 건 원래 그런 것인지도 몰랐다. 짐 찾는 곳에서 한 남자가 내 캐리어를 끌고 가려 했다. 내가 손잡이를 붙잡자 그가 화들짝 놀랐다.	1bfe4be04dfe64b6
+29	1	hombre	hombre	es	True	1.0	2.42	1.5	plain	7	1	¡Ay! ¡Perdón, perdón!	¡Ay, perdón, perdón!	86dcd85a0baf8aa9
+30	1	narr	yunha	es	True	1.0	0.6	0.5	carrier	7	1	perdón.	Perdón.	79a44de0fe5c2d11
+30	2	narr	narr1	ko	True	1.0	13.09	12.31	plain	7	1	미안합니다. 남자는 자기 캐리어와 내 캐리어를 번갈아 가리켰다. 똑같은 검은색이었다. 그는 내 캐리어를 손바닥으로 탕탕 두드리며 천천히 말했다.	미안합니다. 남자는 자기 캐리어와 내 캐리어를 번갈아 가리켰다. 똑같은 검은색이었다. 그는 내 캐리어를 손바닥으로 탕탕 두드리며 천천히 말했다.	a34162c9b8ec017c
+31	1	hombre	hombre	es	True	1.0	2.13	1.29	plain	11	2	Maleta. Su maleta.	Maleta, su maleta.	f284df85b16eb755
+32	1	narr	narr1	ko	True	1.0	1.43	1.08	plain	7	1	그러니까 이건	그러니까 이건	30ace7c125fa9b13
+32	2	narr	yunha	es	True	1.0	1.0	0.43	carrier	7	1	maleta	Maleta.	786b5e47acda7931
+32	3	narr	narr1	ko	True	1.0	1.54	0.92	plain	11	2	이었다. 내	이었다. 네.	a2821e9ef1d26c67
+32	4	narr	yunha	es	True	1.0	1.0	0.5	carrier	7	1	maleta.	Maleta.	9cf567382ba188e7
+33	1	yunha	yunha	es	True	1.0	1.89	0.86	plain	7	1	Sí. Gracias.	Sí. Gracias.	ecc73f9dd6eeb7af
+34	1	hombre	hombre	es	True	1.0	2.05	1.21	plain	7	1	De nada. ¡Perdón!	De nada. Perdón.	b06c4492c51358d2
+35	1	narr	narr1	ko	True	1.0	0.76	0.31	carrier	7	1	그는	그는	d159fb8a4262181d
+35	2	narr	yunha	es	True	1.0	0.6	0.43	carrier	7	1	perdón	Perdón.	d68ed949f48b4204
+35	3	narr	narr1	ko	True	1.0	2.91	2.15	plain	7	1	을 세 번쯤 더 하고 자기	을 세 번쯤 더 하고 자기	b71002a70dab0d1a
+35	4	narr	yunha	es	True	1.0	1.0	0.43	carrier	7	1	maleta	Maleta.	786b5e47acda7931
+35	5	narr	narr1	ko	True	1.0	1.76	1.54	plain	11	2	를 찾아 사라졌다.	를 찾아 사라졌다.	a71b4a2a16db1bcb
+35	6	narr	narr1	ko	True	1.0	0.94	0.62	carrier	7	1	나는 내	나는 네.	c999ed1f244c7268
+35	7	narr	yunha	es	True	1.0	1.0	0.43	carrier	7	1	maleta	Maleta.	786b5e47acda7931
+35	8	narr	narr1	ko	True	1.0	7.4	7.08	plain	7	1	를 끌고 밖으로 나왔다. 바르셀로나의 공기는 따뜻했고, 어디선가 바다 냄새가 났다.	를 끌고 밖으로 나왔다. 바르셀로나의 공기는 따뜻했고 어디선가 바다 냄새가 났다.	a9f22622094adc2e
+36	1	narr	yunha	es	True	1.0	0.67	0.29	carrier	7	1	Taxi	Taxi.	ca182e601dd7732c
+36	2	narr	narr1	ko	True	0.984	6.23	5.69	plain	7	1	는 줄을 서서 탔다. 운전석의 아저씨는 머리가 하얗고 팔이 굵었다.	눈줄을 서서 탔다. 운전석의 아저씨는 머리가 하얗고 팔이 굵었다.	1d7ae75c0ca278ed
+37	1	taxista	taxista	es	True	1.0	1.47	1.0	plain	7	1	Hola. ¿Adónde?	¿Hola? ¿A dónde?	ec8cb9533a02d9f9
+38	1	narr	narr1	ko	True	1.0	11.08	10.31	plain	7	1	나는 휴대폰을 내밀었다. 예약해 둔 하숙집 주소가 떠 있었다. 아저씨는 눈을 가늘게 뜨고 화면을 읽더니 고개를 끄덕였다.	나는 휴대폰을 내밀었다. 예약해둔 하숙집 주소가 떠 있었다. 아저씨는 눈을 가늘게 뜨고 화면을 읽더니 고개를 끄덕였다.	0800b48380307649
+39	1	taxista	taxista	es	True	0.952	1.71	0.93	plain	7	1	Gràcia. Vale.	Gracias. Vale.	8516fd9d4ab61c43
+40	1	narr	yunha	es	True	1.0	0.63	0.36	carrier	7	1	vale.	Vale.	cf78d350bf8f82cb
+40	2	narr	narr1	ko	True	1.0	7.93	7.23	plain	7	1	처음 듣는 말이었다. 하지만 표정을 보니 알 것 같았다. 좋아요. 알았어요. 오케이.	처음 듣는 말이었다. 하지만 표정을 보니 알 것 같았다. 좋아요. 알았어요. 오케이.	c2312b3a77e32d35
+40	3	narr	yunha	es	True	1.0	0.59	0.29	carrier	11	2	taxi	Taxi.	9bea35a6b4ebd137
+40	4	narr	narr1	ko	True	1.0	3.15	3.08	plain	7	1	가 출발하자 아저씨는 전화를 받았다.	가출발하자 아저씨는 전화를 받았다.	23d509f7bec10566
+41	1	taxista	taxista	es	True	1.0	5.38	3.79	plain	7	1	Sí. Vale. Vale, vale. No, no… Sí, vale. Vale. ¡Adiós!	¿Sí? Vale, vale, vale. No, no, sí, vale, vale. Adiós.	45ce578edbd6b411
+42	1	narr	narr1	ko	True	0.969	2.44	2.77	plain	7	1	나는 손가락을 접어 세어 보았다.	나는 손가락을 접어 세워보았다.	1c5919d1b9126a19
+42	2	narr	narr1	ko	True	1.0	0.88	0.92	plain	7	1	일 분 동안	1분 동안	1e8c9b6a7a4cdc53
+42	3	narr	yunha	es	True	1.0	0.63	0.29	carrier	7	1	vale	Vale.	0d9e09647d572965
+42	4	narr	narr1	ko	True	0.977	3.66	4.31	plain	7	1	가 다섯 번이었다. 바르셀로나에 내린 지 한 시간.	다섯 번이었다. 바르셀로나에 내린 지 한 시간.	98d9bdeb9b43b5fc
+42	5	narr	narr1	ko	True	1.0	2.47	2.31	plain	7	1	내가 가장 많이 들은 단어는	내가 가장 많이 들은 단어는	f06579aa57654521
+42	6	narr	yunha	es	True	1.0	0.83	0.29	carrier	7	1	hola	Hola.	56720e100aa3e02e
+42	7	narr	narr1	ko	True	1.0	0.46	0.15	plain	11	5	도	도	7618086347817dcd
+42	8	narr	yunha	es	True	1.0	1.0	0.5	carrier	7	1	gracias	Gracias.	2077a57b208e60b8
+42	9	narr	narr1	ko	True	0.857	1.32	0.62	carrier	7	1	도 아닌	또 아닌	8f97e7824d4a45ee
+42	10	narr	yunha	es	True	1.0	0.63	0.29	carrier	7	1	vale	Vale.	0d9e09647d572965
+42	11	narr	narr1	ko	True	0.993	11.68	12.46	plain	7	1	이었다. 전화를 끊은 아저씨가 백미러로 나를 보며 뭐라고 길게 말했다. 한 단어도 알아들을 수 없었다. 나는 앱에서 미리 찾아 둔 문장을 꺼냈다.	이었다. 전화를 끊은 아저씨가 백미로로 나를 보며 뭐라고 길게 말했다. 한 단어도 알아들을 수 없었다. 나는 앱에서 미리 찾아둔 문장을 꺼냈다.	b5909f8bf886e49c
+43	1	yunha	yunha	es	True	1.0	1.8	1.43	plain	7	1	Perdón… No entiendo.	Perdón, no entiendo.	c6ccffdebffe8297
+44	1	narr	narr1	ko	True	1.0	2.23	1.85	plain	7	1	아저씨가 껄껄 웃었다.	아저씨가 껄껄 웃었다.	41d826ad724154f1
+45	1	taxista	taxista	es	True	1.0	1.67	1.0	plain	7	1	¡No pasa nada!	No pasa nada.	91edbb998b765b5d
+46	1	narr	narr1	ko	True	1.0	2.75	3.23	plain	7	1	그러고는 자기 가슴을 가리키며 말했다.	그러고는 자기 가슴을 가리키며 말했다.	47717e67e792ed1a
+47	1	taxista	taxista	es	True	1.0	3.7	2.86	carrier	7	3	Yo, Barcelona. ¿Y tú? ¿China? ¿Japonesa?	Yo, Barcelona. ¿Y tú? ¿China? ¿Japonesa?	6051bdadbf5a28c3
+48	1	yunha	yunha	es	True	1.0	1.1	0.5	carrier	7	1	No, no.	No, no.	4d9e41982dd3e9d0
+49	1	narr	narr1	ko	True	1.0	6.88	6.0	plain	7	1	나는 다시 앱을 열었다. ‘저는 한국 사람이에요.’ 화면에 답이 떴다.	나는 다시 앱을 열었다. 저는 한국 사람이에요. 화면에 답이 떴다.	6e1bacfcbc08c8d3
+50	1	yunha	yunha	es	True	1.0	1.56	0.86	plain	11	2	Soy coreana.	Soy coreana.	ab9f26375294b8a0
+51	1	taxista	taxista	es	True	1.0	2.42	1.71	plain	7	1	¡Ah, coreana! ¡Muy bien!	¡Ah, coreana! ¡Muy bien!	49b9f7feff370f7b
+52	1	narr	narr1	ko	True	0.992	11.06	11.38	plain	7	1	아저씨는 운전대를 두드리며 무슨 노래를 흥얼거렸다. 아마 한국 노래였을 것이다. 확실하진 않다. 나는 손바닥에 두 단어를 더 적었다.	아저씨는 운전대를 두드리며 무슨 노래를 흥얼거렸다. 아마 한 곡 노래였을 것이다. 확실하진 않다. 나는 손바닥에 두 단어를 더 적었다.	9a01aaab2d1ad1ea
+52	2	narr	yunha	es	True	1.0	1.04	0.86	plain	11	2	soy coreana.	Soy coreana.	3b685c201c6e3f5b
+52	3	narr	narr1	ko	True	1.0	2.77	3.38	plain	7	1	앱에는 작은 글씨로 이렇게 적혀 있었다.	앱에는 작은 글씨로 이렇게 적혀 있었다.	b1425c105760864b
+52	4	narr	narr1	ko	True	1.0	0.78	0.62	plain	7	1	‘남자는	남자는	e71bb9a5c2b3c955
+52	5	narr	yunha	es	True	1.0	0.74	0.57	plain	11	5	coreano.	Coreano.	66b5e87a8c3e3c8f
+52	6	narr	narr1	ko	True	1.0	8.9	7.85	plain	7	1	스페인어에서는 말끝이 남자와 여자를 알아본다. 창밖으로 간판들이 지나갔다. 그런데 이상했다.	스페인어에서는 말끝이 남자와 여자를 알아본다. 창밖으로 간판들이 지나갔다. 그런데 이상했다.	893f78ee1753fb31
+52	7	narr	narr1	ko	True	1.0	1.12	1.08	plain	7	1	앱에서 거리는	앱에서 거리는	e3f8af239ab55717
+52	8	narr	yunha	es	True	1.0	0.54	0.36	carrier	7	1	calle	calle.	f1671e2330654753
+52	9	narr	narr1	ko	True	1.0	2.32	2.31	plain	7	1	이라고 배웠는데, 표지판에는	이라고 배웠는데 표지판에는	e0342ba9ddb27181
+52	10	narr	yunha	es	True	1.0	0.54	0.36	carrier	7	1	calle	calle.	f1671e2330654753
+52	11	narr	narr1	ko	True	1.0	2.64	2.0	plain	7	1	가 하나도 없었다. 전부	가 하나도 없었다. 전부.	99a1988f315cb3a4
+52	12	narr	yunha	es	True	1.0	0.62	0.43	plain	11	5	Carrer	Carrer.	b77ac18dd610a51b
+52	13	narr	narr1	ko	True	0.931	5.51	4.92	plain	7	1	이었다. 내가 표지판을 가리키자 아저씨가 어깨를 으쓱했다.	내가 표지판을 가리키자 아저씨가 어깨를 으쓱했다.	326fbfe2e3c7ac4b
+53	1	taxista	taxista	es	True	1.0	5.2	3.71	plain	7	1	Carrer, catalán. Calle, español. Barcelona, las dos.	Carrer, catalán. Calle, español. Barcelona, las dos.	38b0871921a2501a
+54	1	narr	narr1	ko	True	1.0	4.81	4.77	plain	7	1	한 도시에 말이 두 개였다. 나는 아직 하나도 모르는데.	한 도시에 말이 두 개였다. 나는 아직 하나도 모르는데.	023e7692f58869af
+54	2	narr	yunha	es	True	1.0	0.59	0.29	carrier	11	2	taxi	Taxi.	9bea35a6b4ebd137
+54	3	narr	narr1	ko	True	1.0	1.66	0.62	carrier	23	6	는 좁은	는 좁은	48df3c3d385a4b83
+54	4	narr	yunha	es	True	1.0	0.54	0.36	carrier	7	1	calle	calle.	f1671e2330654753
+54	5	narr	narr1	ko	True	1.0	8.43	9.23	plain	7	1	로 들어섰다. 사층짜리 낡은 건물들이 양쪽으로 다닥다닥 붙어 있었고, 발코니마다 빨래와 화분이 걸려 있었다.	로 들어섰다. 4층짜리 낡은 건물들이 양쪽으로 다닥다닥 붙어있었고, 발코니마다 빨래와 화분이 걸려있었다.	8a32240e8a5fe7e8
+54	6	narr	yunha	es	True	0.923	0.98	0.5	carrier	7	1	Gràcia.	¡Gracias!	d36cd88b1e900dcd
+54	7	narr	narr1	ko	True	1.0	2.95	2.77	plain	7	1	할머니의 편지가 출발한 동네였다.	할머니의 편지가 출발한 동네였다.	00738217bb994829
+55	1	taxista	taxista	es	True	1.0	0.95	0.36	carrier	11	2	Aquí.	aquí	abac24d82ad0950e
+56	1	narr	narr1	ko	True	1.0	2.22	1.85	plain	7	1	내리는 나에게 아저씨가	내리는 나에게 아저씨가	eacda4cc9df51cba
+56	2	narr	yunha	es	True	1.0	1.0	0.43	carrier	7	1	maleta	Maleta.	786b5e47acda7931
+56	3	narr	narr1	ko	True	1.0	2.08	2.46	plain	7	1	를 꺼내 주며 손을 흔들었다.	를 꺼내주며 손을 흔들었다.	68e758cbd2b40eb1
+57	1	taxista	taxista	es	True	1.0	1.63	1.14	carrier	11	4	¡Adiós, coreana!	Adiós, coreana.	d72ed70cf6356646
+58	1	yunha	yunha	es	True	1.0	1.35	1.14	plain	7	1	¡Adiós! Gracias.	Adiós. Gracias.	90b61534cf04bfd3
+59	1	taxista	taxista	es	True	1.0	1.58	1.14	plain	11	2	¡De nada! ¡Vale!	De nada, ¿vale?	13e4498359c88364
+60	1	narr	narr1	ko	True	1.0	1.0	0.77	plain	7	1	마지막까지	마지막까지	14338735dba86710
+60	2	narr	yunha	es	True	1.0	0.63	0.29	carrier	7	1	vale	Vale.	0d9e09647d572965
+60	3	narr	narr1	ko	True	1.0	0.67	0.62	carrier	7	1	이었다.	이었다.	0b7b96f9abd0e33d
+61	1	narr	narr1	ko	True	1.0	11.1	10.46	plain	7	1	하숙집 문을 연 사람은 키가 내 어깨만 한 할머니였다. 짧게 자른 흰머리에, 커다란 안경을 이마 위에 올리고 있었다. 나는	하숙집 문을 연 사람은 키가 내 어깨만한 할머니였다. 짧게 자른 흰머리에 커다란 안경을 이마 위에 올리고 있었다. 나는	55005ff7aba81638
+61	2	narr	yunha	es	True	1.0	0.59	0.29	carrier	11	2	taxi	Taxi.	9bea35a6b4ebd137
+61	3	narr	narr1	ko	True	1.0	3.26	3.54	plain	7	1	안에서 아침 인사를 하나 더 외워 두었다.	안에서 아침 인사를 하나 더 외워두었다.	0b12cadeef1b114f
+61	4	narr	yunha	es	False	1.0	1.31	0.86	plain	7	1	Buenos días.	Buenos días.	492d42aa0b5385be
+61	5	narr	narr1	ko	True	1.0	3.28	2.92	plain	7	1	좋은 아침이에요. 준비는 완벽했다.	좋은 아침이에요. 준비는 완벽했다.	3a71b27cebb69996
+62	1	yunha	yunha	es	True	1.0	1.03	0.93	plain	11	2	¡Buenos días!	Buenos días.	254b7d070f3292a2
+63	1	montse	montse	es	True	0.769	1.01	0.64	carrier	7	1	¡Bon día!	¡Buen día!	e74cf1b9cbc01521
+64	1	narr	narr1	ko	True	1.0	3.36	3.85	plain	7	1	할머니가 동시에 말했다. 나는 그대로 굳었다.	할머니가 동시에 말했다. 나는 그대로 굳었다.	bbd37e13c754c2eb
+64	2	narr	yunha	es	True	0.769	1.37	0.57	carrier	7	1	bon día?	¡Buen día!	034b447d135693ab
+64	3	narr	narr1	ko	True	0.903	2.86	2.62	plain	7	1	앱에는 그런 말이 없었다. 나는	에벤은 그런 말이 없었다. 나는...	8ce8bbfb91c8e7c1
+64	4	narr	yunha	es	True	1.0	0.59	0.29	carrier	11	2	taxi	Taxi.	9bea35a6b4ebd137
+64	5	narr	narr1	ko	True	1.0	1.65	2.0	plain	7	1	에서 배운 말을 꺼냈다.	에서 배운 말을 꺼냈다.	ae599eb957449116
+65	1	yunha	yunha	es	True	1.0	2.24	1.43	plain	7	1	Perdón… no entiendo.	Perdón, no entiendo.	6e53ea2496d83baf
+66	1	narr	narr1	ko	True	1.0	3.76	4.0	plain	7	1	할머니는 내 얼굴을 보더니 손뼉을 치며 웃었다.	할머니는 내 얼굴을 보더니 손뼉을 치며 웃었다.	b5ebe2f353a15ea7
+67	1	montse	montse	es	True	1.0	3.63	3.64	plain	7	1	¡Ah! Buenos días, buenos días. Bon día, en catalán.	¡Ah, buenos días, buenos días! Bon día en catalán.	a2d8577563737bf1
+68	1	narr	narr1	ko	True	0.961	15.84	17.69	plain	7	1	바르셀로나 사람들은 스페인어와 카탈루냐어를 둘 다 한다. 몬세 할머니는 스페인어도 모국어처럼 했다. 다만 아침 인사처럼 평생 입에 붙은 말은 가끔 카탈루냐어로 먼저 나왔다. 그녀가 자기 가슴에 손을 얹었다.	바르셀로나 사람들은 스페인어와 카탈로니아어를 둘 다 한다. 몬세 할머니는 스페인어도 모국어처럼 했다. 다만 아침 인사처럼 평생 입에 붙은 말은 가끔 카탈로니아어로 먼저 나왔다. 그녀가 자기 가슴에 손을 얹었다.	df0c66a87b0afdd2
+69	1	montse	montse	es	True	1.0	1.93	1.29	plain	7	1	Soy Montse. ¿Y tú?	Soy Montse. ¿Y tú?	e25fdf9817e72f9f
+70	1	narr	yunha	es	True	1.0	1.42	0.64	carrier	7	1	soy. taxi	Soy taxi.	37ae618d1debf5ef
+70	2	narr	narr1	ko	True	1.0	4.65	4.46	plain	7	1	에서 배운 말이었다. 그러니까 이렇게 대답하면 된다.	에서 배운 말이었다. 그러니까 이렇게 대답하면 된다.	afda1d037ec72566
+71	1	yunha	yunha	es	True	1.0	1.13	0.71	carrier	7	3	Soy Yunha.	Soy Yunha.	19af3da38c271e54
+72	1	montse	montse	es	True	1.0	0.89	0.43	carrier	11	2	¿Yuna?	Yuna	8a3f4a0c39001279
+73	1	yunha	yunha	es	True	1.0	0.86	0.5	carrier	7	1	Yun-ha.	Yunha	3be871b517dddaac
+74	1	montse	montse	es	True	1.0	1.96	1.64	plain	11	2	Yu-na. ¡Muy bien, Yuna!	Yuna, muy bien, Yuna.	95b751a8e85a9ab2
+75	1	narr	narr1	ko	True	1.0	3.59	3.85	plain	7	1	그렇게 나는 바르셀로나에서 ‘유나’가 되었다.	그렇게 나는 바르셀로나에서 유나가 되었다.	e0da128073113b00
+75	2	narr	yunha	es	True	1.0	0.83	0.29	carrier	7	1	hola	Hola.	56720e100aa3e02e
+75	3	narr	narr1	ko	True	0.933	10.19	10.46	plain	7	1	의 에이치처럼, 내 이름의 에이치도 여기서는 소리를 잃었다. 나는 고쳐 주지 않기로 했다. 유나라는 이름도 나쁘지 않았다.	이 H처럼 내 이름의 H도 여기서는 소리를 잃었다. 나는 고쳐주지 않기로 했다. 유나라는 이름도 나쁘지 않았다.	e7088c7cc29990bd
+76	1	montse	montse	es	True	1.0	1.51	1.21	carrier	11	4	Bienvenida, Yuna.	Bienvenida, Yuna.	879ec51d94384a69
+77	1	narr	narr1	ko	True	0.98	4.06	4.31	plain	7	1	몬세 할머니가 열쇠 하나를 내 손바닥에 올려놓았다.	문세 할머니가 열쇠 하나를 내 손바닥에 올려놓았다.	232a2e5fd68c4a28
+78	1	montse	montse	es	True	1.0	3.39	2.29	plain	7	1	La yave. Tu habitación, la tres.	La llave, tu habitación, la 3.	eab987b0d1b9f44c
+79	1	narr	narr1	ko	True	1.0	2.78	2.92	plain	7	1	그녀는 손가락 세 개를 펴 보였다.	그녀는 손가락 세 개를 펴보였다.	e7bfd46e886f180c
+79	2	narr	yunha	es	True	1.0	0.53	0.36	carrier	11	2	tres.	3.	fe8807a99949f5cd
+79	3	narr	narr1	ko	True	1.0	4.21	2.92	plain	7	1	셋. 그리고 열쇠를 톡톡 두드렸다.	셋. 그리고 열쇠를 톡톡 두드렸다.	78b132057da2c249
+79	4	narr	yunha	es	True	1.0	0.76	0.36	carrier	7	1	yave.	Llave.	602e2d38dc59f9f4
+79	5	narr	narr1	ko	True	1.0	1.15	0.46	carrier	7	1	열쇠.	열쇠	374245ae881598e8
+80	1	narr	yunha	es	True	1.0	0.76	0.36	carrier	7	1	yave.	Llave.	602e2d38dc59f9f4
+80	2	narr	narr1	ko	True	1.0	4.79	5.54	plain	7	1	나는 그 단어를 오래 쥐고 있었다. 오늘 내 손에 들어온 두 번째	나는 그 단어를 오래 쥐고 있었다. 오늘 내 손에 들어온 두 번째.	0ba324f254d5bcf3
+80	3	narr	yunha	es	True	1.0	0.76	0.29	carrier	7	1	yave	Llave.	0ff5e9bdc27da41a
+80	4	narr	narr1	ko	True	1.0	0.67	0.62	carrier	7	1	이었다.	이었다.	0b7b96f9abd0e33d
+81	1	narr	narr1	ko	True	1.0	12.34	12.31	plain	7	1	나는 가방을 열고 과자 상자를 꺼냈다. 몬세 할머니에게 첫 번째 봉투를 내밀고, 주소를 손가락으로 짚었다. 앱에서 찾아 둔 질문은 하나뿐이었다.	나는 가방을 열고 과자 상자를 꺼냈다. 몬세 할머니에게 첫 번째 봉투를 내밀고 주소를 손가락으로 짚었다. 앱에서 찾아둔 질문은 하나뿐이었다.	92abcbcfa1e42b87
+82	1	yunha	yunha	es	True	1.0	3.07	2.21	plain	7	1	Señora… Por favor. ¿Dónde está?	Señora, por favor, ¿dónde está?	6dbf3cac298222c7
+83	1	narr	narr1	ko	True	1.0	11.64	10.46	plain	7	1	몬세 할머니는 이마에 올려 둔 안경을 내려 썼다. 그리고 봉투를 읽었다. 한 번. 두 번. 그녀의 웃음이 천천히 사라졌다.	몬세 할머니는 이마에 올려둔 안경을 내려 썼다. 그리고 봉투를 읽었다. 한 번, 두 번. 그녀의 웃음이 천천히 사라졌다.	9b9661c1ee3a7949
+84	1	montse	montse	es	True	0.847	4.45	2.64	plain	7	1	Reyoyé… Aquest carrer ja no existeix…	Río Ye, a que es carrer ya no existe ex.	f92cee7c0b2e7b3d
+85	1	narr	narr1	ko	True	1.0	14.18	13.38	plain	7	1	그녀가 작게 중얼거렸다. 카탈루냐어였다. 놀라면 그쪽 말이 먼저 나오는 모양이었다. 몬세 할머니는 내 얼굴을 보고서야 스페인어로 다시 말했다. 아주 천천히.	그녀가 작게 중얼거렸다. 카탈루냐어였다. 놀라면 그쪽 말이 먼저 나오는 모양이었다. 몬세 할머니는 내 얼굴을 보고서야 스페인어로 다시 말했다. 아주 천천히.	2a3c1231b6b902c1
+86	1	montse	montse	es	True	1.0	2.45	1.79	plain	11	2	Esta calle… ya no existe.	Esta calle ya no existe.	26b60053d300979a
+87	1	narr	narr1	ko	True	1.0	0.78	0.31	carrier	7	1	나는	나는	1bacc43fa381d742
+87	2	narr	yunha	es	True	1.0	0.54	0.36	carrier	7	1	calle	calle.	f1671e2330654753
+87	3	narr	narr1	ko	True	1.0	1.58	0.15	carrier	7	1	와	와	4703e65c33374ecb
+87	4	narr	yunha	es	True	1.0	0.6	0.14	carrier	11	2	no	No.	c8ce186e1aabbec3
+87	5	narr	narr1	ko	True	1.0	17.62	18.46	plain	7	1	를 알아들었다. 거리. 그리고, 아니다. 나머지는 알 수 없었다. 하지만 몬세 할머니의 얼굴을 보면 알 수 있었다. 좋은 말이 아니었다. 그때 그녀의 눈이 내 다른 손에 멈췄다. 할머니의 열쇠. 꽃이 새겨진 손잡이.	를 알아들었다. 거리 그리고 아니다 나머지는 알 수 없었다. 하지만 몬새 할머니의 얼굴을 보면 알 수 있었다. 좋은 말이 아니었다. 그때 그녀의 눈이 내 다른 손에 멈췄다. 할머니의 열쇠, 꽃이 새겨진 손잡이.	4b323e55986a1d02
+87	6	narr	narr1	ko	True	0.941	1.72	1.38	plain	7	1	몬세 할머니는 그	몬시 할머니는 그	fbb66ec684c0e944
+87	7	narr	yunha	es	True	1.0	0.76	0.29	carrier	7	1	yave	Llave.	0ff5e9bdc27da41a
+87	8	narr	narr1	ko	True	0.96	2.42	2.15	plain	7	1	를 아주 오랫동안 보았다.	늘 아주 오랫동안 보았다.	23287de55a73aabd
+88	1	montse	montse	es	True	1.0	1.58	1.64	plain	7	1	¿De quién es esta yave?	¿De quién es esta llave?	85741a3a3f7db6bf
+89	1	narr	yunha	es	True	1.0	0.76	0.36	carrier	7	1	yave.	Llave.	602e2d38dc59f9f4
+89	2	narr	narr1	ko	True	1.0	8.77	9.54	plain	7	1	그 단어만 들렸다. 나는 휴대폰에서 할머니 사진을 찾아 보여 주었다. 몬세 할머니가 화면과 나를 번갈아 보았다.	그 단어만 들렸다. 나는 휴대폰에서 할머니 사진을 찾아 보여주었다. 몬세 할머니가 화면과 나를 번갈아 보았다.	e7df8865e34a9602
+90	1	montse	montse	es	True	1.0	1.08	0.79	plain	7	1	¿Tu abuela?	¿Tu abuela?	a27682a83af313ff
+91	1	narr	yunha	es	True	1.0	0.64	0.5	carrier	7	1	abuela.	Abuela.	0af6673a78793d93
+91	2	narr	narr1	ko	True	1.0	5.39	4.77	plain	7	1	할머니. 나는 고개를 끄덕였다. 아니, 말로 해야 했다.	할머니, 나는 고개를 끄덕였다. 아니, 말로 해야 했다.	0fb95864ac2ecc0f
+92	1	yunha	yunha	es	True	1.0	1.65	1.0	plain	7	1	Sí. Mi abuela.	Sí, mi abuela.	e54e0c07b7aebf18
+93	1	narr	narr1	ko	True	0.993	13.26	13.85	plain	7	1	몬세 할머니는 아무 말도 하지 않았다. 열쇠를 내 손에 다시 쥐여 주고, 내 손을 자기 두 손으로 감쌌다. 마른 손이었다. 따뜻했다. 그리고 단 한 마디만 했다.	몬세 할머니는 아무 말도 하지 않았다. 열쇠를 내 손에 다시 쥐어주고 내 손을 자기 두 손으로 감쌌다. 마른 손이었다. 따뜻했다. 그리고 단 한마디만 했다.	b621d93fd26bbe96
+94	1	montse	montse	es	True	1.0	0.78	0.5	carrier	7	1	Mañana.	mañana.	3aa591295eefcf19
+95	1	narr	narr1	ko	True	1.0	1.08	1.08	plain	7	1	앱을 열었다.	앱을 열었다.	886bb9ca0f204d61
+95	2	narr	yunha	es	True	1.0	0.74	0.5	carrier	7	1	mañana.	Mañana.	ee62511c6d3e09e6
+95	3	narr	narr1	ko	True	1.0	7.9	6.77	plain	7	1	내일. 내일, 무엇을? 그렇게 묻고 싶었다. 하지만 나는 아직 그 말을 몰랐다.	내일, 내일 무엇을? 그렇게 묻고 싶었다. 하지만 나는 아직 그 말을 몰랐다.	838ab6824bf74f23

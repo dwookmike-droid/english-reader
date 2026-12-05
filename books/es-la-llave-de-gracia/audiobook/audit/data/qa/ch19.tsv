@@ -1,0 +1,104 @@
+seg	piece	who	voice	lang	pass	score	sec	expect	mode	seed	tries	text	heard	key
+1	1	narr	narr1	ko	True	1.0	1.18	0.62	plain	7	1	십구장.	19장	20b7e732a5483f7d
+1	2	narr	yunha	es	True	1.0	0.94	0.79	plain	7	1	Funcionará.	funcionará.	bc019536b8b0580b
+2	1	narr	narr1	ko	True	1.0	4.22	3.85	plain	7	1	일요일 열 시, 마르크가 지하실 문을 열었다.	일요일 10시 마르크가 지하실 문을 열었다.	74648add0d8eb143
+2	2	narr	yunha	es	True	0.977	3.31	3.93	plain	11	2	El domingo a las diez, Marc abrió la puerta del sótano.	El domingo a las 10, Mark abrió la puerta del sótano.	0500b5440db169cc
+2	3	narr	narr1	ko	True	0.983	5.8	5.23	plain	7	1	나는 지하실에 내려가 본 적이 없었다. 계단은 열세 칸이었다.	나는 지하실에 내려가 본 적이 없었다. 계단은 열쇠 칸이었다.	e0fbb627aa862f47
+2	4	narr	yunha	es	True	1.0	4.92	4.07	plain	7	1	La escalera tenía trece escalones. Los conté uno por uno.	La escalera tenía 13 escalones. Los conté uno por uno.	90dd3ce620448be9
+2	5	narr	narr1	ko	True	1.0	4.17	4.31	plain	7	1	하나씩 세면서 내려갔다. 좁고 차가운 돌계단이었다.	하나씩 세면서 내려갔다. 좁고 차가운 돌 계단이었다.	3191d1ac8d135643
+2	6	narr	yunha	es	True	1.0	3.16	3.07	plain	11	2	La escalera era de piedra, estrecha y fría.	La escalera era de piedra, estrecha y fría.	20010a954414a822
+2	7	narr	narr1	ko	True	1.0	8.4	7.54	plain	7	1	아래에서는 먼지와 기름과 오래된 나무 냄새가 났다. 마르크가 천장에 매달린 전구를 켰다.	아래에서는 먼지와 기름과 오래된 나무 냄새가 났다. 마르크가 천장에 매달린 전구를 켰다.	374bc4228f27a3ae
+2	8	narr	yunha	es	True	1.0	2.27	2.0	plain	7	1	La luz era amarilla y débil.	La luz era amarilla y débil.	4bc2216f29acb3f0
+2	9	narr	narr1	ko	True	0.992	11.92	10.46	plain	7	1	노랗고 흐린 불빛이었다. 지하실은 생각보다 넓었다. 상자로 가득한 선반, 녹슨 공구들, 바퀴 없는 자전거, 부서진 의자들.	또랗고 흐린 불빛이었다. 지하실은 생각보다 넓었다. 상자로 가득한 선반, 녹슨 공구들, 바퀴 없는 자전거, 부서진 의자들.	e618ec7a64f674c7
+2	10	narr	yunha	es	True	1.0	1.95	2.0	plain	7	1	Había herramientas oxidadas.	Había herramientas oxidadas.	792be833e3333613
+2	11	narr	narr1	ko	True	1.0	10.98	10.77	plain	7	1	그리고 안쪽 벽에 기대어, 그 키 큰 물건이 서 있었다. 천으로 덮인 채. 천은 더는 하얗지 않았다. 먼지 때문에 회색이었다.	그리고 안쪽 벽에 기대어 그 키 큰 물건이 서 있었다. 천으로 덮인 채. 천은 더는 하얗지 않았다. 먼지 때문에 회색이었다.	030f194122925041
+2	12	narr	yunha	es	True	0.985	6.65	6.36	plain	7	1	La sábana ya no era blanca. Era gris. Marc y yo nos miramos. Ninguno de los dos se movió.	La sábana ya no era blanca, era gris. Mark y yo nos miramos. Ninguno de los dos se movió.	0eeb0e5d040c612e
+2	13	narr	narr1	ko	True	1.0	2.01	2.0	plain	7	1	둘 다 움직이지 않았다.	둘 다 움직이지 않았다.	fbabfe9fab920ada
+3	1	marc	marc	es	True	1.0	2.37	1.29	plain	7	1	Hazlo tú. Es tuyo.	Hazlo tú, es tuyo.	8991e396f58d9ff6
+4	1	narr	yunha	es	True	1.0	0.85	0.57	carrier	7	1	Es tuyo.	es tuyo.	3d658f30a9472e31
+4	2	narr	narr1	ko	True	0.994	15.45	14.46	plain	7	1	열 번째 편지에 있던 말이었다. 나는 다가갔다. 두 손으로 천을 잡았다. 천구백칠십구년에 혼자 공방에서 이 천으로 시계를 덮던 마르티를 생각했다. 그리고 천천히 당겼다.	열 번째 편지에 있던 말이었다. 나는 다가갔다. 두 손으로 천을 잡았다. 천고 179년에 혼자 공방에서 이 천으로 시계를 덮던 마르티를 생각했다. 그리고 천천히 당겼다.	2e14528478a831ef
+4	3	narr	yunha	es	True	1.0	4.62	4.21	plain	7	1	La sábana cayó al suelo. El polvo bailó en la luz amarilla.	La sábana cayó al suelo. El polvo bailó en la luz amarilla.	3a7039042654c732
+4	4	narr	narr1	ko	True	1.0	3.63	3.23	plain	7	1	노란 불빛 속에서 먼지가 춤을 추었다.	노란 불빛 속에서 먼지가 춤을 추었다.	d6a542fba393e938
+5	1	narr	narr1	ko	True	1.0	1.14	1.08	plain	7	1	괘종시계였다.	괴종시계였다.	3339162774cd6ad6
+5	2	narr	yunha	es	True	1.0	1.14	1.43	plain	7	1	Era un reloj de pie.	Era un reloj de pie.	8a58ff77cbb4c0fb
+5	3	narr	narr1	ko	True	1.0	12.88	12.77	plain	7	1	나보다 키가 컸다. 몸체는 거의 검은빛이 도는 짙은 나무였고, 양옆에 꽃이 새겨져 있었다. 꽃잎 다섯 장짜리 작은 꽃들. 열쇠에 새겨진 그 꽃이었다.	나보다 키가 컸다. 몸체는 거의 검은 빛이 도는 짙은 나무였고 양옆에 꽃이 새겨져 있었다. 꽃잎 다섯 장짜리 작은 꽃들. 열쇠에 새겨진 그 꽃이었다.	1db0bdd379fa3fb0
+5	4	narr	yunha	es	True	1.0	1.5	1.71	plain	7	1	Como la flor de la yave.	como la flor de la llave.	0ab155eccb4836d4
+5	5	narr	narr1	ko	True	1.0	2.87	2.15	plain	7	1	위쪽에는 로마 숫자가 적힌	위쪽에는 로마 숫자가 적힌	5b3dc4941b9a9301
+5	6	narr	yunha	es	True	1.0	1.63	1.21	plain	7	1	una esfera blanca	Una esfera blanca.	419d6f019c0cdde9
+5	7	narr	narr1	ko	True	1.0	6.55	6.0	plain	7	1	가 있었다. 하얀 시계판. 시곗바늘은 세 시 십 분을 가리키고 있었다.	가 있었다. 하얀 시계판. 시곗바늘은 3시 10분을 가리키고 있었다.	58592263f630c646
+5	8	narr	yunha	es	True	1.0	2.81	2.57	plain	7	1	Las agujas marcaban las tres y diez.	Las agujas marcaban las 3 y 10.	227af98f3d625a68
+5	9	narr	narr1	ko	True	1.0	9.4	8.92	plain	7	1	시계판 아래, 유리 뒤에는 길고 좁은 빈 공간이 있었다. 그리고 시계판에 작은 금빛 글씨가 쓰여 있었다.	시계판 아래 유리 뒤에는 길고 좁은 빈 공간이 있었다. 그리고 시계판에 작은 금빛 글씨가 쓰여 있었다.	1dcfe9de31a948bf
+6	1	narr	yunha	es	True	1.0	5.24	4.36	plain	11	2	Para Ese. — Eme. — Barcelona, mil novecientos setenta y ocho.	Para ese. M. Barcelona 1978.	523024097fe3ed7b
+7	1	narr	yunha	es	True	0.8	1.07	0.07	plain	23	6	S	es	5b6d3bd868209e8a
+7	2	narr	narr1	ko	True	1.0	0.55	0.46	carrier	7	1	에게.	에게.	5b8991c7d7e16036
+7	3	narr	yunha	es	True	0.8	0.44	0.14	plain	7	4	M.	me	f6ced513dd44e11f
+7	4	narr	narr1	ko	True	1.0	10.24	9.08	plain	7	1	바르셀로나, 천구백칠십팔. 나는 아무 말도 할 수 없었다. 마르크도 그랬다. 다른 종이 한 장이 떠올랐다.	바르셀로나 1978. 나는 아무 말도 할 수 없었다. 마르크도 그랬다. 다른 종이 한 장이 떠올랐다.	5dc7fe670d9d3c65
+7	5	narr	yunha	es	True	1.0	2.28	1.86	plain	7	1	Señor Puig, señora e hija.	Señor Puig, señora e hija.	3e66b74bcb6ffdb7
+7	6	narr	narr1	ko	True	0.969	6.95	6.92	plain	7	1	나는 그 생각을 머리에서 밀어냈다. 일 분 동안 전구가 웅웅거리는 소리만 들렸다.	나는 그 생각을 머리에서 밀어냈다. 이를 분 동안 전구가 웅거리는 소리만 들렸다.	6d1b90e4ee3a596b
+8	1	marc	marc	es	True	1.0	4.08	2.79	plain	7	1	Tres y diez. Se paró a las tres y diez.	3 y 10, separó a las 3 y 10.	583b256c11b23526
+9	1	yunha	yunha	es	True	1.0	2.37	1.93	plain	7	1	¿De la tarde o de la noche?	¿De la tarde o de la noche?	a1c9b44dcb7aef65
+10	1	marc	marc	es	True	0.938	1.87	1.5	plain	7	1	No lo sabremos nunca.	lo sabremos nunca.	762ab7ab57f598e7
+11	1	narr	narr1	ko	True	1.0	9.36	9.23	plain	7	1	마르크가 아주 조심스럽게 시계판의 유리 뚜껑을 열었다. 시계판의 숫자 사 가까이에 작은 구멍이 하나 있었다.	마르크가 아주 조심스럽게 시계판의 유리 뚜껑을 열었다. 시계판의 숫자사 가까이에 작은 구멍이 하나 있었다.	08bce5d1439e34fd
+11	2	narr	yunha	es	True	1.0	1.01	0.79	plain	7	1	Un agujero.	un agujero.	12e2c826af8969fa
+11	3	narr	narr1	ko	True	1.0	3.7	3.54	plain	7	1	태엽을 감는 구멍. 마르크가 나를 보았다.	태엽을 감는 구멍 마르크가 나를 보았다.	8f67c680939b1ffa
+12	1	narr	yunha	es	True	1.0	3.72	3.5	plain	7	1	Saqué la yave del bolsillo. La yave de mi abuela.	Saqué la llave del bolsillo, la llave de mi abuela.	bede66278f063f8c
+12	2	narr	narr1	ko	True	1.0	3.53	3.54	plain	7	1	그것을 구멍에 넣었다. 꼭 맞게 들어갔다.	그것을 구멍에 넣었다. 꼭 맞게 들어갔다.	410b6f586efcda3d
+12	3	narr	yunha	es	True	1.0	2.21	2.0	plain	11	2	La yave entró perfectamente.	La llave entró perfectamente.	50548eefed035c02
+12	4	narr	narr1	ko	True	0.903	2.99	2.62	plain	7	1	구멍이 열쇠를 기다리고 있었다.	코몽이 열쇠를 기다리고 있었다.	6f44a474dfb944ff
+12	5	narr	yunha	es	False	1.0	3.83	2.0	plain	7	1	La giré. Una vez. Dos. Tres.	La giré. Una vez. Dos. Tres.	b863b24b398828d0
+12	6	narr	narr1	ko	True	1.0	6.06	6.77	plain	7	1	그 첫날 공방에서 들었던 소리가 났다. 끽, 끽, 끽. 태엽이 힘을 채워 갔다.	그 첫날 공방에서 들었던 소리가 났다. 끽끽끽 태엽이 힘을 채워갔다.	a51a336b646ba1d0
+12	7	narr	yunha	es	True	1.0	0.81	0.71	carrier	7	1	El muelle.	El muelle.	110a65d28e0f5cf5
+12	8	narr	narr1	ko	True	0.943	11.93	12.46	plain	7	1	태엽. 그때 갑자기 다른 소리가 났다. 빠르게, 드르르르. 긴 바늘이 미친 듯이 시계판 위를 달리기 시작했다. 마르크가 손가락으로 바늘을 멈췄다.	태요. 그때 갑자기 다른 소리가 났다. 빠르게. 드루루루. 뒷바늘이 미친 듯이 시계판 위를 달리기 시작했다. 마르크가 손가락으로 바늘을 멈췄다.	8c160fe2122e6739
+13	1	yunha	yunha	es	True	1.0	2.72	2.07	carrier	7	3	¿Qué pasa? ¿Por qué hace eso?	¿Qué pasa? ¿Por qué hace eso?	bef50dade15a9515
+14	1	narr	narr1	ko	True	0.992	11.18	12.15	plain	7	1	마르크가 유리 뒤의 빈 공간을 가리켰다. 안쪽 나무판에 기대어 가는 쇠막대 몇 개가 하프 줄처럼 서 있었다. 그게 뭔지는 아무도 묻지 않았다.	마르크가 유리 뒤에 빈 공간을 가리켰다. 안쪽 나무판에 기대어가는 쇠막대 몇 개가 하프줄처럼 서 있었다. 그게 뭔지는 아무도 묻지 않았다.	aaea497512ace070
+15	1	marc	marc	es	True	1.0	9.14	7.29	plain	7	1	Falta el péndulo. Sin péndulo, el reloj se dispara. No anda bien. Tiene cuerda, pero no tiene corazón.	Falta el péndulo. Sin péndulo, el reloj se dispara. No anda bien. Tiene cuerda, pero no tiene corazón.	b47c1152c827a404
+16	1	narr	narr1	ko	True	0.989	12.72	12.15	plain	7	1	태엽은 있는데 심장이 없다. 나는 빈 공간을 오래 바라보았다. 마르티는 시계를 만들고, 할머니에게 열쇠를 주고, 심장은 자기가 가지고 있었다.	태엽은 있는데 심장이 없다. 나는 빈 공간을 오래 바라보았다. 마르틴은 시계를 만들고 할머니에게 열쇠를 주고 심장은 자기가 가지고 있었다.	7458b67be5c462ab
+17	1	yunha	yunha	es	True	1.0	1.59	1.64	plain	11	2	¿Dónde está el péndulo?	¿Dónde está el péndulo?	e8a7a878db096986
+18	1	marc	marc	es	True	1.0	6.45	5.07	plain	7	1	No lo sé. En las cajas no está. Las abrí todas en agosto. Me acordaría.	No lo sé. En las cajas no está. Las abrí todas en agosto. Me acordaría.	390fc4bef7bfe0f3
+19	1	narr	narr1	ko	True	1.0	11.21	10.92	plain	7	1	계단에서 발소리가 들렸다. 몬세였다. 마르크가 내려오기 전에 몬세에게 전화했지만, 몬세는 안 내려오겠다고 했었다. 그런데 왔다.	계단에서 발소리가 들렸다. 몬세였다. 마르크가 내려오기 전에 몬세에게 전화했지만 몬세는 안 내려오겠다고 했었다. 그런데 왔다.	0d51cd44533070e4
+19	2	narr	yunha	es	True	1.0	3.71	3.07	plain	7	1	Y vino. Bajó despacio, apoyada en la pared.	Y vino. Bajó despacio, apoyada en la pared.	3f08e6d27da664ef
+19	3	narr	narr1	ko	True	1.0	10.48	10.46	plain	7	1	몬세는 벽을 짚으며 천천히 내려왔다. 아래에 내려와 시계를 보자 걸음을 멈췄다. 한 손을 가슴에 얹고 꼼짝도 하지 않았다.	몬세는 벽을 짚으며 천천히 내려왔다. 아래에 내려와 시계를 보자 걸음을 멈췄다. 한 손을 가슴에 얹고 꼼짝도 하지 않았다.	a3b70564a221998c
+20	1	montse	montse	es	True	0.833	1.14	0.71	carrier	7	1	Ai, Martí…	Martí	bb98c5e6a4d256da
+21	1	narr	narr1	ko	True	0.992	11.26	11.23	plain	7	1	카탈루냐어로, 아주 작게. 몬세는 시계에 다가가 나무 꽃을 하나하나 손끝으로 쓸었다. 세는 것 같았다. 그러고는 빈 공간을 보았다.	카탈루냐어로 아주 작게. 온세는 시계에 다가가 나무꽃을 하나하나 손끝으로 쓸었다. 새는 것 같았다. 그러고는 빈 공간을 보았다.	1ef8178953be5733
+22	1	montse	montse	es	True	0.95	1.81	1.79	plain	7	1	El péndulo lo tiene Joan.	El péndulo lo tiene Juan.	9009bf243968cc5d
+23	1	yunha	yunha	es	True	0.857	1.67	1.07	plain	7	1	¿Quién es Joan?	¿Quién es Han?	50f1f99b604444b9
+24	1	montse	montse	es	True	1.0	15.71	16.07	plain	7	1	Un amigo de Martí. También relojero. Vive en Sitges, al lado del mar. En dos mil ocho, cuando Martí ya estaba enfermo, le dio el péndulo. Le dijo: «Guárdalo tú. Si algún día viene alguien con la yave, dáselo». Yo estaba allí.	Un amigo de Martí, también relojero, vive en Sitges, al lado del mar. En 2008, cuando Martí ya estaba enfermo, le dio el péndulo. Le dijo, guárdalo tú. Si algún día viene alguien con la llave, dáselo. Yo estaba allí.	e715003c15cd5712
+25	1	narr	narr1	ko	True	1.0	6.24	5.69	plain	7	1	마르크가 고모할머니를 보았다. 잠깐, 낯선 사람을 보는 얼굴이었다.	마르크가 고모 할머니를 보았다. 잠깐 낯선 사람을 보는 얼굴이었다.	2487b3fc75ea3981
+26	1	marc	marc	es	True	1.0	6.59	5.29	plain	7	1	Tú lo sabías todo. El reloj, el sótano, el péndulo. Siempre lo has sabido.	Tú lo sabías todo. El reloj, el sótano, el péndulo. Siempre lo has sabido.	9be9010aafacd98a
+27	1	montse	montse	es	True	1.0	9.15	8.71	plain	11	2	Sí. Le prometí a mi hermano: «No voy a decir nada. El reloj va a esperar». Él decía: «Si alguien tiene que venir, vendrá».	Sí, le prometí a mi hermano. No voy a decir nada. El reloj va a esperar. Él decía. Si alguien tiene que venir, vendrá.	376f049c37ea7589
+28	1	narr	narr1	ko	True	0.952	2.24	2.46	plain	7	1	몬세는 눈을 내리깔지 않았다.	몬센은 눈을 내리깔지 않았다.	6967685a43ff2721
+28	2	narr	yunha	es	True	1.0	0.83	0.5	carrier	7	1	vendrá.	Vendrá.	e4978206a7234e7d
+28	3	narr	narr1	ko	True	1.0	0.81	0.77	plain	7	1	미래였다.	미래였다.	e0647a3dca9c15a6
+29	1	marc	marc	es	True	1.0	6.02	4.0	plain	7	1	Yuna vino con la yave el primer día. Hace siete semanas.	Yuna vino con la llave el primer día, hace siete semanas.	b66bb39c6ec25d4a
+30	1	montse	montse	es	True	1.0	8.13	8.29	plain	37	7	Lo sé. Pero Martí también decía: «Que lea las cartas primero. Que entienda. Después, el reloj». Yo solo he cumplido.	Lo sé, pero Martí también decía, que lea las cartas primero, que entienda. Después, el reloj. Yo solo he cumplido.	b339990843d30b19
+31	1	marc	marc	es	True	1.0	2.67	2.21	plain	7	1	¿Y mi padre? ¿También lo sabía?	Y mi padre también lo sabía.	3232e054711325a8
+32	1	narr	narr1	ko	True	1.0	2.92	2.46	plain	7	1	몬세는 한참 뒤에야 대답했다.	몬세는 한참 뒤에야 대답했다.	b72dbca40ebb00fd
+33	1	montse	montse	es	True	1.0	5.13	5.29	plain	11	2	Tu padre nunca quiso saber nada de esta historia. Por eso decía «armario».	Tu padre nunca quiso saber nada de esta historia. Por eso decía, armario.	4feb9ded79801fb9
+34	1	narr	narr1	ko	True	0.985	9.46	9.54	plain	7	1	올 사람이면 올 거야. 마르티는 오래전에, 어쩌면 바로 이 지하실에서 그렇게 말했다. 그리고 내가 여기 있었다.	올 사람이면 올 거야. 마르틴은 오래 전에 어쩌면 바로 이 지하실에서 그렇게 말했다. 그리고 내가 여기 있었다.	64398d55e342154a
+34	2	narr	yunha	es	True	1.0	1.67	1.21	plain	7	1	Y yo estaba aquí.	Y yo estaba aquí.	faff8a164aea178b
+35	1	montse	montse	es	True	0.953	9.97	10.14	plain	7	1	Mañana llamaré a Joan. Tiene ochenta y tres años, pero la cabeza le funciona mejor que a mí. Si Joan puede, el sábado iréis a Sitges. Los dos.	Mañana llamaré a John. Tiene 83 años, pero la cabeza le funciona mejor que a mí. Si John puede, el sábado iré a Isis. Los dos.	291a2cb2c57e3ada
+36	1	narr	yunha	es	True	1.0	1.66	1.07	carrier	11	4	llamaré, iréis.	Llamaré, iréis.	db90519ebce79f10
+36	2	narr	narr1	ko	True	1.0	0.97	1.08	plain	7	1	또 미래였다.	또 미래였다.	bbdf6ec69c15da1c
+37	1	yunha	yunha	es	False	0.235	1.87	0.43	plain	37	7	¿Y tú?	y duache cansado	ed7165f086f0c804
+38	1	montse	montse	es	True	1.0	2.31	2.36	plain	7	1	Yo me quedaré aquí. Con el reloj.	Yo me quedaré aquí, con el reloj.	47afab593886b7a0
+39	1	narr	narr1	ko	True	1.0	13.22	13.23	plain	7	1	몬세가 올라가기 전에 나는 하나를 더 물었다. 며칠째 묻지 못한 질문이었다. 마지막 편지는 시계가 다시 가는 날 읽고 싶었지만, 더는 기다릴 수가 없었다.	몬세가 올라가기 전에 나는 하나를 더 물었다. 며칠째 묻지 못한 질문이었다. 마지막 편지는 시계가 다시 가는 날 읽고 싶었지만 더는 기다릴 수가 없었다.	7e1b4f3047be499f
+40	1	yunha	yunha	es	True	1.0	4.63	4.79	plain	7	1	Montse. La última carta. La del papel más blanco. ¿Puedo leerla ya?	Montse, la última carta, la del papel más blanco. ¿Puedo leerla ya?	93d9caf02e1781ef
+41	1	narr	narr1	ko	True	0.988	8.56	7.54	plain	7	1	몬세는 벌써 계단에 있었다. 나에게 등을 돌린 채 멈춰 섰다. 대답하기까지 오래 걸렸다.	문세는 벌써 계단에 있었다. 나에게 등을 돌린 채 멈춰 섰다. 대답하기까지 오래 걸렸다.	334ae2bae7ffdfeb
+42	1	montse	montse	es	True	1.0	3.81	3.43	plain	7	1	Esa carta, todavía no, nena. Primero el péndulo.	Esa carta todavía no, nena. Primero el péndulo.	48e7520c0f31bd82
+43	1	narr	narr1	ko	True	1.0	6.01	5.54	plain	7	1	그리고 올라갔다. 마르크는 몬세가 계단을 오르는 걸 돕지 않았다.	그리고 올라갔다. 마르크는 몬세가 계단을 오르는 걸 돕지 않았다.	f1967b3750fc55e5
+44	1	narr	narr1	ko	True	0.985	6.42	6.46	plain	7	1	마르크와 나는 시계 앞의 낡은 의자 두 개에 앉아 지하실에 조금 더 있었다.	마르크와 나는 시계 앞에 낡은 의자 두 개에 앉아 지하실에 조금 더 있었다	8e876bba7f9ebba6
+44	2	narr	yunha	es	True	1.0	5.06	4.93	carrier	23	6	Nos quedamos un rato más, entre el polvo y las herramientas oxidadas.	Nos quedamos un rato más entre el polvo y las herramientas oxidadas.	8c89e7bef91d2b8f
+44	3	narr	narr1	ko	True	1.0	11.54	11.08	plain	7	1	마르크가 괘종시계가 어떻게 움직이는지 설명해 주었다. 태엽, 톱니바퀴, 그리고 이쪽저쪽으로 흔들리며 일 초씩 시간을 만드는 진자.	마르크가 괴종시계가 어떻게 움직이는지 설명해 주었다. 태엽, 톱니바퀴, 그리고 이쪽저쪽으로 흔들리며 1초씩 시간을 만드는 진자.	644b439ce57e2867
+45	1	marc	marc	es	True	1.0	7.95	6.93	plain	11	2	Primero, el péndulo. Después limpiaré la máquina, colgaré el péndulo y lo ajustaré. Y funcionará.	Primero el péndulo. Después limpiaré la máquina, colgaré el péndulo y lo ajustaré. ¿Y funcionará?	3a58cdadaa9706ce
+46	1	narr	narr1	ko	True	1.0	5.36	5.23	plain	7	1	나는 그 모양이 어떻게 만들어지는지 물었다. 마르크가 웃었다.	나는 그 모양이 어떻게 만들어지는지 물었다. 마르크가 웃었다.	431d92436537f547
+47	1	marc	marc	es	True	0.951	18.95	14.5	plain	11	2	Es el futuro. Es fácil: el verbo entero y -é, -ás, -á, -emos, -éis, -án. Funcionar: funcionará. Ir: iré, irás, irá, iremos. Volver: volveré. Unos pocos son raros: venir, vendrá; decir, diré; hacer, haré.	Es el futuro. Es fácil. El verbo entero. Y... Funcionar. Funcionará. Ir. Iré. Irás. Irá. Iremos. Volver. Volveré. Unos pocos son raros. Venir. Vendrá. Decir. Diré. Hacer. Haré.	08bdec97d779067a
+48	1	narr	yunha	es	True	1.0	1.26	1.43	plain	7	1	El futuro era fácil.	El futuro era fácil.	48394cf51e00e7dd
+48	2	narr	narr1	ko	True	1.0	2.46	2.62	plain	7	1	정말로 쉬웠다. 몇 개만 빼고.	정말로 쉬웠다. 몇 개만 빼고.	a4794618b42dfea8
+49	1	yunha	yunha	es	True	1.0	3.71	2.29	plain	7	1	¿Por qué «vendrá» y no «venirá»?	¿Por qué? ¿Vendrá y no? ¿Venirá?	d35205a64855b23a
+50	1	marc	marc	es	True	1.0	5.05	4.57	plain	7	1	Porque sí. Como mi abuelo. «Si alguien tiene que venir, vendrá».	Porque sí, como mi abuelo. Si alguien tiene que venir, vendrá.	cf26297086b1e9ac
+51	1	narr	yunha	es	True	1.0	6.79	6.0	carrier	7	3	Miré el reloj. Las agujas en las tres y diez. El espacio vacío. Las flores talladas.	Miré el reloj. Las agujas en las 3 y 10. El espacio vacío. Las flores talladas.	be484597769a5e60
+52	1	yunha	yunha	es	True	1.0	1.67	0.5	carrier	7	1	Y vino.	y vino.	72e859c28273baeb
+53	1	marc	marc	es	True	1.0	0.91	0.71	plain	7	1	Y viniste.	Y viniste.	76e7f987c178c379
+54	1	narr	narr1	ko	True	1.0	3.33	3.54	plain	7	1	그러고는 시계를 보며 아주 작게 덧붙였다.	그러고는 시계를 보며 아주 작게 덧붙였다.	30a32d3fb7108220
+55	1	marc	marc	es	True	1.0	1.95	1.0	plain	7	1	Siete semanas.	Siete semanas.	62f0e748e0c13c79
+56	1	narr	yunha	es	True	0.998	48.74	47.0	plain	7	1	Domingo, veintisiete de septiembre. Hemos encontrado el reloj. Es de madera oscura, con flores talladas. «Para Ese. — Eme. — Barcelona, mil novecientos setenta y ocho». Está parado a las tres y diez. En el reloj, siempre son las tres y diez. Marc ha abierto la puerta del reloj. La yave entra. La cuerda funciona. Pero falta el péndulo: el corazón del reloj. El péndulo lo tiene Joan, un amigo de Martí, en Sitges. Montse lo sabía todo. Era su secreto. Le prometió a su hermano no decir nada. Martí tampoco se lo dijo a su nieto. El sábado iremos a Sitges. ¿Volveremos con el péndulo? Por supuesto. Y el reloj funcionará. La última carta: «Todavía no, nena».	Domingo, 27 de septiembre. Hemos encontrado el reloj. Es de madera oscura con flores talladas. Para S, M. Barcelona, 1978. Está parado a las 3 y 10. En el reloj siempre son las 3 y 10. Marc ha abierto la puerta del reloj. La llave entra. La cuerda funciona. Pero falta el péndulo, el corazón del reloj. El péndulo lo tiene Joan, un amigo de Martí, en Sitges. Montcé lo sabía todo. Era su secreto. Le prometió a su hermano no decir nada. Martí tampoco se lo dijo a su nieto. El sábado iremos a Sitges. ¿Volveremos con el péndulo? Por supuesto. Y el reloj funcionará. La última carta. Todavía no, nena.	731bb93327cf6aba

@@ -1,0 +1,128 @@
+seg	piece	who	voice	lang	pass	score	sec	expect	mode	seed	tries	text	heard	key
+1	1	narr	narr1	ko	True	1.0	0.99	0.46	carrier	7	1	육장.	6장	00f9aa1d97ab80df
+1	2	narr	yunha	es	True	1.0	0.79	0.64	carrier	7	1	Me gusta.	Me gusta.	9330cbeb43e8614c
+2	1	narr	narr1	ko	True	1.0	3.06	3.08	plain	7	1	수요일 밤, 우리 까예가 이상해졌다.	수요일 밤 우리 까예가 이상해졌다.	78f3fb84840387bc
+2	2	narr	narr1	ko	True	0.996	22.85	23.23	plain	7	1	저녁을 먹고 나가 보니 이웃 사람들이 길 한가운데 접이식 탁자를 펴 놓고 있었다. 탁자 위에는 빈 페트병, 골판지, 철사, 페인트 통이 산더미처럼 쌓여 있었다. 할머니들은 가위질을 하고, 아이들은 병뚜껑을 색깔별로 나누고, 할아버지들은 사다리 위에서 전선을 감고 있었다.	저녁을 먹고 나가보니 이웃 사람들이 길한 가운데 접이식 탁자를 펴놓고 있었다. 탁자 위에는 빔페트병, 골판지, 철사, 페인트통이 산더미처럼 쌓여 있었다. 할머니들은 가위질을 하고 아이들은 병뚜껑을 색깔별로 나누고 할아버지들은 사다리 위에서 전선을 감고 있었다.	0824a95460f4456c
+3	1	yunha	yunha	es	True	0.857	2.05	1.5	plain	7	1	Montse… ¿Qué es esto?	11. ¿Qué es esto?	54bca80014be4625
+4	1	montse	montse	es	True	0.88	1.33	1.14	plain	7	1	¡La Festa Major!	la fiesta mejor.	b0778bb2899978ae
+4	2	montse	montse	es	True	1.0	2.89	2.21	plain	11	2	La fiesta de Gràcia. El sábado.	La fiesta de gracia, el sábado.	a439fdcf7b47980b
+5	1	narr	yunha	es	True	1.0	0.72	0.5	carrier	7	1	fiesta.	Fiesta.	cee183c1a1149998
+5	2	narr	narr1	ko	True	1.0	2.78	2.62	plain	7	1	축제, 또는 파티라는 뜻이었다.	축제 또는 파티라는 뜻이었다.	dbc1641c05b721a9
+5	3	narr	narr1	ko	True	1.0	8.83	8.92	plain	7	1	발레가 머그컵을 들고 끼어들었다. 나는 그녀의 손짓으로, 그리고 나머지는 앱을 통해 알아들을 수 있었다.	발레가 머그컵을 들고 끼어들었다. 나는 그녀의 손짓으로 그리고 나머지는 앱을 통해 알아들을 수 있었다.	0740984cfc8bfe7e
+5	4	narr	narr1	ko	True	0.968	9.99	9.85	plain	7	1	팔월이 되면 그라시아의 골목 스무 곳 남짓이 저마다 주제를 정해서 길 전체를 꾸민다. 몇 달 동안 이웃들이 모여서,	8월이 되면 그라시아의 골목 20곳 남짓이 저마다 주제를 정해서 길 전체를 꾸민다. 몇 달 동안 이웃들이 모여서	4195212167f571cf
+5	5	narr	narr1	ko	True	0.988	13.96	14.62	plain	7	1	버려진 물건으로 장식을 만든다. 그리고 축제의 마지막 며칠은, 사람들이 함께 길에 나와서 축제를 마무리한다. 축제 첫날 아침에 거리를 공개하고, 가장 예쁜 까예를 뽑는다.	버려진 물건으로 장식을 만든다. 그리고 축제의 마지막 며칠은 사람들이 함께 길에 나와서 축제를 마무리한다. 축제 첫날 아침에 거리를 공개하고 가장 예쁜 가야를 뽑는다.	a36fa011025237f6
+6	1	vale	vale	es	True	1.0	3.31	3.07	plain	7	1	Este año, nuestra calle… ¡el fondo del mar!	Este año, nuestra calle, el fondo del mar.	6d035b8aad1101d1
+7	1	narr	yunha	es	True	1.0	1.14	0.64	carrier	23	3	este año.	este año.	826a105e6de08925
+7	2	narr	narr1	ko	True	1.0	1.71	1.54	plain	7	1	올해라는 뜻이었다.	올해라는 뜻이었다.	0b58ea96471e1df7
+7	3	narr	yunha	es	True	1.0	1.05	1.0	plain	7	1	nuestra calle.	Nuestra calle.	8797b40a28694753
+7	4	narr	narr1	ko	True	1.0	1.79	2.0	plain	7	1	우리 거리라는 뜻이었다.	우리 거리라는 뜻이었다.	49a1e70c58da0677
+7	5	narr	yunha	es	True	1.0	1.03	1.0	plain	7	1	fondo del mar.	Fondo del mar.	e2416ebb7443de18
+7	6	narr	narr1	ko	True	1.0	4.13	4.0	plain	7	1	바다의 밑바닥, 그러니까 바닷속이라는 말이었다.	바다의 밑바닥, 그러니까 바닷속이라는 말이었다.	9ab39564c725cade
+7	7	narr	narr1	ko	True	0.99	7.78	8.92	plain	7	1	그러고 보니 탁자 위의 페트병들이 물고기 모양으로 잘려 있었다. 골판지는 문어 다리가 되어 가고 있었다.	그러고 보니 탁자 위에 페트병들이 물고기 모양으로 잘려 있었다. 골판지는 문어 다리가 되어가고 있었다.	bf84ecd7929bf5c1
+8	1	montse	montse	es	True	1.0	1.69	1.29	plain	7	1	¿Nos ayudas, nena?	Nos ayudas, nena.	e6e425c98c1484f1
+9	1	yunha	yunha	es	True	1.0	0.43	0.29	plain	37	7	¡Sí!	Sí.	7003fa052e02d02a
+10	1	narr	yunha	es	True	1.0	1.05	0.79	plain	11	2	nos ayudas.	Nos ayudas.	41e56b2555532e3d
+10	2	narr	narr1	ko	True	1.0	3.19	2.77	plain	7	1	우리를 도와줄래, 라는 말이었다.	우리를 도와줄래 라는 말이었다.	51f68320340927f0
+10	3	narr	narr1	ko	True	0.992	10.94	11.38	plain	7	1	길을 잃었던 날, 내가 지나가던 사람에게 썼던 메 아유다와 같은 말이었다. 몬세가 내게 가위와 파란 페트병 한 무더기를 안겨 주었다.	길을 잃었던 날 내가 지나가던 사람에게 썼던 메아요다와 같은 말이었다. 몬세가 내게 가위와 파란 페트병 한 무더기를 안겨주었다.	dd550fcb4fd6e027
+11	1	narr	narr1	ko	True	0.994	15.78	15.69	plain	7	1	나는 할머니들 사이에 끼어 앉아 물고기를 오렸다. 할머니들은 카탈루냐어로 수다를 떨다가, 나를 보면 스페인어로 바꿔 말을 걸었다. 다들 몬세처럼 친절했고, 다들 몬세처럼 손이 빨랐다.	나는 할머니들 사이에 끼어 앉아 물고기를 오렸다. 할머니들은 카탈루냐요로 수다를 떨다가 나를 보면 스페인어로 바꿔 말을 걸었다. 다들 몬세처럼 친절했고 다들 몬세처럼 손이 빨랐다.	df045e3d31ac4f79
+12	1	senyora	senyora	es	True	1.0	2.5	2.36	plain	7	1	¿Te gusta más el azul o el verde?	¿Te gusta más el azul o el verde?	4d49dd6dece23ffb
+13	1	narr	narr1	ko	True	1.0	3.12	3.85	plain	7	1	한 할머니가 페인트 통 두 개를 들어 보였다.	한 할머니가 페인트 통 두 개를 들어 보였다.	6a1e5440b360e39b
+13	2	narr	yunha	es	True	1.0	0.59	0.43	plain	11	1	verde.	Verde.	210ca878e5213e2d
+13	3	narr	narr1	ko	True	1.0	1.45	1.69	plain	7	1	초록이라는 뜻이었다.	초록이라는 뜻이었다.	f7bfdd91b243ff8a
+13	4	narr	narr1	ko	True	0.99	9.86	8.92	plain	7	1	일요일에 지하철에서 발레에게 배운 말이었다. 그날 탔던 삼호선, 리네아 뜨레스가 바로 초록색 노선이었다.	일요일에 지하철에서 발레에게 배운 말이었다. 그날 탔던 3호선, 리네아 드레스가 바로 초록색 노선이었다.	e9c7b1e2f0ac7819
+13	5	narr	narr1	ko	True	1.0	4.32	4.92	plain	7	1	아술은 처음 듣는 말이었지만, 파란 통을 보니 파랑이었다.	아술은 처음 듣는 말이었지만 파란 통을 보니 파랑이었다.	b985bd19ec9be554
+13	6	narr	narr1	ko	True	0.97	11.57	12.0	plain	7	1	그런데 떼 구스따는 일요일에 카사 바뜨요 앞에서 발레가 물었던 바로 그 말이었다. 그때는 뜻도 모르고 대답만 했다. 나는 몰래 앱을 열었다.	그런데 때 구스타는 일요일에 카사바티오 앞에서 발레가 물었던 바로 그 말이었다. 그때는 뜻도 모르고 대답만 했다. 나는 몰래 앱을 열었다.	d1d217ff6c2f1b9f
+13	7	narr	yunha	es	True	1.0	0.74	0.5	plain	7	4	gustar.	gustar.	39a3a54bb79f1592
+13	8	narr	narr1	ko	True	1.0	1.54	1.85	plain	7	1	좋아하다라는 뜻이었다.	좋아하다 라는 뜻이었다.	b92780766dd7e6c8
+13	9	narr	narr1	ko	True	1.0	12.85	12.62	plain	7	1	그런데 이상했다. 스페인어에서는 ‘나는 파랑을 좋아한다’라고 하지 않았다. ‘파랑이 나에게 좋다’라고 했다. 내가 주어가 아니라, 파랑이 주어였다.	그런데 이상했다. 스페인어에서는 나는 파랑을 좋아한다 라고 하지 않았다. 파랑이 나에게 좋다 라고 했다. 내가 주어가 아니라 파랑이 주어였다.	581e2fb3000e78f3
+14	1	yunha	yunha	es	True	1.0	1.77	1.21	plain	11	2	Me gusta el azul.	Me gusta el azul.	01288a682bd03926
+15	1	senyora	senyora	es	True	1.0	1.58	1.71	plain	11	2	¡Muy bien! A mí también.	Muy bien, a mí también.	be7012d109cd5c87
+16	1	narr	yunha	es	True	1.0	0.96	0.93	plain	11	1	a mí también.	A mí también.	e69df32c089578f7
+16	2	narr	narr1	ko	True	1.0	1.86	1.69	plain	7	1	나도’라는 뜻이었다.	나도라는 뜻이었다.	2c46adfdc4b35539
+16	3	narr	narr1	ko	True	0.984	21.88	22.15	carrier	7	3	땀비엔은 공방에서 마르크에게 배웠다. 할머니가 파란 페인트를 내 앞에 놓아 주었다. 그때 사다리 쪽에서 익숙한 등이 보였다. 길고, 조금 구부정한 등. 마르크였다. 그는 사다리 꼭대기에서 전선 끝을 펜치로 비틀고 있었다. 몬세가 내 시선을 따라가더니 웃었다.	땀비에는 공방에서 마르크에게 배웠다. 할머니가 파란 페인트를 내 앞에 놓아주었다. 그때 사다리 쪽에서 익숙한 등이 보였다. 길고 조금 구부정한 등, 참 마르크였다. 그는 사다리 꼭대기에서 전선 끝을 팬치로 비틀고 있었다. 온세가 내 시선을 따라가더니 웃었다.	8210d2c36f792986
+17	1	montse	montse	es	True	0.97	4.15	3.14	plain	11	2	Marc. Todos los años. Las luces, siempre él.	Mark, todos los años. Las luces, siempre él.	06a2a0396d01c22f
+18	1	narr	narr1	ko	True	0.974	4.27	3.38	plain	7	1	루쎄스는 빛, 또는 조명이라는 뜻이었다.	루세스는 빛 또는 조명이라는 뜻이었다.	30a6c6728a308953
+18	2	narr	narr1	ko	True	1.0	1.09	1.08	plain	7	1	조명이 하나면	조명이 하나면	6d5a325bfb55d068
+18	3	narr	yunha	es	True	1.0	0.68	0.29	carrier	7	1	luz.	Luz	e09b7fa43533bbee
+18	4	narr	narr1	ko	True	0.925	3.14	3.23	carrier	11	4	그리고 씨엠쁘레는 언제나라는 뜻이었다.	그리고 시엔브레는 언제나라는 뜻이었다.	2eec8bfd708dfdcd
+18	5	narr	narr1	ko	True	1.0	9.12	9.08	plain	7	1	마르크는 사다리에서 내려와 나를 보고 고개를 한 번 까딱했다. 시장에서, 그리고 공방에서 본 그 인사였다.	마르크는 사다리에서 내려와 나를 보고 고개를 한 번 까딱했다. 시장에서 그리고 공방에서 본 그 인사였다.	a334f862aebb1d2d
+19	1	marc	marc	es	True	1.0	0.88	0.36	carrier	7	1	Hola.	¡Hola!	87f17f18164d8d75
+20	1	yunha	yunha	es	True	1.0	2.03	1.86	plain	7	1	Hola. ¿Te gusta la fiesta?	Hola, ¿te gusta la fiesta?	727b69c404428821
+21	1	narr	narr1	ko	True	1.0	6.56	6.62	plain	7	1	방금 배운 말을 써 보았다. 마르크는 잠깐 생각하더니 아주 진지하게 대답했다.	방금 배운 말을 써보았다. 마르크는 잠깐 생각하더니 아주 진지하게 대답했다.	76456c66869bb460
+22	1	marc	marc	es	True	1.0	1.11	0.86	plain	7	1	No me gusta.	no me gusta	76db76abcea9fd41
+23	1	yunha	yunha	es	True	1.0	0.71	0.29	carrier	23	3	¿No?	No.	2b6c6785a1e77a02
+24	1	marc	marc	es	True	1.0	3.3	2.07	plain	7	1	No. Mucha gente. Mucho ruido.	No, mucha gente, mucho ruido.	0a3903d944054963
+25	1	narr	narr1	ko	True	1.0	2.18	2.46	plain	11	1	루이도는 소음이라는 뜻이었다.	루이도는 소음이라는 뜻이었다.	51117d0262827575
+25	2	narr	narr1	ko	True	1.0	12.13	13.38	plain	7	1	그는 그렇게 말하고 다시 사다리를 올라갔다. 축제를 싫어하는 사람이 해마다 조명을 단다. 할머니들이 깔깔 웃었다. 이 동네에서는 다 아는 농담인 모양이었다.	그는 그렇게 말하고 다시 사다리를 올라갔다. 축제를 싫어하는 사람이 해마다 조명을 단다. 할머니들이 깔깔 웃었다. 이 동네에서는 다 아는 농담인 모양이었다.	e17ef515ecb3928e
+26	1	narr	narr1	ko	True	1.0	13.31	14.77	plain	7	1	목요일 밤에도 나는 탁자에 앉았다. 손에는 파란 페인트가 묻었고, 손바닥에 볼펜으로 쓴 글씨는 지워졌다. 하지만 손바닥에 쓴 글씨를 보지 않고도, 단어들을 말할 수 있었다.	목요일 밤에도 나는 탁자에 앉았다. 손에는 파란 페인트가 묻었고 손바닥에 볼펜으로 쓴 글씨는 지워졌다. 하지만 손바닥에 쓴 글씨를 보지 않고도 단어들을 말할 수 있었다.	4c521ded75666bf0
+26	2	narr	yunha	es	True	1.0	4.81	2.57	plain	7	1	rojo, azul, amarillo, verde, blanco.	Rojo, azul, amarillo, verde, blanco.	a0188fd28fb15be4
+26	3	narr	narr1	ko	True	0.986	6.65	6.92	plain	7	1	빨강, 파랑, 노랑, 초록, 하양. 할머니들이 색깔을 물을 때마다 나는 대답했다.	빨강, 파랑, 노랑, 초록, 하향. 할머니들이 색깔을 물을 때마다 나는 대답했다.	cda9fb5622e13d28
+27	1	senyora	senyora	es	True	1.0	0.91	0.57	carrier	23	3	¿Y este?	y este.	8f732b31e72cebbb
+28	1	narr	yunha	es	True	1.0	1.03	0.5	carrier	7	1	y este.	Y este.	f53db003bebac719
+28	2	narr	narr1	ko	True	1.0	2.52	2.92	plain	7	1	그럼 이건?’ 하고 묻는 말이었다.	그럼 이건 하고 묻는 말이었다.	6bc9f0a60640a7ca
+29	1	yunha	yunha	es	True	1.0	2.93	1.64	plain	7	1	Rojo. Y este… amarillo.	rojo y este amarillo.	9319a6aaeca5e903
+30	1	senyora	senyora	es	True	1.0	1.11	0.71	plain	7	1	¡Perfecto!	Perfecto.	d4b89c386b3a954f
+31	1	narr	narr1	ko	True	0.997	34.55	34.77	plain	11	2	발레는 카페 일을 마치고 밤늦게 와서 문어 다리에 눈알을 붙였다. 커다란 눈알이 제각각 다른 방향을 보고 있었다. 몬세가 혀를 찼고, 발레는 그게 예술이라고 했다. 목요일 밤, 나는 가방에서 편지 한 통을 꺼내 마르크에게 내밀었다. 그는 페인트 묻은 손을 바지에 닦고, 조심스럽게 봉투를 받았다. 가로등 아래에서 그는 첫 줄을 읽고, 마지막 줄의 이니셜 엠을 오랫동안 보았다. 그리고 편지를 다시 접었다.	발레는 카페 일을 마치고 밤늦게 와서 문어다리에 눈알을 붙였다. 커다란 눈알이 제각각 다른 방향을 보고 있었다. 몬세가 혀를 찾고 발레는 그게 예술이라고 했다. 목요일 밤 나는 가방에서 편지 한 통을 꺼내 마르크에게 내밀었다. 그는 페인트 묻은 손을 바지에 닦고 조심스럽게 봉투를 받았다. 가로등 아래에서 그는 첫 줄을 읽고 마지막 줄의 이니셜 엠을 오랫동안 보았다 그리고 편지를 다시 접었다	6aebb96acdc0e6b2
+32	1	marc	marc	es	True	1.0	2.61	1.79	plain	7	1	Es la letra de mi abuelo.	Es la letra de mi abuelo.	4a2e539406f89855
+33	1	narr	narr1	ko	True	0.981	9.79	9.23	plain	7	1	레뜨라는 글씨라는 말이었다. 시장에서 몬세의 종이를 보고 그가 했던 말. 이번에는 그의 할아버지의 글씨였다.	레트라는 글씨라는 말이었다. 시장에서 문세의 종이를 보고 그가 했던 말. 이번에는 그의 할아버지의 글씨였다.	efa4fe9daba28f7b
+34	1	yunha	yunha	es	True	0.857	2.51	0.57	plain	11	1	¿Seguro?	¿Seguro? En	433782a9269bc447
+35	1	marc	marc	es	True	0.98	4.29	2.36	plain	7	1	Seguro. Esta «Em»… siempre igual.	¿Seguro? Esta M, siempre igual.	00d71d108d03f249
+36	1	narr	narr1	ko	True	0.993	27.7	27.54	plain	7	1	확실하다고 했다. 편지에 적힌 이니셜 엠은 언제나 똑같다고 했다. 그는 봉투를 돌려주었다. 더 읽고 싶은 얼굴이었다. 하지만 묻지 않았다. 읽어 달라고 하면 그는 읽어 줄 것이다. 몬세도 그럴 것이다. 하지만 그러면 할머니의 편지는 남이 들려준 이야기가 된다. 나는 내 눈으로 읽고 싶었다. 느려도. 그래서 내가 말했다.	확실하다고 했다. 편지에 적힌 이니셜 M은 언제나 똑같다고 했다. 그는 봉투를 돌려주었다. 더 읽고 싶은 얼굴이었다. 하지만 묻지 않았다. 읽어달라고 하면 그는 읽어줄 것이다. 몬세도 그럴 것이다. 하지만 그러면 할머니의 편지는 남이 들려준 이야기가 된다. 나는 내 눈으로 읽고 싶었다. 느려도. 그래서 내가 말했다.	7f25f4c07923ae87
+37	1	yunha	yunha	es	True	1.0	1.08	0.86	carrier	7	3	Poco a poco.	poco a poco.	0780dadbfa33af55
+38	1	narr	narr1	ko	True	1.0	11.64	11.23	plain	7	1	마르크가 고개를 갸웃했다. 그러다 무슨 뜻인지 알아들었는지, 아주 조금 고개를 끄덕였다. 몬세의 말이라는 것도 알아들은 것 같았다.	마르크가 고개를 갸웃했다. 그러다 무슨 뜻인지 알아들었는지 아주 조금 고개를 끄덕였다. 몬세의 말이라는 것도 알아들은 것 같았다.	3df25be4b8be5a8a
+39	1	narr	narr1	ko	True	0.987	38.1	38.0	plain	7	1	금요일 밤, 우리 까예의 이웃들은 잠을 자지 않았다. 내일 아침이면 거리가 공개된다. 밤늦도록 사다리를 오르내리며 물고기와 문어를 매달았다. 자정이 가까워졌을 때, 마지막 물고기가 걸렸다. 이웃들이 하나둘 길 한가운데로 모였다. 다들 위를 올려다보았다. 불을 켜기 전이라 아직 깜깜했다. 딱 한 번, 시험 삼아 불을 켜 보기로 했다. 누군가 카운트다운을 외치기 시작했다. 카탈루냐어였다. 나는 숫자만 알아들었다. 그건 스페인어와 거의 같았다.	금요일 밤 우리 까예의 이웃들은 잠을 자지 않았다. 내일 아침이면 거리가 공개된다. 밤늦도록 사다리를 오르내리며 물고기와 문어를 매달았다. 자정이 가까워졌을 때 마지막 물고기가 걸렸다. 이웃들이 하나둘 길을 한가운데로 모였다. 다들 위를 올라다 보았다. 불을 켜기 전이라 아직 깜깜했다. 딱 한 번 시험삼아 불을 켜보기로 했다. 누군가 카운트다운을 외치기 시작했다. 카탈루니아였다. 나는 숫자만 알아들었다. 그건 스페인어와 거의 같았다.	7c86d6dd96a48c14
+40	1	vecinos	montse	es	False	0.889	0.75	0.36	carrier	7	1	Cinc!	5	2271d58a8a96d410
+40	1	vecinos	jaume	es	False	0.5	0.67	0.36	carrier	7	1	Cinc!	Sink.	5e47783ecc47bf8a
+40	1	vecinos	pau	es	False	0.5	0.67	0.36	carrier	11	2	Cinc!	FING	3717ae9e862ff13a
+40	1	vecinos	senyora	es	False	0.5	0.55	0.36	carrier	7	1	Cinc!	Sink.	43084d132cb35205
+40	2	vecinos	montse	es	False	0.667	0.72	0.5	carrier	7	1	Quatre!	Cuatro.	422d4ed5bcb990e6
+40	2	vecinos	jaume	es	False	0.833	2.35	0.5	plain	11	5	Quatre!	Cuatre.	70acc60c73b8a1a5
+40	2	vecinos	pau	es	False	0.667	0.79	0.5	carrier	7	1	Quatre!	¿Cuatro?	947d9453ea9460ce
+40	2	vecinos	senyora	es	False	0.667	0.6	0.5	carrier	7	1	Quatre!	4	4b18541e6e7d8c2e
+40	3	vecinos	montse	es	True	1.0	0.64	0.36	carrier	7	1	Tres!	tres	b5284234221a4f8a
+40	3	vecinos	jaume	es	True	1.0	0.58	0.36	carrier	7	1	Tres!	3.	a5bb8b829ce9fc74
+40	3	vecinos	pau	es	True	1.0	0.71	0.36	carrier	7	1	Tres!	3.	5df74c3a6bbc0a05
+40	3	vecinos	senyora	es	True	1.0	0.78	0.36	carrier	7	1	Tres!	3.	8526f29599f73e91
+40	4	vecinos	montse	es	True	1.0	1.05	0.29	carrier	7	1	Dos!	Dos	38d35c688ed015fa
+40	4	vecinos	jaume	es	True	1.0	0.8	0.29	carrier	7	1	Dos!	DOS	2d71233f4727a639
+40	4	vecinos	pau	es	True	1.0	0.68	0.29	carrier	11	2	Dos!	Dos.	76a7543814e686e4
+40	4	vecinos	senyora	es	True	1.0	0.56	0.29	carrier	7	1	Dos!	2.	73133005055065c8
+40	5	vecinos	montse	es	True	1.0	0.97	0.14	plain	23	6	U!	u	2b0967e2e26ecab9
+40	5	vecinos	jaume	es	False	0.0	0.51	0.14	carrier	23	3	U!	o	608e34067723a55f
+40	5	vecinos	pau	es	False	0.222	1.43	0.14	plain	37	7	U!	¡Uuuh! ¡Ha ha!	526703f5d6ed8094
+40	5	vecinos	senyora	es	False	1.0	1.1	0.14	plain	7	4	U!	u	e6ea8c27ed4cdb2d
+41	1	narr	narr1	ko	True	0.988	23.54	25.23	carrier	7	3	불이 켜졌다. 머리 위가 온통 바다가 되었다. 페트병 물고기 수백 마리가 파랗게 빛났다. 골판지 문어가 가로등에 매달려 다리를 늘어뜨렸고, 그 끝에서 발레의 사팔눈 눈알들이 제멋대로 반짝였다. 해파리 모양의 우산 사이로 거품 같은 작은 전구들이 흘렀다. 사람들이 소리를 질렀다. 박수가 터졌다.	불이 켜졌다. 머리 위가 온통 바다가 되었다. 페트병 물고기 수백 마리가 파랗게 빛났다. 골판진 문어가 가로등에 매달려 다리를 늘어뜨렸고 그 끝에서 발레의 사팔룬 눈알들이 제멋대로 반짝였다. 해파리 모양의 우산 사이로 거품 같은 작은 전구들이 흘렀다. 사람들이 소리를 질렀다. 박수가 터졌다.	e9dfdb056f69dad0
+42	1	vale	vale	es	True	1.0	1.64	1.57	plain	11	1	¡Qué lindo! ¡Re lindo!	¡Qué lindo! ¡Re lindo!	69c08c51fcff5669
+43	1	narr	yunha	es	True	1.0	0.72	0.71	plain	7	1	qué lindo.	¡Qué lindo!	50675d78926fe088
+43	2	narr	narr1	ko	True	1.0	1.85	2.0	plain	7	1	정말 예쁘다는 뜻이었다.	정말 예쁘다는 뜻이었다.	2977c84d683b6195
+43	3	narr	yunha	es	True	0.933	0.92	0.64	carrier	7	1	re lindo.	Drelindo.	be4e4865d02689a5
+43	4	narr	narr1	ko	True	0.967	2.25	2.77	plain	7	1	아주, 완전히 예쁘다는 뜻이었다.	아주 완전히 예쁘단 뜻이었다.	dbf5a614e34a32f4
+44	1	yunha	yunha	es	True	1.0	1.95	1.93	carrier	11	4	¡Me gusta! ¡Me gusta mucho!	Me gusta, me gusta mucho.	523d1603932430d0
+45	1	narr	yunha	es	True	1.0	1.19	1.07	plain	7	1	me gusta mucho.	Me gusta mucho.	179046385f48d831
+45	2	narr	narr1	ko	True	1.0	1.79	1.85	plain	7	1	아주 좋다는 뜻이었다.	아주 좋다는 뜻이었다.	b14423805536bffc
+45	3	narr	narr1	ko	True	0.985	21.31	21.08	plain	7	1	나는 내가 오린 파란 물고기를 찾았다. 꼬리가 삐뚤어진 물고기 한 마리가 문어 다리 옆에서 빛나고 있었다. 내 물고기였다. 옆을 보니 마르크가 서 있었다. 사다리에서 내려와 처음으로 자기가 단 불을 올려다보고 있었다. 나는 그 물고기를 가리켰다.	나는 내가 우린 파란 물고기를 찾았다. 꼬리가 삐뚤어진 물고기 한 마리가 모너다리 옆에서 빛나고 있었다. 내 물고기였다. 옆을 보니 마르크가 서 있었다. 사다리에서 내려와 처음으로 자기가 단 불을 올려다보고 있었다. 나는 그 물고기를 가리켰다.	ea358c7ad012c5f0
+46	1	yunha	yunha	es	True	1.0	1.39	0.93	plain	11	2	Mira. Mi pez.	Mira mi pez.	5a17ae5f85f0ab8a
+47	1	narr	narr1	ko	True	1.0	16.48	18.15	plain	7	1	마르크가 삐뚤어진 꼬리를 보았다. 그리고 웃었다. 처음이었다. 시장에서도, 공방에서도, 사다리 위에서도 한 번도 웃지 않던 사람이 웃었다. 소리는 나지 않았다. 입꼬리만 조금 올라갔다. 하지만 분명히 웃음이었다.	마르크가 삐뚤어진 꼬리를 보았다. 그리고 웃었다. 처음이었다. 시장에서도 공방에서도 사다리 위에서도 한 번도 웃지 않던 사람이 웃었다. 소리는 나지 않았다. 입꼬리만 조금 올라갔다. 하지만 분명히 웃음이었다.	e9e7082e8fc1afb1
+48	1	marc	marc	es	True	1.0	2.3	1.57	plain	7	1	Es feo. Pero me gusta.	Es feo, pero me gusta.	30f4933ebf915e8b
+49	1	narr	yunha	es	True	1.0	0.7	0.29	plain	23	6	feo.	Feo.	3aac17d994ab345c
+49	2	narr	narr1	ko	True	1.0	1.62	1.69	plain	7	1	못생겼다는 뜻이었다.	못생겼다는 뜻이었다.	9f221488df576497
+49	3	narr	narr1	ko	True	1.0	5.55	4.62	plain	7	1	나는 화를 내야 할지 웃어야 할지 몰라서 그냥 웃었다.	나는 화를 내야 할지 웃어야 할지 몰라서 그냥 웃었다.	fb181fb9e1679881
+50	1	narr	narr1	ko	True	0.984	16.46	17.23	plain	7	1	새벽 한 시가 넘어 하숙집에 돌아왔을 때, 몬세는 부엌 식탁에 혼자 앉아 있었다. 축제 소리가 창문 너머로 아직 들려왔다. 나는 몬세 맞은편에 앉아 편지 봉투들을 꺼냈다. 몬세에게도 보여 주고 싶었다.	새벽 1시가 넘어 하숙집에 돌아왔을 때 문세는 부엌 식탁에 혼자 앉아 있었다. 축제 소리가 창문 너머로 아직 들려왔다. 나는 문세 맞은편에 앉아 편지 봉투들을 꺼냈다. 문세에게도 보여주고 싶었다.	1c67647affe9f1d2
+51	1	yunha	yunha	es	True	0.984	4.35	2.93	plain	7	1	Montse. Las cartas de Martí. Once cartas.	Monse, las cartas de Martí. Once cartas.	7a204b79c3dcd5e7
+52	1	narr	narr1	ko	True	1.0	12.54	12.92	plain	7	1	몬세가 봉투 더미를 보았다. 그리고 내 손가락을 보았다. 나는 열 손가락을 다 펴 보였다가, 주먹을 쥐고 손가락 하나를 다시 펴 보였다. 열하고 하나.	몬세가 봉투 더미를 보았다. 그리고 내 손가락을 보았다. 나는 열 손가락을 다 펴보였다가 주먹을 쥐고 손가락 하나를 다시 펴보였다. 열하고 하나.	d75139d567e4e934
+53	1	montse	montse	es	True	1.0	0.81	0.43	carrier	7	1	¿Once?	Once.	6ebb993ba892116b
+54	1	yunha	yunha	es	True	1.0	1.75	0.64	plain	7	4	Sí. Once.	Sí, once.	c4794452a13b7267
+55	1	narr	narr1	ko	True	1.0	10.73	12.31	plain	7	1	몬세의 얼굴에서 핏기가 가셨다. 그녀는 봉투에 손을 대지 않았다. 대신 자리에서 일어나 물 한 잔을 따라 마셨다. 그리고 등을 돌린 채 말했다.	몬세의 얼굴에서 핏기가 가셨다. 그녀는 봉투에 손을 대지 않았다. 대신 자리에서 일어나 물 한 잔을 따라 마셨다. 그리고 등을 돌린 채 말했다.	fea44bdd734ccfd9
+56	1	montse	montse	es	True	1.0	2.13	1.79	plain	7	1	Es tarde, nena. A dormir.	Estar de nena a dormir.	510237da7de33721
+57	1	narr	narr1	ko	True	0.966	12.3	10.77	plain	7	1	몬세는 방으로 들어갔다. 나는 부엌에 혼자 남아 봉투 열한 개를 세고, 또 세었다. 열한 통. 몬세는 왜 그 숫자에 놀랐을까.	몬센은 방으로 들어갔다. 나는 부엌에 혼자 남아 봉투 열한 개를 세고 또 세웠다. 열한 통. 몬센은 왜 그 숫자에 놀랐을까.	d429a9e11c63fb91
+57	2	narr	narr1	ko	True	1.0	7.4	7.69	plain	7	1	나는 이번 주에 있었던 일을 일기로 썼다. 이번에는 내가 배운 스페인어로 써 보려고 했다.	나는 이번 주에 있었던 일을 일기로 썼다. 이번에는 내가 배운 스페인어로 써보려고 했다.	43d4d28c78558e20
+58	1	narr	yunha	es	True	1.0	0.79	0.57	carrier	11	2	viernes.	Viernes.	9ebd0d2f5f50c114
+59	1	narr	narr1	ko	True	1.0	0.78	0.62	plain	7	1	금요일.	금요일.	c22f720be63bfff0
+60	1	narr	yunha	es	True	1.0	2.47	1.93	plain	11	2	La fiesta… ¡me gusta mucho!	La fiesta me gusta mucho.	2c0e1cda17cb9b09
+61	1	narr	narr1	ko	True	1.0	2.42	1.54	plain	7	1	축제, 아주 좋다.	축제 아주 좋다.	1e6ef8d0e64f4805
+62	1	narr	yunha	es	True	1.0	2.65	1.43	plain	7	1	Mi pez… azul, y feo.	Mi pez, azul y feo.	ea38c8fdf01eab65
+63	1	narr	narr1	ko	True	1.0	3.5	2.62	plain	7	1	내 물고기는 파랗고, 못생겼다.	내 물고기는 파랗고 못생겼다.	999df742258f5cb8
+64	1	narr	yunha	es	True	1.0	4.02	2.93	plain	7	1	Marc… no le gusta la fiesta. Pero sonríe.	Marc no le gusta la fiesta, pero sonríe.	62976f9ddd5ad9cf
+65	1	narr	narr1	ko	True	1.0	4.46	4.15	plain	7	1	마르크는 축제를 좋아하지 않는다. 그래도 웃는다.	마르크는 축제를 좋아하지 않는다. 그래도 웃는다.	59ba4eaa16b81bb2
+66	1	narr	yunha	es	True	0.947	1.83	1.0	plain	11	1	Montse. ¿Once?	Monse, once.	b2d6d6f4f1c389ad
+67	1	narr	narr1	ko	True	0.966	3.23	2.92	plain	7	1	몬세는 ‘열한 통?’ 하고 물었다.	문세는 열한 통 하고 물었다.	297d4f031d8e23ef

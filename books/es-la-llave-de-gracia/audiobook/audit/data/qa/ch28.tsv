@@ -1,0 +1,115 @@
+seg	piece	who	voice	lang	pass	score	sec	expect	mode	seed	tries	text	heard	key
+1	1	narr	narr1	ko	True	1.0	0.9	0.77	plain	7	1	이십팔장.	28장	d4687f2385f9824f
+1	2	narr	yunha	es	True	1.0	1.15	1.14	plain	11	2	Las tres y diez.	las 3 y 10.	6371843df5f3ac63
+2	1	narr	narr1	ko	True	1.0	4.02	3.85	plain	7	1	십일월 십일일은 춥고 파란 아침으로 시작했다.	11월 11일은 춥고 파란 아침으로 시작했다.	e91d6ff008d46955
+2	2	narr	yunha	es	True	1.0	2.51	3.0	plain	7	1	El once de noviembre amaneció frío y azul.	El 11 de noviembre amaneció frío y azul.	ac8eb963251ffe82
+2	3	narr	narr1	ko	True	1.0	9.44	9.38	plain	7	1	몬세는 요리를 하려고 여섯 시에 일어났다. 내가 부엌에 들어갔을 때는 벌써 양파와 포도주와 버섯 냄새가 났다.	몬세는 요리를 하려고 6시에 일어났다. 내가 부엌에 들어갔을 때는 벌써 양파와 포도주와 버섯 냄새가 났다.	e84c47d25eb2c9d1
+3	1	montse	montse	es	True	0.996	12.53	11.57	plain	7	1	Fricandó. Ternera con setas. Era el plato preferido de mi hermano. Cada año, el día de Sant Martí, se lo hacía. Desde que murió, no lo he vuelto a hacer. Hoy, sí.	Fricando. Ternera con setas. Era el plato preferido de mi hermano. Cada año el día de San Martí se lo hacía. Desde que murió no lo he vuelto a hacer. Hoy sí.	a3a03f5daf44c2d0
+4	1	narr	narr1	ko	True	1.0	12.4	11.54	plain	7	1	몬세는 돌아보지도 않고 말했다. 그러고는 나에게 앞치마를 둘러 주고 칼을 건넸다. 나는 양파를 썰다가 울었다. 양파 때문만은 아니었다.	몬세는 돌아보지도 않고 말했다. 그러고는 나에게 앞치마를 둘러주고 칼을 건넸다. 나는 양파를 썰다가 울었다. 양파 때문만은 아니었다.	260558783088a123
+4	2	narr	yunha	es	True	1.0	2.17	2.43	plain	37	7	Lloré, y no solo por las cebollas.	Lloré, y no solo por las cebollas.	c0a6a74f6959549f
+4	3	narr	narr1	ko	True	1.0	5.9	6.46	plain	7	1	열두 시에 발레가 고양이 잠옷을 입고, 신문지로 싼 꾸러미를 들고 내려왔다.	12시에 발레가 고양이 잠옷을 입고 신문지로 싼 꾸러미를 들고 내려왔다.	e8fe21949b6fdddc
+5	1	vale	vale	es	False	0.988	9.13	7.57	plain	7	1	Alfajores. De una tienda argentina de Sant Antoni. Si en Argentina hay un santo, hay alfajores. Es la ley.	Alfajores. De una tienda argentina de San Antonio, si en Argentina hay un santo, hay alfajores. Es la ley.	b753c59d5c221817
+6	1	montse	montse	es	True	1.0	2.83	1.93	plain	11	2	Sant Martí no es argentino.	Sant Martí no es argentino.	5eb5aa937bcc2998
+7	1	vale	vale	es	True	0.951	4.51	3.79	plain	7	1	Che, Montse, todos los santos son un poco argentinos.	Ye, Monse, todos los santos son un poco argentinos.	5eebca3038ec0117
+8	1	narr	narr1	ko	True	1.0	1.96	1.85	plain	7	1	조안은 털조끼를 입고,	조안은 털조끼를 입고	58aa64c92d877ce0
+8	2	narr	yunha	es	True	1.0	0.99	0.79	plain	37	7	un paraguas	Un paraguas.	e8cc3cbb84bb9d92
+8	3	narr	narr1	ko	True	1.0	9.91	9.38	plain	7	1	와 비닐봉지를 들고 한 시 기차로 시체스에서 왔다. 우산. 비는 오지 않았지만 조안은 늘 우산을 들고 다녔다.	와 비닐봉지를 들고 한시 기차로 시체스에서 왔다. 우산 비는 오지 않았지만 조안은 늘 우산을 들고 다녔다.	d51b890882cce9af
+8	4	narr	yunha	es	False	1.0	2.47	2.14	plain	7	1	Joan siempre llevaba paraguas.	Joan siempre llevaba paraguas.	730229f7f858b236
+8	5	narr	narr1	ko	True	1.0	8.75	9.08	plain	7	1	마르크가 베스파로 역에 마중을 나갔다. 조안은 비뚤어진 헬멧을 쓴 채 아이처럼 웃으며 오토바이에서 내렸다.	마르크가 베스파로 역에 마중을 나갔다. 조안은 비뚤어진 헬멧을 쓴 채 아이처럼 웃으며 오토바이에서 내렸다.	77ceaab3a5d0f727
+9	1	joan	joan	es	True	0.976	4.56	4.43	plain	7	1	Mare de Déu! ¡A mi edad! ¡En moto! Si me ve mi mujer, me mata.	Mare de Deo, a mi edad, en moto, si me ve mi mujer, me mata.	7393a9ec6bfb467a
+10	1	marc	marc	es	True	1.0	3.58	2.57	plain	7	1	Su mujer murió hace seis años, Joan.	Su mujer murió hace seis años, Joan.	d2ec250209456cac
+11	1	joan	joan	es	True	1.0	4.03	3.0	plain	7	1	Por eso. Si me ve desde el cielo, me mata.	Por eso, si me ve desde el cielo, me mata.	b8914b92e4679fdc
+12	1	narr	narr1	ko	True	1.0	12.76	12.31	plain	7	1	우리 다섯은 몬세의 부엌, 작은 식탁에 바짝 붙어 앉아 점심을 먹었다. 프리칸도가 너무 맛있어서 아무도 말을 하지 않았다. 조안이 잔을 들었다.	우리 다섯은 몬세의 부엌, 작은 식탁에 바짝 붙어 앉아 점심을 먹었다. 프리칸도가 너무 맛있어서 아무도 말을 하지 않았다. 조안이 잔을 들었다.	2432f1f42863915e
+13	1	joan	joan	es	True	1.0	12.27	8.29	plain	7	1	Por Martí. Que hoy es su santo y no ha venido a comer. Típico de él. Siempre llegaba tarde a todo, menos al trabajo.	Por Martí, que hoy es su santo y no ha venido a comer. Típico de él. Siempre llegaba tarde a todo, menos al trabajo.	704267730267cb40
+14	1	todos	vale	es	True	1.0	1.2	0.71	plain	7	1	Por Martí.	Por Martí.	b427743d5c6a985a
+14	1	todos	pau	es	True	1.0	1.05	0.71	plain	7	1	Por Martí.	Por Martí.	b4f76579c51cb0f3
+14	1	todos	sofia	es	True	1.0	0.99	0.71	plain	23	5	Por Martí.	Por Martí.	409048d4686292f9
+14	1	todos	luca	es	True	1.0	1.25	0.71	plain	7	1	Por Martí.	Por Martí.	f17dbbfa200a641c
+15	1	narr	narr1	ko	True	1.0	6.55	6.15	plain	7	1	몬세는 울지 않았다. 그래도 잔을 식탁에 내려놓기까지 아주 오래 걸렸다.	몬세는 울지 않았다. 그래도 잔을 식탁에 내려놓기까지 아주 오래 걸렸다.	afd4e65a95fcce6a
+16	1	narr	narr1	ko	True	1.0	4.95	4.46	plain	7	1	세 시 십오 분 전, 우리는 공방 지하실로 내려갔다.	3시 15분 전 우리는 공방 지하실로 내려갔다.	9c14390846fbfb4d
+16	2	narr	yunha	es	True	1.0	2.83	3.07	plain	7	1	A las tres menos cuarto, bajamos al sótano.	A las tres menos cuarto bajamos al sótano.	6e4de31605612c66
+16	3	narr	narr1	ko	True	0.989	32.42	32.92	plain	7	1	지하실의 좁은 계단을 하나씩 줄지어. 손전등을 든 마르크가 앞에, 그다음 벽을 짚고 천천히 내려오는 조안, 그다음 몬세, 그다음 발레, 그리고 맨 뒤에 손에 열쇠를 쥔 나. 마르크가 전구와 작업대의 등을 켰다. 시계는 벽에 기대어 높고 어둡게, 새겨진 꽃들을 달고 우리를 기다리고 있었다. 유리 뒤에는 조안의 진자가 가만히 있었다. 바늘은 열두 시. 그리고 하얀 시계판에 금빛 글씨.	지하실에 좁은 계단을 하나씩 줄지어 손전등을 든 마르크가 앞에 그 다음 벽을 짚고 천천히 내려오는 조안, 그 다음 몬세, 그 다음 발레, 그리고 맨 뒤에 손에 열쇠를 줬나. 마르크가 전구와 작업대에 등을 켰다. 시계는 벽에 기대어 높고 어둡게 새겨진 꽃들을 달고 우리를 기다리고 있었다. 유리 뒤에는 조안의 진자가 가만히 있었다. 바늘은 12시 그리고 하얀 시계판에 금빛 글씨	9d31f2186e5b80c8
+16	4	narr	yunha	es	True	0.973	8.04	7.21	plain	7	1	En la esfera blanca, en letras doradas: «Para Ese. — Eme. — Barcelona, mil novecientos setenta y ocho	En la esfera blanca. En letras doradas. Para SM. Barcelona. 1978.	4504c538a81dbbfa
+16	5	narr	narr1	ko	True	0.967	5.74	5.23	plain	7	1	조안이 다가가 친구의 얼굴을 만지듯 두 손으로 나무를 쓸었다.	조안이 다가가 친구의 얼굴을 만지듯 조손으로 나무를 쓸었다.	5655ec3d2df01205
+17	1	joan	joan	es	True	0.875	3.08	1.71	plain	7	1	Hola, vell. Hola, viejo.	Hola, Bel. Hola, viejo.	2806e2caf88d7428
+18	1	narr	narr1	ko	True	0.985	6.64	6.15	plain	7	1	카탈루냐어로, 그리고 스페인어로, 아주 작게. 그러고는 나를 돌아보았다.	카탈루냐여로 그리고 스페인어로 아주 작게. 그러고는 나를 돌아보았다.	d3e9b7edd9ae9d2a
+19	1	joan	joan	es	True	1.0	3.76	3.36	plain	7	1	¿Sabes por qué estaba parado a las tres y diez?	¿Sabes por qué estaba parado a las 3 y 10?	daef23adeea6bbad
+20	1	narr	narr1	ko	True	0.992	12.66	11.23	plain	7	1	나는 고개를 저었다. 마르크도 몰랐다. 몬세는 알았다. 얼굴에서 보였다. 몬세도 그날 마지막 순간까지 할머니와 함께 부두에 있었다.	나는 고개를 저었다. 마르크도 몰랐다. 몬세는 알았다. 얼굴에서 보였다. 몬세도 그날 마지막 순간까지 할머니와 함께 부도에 있었다.	187920a4a19001db
+21	1	joan	joan	es	True	0.997	35.05	28.43	plain	11	2	El barco de tu abuela salió del puerto un domingo de noviembre. A las tres y diez de la tarde. Martí estaba en el muelle. Yo estaba con él. No dijo adiós con la mano. No dijo nada. Cuando el barco desapareció, volvimos al taller. Él abrió el reloj, movió las agujas hasta las tres y diez, la hora del barco, y paró el péndulo con un dedo. Y dijo: «Fins que torni». Hasta que vuelva. Y así se quedó.	El barco de tu abuela salió del puerto un domingo de noviembre, a las tres y diez de la tarde. Martí estaba en el muelle. Yo estaba con él. No dijo a Dios con la mano. No dijo nada. Cuando el barco desapareció, volvimos al taller. Él abrió el reloj, movió las agujas hasta las tres y diez, la hora del barco, y paró el péndulo con un dedo. Y dijo, Fins, que torne, hasta que vuelva. Y así se quedó.	0223a8f318a8534c
+22	1	narr	narr1	ko	True	1.0	8.34	8.31	plain	7	1	십일월 십이일이었다. 내일이었다. 아무도 말하지 않았다. 위쪽 거리로 오토바이 한 대가 지나갔다.	11월 12일이었다. 내일이었다. 아무도 말하지 않았다. 위쪽 거리로 오토바이 한 대가 지나갔다.	da764781753df1a1
+23	1	yunha	yunha	es	True	1.0	1.88	1.43	carrier	7	3	Pero ella no volvió.	Pero ella no volvió.	9c60e532b5242051
+24	1	joan	joan	es	True	1.0	2.57	1.64	plain	11	2	No. Pero has vuelto tú.	No, pero has vuelto tú.	083535b54e5dbe19
+25	1	narr	narr1	ko	True	1.0	4.9	4.62	plain	7	1	마르크가 시계에 다가가 유리문과 시계판 유리를 열었다.	마르크가 시계에 다가가 유리문과 시계판 유리를 열었다	19d59abb723da47e
+26	1	marc	marc	es	True	1.0	24.95	19.07	plain	7	1	Tiene una cosa más. Una cosa que no os he dicho. Tiene música. Tiene un segundo agujero, aquí, cerca del ocho, escondido entre las flores pintadas. Lo encontré en octubre. Le di cuerda y la oí una vez. Solo una vez. Después la dejé sin cuerda. No quería oírla sin ti.	Tiene una cosa más, una cosa que no os he dicho. Tiene música. Tiene un segundo agujero, aquí, cerca del ocho, escondido entre las flores pintadas. Lo encontré en octubre. Le di cuerda y la oí una vez, solo una vez. Después la dejé sin cuerda. No quería oírla sin ti.	8abef963a0744e5d
+27	1	yunha	yunha	es	True	1.0	1.01	0.57	carrier	7	1	¿Música?	Música	2825b3c6ac7232cc
+28	1	marc	marc	es	True	1.0	15.35	10.86	plain	7	1	Cada hora. Unos martillos pequeños y esas varillas de metal del fondo. Mi abuelo los hizo a mano. No es la música de los relojes normales. No sé qué es.	Cada hora. Unos martillos pequeños y esas varillas de metal del fondo. Mi abuelo los hizo a mano. No es la música de los relojes normales. No sé qué es.	301b0043825855b6
+29	1	narr	narr1	ko	True	1.0	9.16	10.0	plain	7	1	하프 줄 같던 그 쇠막대들. 처음 시계를 본 날 우리가 묻지 않았던 것. 조안이 나이만큼 깊은 주름을 지으며 웃었다.	하프줄 같던 그 쇠막대들. 처음 시계를 본 날 우리가 묻지 않았던 것. 조안이 나이만큼 깊은 주름을 지으며 웃었다.	4b5d4e3ca1581f48
+30	1	joan	joan	es	True	1.0	25.79	22.29	plain	11	2	Yo sí lo sé. Le ayudé con los martillos. Tardamos tres meses. Martí no sabía música. Solo sabía una canción, y no sabía cómo se llamaba. La había oído una noche de julio, en un banco de hospital. La silbaba en el taller todo el día. Yo le decía: «Martí, esa canción me va a volver loco». Y él la seguía silbando.	Yo sí lo sé. Le ayudé con los martillos. Tardamos tres meses. Martí no sabía música. Solo sabía una canción y no sabía cómo se llamaba. La había oído una noche de julio, en un banco de hospital. La silbaba en el taller, todo el día. Yo le decía, Martí, esa canción me va a volver loco. Y él la seguía silbando.	530a08614331a8be
+31	1	narr	narr1	ko	True	0.984	8.19	5.85	plain	7	1	칠월의 밤, 병원 벤치. 손이 떨렸다. 몬세가 내 등에 손을 얹었다.	7월의 밤 병원 벤치 손이 떨렸다. 문세가 내 등에 손을 얹었다.	b2c7ec41d97bfe62
+32	1	montse	montse	es	True	1.0	2.1	1.79	plain	7	1	Venga, nena. Dale cuerda.	Venga, nena, dale cuerda.	0990675831027626
+33	1	narr	narr1	ko	True	0.99	8.68	9.69	plain	7	1	마르크가 바늘을 천천히 세 시 일 분 전으로 옮겼다. 음악 태엽이 감기지 않아서 시계는 아무 소리도 내지 않았다.	마르크가 바늘을 천천히 세 시일 본전으로 옮겼다. 음악 태엽이 감기지 않아서 시계는 아무 소리도 내지 않았다.	c1c071e106bd4f30
+34	1	narr	yunha	es	True	1.0	2.23	2.43	plain	7	1	Metí la yave en el primer agujero.	Metí la llave en el primer agujero.	f9c4a9013146bf0e
+34	2	narr	narr1	ko	True	0.99	13.15	10.0	plain	7	1	첫 번째 구멍에 열쇠를 넣었다. 언제나처럼 꼭 맞게 들어갔다. 돌렸다. 한 바퀴. 두 바퀴. 세 바퀴. 일곱. 여덟.	첫 번째 구멍에 열쇠를 넣었다. 언제나처럼 꼭 막게 들어갔다. 돌렸다. 한 바퀴, 두 바퀴, 세 바퀴, 일곱, 여덟.	47a04ba82419be1e
+34	3	narr	yunha	es	True	1.0	1.85	2.21	plain	7	1	Después, en el segundo agujero.	Después en el segundo agujero.	3c12e02f851e42d3
+34	4	narr	narr1	ko	True	1.0	3.06	2.46	plain	7	1	같은 열쇠로. 여덟 바퀴 더.	같은 열쇠로 여덟 바퀴 더	006c039e90d04e39
+34	5	narr	yunha	es	True	1.0	1.59	1.57	plain	11	2	Sentí la cuerda llena.	Sentí la cuerda llena.	104828cda2a0667f
+34	6	narr	narr1	ko	True	1.0	14.8	15.54	plain	7	1	태엽이 꽉 차는 게 느껴졌다. 노래하기 전에 깊이 숨을 들이쉬는 가슴처럼. 마르크가 손가락으로 진자를 건드렸다. 할아버지와 같은 몸짓이었다. 다만 거꾸로. 진자가 움직이기 시작했다.	태엽이 꽉 차는 게 느껴졌다. 노래하기 전에 깊이 숨을 들이 쉬는 가슴처럼 마르크가 손가락으로 진자를 건드렸다. 할아버지와 같은 몸짓이었다. 다만 거꾸로 진자가 움직이기 시작했다.	2d2ec397b7897f01
+34	7	narr	yunha	es	True	1.0	2.19	2.0	plain	7	1	El péndulo empezó a moverse.	El péndulo empezó a moverse.	a881f9a1fe4ffbc9
+34	8	narr	narr1	ko	True	1.0	8.94	7.23	plain	7	1	오른쪽으로. 왼쪽으로. 꽃잎 다섯 장의 꽃이 등불을 받아 이쪽에서, 저쪽에서 빛났다.	오른쪽으로 왼쪽으로 꽃잎 다섯 장의 꽃이 등불을 받아 이쪽에서 저쪽에서 빛났다.	130520014ae57ba0
+34	9	narr	yunha	es	True	1.0	3.5	1.36	plain	23	5	Tic. Tac. Tic. Tac.	tic-tac tic-tac	6cd32415675d3ecc
+34	10	narr	narr1	ko	True	1.0	3.98	3.38	plain	7	1	낮고 고요한 소리였다. 커다란 심장처럼.	낮고 고요한 소리였다. 커다란 심장처럼.	38c3b6b2f3723041
+34	11	narr	yunha	es	True	1.0	2.0	1.64	plain	7	1	Como un corazón grande.	como un corazón grande.	2c49030fb2fad279
+34	12	narr	narr1	ko	True	0.989	7.87	8.46	plain	7	1	발레가 입을 막았다. 조안이 눈을 감았다. 아무도 숨을 쉬지 않았다. 긴 바늘이 열두 시에 닿았다.	발레가 입을 막았다. 조안이 눈을 감았다. 아무도 숨을 쉬지 않았다. 긴 바늘이 열두시에 닫았다.	c3898df2593fa530
+35	1	narr	narr1	ko	True	1.0	2.33	2.0	plain	7	1	그리고 시계가 노래했다.	그리고 시계가 노래했다.	d70399b861d492ba
+35	2	narr	yunha	es	True	1.0	1.34	1.21	plain	7	1	Y el reloj cantó.	Y el reloj cantó.	19be170e46bd00e6
+35	3	narr	narr1	ko	True	1.0	10.15	8.46	plain	7	1	일곱, 여덟, 열 개의 맑은 쇳소리가 지하실을 채웠다. 느리고, 단순하고, 조금 슬프고, 조금 기쁜	일곱 여덟 열 개의 맑은 쇳소리가 지하실을 채웠다 느리고 단순하고 조금 슬프고 조금 기쁜	b02548b585d2ca11
+35	4	narr	yunha	es	True	1.0	1.64	0.79	plain	7	1	la melodía.	La melodía.	63bb117bc68685cb
+35	5	narr	narr1	ko	True	1.0	45.9	44.92	plain	7	1	선율. 나는 그 노래를 알았다. 말을 배우기도 전부터 알았다. 할머니의 가사 없는 노래였다. 부엌의 노래. 양파를 썰면서, 김치를 담그면서, 내 머리를 빗겨 주면서, 날마다 오후에 부르던 노래. 내가 한 번도 이름을 묻지 않은 그 노래였다. 사십팔 년 전 한 남자가 병원 벤치에서 듣고, 외워서, 작은 망치와 쇠막대로 한 음 한 음 옮겨 놓은 노래. 몬세가 그 노래를 부르기 시작했다. 아주 작게, 가사 없이, 할머니처럼. 나도 따라 불렀다. 목소리가 떨렸지만 멈추지 않았다. 그다음 시계가 낮고 느리게 세 번 종을 쳤다.	선율. 나는 그 노래를 알았다. 말을 배우기도 전부터 알았다. 할머니의 가사 없는 노래였다. 부엌의 노래. 양파를 썰면서 김치를 담그면서 내 머리를 빗겨주면서 날마다 오후에 부르던 노래. 내가 한 번도 이름을 묻지 않은 그 노래였다. 48년 전 한 남자가 병원 벤치에서 듣고 외워서 작은 망치와 쇠막대로 한 음 한 음 옮겨 놓은 노래. 몬세가 그 노래를 부르기 시작했다. 아주 작게 가사 없이 할머니처럼. 나도 따라 불렀다. 목소리가 떨렸지만 멈추지 않았다. 그 다음 시계가 낮고 느리게 세 번 종을 쳤다.	53cbd66141722cf7
+35	6	narr	yunha	es	True	1.0	2.14	1.07	plain	23	5	Las campanadas.	Las campanadas.	41da8be3734516df
+35	7	narr	narr1	ko	True	1.0	4.96	4.77	plain	7	1	종소리. 세 시였다. 노래가 끝나자 똑딱 소리만 남았다.	종소리 3시였다. 노래가 끝나자 똑딱 소리만 남았다.	d1b8efad2bf72bcf
+36	1	narr	narr1	ko	True	1.0	5.56	5.54	plain	7	1	오랫동안 아무도 말하지 않았다. 조안은 손수건으로 안경을 닦았다.	오랫동안 아무도 말하지 않았다. 조안은 손수건으로 안경을 닦았다.	929a06c09a4c835c
+36	2	narr	yunha	es	True	0.941	2.49	2.21	plain	37	7	Joan se secó las gafas enormes.	Choan se secó las gafas enormes.	402f926185c0298b
+36	3	narr	narr1	ko	True	1.0	12.12	12.46	plain	7	1	발레는 부끄러워하지 않고 울었다. 발레 말로는 아르헨티나 사람들은 그렇게 운다고 했다. 마르크는 아이처럼 입을 조금 벌린 채 시계를 보고 있었다.	발레는 부끄러워하지 않고 울었다. 발레말로는 아르헨티나 사람들은 그렇게 운다고 했다. 마르크는 아이처럼 입을 조금 벌린 채 시계를 보고 있었다.	8574febbaf0d06c9
+37	1	marc	marc	es	True	1.0	5.11	3.36	plain	7	1	Cuarenta y ocho años sin cantar. Y ahora canta.	48 años sin cantar. Y ahora, canta.	9b2943cdf73b1404
+38	1	narr	narr1	ko	True	0.994	14.18	16.0	plain	7	1	우리는 커피와 알파호르를 먹으러 위층 공방으로 올라갔다. 시계는 아래에 홀로 남아 어둠 속에서 똑딱거렸다. 그 생각이 좋았다. 우리 발밑 어딘가에서 누군가가 다시 시간을 세고 있다는 것.	우리는 커피와 알파오르를 먹으러 위층 공방으로 올라갔다. 시계는 아래에 홀로 남아 어둠 속에서 똑딱거렸다. 그 생각이 좋았다. 우리 발밑 어딘가에서 누군가가 다시 시간을 새고 있다는 것.	d3f73ae1e1595ea0
+38	2	narr	yunha	es	True	1.0	4.66	4.43	plain	7	1	Alguien, debajo de nuestros pies, contando el tiempo otra vez.	Alguien debajo de nuestros pies contando el tiempo otra vez.	dc2399ec591d4cab
+38	3	narr	narr1	ko	True	0.962	4.82	5.08	plain	7	1	그때 나는 말했다. 미로에서 정한 대로, 모두에게 한꺼번에.	그때 나는 말했다. 위로에서 정한 대로 모두에게 한꺼번에.	e6a432e25620a9aa
+39	1	yunha	yunha	es	True	1.0	4.15	4.07	plain	7	1	Tengo que deciros una cosa. El día veinte me voy a Corea.	Tengo que deciros una cosa. El día 20 me voy a Corea.	ff961bd6d92ec1ae
+40	1	narr	narr1	ko	True	1.0	7.03	6.77	plain	7	1	공방이 조용해졌다. 몬세가 커피 주전자를 내려놓았다. 마르크는 움직이지 않았다.	공방이 조용해졌다. 몬세가 커피 주전자를 내려놓았다. 마르크는 움직이지 않았다.	51aff1756ba5bcdc
+41	1	yunha	yunha	es	True	1.0	11.35	9.29	plain	7	1	A ver a mi madre. A hacer kimchi con ella. A dejar mi piso de Seúl. Y el ocho de enero vuelvo. Ida y vuelta. Esta vez, con vuelta.	a ver a mi madre, a hacer kimchi con ella, a dejar mi piso de Seúl. Y el 8 de enero vuelvo, ida y vuelta. Esta vez con vuelta.	1515d1d8600fa125
+42	1	narr	narr1	ko	True	1.0	13.33	14.15	plain	7	1	나는 주머니에서 비행기표 종이를 꺼내 식탁에 올려놓았다. 몬세가 종이를 집어 들고 안경을 쓰고 두 번 읽었다. 그러고는 종이를 내려놓고 두 손으로 내 얼굴을 감쌌다.	나는 주머니에서 비행기표 종이를 꺼내 식탁에 올려놓았다. 몬세가 종이를 집어들고 안경을 쓰고 두 번 읽었다. 그러고는 종이를 내려놓고 두 손으로 내 얼굴을 감쌌다.	8868320b6577593c
+43	1	montse	montse	es	True	1.0	11.34	9.29	plain	7	1	Tu habitación te espera, nena. Con las sábanas limpias. Y si no vuelves el ocho, el nueve voy a buscarte a Corea. Con el delantal.	Tu habitación te espera, nena, con las sábanas limpias. Y si no vuelves el 8, el 9, voy a buscarte a Corea. Con el delantal.	98151e27c5b34c3e
+44	1	narr	narr1	ko	True	1.0	8.21	8.15	plain	7	1	발레가 소리를 지르며 뒤에서 나를 껴안았다. 조안이 박수를 쳤다. 마르크만 여전히 말이 없었다.	발레가 소리를 지르며 뒤에서 나를 껴안았다. 조안이 박수를 쳤다. 마르크만 여전히 말이 없었다.	048ba708698315d6
+45	1	yunha	yunha	es	True	0.857	0.75	0.43	carrier	7	1	¿Marc?	Mac	01b9e771f835f656
+46	1	narr	narr1	ko	True	1.0	7.54	6.46	plain	7	1	마르크가 나를 보았다. 그다음 비행기표를 보았다. 그다음 다시 나를 보았다.	마르크가 나를 보았다. 그 다음 비행기 표를 보았다. 그 다음 다시 나를 보았다.	08bb9f5f66d9c59e
+47	1	marc	marc	es	True	1.0	3.81	3.21	plain	7	1	El ocho de enero. ¿A qué hora llega el avión?	El 8 de enero. ¿A qué hora llega el avión?	db4b295baad49d8b
+48	1	yunha	yunha	es	True	1.0	2.43	2.36	plain	7	1	A las cuatro y media de la tarde.	a las cuatro y media de la tarde.	f00ecd26d02e1c65
+49	1	marc	marc	es	True	0.969	7.63	4.64	plain	7	1	Vale. Iré a buscarte. Con la Vespa. La maleta, que venga en taxi.	Vale, iría a buscarte con la Vespa, la maleta que venga en taxi.	e5d73699a1456c46
+50	1	narr	narr1	ko	True	0.981	4.11	4.92	plain	7	1	마르크가 일어나 알파호르를 하나 집어 한 입 베어 물었다.	마르크가 일어나 알파 호루를 하나 집어 한입 베어물었다.	01913074b98eff31
+51	1	yunha	yunha	es	True	1.0	0.75	0.93	plain	7	1	¿Y el veinte?	y el 20	94102f97fec37223
+52	1	marc	marc	es	True	1.0	3.07	2.57	plain	7	1	El veinte también. Con la furgoneta.	El 20 también, con la furgoneta.	be67663c548bb45f
+53	1	narr	narr1	ko	True	1.0	5.18	4.77	plain	7	1	그리고 마침내 웃었다. 호수에서 본, 온전한 웃음이었다.	그리고 마침내 웃었다. 호수에서 본 온전한 웃음이었다.	c3c248240517c890
+53	2	narr	yunha	es	True	1.0	2.8	2.21	plain	7	1	La sonrisa entera, la del lago.	La sonrisa entera, la del lago.	e9555e213cf1af37
+54	1	narr	narr1	ko	True	1.0	3.51	3.69	plain	7	1	그날 밤 잠들기 전에 수첩 첫 장을 펼쳤다.	그날 밤 잠들기 전에 수첩 첫 장을 펼쳤다.	3816aacd667a8bbf
+54	2	narr	yunha	es	True	1.0	2.11	2.79	plain	7	1	Abrí mi cuaderno por la primera página.	Abrí mi cuaderno por la primera página.	df0cabfe49bec552
+54	3	narr	narr1	ko	True	1.0	2.18	1.54	plain	7	1	팔월의 내 단어들.	8월의 네 단어들	e24731a3180c8399
+54	4	narr	yunha	es	True	1.0	2.66	2.0	plain	11	2	hola, gracias, perdón, yave.	Hola, gracias. Perdón, llave.	803a3066c0f06f27
+54	5	narr	narr1	ko	True	0.953	6.49	5.23	plain	7	1	한 줄에 한 단어씩, 아이처럼. 그다음 장마다 동사들. 현재.	한 줄에 한 단어씩 I처럼. 그 다음 장마다 동사들. 현재.	d63f54ba434b3458
+54	6	narr	yunha	es	True	1.0	1.96	1.5	carrier	7	3	tengo, quiero, busco.	Tengo, quiero, busco.	6cb12aa0d35ade7a
+54	7	narr	narr1	ko	True	1.0	1.19	0.77	plain	7	1	현재완료.	현재 완료	e331cffbe224c0a3
+54	8	narr	yunha	es	True	1.0	0.9	1.0	plain	7	1	he encontrado.	he encontrado.	25158c661898e59f
+54	9	narr	narr1	ko	True	1.0	1.28	1.08	plain	7	1	날짜의 과거.	날짜의 과거	8c95dcaeaf9fedb8
+54	10	narr	yunha	es	True	0.842	1.49	0.93	plain	11	2	llegó, salió.	Diego salió.	60e0ddbb53d0e81f
+54	11	narr	narr1	ko	True	1.0	1.18	1.08	plain	7	1	배경의 과거.	배경의 과거	25cf2f854a66a5ad
+54	12	narr	yunha	es	True	1.0	1.71	1.5	plain	7	1	hacía calor, cantaba.	Hacía calor, cantaba.	f878c665dcc82910
+54	13	narr	narr1	ko	True	1.0	0.53	0.46	carrier	7	1	미래.	미래	f8fd76382a5182ed
+54	14	narr	yunha	es	True	1.0	3.13	2.43	plain	11	2	funcionará, volveremos. El futuro.	¿Funcionará? ¡Volveremos! El futuro.	34d4e05861720139
+54	15	narr	narr1	ko	True	1.0	1.02	0.46	carrier	7	1	조건.	조건	5c8f573f3bdc5fdf
+54	16	narr	yunha	es	True	1.0	0.86	0.86	plain	11	2	me gustaría.	Me gustaría.	56bd10032ccd8e91
+54	17	narr	narr1	ko	True	1.0	2.08	1.85	plain	7	1	그리고 바람의 모양들.	그리고 바람의 모양들	e4975a63ab535c99
+54	18	narr	yunha	es	True	1.0	3.47	2.79	plain	7	1	ojalá, quiero que, si fuera. Increíble.	Ojalá, quiero que sí fuera. Increíble.	c940bfd850e7278d
+54	19	narr	narr1	ko	True	1.0	2.44	2.77	plain	7	1	내 스페인어가 전부 거기 있었다.	네 스페인어가 전부 거기 있었다.	980e2d4ed4c8596d
+54	20	narr	yunha	es	True	1.0	1.59	2.0	plain	11	2	Todo mi español estaba allí.	Todo mi español estaba allí.	f813bcfb8633d5b9
+54	21	narr	narr1	ko	True	1.0	3.18	2.77	plain	7	1	석 달. 시계 하나. 노래 하나.	석 달 시계 하나 노래 하나	eb234e9acd4e90d8
+54	22	narr	yunha	es	True	1.0	3.63	2.43	plain	11	2	Tres meses. Un reloj. Una canción.	Tres meses. Un reloj. Una canción.	16da0f714322a86b
+55	1	narr	yunha	es	True	0.994	58.58	56.64	plain	11	2	Miércoles, once de noviembre. Sant Martí. Hace frío. Fricandó de Montse. Alfajores de Vale. Joan ha venido de Sitges en tren, con un paraguas. No llovía. Marc lo ha esperado en la estación, con la Vespa. El reloj estaba parado a las tres y diez: la hora del barco. «Hasta que vuelva». A las tres menos cuarto, al taller. He dado cuerda con la yave de mi abuela. El péndulo de Joan se mueve. El reloj tiene música. La melodía es la canción de mi abuela. Martí la silbaba en el taller. La aprendió en un banco de hospital. Montse y yo la hemos cantado. Sin palabras. Montse estaba sonriendo. Después, tres campanadas. La alegría de Joan. Me voy el próximo viernes, el veinte. Vuelvo el ocho de enero. Marc vendrá a buscarme. Mañana llamo yo a mi madre. Todavía no le he contado lo de la canción.	miércoles once de noviembre san martí hace frío fricando de monce alfajores de vale joan ha venido de sitges en tren con un paraguas no llovía mark lo ha esperado en la estación con la vespa El reloj estaba parado a las tres y diez. La hora del barco. Hasta que vuelva. A las tres menos cuarto al taller. He dado cuerda con la llave de mi abuela. El péndulo de Joan se mueve. El reloj tiene música. La melodía es la canción de mi abuela. Martí la silbaba en el taller. La prendió en un banco de hospital. Montse y yo la hemos cantado. Sin palabras. Montse estaba sonriendo. Después, tres campanadas. La alegría de Joan. Me voy el próximo viernes. El 20. Vuelvo el 8 de enero. Marc vendrá a buscarme. Mañana llamo yo a mi madre. Todavía no le he contado lo de la canción.	b9e7e706975282da

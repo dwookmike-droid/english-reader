@@ -1,0 +1,92 @@
+seg	piece	who	voice	lang	pass	score	sec	expect	mode	seed	tries	text	heard	key
+1	1	narr	narr1	ko	True	1.0	0.73	0.62	plain	11	2	십이장.	12장	b478a22d30481b82
+1	2	narr	yunha	es	True	1.0	1.06	1.07	plain	7	1	El barco llegó.	El barco llegó.	78ded7df2b176179
+2	1	narr	narr1	ko	True	1.0	6.14	5.85	plain	7	1	구월 첫날 화요일. 바르셀로나의 아침 공기가 처음으로 조금 서늘했다.	구월 첫날 화요일 바르셀로나의 아침 공기가 처음으로 조금 서늘했다.	aa5c811d51ae1901
+2	2	narr	yunha	es	True	1.0	0.99	0.64	plain	7	1	La Rambla	La rambla.	2cc1e863a50ca5dd
+2	3	narr	narr1	ko	True	0.975	9.88	9.08	plain	7	1	의 끝, 바다 앞 광장에 높은 기둥이 서 있었다. 기둥 꼭대기에서 콜럼버스 동상이 바다를 가리키고 있었다.	액끝, 바다 앞 광장의 높은 기둥이 서 있었다. 기둥 꼭대기에서 콜럼버스 동상이 바다를 가리키고 있었다.	2389d195d66758a9
+2	4	narr	yunha	es	True	1.0	1.8	1.43	plain	7	1	Colón señala el mar.	Colón señala el mar.	7011df93ae1b43c6
+2	5	narr	narr1	ko	True	1.0	3.62	3.38	plain	7	1	마르크가 그 손가락을 올려다보며 말했다.	마르크가 그 손가락을 올려다보며 말했다.	f9d17facbf91b530
+3	1	marc	marc	es	True	1.0	5.18	3.64	plain	7	1	Dicen que señala América. Pero no. Señala Mallorca.	Dicen que señala América, pero no, señala Mallorca.	9e99f2db3f6057b5
+4	1	yunha	yunha	es	True	1.0	2.54	0.79	carrier	7	3	¿De verdad?	¿De verdad?	a70739449a3c9b91
+5	1	marc	marc	es	True	1.0	1.65	0.86	plain	7	1	Más o menos.	Más o menos.	71508039350641df
+6	1	narr	narr1	ko	True	1.0	8.7	8.62	plain	7	1	무표정이었다. 나는 웃었다. 이제 마르크의 농담을 알아듣는 데 걸리는 시간이 조금씩 짧아지고 있었다.	무표정이었다. 나는 웃었다. 이제 마르크의 농담을 알아듣는 데 걸리는 시간이 조금씩 짧아지고 있었다.	176bdafc46f2a09c
+7	1	narr	narr1	ko	True	1.0	3.82	3.54	plain	7	1	해양박물관은 기둥 앞 길 건너편에 있었다.	해양 박물관은 기둥 앞 길 건너편에 있었다.	4f8ad9c00dc25dee
+7	2	narr	yunha	es	True	1.0	6.61	6.0	carrier	11	4	Es un edificio muy viejo, de piedra. Las paredes son gruesas y el techo es muy alto.	Es un edificio muy viejo, de piedra. Las paredes son gruesas y el techo es muy alto.	af1e7bbeb4814ebe
+7	3	narr	narr1	ko	True	0.993	18.47	20.0	plain	7	1	아주 오래된 돌 건물이었다. 옛날 왕의 배를 만들던 조선소라고 했다. 안으로 들어가자 천장이 높은 돌 아치들이 끝없이 이어졌고, 그 아래에 거대한 나무배 한 척이 받침대 위에 놓여 있었다. 노가 수십 개 달린 붉고 금빛 나는 배였다.	아주 오래된 돌 건물이었다. 옛날 왕의 배를 만들던 조선소라고 했다. 안으로 들어가자 천장이 높은 돌 아치들이 끝없이 이어졌고 그 아래에 거대한 나무배 한 척이 받침대 위에 놓여 있었다. 녹아 수십 개 달린 붉고 금빛 나는 배였다.	d84fd8367ca27483
+7	4	narr	yunha	es	True	1.0	2.78	2.64	plain	7	1	El barco es rojo y dorado. Es enorme.	El barco es rojo y dorado. Es enorme.	2dc3373bb8e06d81
+7	5	narr	narr1	ko	True	1.0	13.68	15.08	plain	7	1	하지만 우리는 배를 구경하러 온 게 아니었다. 오는 길에 나는 마르크에게 외할아버지 이야기를 했다. 외할아버지는 먼바다로 나가는 고깃배를 탔다. 엄마에게 들은 건 그것뿐이었다.	하지만 우리는 배를 구경하러 온 게 아니었다. 오는 길에 나는 마르크에게 외할아버지 이야기를 했다. 외할아버지는 먼 바다로 나가는 고깃배를 탔다. 엄마에게 들은 건 그것뿐이었다.	8870bc696f49b987
+7	6	narr	yunha	es	True	1.0	3.13	2.93	plain	7	1	Mi abuelo es pescador. Un barco de pesca.	Mi abuelo es pescador, un barco de pesca.	f6b9105d49fc3926
+7	7	narr	narr1	ko	True	0.994	13.62	14.62	plain	7	1	마르크는 그 말을 듣고 고개를 끄덕였었다. 마르크는 안내 데스크에서 몇 마디를 나누더니 나를 건물 안쪽의 작은 도서실로 데려갔다. 책장 사이에 은발의 남자가 앉아 있었다.	마르크는 그 말을 듣고 고개를 끄덕였었다. 마르크는 안내데스크에서 몇 마디를 나누더니 나를 건물 안쪽에 작은 도서실로 데려갔다. 책장 사이에 은발의 남자가 앉아있었다.	e8076ce93747a1b1
+8	1	bibliotecario	bibliotecario	es	True	1.0	5.11	4.5	plain	23	5	¿Un barco de pesca coreano? ¿En mil novecientos setenta y ocho?	¿Un barco de pesca coreano? En 1978.	8155aca975b02735
+9	1	marc	marc	es	True	1.0	2.06	1.29	plain	7	1	Sí. De Las Palmas.	Sí, de las palmas.	3b0766d571378b9b
+10	1	narr	narr1	ko	True	1.0	7.54	7.08	plain	7	1	남자는 안경을 고쳐 쓰고 잠시 생각했다. 그리고 컴퓨터 화면을 우리 쪽으로 돌렸다.	남자는 안경을 고쳐 쓰고 잠시 생각했다. 그리고 컴퓨터 화면을 우리 쪽으로 돌렸다.	010801ee64b165dd
+11	1	bibliotecario	bibliotecario	es	True	1.0	9.77	11.71	plain	7	1	Los documentos del puerto, aquí no. Pero… los periódicos, sí. En los periódicos de mil novecientos setenta y ocho están todos los barcos del puerto. Todos los días.	Los documentos del puerto. Aquí no. Pero los periódicos, sí. En los periódicos de 1978 están todos los barcos del puerto. Todos los días.	c7a2d9e018d34da4
+12	1	narr	yunha	es	True	1.0	0.82	0.71	plain	7	1	periódico.	Periódico.	aa998c6828ec839d
+12	2	narr	narr1	ko	True	1.0	15.05	13.85	plain	7	1	신문. 화면에는 오래된 신문의 쪽들이 사진으로 떠 있었다. 바르셀로나의 신문이 백 년이 넘게 날마다 찍어 온 지면들이었다. 남자가 검색창에 단어 몇 개를 넣었다.	신문. 화면에는 오래된 신문의 쪽들이 사진으로 떠 있었다. 바르셀로나의 신문이 100년이 넘게 날마다 찍어온 지면들이었다. 남자가 검색창에 단어 몇 개를 넣었다.	973ad99541c7569e
+12	3	narr	yunha	es	True	1.0	1.48	1.21	plain	7	1	pesquero, coreano	pesquero coreano.	863b727067dce4fb
+12	4	narr	narr1	ko	True	1.0	1.46	1.08	plain	7	1	천구백칠십팔.	1978	9f04b4bfe66f4cf4
+13	1	narr	narr1	ko	True	1.0	3.85	3.85	plain	7	1	화면에 작은 글씨의 기사들이 줄지어 나타났다.	화면에 작은 글씨의 기사들이 줄지어 나타났다.	e183c33b060bd284
+13	2	narr	yunha	es	False	1.0	3.63	3.71	plain	7	1	Hay muchos artículos. Muchos barcos, muchos nombres.	Hay muchos artículos, muchos barcos, muchos nombres.	6d627fba2667e15c
+13	3	narr	narr1	ko	True	1.0	10.03	8.31	plain	7	1	대부분은 아니었다. 남자는 하나씩 넘겼다. 나는 숨을 참고 화면을 보았다. 마르크도 말이 없었다.	대부분은 아니었다. 남자는 하나씩 넘겼다. 나는 숨을 참고 화면을 보았다. 마르크도 말이 없었다.	2745cc4718b9ac01
+13	4	narr	yunha	es	True	1.0	1.88	2.07	plain	7	1	Los tres miramos la pantalla.	Los tres miramos la pantalla.	9752302403f72d8c
+13	5	narr	narr1	ko	True	1.0	2.53	2.31	plain	7	1	그리고 남자의 손이 멈췄다.	그리고 남자의 손이 멈췄다.	3e17e55066dbd65e
+14	1	narr	yunha	es	True	0.995	14.97	16.71	plain	23	5	cuatro de marzo de mil novecientos setenta y ocho. Ayer llegó a nuestro puerto el pesquero coreano «Dong-Hae siete», procedente de Las Palmas, para reparaciones en dique seco. A bordo viajan, además de la tripulación, varias familias.	4 de marzo de 1978. Ayer llegó a nuestro puerto el pesquero coreano Donghai 7, procedente de Las Palmas, para reparaciones en dique seco. A bordo viajan, además de la tripulación, varias familias.	451e9001f1a79d08
+15	1	narr	narr1	ko	True	1.0	3.97	3.69	plain	7	1	몇 단어만 알아볼 수 있었다. 천구백칠십팔.	몇 단어만 알아볼 수 있었다. 1978	087d98560f4b40c7
+15	2	narr	yunha	es	False	1.0	4.55	2.71	plain	7	1	puerto. coreano. Las Palmas. familias.	Puerto. Coreano. Las Palmas. Familias.	30d12b2ba5e69958
+15	3	narr	narr1	ko	True	1.0	1.4	0.46	carrier	7	1	그리고	그리고	46b40d89eb05bd3a
+15	4	narr	yunha	es	True	1.0	0.61	0.29	carrier	7	1	Ayer	Ayer.	0ff473944b300931
+15	5	narr	narr1	ko	True	0.857	0.74	0.46	carrier	7	1	다음의	다음에	681a6e3248b59927
+15	6	narr	yunha	es	True	1.0	0.57	0.43	carrier	11	2	llegó.	llegó.	382bd5815d6340c2
+15	7	narr	narr1	ko	True	0.932	5.8	5.54	plain	7	1	처음 보는 모양이었다. 신문은 전날 일을 싣는다고 사서가 말했다.	처음 보는 모양이었다. 신문은 전난리를 신는다고 사서가 말했다.	1022d4915df3fcbc
+15	8	narr	narr1	ko	True	0.933	2.32	1.23	plain	7	1	사일 자 신문의	사일 자신문에	ce536f47425d05b3
+15	9	narr	yunha	es	True	1.0	0.93	0.29	carrier	23	3	ayer	Ayer.	a4b2ba2c17089f10
+15	10	narr	narr1	ko	True	1.0	3.51	2.92	plain	7	1	어제. 배는 삼월 삼일에 들어왔다.	어제 배는 삼월 삼일에 들어왔다.	91cb7bddb67da28d
+16	1	yunha	yunha	es	True	1.0	3.21	1.71	plain	7	1	¿Llegó? ¿Qué es «llegó»?	llegó, qué es, llegó	df9ccdcbbc92cc0a
+17	1	marc	marc	es	True	1.0	9.33	7.43	plain	7	1	Llegar. El barco llega: ahora. Hoy ha llegado: hoy. Llegó: en mil novecientos setenta y ocho. Terminado.	Llegar. El barco llega. Ahora. Hoy ha llegado. Hoy. Llegó en 1978. Terminado.	da51325b3887c692
+18	1	narr	yunha	es	True	1.0	0.68	0.5	carrier	11	2	pasado.	pasado.	91df3798107fd8b0
+18	2	narr	narr1	ko	True	1.0	1.3	0.46	carrier	7	1	과거.	과거	c7574b0bc1f6eade
+18	3	narr	narr1	ko	True	1.0	1.5	0.92	plain	7	1	오늘의 일은	오늘의 일은	6ed80284d1421364
+18	4	narr	yunha	es	False	0.667	0.44	0.43	plain	11	5	he, ha	Ea.	541e7b440e05d8d0
+18	5	narr	narr1	ko	True	0.966	18.96	22.15	plain	7	1	로 말할 수 있었다. 하지만 날짜가 박힌 지난 일은 말할 수 없었다. 내 문장 속에서는 할머니도 아직 섬에 살고 있었고, 천구백칠십팔년의 몬세도 아직 스물다섯이었다. 그런데 이 한 단어로 진짜 과거가 생겼다. 그리고 마르크는 강세 하나의 차이도 짚어 주었다.	로 말할 수 있었다. 하지만 날짜가 박힌 지난 일은 말할 수 없었다. 내 문장 속에서는 할머니도 아직 섬에 살고 있었고 1978년의 몬세도 아직 25이었다. 그런데 이 한 단어로 진짜 과거가 생겼다. 그리고 마르크는 강세 하나의 차이도 짚어주었다.	4808500f44d271af
+18	6	narr	yunha	es	True	1.0	0.65	0.36	plain	11	5	llego	Llego.	f42feeb23c58f8b4
+18	7	narr	narr1	ko	True	1.0	2.05	1.85	plain	7	1	는 ‘내가 도착한다’,	는 내가 도착한다.	e9072211b4adad54
+18	8	narr	yunha	es	True	1.0	0.57	0.36	carrier	11	2	llegó	llegó.	db4ba98fe2487c38
+18	9	narr	narr1	ko	True	1.0	1.9	1.85	plain	7	1	는 ‘그가 도착했다’.	는 그가 도착했다.	63b37cc88f89e354
+18	10	narr	yunha	es	True	1.0	1.06	1.07	plain	7	1	El barco llegó.	El barco llegó.	78ded7df2b176179
+18	11	narr	narr1	ko	True	1.0	4.4	3.69	plain	7	1	배는 도착했다. 오래전에. 이미 끝난 일로.	배는 도착했다. 오래전에. 이미 끝난 일로.	c4e7b836e405ca49
+19	1	yunha	yunha	es	True	1.0	5.05	4.79	plain	11	2	El barco llegó. El tres de marzo de mil novecientos setenta y ocho.	El barco llegó el 3 de marzo de 1978.	213440038eaf5528
+20	1	marc	marc	es	True	1.0	1.01	0.29	carrier	7	1	Eso.	Eso.	c536fc7502ed6c0e
+21	1	narr	narr1	ko	True	1.0	3.95	3.69	plain	7	1	남자가 기사의 나머지를 천천히 읽어 주었다.	남자가 기사의 나머지를 천천히 읽어주었다.	215f862175cd7754
+21	2	narr	narr1	ko	True	1.0	1.48	1.38	plain	7	1	배는 수리를 위해	배는 수리를 위해.	20260d158e729a85
+21	3	narr	yunha	es	True	1.0	0.66	0.36	carrier	11	2	dique	Dique.	ba587a6ceb72e09a
+21	4	narr	narr1	ko	True	0.986	5.18	5.69	plain	7	1	선박을 고치는 큰 도크에 들어갔다. 선원들과 가족들이 함께 있었다.	선박을 고치는 큰 도쿄에 들어갔다. 선원들과 가족들이 함께 있었다.	8be2f8cd5d16322a
+21	5	narr	yunha	es	True	1.0	2.1	1.64	plain	7	1	tripulación y familias.	tripulación y familias.	3ca98eedd7fe6f02
+22	1	narr	yunha	es	True	1.0	1.12	0.64	plain	11	2	familias.	Familias.	ce16d80e74f1ef16
+22	2	narr	narr1	ko	True	1.0	16.89	17.23	plain	7	1	가족들. 그 단어를 오래 보았다. 할머니는 남편의 배를 따라 왔다. 배가 고쳐지는 동안 바르셀로나에 살았다. 그래서 몬세의 집에 세 들어 살았다. 여덟 달 동안. 남자가 이번에는 배 이름으로 검색했다.	가족들. 그 단어를 오래 보았다. 할머니는 남편의 배를 따라왔다. 배가 고쳐지는 동안 바르셀로나에 살았다. 그래서 몬세의 집에 새들어 살았다. 여덟 달 동안. 남자가 이번에는 배 이름으로 검색했다.	b3fdf25094608c81
+22	3	narr	yunha	es	True	0.857	1.43	0.64	carrier	23	3	Dong-Hae.	Dong Hai	7a6332a2074cb047
+22	4	narr	narr1	ko	True	1.0	3.14	3.38	plain	7	1	몇 분 뒤 또 하나의 짧은 기사가 떴다.	몇 분 뒤 또 하나의 짧은 기사가 떴다.	6ed9bbdaf00bd009
+23	1	narr	yunha	es	True	0.996	9.19	11.0	plain	11	2	catorce de noviembre de mil novecientos setenta y ocho. El domingo salió de nuestro puerto el pesquero coreano «Dong-Hae siete», con destino a Las Palmas.	14 de noviembre de 1978. El domingo salió de nuestro puerto el pesquero coreano Dongha 7, con destino a Las Palmas.	1816600bb5f865e9
+24	1	marc	marc	es	True	1.0	4.11	2.64	plain	7	1	Salió. Salir: salió. El domingo doce.	Salió, salir, salió el domingo 12.	9ee7938764c55555
+25	1	yunha	yunha	es	True	1.0	4.31	2.5	plain	7	1	Llegó en marzo. Salió en noviembre.	Llegó en marzo. Salió en noviembre.	30a2cc679b1b3114
+26	1	narr	narr1	ko	True	1.0	11.66	11.85	plain	7	1	나는 그 두 문장을 소리 내어 말했다. 내가 처음으로 한 과거형 문장이었다. 할머니가 바르셀로나에 머문 여덟 달이 두 문장 사이에 있었다.	나는 그 두 문장을 소리내어 말했다. 내가 처음으로 한 과거형 문장이었다. 할머니가 바르셀로나에 머문 여덟 달이 두 문장 사이에 있었다.	162e417e8d7827fe
+27	1	yunha	yunha	es	True	1.0	4.17	3.29	plain	7	1	Mi abuela vivió aquí ocho meses. Vivir: vivió.	mi abuela vivió aquí ocho meses vivir vivió	f351bb3942ff5cba
+28	1	marc	marc	es	True	1.0	5.32	3.93	plain	7	1	Eso. Y mi abuelo hizo el reloj en octubre. Hacer: hizo.	Eso. Y mi abuelo hizo el reloj en octubre. Hacer hizo.	894e7c04ba75c1e5
+29	1	narr	yunha	es	True	0.941	2.23	0.79	carrier	7	3	hizo. hacer	Hizo, hace.	a6efbedeafb0c14a
+29	2	narr	narr1	ko	True	0.993	12.99	12.77	plain	7	1	의 과거. 이건 모양이 완전히 달랐다. 마르크가 어깨를 으쓱했다. 자주 쓰는 동사일수록 제멋대로라고 했다. 사람처럼. 그리고 장부의 날짜가 떠올랐다.	의 과거. 이건 모양이 완전히 달랐다. 마르크가 어깨를 우쓱했다. 자주 쓰는 동사일수록 제멋대로라고 했다. 사람처럼. 그리고 장부의 날짜가 떠올랐다.	df3f555e7610c12b
+29	3	narr	yunha	es	True	1.0	4.68	4.57	plain	7	1	Octubre mil novecientos setenta y ocho — Reloj de pie. Para Ese.	Octubre 1978. Reloj de pie. Para ese.	d5a5b94abe579eec
+29	4	narr	narr1	ko	True	0.981	16.28	17.08	plain	7	1	마르티는 할머니가 떠나기 한 달 전에 그 시계를 만들었다. 떠날 사람을 위해서. 남자가 기사 두 개를 출력해 주었다. 나는 종이를 받아 들고 고맙다는 말을 세 번 했다. 남자는 손을 내저으며 웃었다.	마르틴은 할머니가 떠나기 한 달 전에 그 시계를 만들었다. 떠날 사람을 위해서. 남자가 기사 두 개를 출력해 주었다. 나는 종이를 받아들고 고맙다는 말을 세 번 했다. 남자는 손을 내져오며 웃었다.	76d6245847b566f6
+30	1	bibliotecario	bibliotecario	es	True	1.0	1.9	1.79	plain	7	1	Para eso estamos. Suerte.	Para eso estamos. Suerte.	611d53747f0091d3
+31	1	narr	narr1	ko	True	1.0	9.96	9.54	plain	7	1	그날 저녁 나는 부엌 식탁에 출력한 종이 두 장을 올려놓았다. 몬세는 앞치마를 벗고 안경을 쓴 채 오래 읽었다.	그날 저녁 나는 부엌 식탁에 출력한 종이 두 장을 올려놓았다. 몬세는 앞치마를 벗고 안경을 쓴 채 오래 읽었다.	f076a356ec50c42e
+31	2	narr	yunha	es	True	1.0	3.64	2.43	plain	7	1	Montse lee despacio. Muy despacio.	Montse lee despacio. Muy despacio.	99594c0d6a838cc1
+31	3	narr	narr1	ko	True	1.0	6.04	6.15	plain	7	1	그리고 종이를 내려놓고 창밖을 보았다. 요즘 몬세는 자주 창밖을 보았다.	그리고 종이를 내려놓고 창밖을 보았다. 요즘 몬세는 자주 창밖을 보았다.	33dc4e7431a598f5
+32	1	montse	montse	es	True	0.966	2.97	2.79	plain	7	1	El Dong-Hae… Sí. Me acuerdo del nombre.	El Dong Hai, sí, me acuerdo del nombre.	831c556f6ec5fffa
+33	1	narr	yunha	es	True	1.0	0.87	0.79	plain	7	1	me acuerdo.	Me acuerdo.	6e424100f130609b
+33	2	narr	narr1	ko	True	1.0	11.01	10.62	plain	7	1	기억한다. 나는 몬세가 무언가 더 말하기를 기다렸다. 몬세는 한참 뒤에, 나를 보지 않고 말했다. 아주 천천히, 한 단어씩.	기억한다. 나는 몬세가 무언가 더 말하기를 기다렸다. 몬세는 한참 뒤에 나를 보지 않고 말했다. 아주 천천히 한 단어씩.	e8c0aa1216e83dcb
+34	1	montse	montse	es	True	1.0	5.15	5.14	plain	7	1	Y la niña… tu madre. Tenía tres años. Jugaba en el patio. Con mis gatos.	Y la niña, tu madre, tenía tres años, jugaba en el patio con mis gatos.	9b7b10bdf984e741
+35	1	narr	yunha	es	True	1.0	1.19	1.0	plain	7	1	tenía. jugaba.	Tenía, jugaba.	c1bc3822d7415cd7
+35	2	narr	narr1	ko	True	1.0	12.06	11.85	plain	7	1	또 처음 보는 모양이었다. 하지만 이번에는 사전도 마르크도 필요 없었다. 몬세의 얼굴이 다 말해 주고 있었다. 오래전에, 계속 그랬던 일.	또 처음 보는 모양이었다. 하지만 이번에는 사전도 마르크도 필요 없었다. 몬세의 얼굴이 다 말해주고 있었다. 오래전에 계속 그랬던 일.	2f22c5f86515f6d5
+36	1	narr	narr1	ko	True	0.99	19.13	18.31	plain	7	1	엄마. 세 살의 엄마가 이 집 마당에서 고양이와 놀았다. 엄마는 기억하지 못하는 그 마당에서. 나는 의자를 밀고 일어나 창가로 갔다. 창 아래에 작은 안마당이 보였다. 화분과 빨랫줄과 낡은 벤치. 고양이는 없었다.	엄마, 세 살의 엄마가 이 집 마당에서 고양이와 놀았다. 엄만 기억하지 못하는 그 마당에서 나는 의자를 밀고 일어나 창가로 갔다. 창 아래에 작은 앞마당이 보였다. 화분과 빨랫줄과 낡은 벤치. 고양이는 없었다.	3bb550f9b4065f68
+37	1	yunha	yunha	es	True	1.0	3.7	1.64	plain	7	1	¿Aquí? ¿Mi madre… aquí?	Aquí mi madre. Aquí...	dc710014ce6b62ea
+38	1	montse	montse	es	True	1.0	0.95	0.36	carrier	11	2	Aquí.	aquí	fd95138c61aab151
+39	1	narr	narr1	ko	True	1.0	16.63	16.62	plain	7	1	나는 휴대폰을 꺼냈다. 마르크가 준 낡은 휴대폰. 한국은 새벽 세 시였다. 엄마는 자고 있을 것이다. 나는 문자를 쓰다가 지웠다. 다시 쓰다가 지웠다. 무엇이라고 써야 할지 몰랐다. 한국어로도.	나는 휴대폰을 꺼냈다. 마르크가 준 낡은 휴대폰. 한국은 새벽 3시였다. 엄마는 자고 있을 것이다. 나는 문자를 쓰다가 지웠다. 다시 쓰다가 지웠다. 무엇이라고 써야 할지 몰랐다. 한국어로도.	f61020105d2a637b
+40	1	narr	yunha	es	True	0.999	48.57	46.0	plain	11	2	Martes, uno de septiembre. Hoy he aprendido el pasado. Más o menos. El barco llegó a Barcelona el tres de marzo de mil novecientos setenta y ocho. El barco salió el doce de noviembre de mil novecientos setenta y ocho. El museo es un edificio de piedra. Hay un barco rojo y dorado. Mi abuela vivió aquí ocho meses. (vivió: pasado. ¡Por fin!). Martí hizo el reloj en octubre. Antes de la despedida. Hacer: hizo. Vivir: vivió. Llegar: llegó. Salir: salió. Montse dice: «Tu madre tenía tres años. Jugaba en el patio.» Mi madre no sabe nada. Yo tampoco sé nada. Necesito buscar más papeles del barco. Mañana voy a llamar a mi madre. O pasado mañana.	Martes, 1 de septiembre. Hoy he aprendido el pasado. Más o menos. El barco llegó a Barcelona el 3 de marzo de 1978. El barco salió el 12 de noviembre de 1978. El museo es un edificio de piedra. Hay un barco rojo y dorado. Mi abuela vivió aquí ocho meses. Vivió pasado. Por fin Martí hizo el reloj en octubre. Antes de la despedida. Hacer. Hizo. Vivir. Vivió. Llegar. Llegó. Salir. Salió. Monse. Dice. Tu madre tenía tres años. Jugaba en el patio. Mi madre no sabe nada. Yo tampoco sé nada. Necesito buscar más papeles del barco. Mañana voy a llamar a mi madre. O pasado mañana.	07e212ee5ad828fe

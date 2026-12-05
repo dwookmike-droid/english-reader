@@ -1,0 +1,100 @@
+seg	piece	who	voice	lang	pass	score	sec	expect	mode	seed	tries	text	heard	key
+1	1	narr	narr1	ko	True	1.0	0.86	0.46	carrier	7	1	십장.	10장	030442b1f2dcd9a8
+1	2	narr	yunha	es	True	1.0	1.39	1.57	carrier	7	3	Más grande que el mar.	Más grande que el mar.	7b722e2243e46d22
+2	1	narr	narr1	ko	True	1.0	14.01	14.0	plain	67	1	일요일 아침 열한 시, 나는 혼자 산타마리아 델마르 앞에 서 있었다. 누구를 기다리는 건 아니었다. 그냥, 편지 속 그 한 줄의 시간에 그 자리에 서 보고 싶었다.	일요일 아침 11시 나는 혼자 산타마리아 델마르 앞에 서 있었다. 누구를 기다리는 건 아니었다. 그냥 편지 속 그 한 줄의 시간에 그 자리에 서보고 싶었다.	36b650c4ee515d1f
+2	2	narr	yunha	es	True	1.0	1.94	1.64	plain	7	1	El domingo, a las once.	El domingo, a las once.	fdb4ce7bf42d211a
+2	3	narr	narr1	ko	True	1.0	17.37	17.38	plain	7	1	일요일, 열한 시. 어디선가 종이 울렸다. 천구백 칠십팔년 어느 일요일에도 이 근처의 종은 이렇게 울렸을 것이다. 문 앞 계단에 앉아 있는데 낡은 휴대폰이 울렸다. 이 번호를 아는 사람은 세 명뿐이었다.	일요일 11시 어디선가 종이 울렸다. 1978년 어느 일요일에도 이 근처의 종은 이렇게 울렸을 것이다. 문 앞 계단에 앉아 있는데 낡은 휴대폰이 울렸다. 이 번호를 아는 사람은 3명 뿐이었다.	94492864765b972a
+3	1	vale	vale	es	True	1.0	5.12	4.86	carrier	11	1	¡Yuna! ¿Dónde estás? Vamos a la playa. Mis amigos y yo. ¡Dale, vení!	Yuna, ¿dónde estás? Vamos a la playa. Mis amigos y yo. Dale, vení.	9541261c3ff494a7
+4	1	narr	narr1	ko	True	1.0	4.36	4.31	plain	7	1	친구들이랑 바닷가에 갈 테니 얼른 오라는 전화였다.	친구들이랑 바닷가에 갈 테니 얼른 오라는 전화였다.	cc85cf07fe4f289c
+4	2	narr	narr1	ko	True	1.0	0.92	0.77	plain	7	1	끝에 붙은	끝에 붙은	288bdd3c42008237
+4	3	narr	yunha	es	True	1.0	0.63	0.29	carrier	7	1	vení	Vení.	a671eee4f9fd8c29
+4	4	narr	narr1	ko	True	0.987	6.71	7.08	plain	7	1	'와'라는 뜻이었다. 발레의 아르헨티나식 말이었다. 나는 아무 핑계도 대지 못했다.	와 라는 뜻이었다. 발레의 아르헨티나 씩 말이었다. 나는 아무 핑계도 대지 못했다.	e2e3671ae557ac10
+4	5	narr	yunha	es	True	1.0	0.57	0.36	carrier	7	1	playa	Playa.	256dd3e9dcbcbb7d
+4	6	narr	narr1	ko	True	1.0	3.07	3.23	plain	7	1	해변. 오늘은 그 단어가 나를 불렀다.	해변, 오늘은 그 단어가 나를 불렀다.	d09c464e3372f23d
+5	1	narr	narr1	ko	True	0.993	43.87	43.85	plain	7	1	바르셀로네타는 보른에서 걸어서 십오 분이었다. 좁은 골목들이 끝나자 갑자기 하늘이 열리고, 바다가 있었다. 바다는 파랗고 컸고, 모래는 뜨거웠다. 모래사장 위에 사람들이 빽빽하게 누워 있었다. 파라솔, 수건, 맥주 캔, 공놀이하는 아이들. 바닷가를 따라 길게 이어진 산책로에는 자전거와 스케이트보드가 쉴 새 없이 지나갔다. 발레의 친구들은 세 명이었다. 이탈리아에서 온 루카, 멕시코에서 온 소피아, 그리고 바르셀로나 토박이 파우. 다들 발레처럼 시끄럽고 발레처럼 친절했다. 그리고 다들 다른 스페인어를 했다.	바르셀로네타는 보르네에서 걸어서 15분이었다. 좁은 골목들이 끝나자 갑자기 하늘이 열리고 바다가 있었다. 바다는 파랗고 컸고 모래는 뜨거웠다. 모래사장 위에 사람들이 빽빽하게 누워있었다. 파라솔, 수건, 맥주캔, 곡놀이하는 아이들. 바닷가를 따라 길게 이어진 산책로에는 자전거와 스케이트보드가 쉴 새 없이 지나갔다. 발레의 친구들은 3명이었다. 이탈리아에서 온 루카, 멕시코에서 온 소피아, 그리고 바르셀로나 토박이 파오. 다들 발레처럼 시끄럽고 발레처럼 친절했다. 그리고 다들 다른 스페인어를 했다.	20a862813d026a56
+6	1	sofia	sofia	es	True	1.0	3.48	3.86	carrier	11	4	¡Hola, Yuna! ¡Qué padre conocerte! ¿Te gusta la playa?	Hola, Yuna. Qué padre conocerte. Te gusta la playa.	a96fa5efe1239fef
+7	1	yunha	yunha	es	True	1.0	2.44	1.71	plain	7	1	Sí. Pero hace mucho sol.	Sí, pero hace mucho sol.	371627f20486524d
+8	1	narr	narr1	ko	True	0.875	0.89	0.62	plain	7	1	소피아의	소피아에	f67078591356dcb1
+8	2	narr	yunha	es	True	1.0	0.95	0.64	carrier	11	4	qué padre	¡Qué padre!	77df2f4dcb3991f5
+8	3	narr	narr1	ko	True	1.0	4.8	3.69	plain	7	1	만나서 정말 좋다는 멕시코식 인사였다. 나는	만나서 정말 좋다는 멕시코식 인사였다. 나는	3d4e2f07f1772cf3
+8	4	narr	yunha	es	True	1.0	1.19	1.0	plain	7	1	hace mucho sol	hace mucho sol.	b5449ed63b6a6604
+8	5	narr	narr1	ko	True	1.0	2.36	2.62	plain	7	1	햇볕이 너무 강하다고 대답했다.	햇볕이 너무 강하다고 대답했다.	c0a2e9a3c9428506
+9	1	luca	luca	es	True	0.99	4.13	4.57	plain	7	1	Il sole… el sol de Barcelona es más fuerte que el sol de Milano.	Il Sol, el sol de Barcelona, es más fuerte que el sol de Milano.	ba5f6ddee2fdf020
+10	1	narr	yunha	es	True	1.0	0.63	0.21	plain	23	6	más	más.	b1c44ce287039c20
+10	2	narr	narr1	ko	True	1.0	0.81	0.31	carrier	7	1	더.	더	4a8f910a7994b921
+10	3	narr	yunha	es	True	1.0	0.74	0.43	carrier	7	1	fuerte	Fuerte.	90b29345f3f2be53
+10	4	narr	narr1	ko	True	0.98	17.32	16.31	plain	7	1	쎄다. 께는 '보다'였다. 바르셀로나의 해가 밀라노의 해보다 더 쎄다는 말이었다. 루카는 이탈리아어 억양이 섞인 스페인어로 천천히 말했다. 나보다 겨우 조금 잘하는 것 같아서 마음이 놓였다.	세다. 깨는 보다였다. 바르셀로나의 해가 밀라노의 해보다 더 세다는 말이었다. 루카는 이탈리아어 억양이 섞인 스페인어로 천천히 말했다. 나보다 겨우 조금 자라는 것 같아서 마음이 놓였다.	d9adcefe3ed0030e
+11	1	pau	pau	es	True	1.0	4.29	4.36	plain	7	1	Bueno, pero es menos fuerte que el de México. ¿Verdad, Sofía?	Bueno, pero es menos fuerte que el de México, ¿verdad, Sofía?	d1e54ab66e7ee6e5
+12	1	sofia	sofia	es	True	1.0	4.29	4.86	plain	7	1	¡Claro! En México, el sol es más fuerte. Y la comida es más picante.	Claro, en México el sol es más fuerte y la comida es más picante.	ae8bab8b125149b0
+13	1	narr	narr1	ko	True	1.0	3.3	3.23	plain	7	1	마스가 '더'라는 말이라면, 그 반대인	마스가 더 라는 말이라면 그 반대인.	842a8b1c15faf65b
+13	2	narr	yunha	es	True	1.0	0.6	0.36	carrier	11	2	menos	Menos.	0d94e5d20eac5d0e
+13	3	narr	narr1	ko	True	0.899	25.88	26.46	plain	7	1	'덜'도 있었다. 파우는 그래도 멕시코보다는 덜 쎄다고 했고, 소피아는 멕시코는 음식도 더 맵다고 받아쳤다. 그들은 한 시간 내내 무엇이 더 큰지, 더 좋은지, 더 비싼지를 두고 다투었다. 밀라노의 리조또, 부에노스아이레스의 고기, 멕시코시티의 타코, 바르셀로나의 바다. 나는 비교하는 법을 해변에서 배웠다.	덜도 있었다. 파오는 그래도 멕시코보다는 덜 세다고 했고 소피아는 멕시코는 음식도 더 맵다고 받아쳤다. 그들은 한 시간 내내 무엇이 더 큰지 더 좋은지 더 비싼지를 두고 다투었다. 밀라노의 리조또, 부에노스 아이레스의 고기, 멕시코 시티의 타코, 바르셀로나의 바다. 나는 비교하는 법을 해변에서 배웠다.	237973bc1e837610
+14	1	pau	pau	es	True	1.0	2.96	2.79	plain	7	1	¿Y Corea, Yuna? ¿Qué es mejor en Corea?	Y Corea, Yuna, que es mejor en Corea.	aab138695b0fe4db
+15	1	narr	narr1	ko	True	1.0	11.55	11.85	plain	7	1	모두가 나를 보았다. 한국은 뭐가 더 좋으냐는 물음이었다. 메호르는 더 좋다, 더 낫다는 말이었다. 나는 생각했다. 그리고 천천히 말했다.	모두가 나를 보았다. 한국은 뭐가 더 좋으냐는 물음이었다. 메호르는 더 좋다, 더 낫다는 말이었다. 나는 생각했다. 그리고 천천히 말했다.	f1c60b1b9a288246
+16	1	yunha	yunha	es	True	1.0	7.78	6.79	plain	11	2	En Corea, el café es más caro. Y el metro es más limpio. Pero el pan con tomate… es mejor aquí.	En Corea, el café es más caro y el metro es más limpio. Pero el pan con tomate. Es mejor aquí.	b3222f35f19ae7da
+17	1	narr	narr1	ko	True	1.0	1.97	2.15	plain	7	1	한국은 커피가 더 비싸다.	한국은 커피가 더 비싸다.	810f3773cbd78f49
+17	2	narr	yunha	es	True	1.0	0.46	0.36	carrier	7	1	caro.	caro.	2dd9af8589b5ec56
+17	3	narr	narr1	ko	True	1.0	1.61	1.85	plain	7	1	지하철이 더 깨끗하다.	지하철이 더 깨끗하다.	84744b39811f22b2
+17	4	narr	yunha	es	True	1.0	0.67	0.5	carrier	11	2	limpio.	limpio.	7f378ec7c4a09ae0
+17	5	narr	narr1	ko	True	0.993	13.69	14.0	plain	7	1	둘 다 그 한 시간 동안 그들의 말에서 주워들은 낱말이었다. 하지만 토마토 빵은 여기가 더 낫다. 모두가 웃었다. 파우가 손뼉을 쳤다. 발레가 내 어깨를 툭 쳤다.	둘 다 그 한 시간 동안 그들의 말에서 주어들은 낱말이었다. 하지만 토마토빵은 여기가 더 낫다. 모두가 웃었다. 파우가 손뼉을 쳤다. 발레가 내 어깨를 툭 쳤다.	b9e3fb87cc045ac2
+18	1	narr	narr1	ko	True	1.0	2.25	2.0	plain	7	1	물은 생각보다 차가웠다.	물은 생각보다 차가웠다.	145e25df63c0eda9
+18	2	narr	yunha	es	True	1.0	2.34	2.79	plain	7	1	El agua está más fría que en mi cabeza.	El agua está más fría que en mi cabeza.	3f2f70dc470bf0fe
+18	3	narr	narr1	ko	True	1.0	15.86	15.85	plain	7	1	나는 무릎까지만 들어갔다가 소리를 지르며 도로 나왔다. 발레와 소피아는 비명을 지르며 파도 속으로 뛰어들었다. 루카는 물에 들어가지 않고 모래 위에서 성을 쌓았다. 꽤 정교한 성이었다.	나는 무릎까지만 들어갔다가 소리를 지르며 도로 나왔다. 발레와 소피아는 비명을 지르며 파도 속으로 뛰어들었다. 루카는 물에 들어가지 않고 모래 위에서 성을 쌓았다. 꽤 정교한 성이었다.	5f4e93876ff82123
+19	1	narr	narr1	ko	True	1.0	20.29	19.54	plain	11	1	나는 수건 위에 누워 하늘을 보았다. 구름이 하나도 없었다. 얼마 만인지 몰랐다. 아무 일도 하지 않고 누워 있는 것이. 한 시간 뒤, 등이 뜨거웠다. 이상하게 뜨거웠다. 일어나 앉으려는데 소피아가 내 등을 보고 소리를 질렀다.	나는 수건 위에 누워 하늘을 보았다. 구름이 하나도 없었다. 얼마만인지 몰랐다. 아무 일도 하지 않고 누워 있는 것이. 한 시간 뒤 등이 뜨거웠다. 이상하게 뜨거웠다. 일어나 앉으려는데 소피아가 내 등을 보고 소리를 질렀다.	6ccc5f222a5ad5ea
+20	1	sofia	sofia	es	True	1.0	3.35	2.21	plain	7	1	¡Yuna! ¡Tu espalda! ¡Está roja!	Yuna, tu espalda está roja.	a9980c6ea55f20f0
+21	1	narr	narr1	ko	True	1.0	3.36	2.62	plain	7	1	등이 빨갛다는 비명이었다. 등은	등이 빨갛다는 비명이었다. 등은	da27ca77ef80b81f
+21	2	narr	yunha	es	True	1.0	0.69	0.57	carrier	7	1	espalda.	Espalda.	bb05c9d367cfb293
+21	3	narr	narr1	ko	True	0.99	8.87	8.62	plain	7	1	빨강은 로호인데, 에스빨다가 여성 낱말이라 로하가 되었다. 그 와중에 그런 생각을 하는 내가 웃겼다.	빨강은 로호인데 에스빨다가 여성 낱말이라 로아가 되었다. 그 와중에 그런 생각을 하는 내가 웃겼다.	e45299cb1d902399
+22	1	vale	vale	es	True	1.0	3.83	2.21	plain	41	1	¿No tenés protector? ¡Ay, Yuna!	¿No tenés protector? ¡Ay, Yuna!	cfd56f884a74fc3d
+23	1	yunha	yunha	es	True	1.0	3.39	2.57	plain	7	1	Me duele… la espalda. Y los hombros.	me duele la espalda y los hombros	889a5cae02c54d79
+24	1	narr	narr1	ko	True	1.0	0.85	0.46	plain	7	1	발레는	발레는	7e07ce61b897fc7a
+24	2	narr	yunha	es	True	1.0	0.78	0.64	plain	7	1	protector	protector.	7253a2249986b9b8
+24	3	narr	narr1	ko	True	1.0	1.96	2.46	plain	7	1	선크림도 없이 왔느냐고 했다.	선크림도 없이 왔느냐고 했다.	0459abefa0c08c84
+24	4	narr	narr1	ko	True	1.0	1.99	1.54	plain	7	1	나는 등도 아프고,	나는 등도 아프고	c454a2eb6563a5e1
+24	5	narr	yunha	es	True	1.0	1.06	0.79	plain	23	5	los hombros	Los hombros.	f874216c68f8a9de
+24	6	narr	narr1	ko	True	1.0	1.56	1.85	plain	7	1	어깨도 아프다고 했다.	어깨도 아프다고 했다.	d9c56c9fc68f03e5
+24	7	narr	yunha	es	True	1.0	0.96	0.64	carrier	7	1	me duele.	Me duele.	2e08bfaab48a2c0a
+24	8	narr	narr1	ko	True	0.979	4.99	4.15	plain	7	1	아프다는 말이었다. 메 구스따와 같은 방식이었다.	아프다는 말이었다. 메 구스다와 같은 방식이었다.	7c4de0864fac3cb7
+24	9	narr	yunha	es	True	1.0	2.56	2.64	plain	7	1	Me gusta el mar, me duele la espalda.	Me gusta el mar, me duele la espalda.	78e852f4c618d4ee
+24	10	narr	narr1	ko	True	0.996	23.67	22.77	plain	7	1	바다는 좋고, 등은 아팠다. 파우가 가방에서 알로에 젤을 꺼내 주었다. 루카는 자기 모자를 내 머리에 씌워 주었다. 모자는 내 머리에 비해 너무 컸다. 소피아는 내 등에 젤을 바르며 멕시코에서 화상을 입은 이야기를 했다. 몇 마디만 알아들었다. 나머지는 웃음이었다.	바다는 좋고 등은 아팠다. 파오가 가방에서 알로에 젤을 꺼내주었다. 루카는 자기 모자를 내 머리에 씌워주었다. 모자는 내 머리에 비해 너무 컸다. 소피아는 내 등에 젤을 바르며 멕시코에서 화상을 입은 이야기를 했다. 몇 마디만 알아들었다. 나머지는 웃음이었다.	f1c1b47bb668ab85
+25	1	narr	narr1	ko	True	0.993	13.64	13.08	plain	7	1	해가 기울 무렵, 모래사장 끝에 낯익은 사람이 걸어오고 있었다. 회색 티셔츠, 천 장바구니. 마르크였다. 장바구니에는 상자에서 꺼낸 장부가 들어 있었다.	해가 기울 무렵 모래사장 끝에 낯 찍은 사람이 걸어오고 있었다. 회색 티셔츠, 천 장바구니, 마르크였다. 장바구니에는 상자에서 꺼낸 장부가 들어있었다.	f428a524638174bf
+26	1	marc	marc	es	True	0.986	4.83	3.57	plain	7	1	Hola. La tía Montse dice: «Yuna está en la playa».	Hola. La tía Monse dice, Yuna está en la playa.	e623886362f689ae
+27	1	narr	narr1	ko	True	0.986	32.98	33.85	plain	7	1	내가 해변에 있다는 것까지 몬세는 알고 있었다. 이 동네에서는 정말로 무엇이든 몬세에게 먼저 도착했다. 발레의 친구들이 마르크를 위아래로 훑어보았다. 파우와 마르크는 카탈루냐어로 짧게 인사를 나누었다. 루카가 마르크를 보고, 나를 보고, 다시 마르크를 보더니 씩 웃었다. 나는 모른 척했다. 마르크는 내 빨간 어깨를 보고 아무 말도 하지 않았다. 대신 장바구니에서 장부를 꺼내 내 옆에 앉았다.	내가 해변에 있다는 것까지 몬세는 알고 있었다. 이 동네에서는 정말로 무엇이든 몬세에게 먼저 도착했다. 발레의 친구들이 마르크를 위아래로 훑어보았다. 파우와 마르크는 카탈로니아어로 짧게 인사를 나누었다. 루카가 마르크를 보고 나를 보고 다시 마르크를 보더니 씩 웃었다. 나는 모른 척했다. 마르크는 내 빨간 어깨를 보고 아무 말도 하지 않았다. 대신 장바구니에서 장보를 꺼내 내 옆에 앉았다.	fe4c662e6060528e
+28	1	marc	marc	es	True	1.0	4.94	3.36	plain	7	1	He leído más. En el libro, hay otra cosa. Mira.	He leído más. En el libro hay otra cosa. Mira.	10ab05a028154a14
+29	1	narr	narr1	ko	True	1.0	12.43	13.08	plain	7	1	장부를 더 읽어 보니 다른 것이 있었다고 했다. 장부의 맨 뒷장, 마르티의 오른쪽으로 기운 글씨로 주소 하나가 적혀 있었다. 바르셀로나 주소가 아니었다.	장부를 더 읽어보니 다른 것이 있었다고 했다. 장부의 맨 뒷장 마르티의 오른쪽으로 기운 글씨로 주소 하나가 적혀 있었다. 바르셀로나 주소가 아니었다.	b430c4b4d6fed445
+30	1	narr	yunha	es	True	1.0	4.71	3.79	plain	11	1	Es. — Las Palmas de Gran Canaria. Calle de… (puerto).	Es Las Palmas de Gran Canaria, calle de Puerto.	f97c34e5ebb9783d
+31	1	narr	narr1	ko	True	0.962	30.98	30.62	plain	7	1	맨 앞에는 또 그 에스가 있었다. 괘종시계 장부에서 본, 할머니 순례의 에스. 그리고 라스팔마스. 처음 듣는 지명이었다. 아니, 어딘가에서 본 글자였다. 봉투였다. 할머니 이름 아래 적혀 있던 그 낯선 이름. 나는 그게 섬인 줄 몰랐다. 마르크가 휴대폰으로 지도를 열었다. 아프리카 대륙 서쪽 바다에 떠 있는 섬들. 카나리아 제도였다. 그곳도 스페인이었다.	맨 앞에는 또 그 S가 있었다. 괴종식의 장부에서 본 할머니 술래의 S, 그리고 라스팔마스. 처음 듣는 지명이었다. 아니, 어딘가에서 본 글자였다. 봉투였다. 할머니 이름 아래 적혀있던 그 낯선 이름. 나는 그게 섬인지 몰랐다. 마르크가 휴대폰으로 지도를 열었다. 아프리카 대륙 서쪽 바다에 떠있는 섬들. 카나리아 제도였다. 그곳도 스페인이었다	6bd6e14e37e8403d
+32	1	marc	marc	es	True	1.0	6.96	5.43	plain	7	1	Está en una isla. Gran Canaria. Lejos. Más cerca de África que de Barcelona.	Está en una isla, Gran Canaria, lejos, más cerca de África que de Barcelona.	a92cd352bd9f7323
+33	1	narr	narr1	ko	True	0.99	9.05	9.69	plain	23	1	이슬라는 ‘섬’이라는 뜻이고, 레호스는 멀다는 말이었다. 바르셀로나보다 아프리카에 더 가까운, 먼 섬이라고 했다.	이슬라는 섬이라는 뜻이고 레오스는 멀다는 말이었다. 바르셀로나보다 아프리카에 더 가까운 먼 섬이라고 했다.	dae7249d37d5afda
+34	1	narr	narr1	ko	True	0.998	43.36	50.0	plain	7	1	그 순간 생각이 났다. 어릴 때 할머니가 딱 한 번, 감기에 걸려 열이 펄펄 끓던 밤에 한 말. 젊을 때 ‘먼 데’에 있었다고. 바다 한가운데 섬이었는데, 거기 바다는 이렇게 탁하지 않았다고. 나는 그때 그 말을 꿈 이야기인 줄 알았다. 엄마가 바다 건너 어딘가에서 태어났다는 것은 알고 있었다. 하지만 그 섬의 이름을 말해 준 사람은 없었다. 엄마는 네 살 때 한국에 와서 아무것도 기억하지 못했고, 할머니는 그 시절 이야기만 나오면 입을 닫았다. 우리 집에서 그 섬은 이름 없는 ‘먼 데’였다. 그 이름이 지금, 마르티의 글씨로 내 앞에 있었다. 엄마가 태어난 섬일지도 몰랐다.	그 순간 생각이 났다. 어릴 때 할머니가 딱 한 번 감기에 걸려 열이 펄펄 끓던 밤에 한 말. 젊을 때 먼데 있었다고. 바다 한가운데 섬이었는데 거기 바다는 이렇게 탁하지 않았다고. 나는 그때 그 말을 꿈 이야기인 줄 알았다. 엄마가 바다 건너 어딘가에서 태어났다는 것은 알고 있었다. 하지만 그 섬의 이름을 말해준 사람은 없었다. 엄마는 4살 때 한국에 와서 아무것도 기억하지 못했고 할머니는 그 시절 이야기만 나오면 입을 닫았다 우리 집에서 그 섬은 이름 없는 먼데였다 그 이름이 지금 마르티의 글씨로 내 앞에 있었다 엄마가 태어난 섬일지도 몰랐다	29dd79e877807442
+35	1	yunha	yunha	es	True	1.0	4.63	3.43	plain	7	1	Mi abuela… vive en una isla. Antes de Barcelona.	Mi abuela vive en una isla, antes de Barcelona.	c87d7a4aab88557e
+36	1	narr	yunha	es	True	1.0	0.75	0.36	carrier	7	1	vive.	Vive.	cf0baacbb02ecbb6
+36	2	narr	narr1	ko	True	1.0	19.52	20.46	plain	11	1	대성당 계단에서 마르티가 살아 계시냐고 물을 때 쓴 말이었다. 어디에 산다고 할 때도 같은 말을 썼다. 할머니는 바르셀로나에 오기 전에 섬에 살았다. 그 말을 하고 싶었다. 과거형을 몰라서, 내 문장 속의 할머니는 아직 섬에 살고 있었다.	대성당 계단에서 마르티가 살아 계시냐고 물을 때 쓴 말이었다. 어디에 산다고 할 때도 같은 말을 썼다. 할머니는 바르셀로나에 오기 전에 섬에 살았다. 그 말을 하고 싶었다. 과거형을 몰라서 내 문장 속의 할머니는 아직 섬에 살고 있었다.	86f28c7923c66e3b
+37	1	marc	marc	es	True	1.0	3.95	2.36	plain	7	1	Las Palmas. ¿Y por qué Barcelona?	Las palmas. ¿Y por qué Barcelona?	2efefe78fb5fff71
+38	1	narr	narr1	ko	True	0.98	30.09	31.08	plain	23	1	그런데 왜 바르셀로나였을까. 마르크가 물은 것은 그것이었다. 섬에 살던 할머니가 왜 이 도시까지 왔는지. 나는 모른다고 고개를 저었다. 바다 위로는 어느새 석양이 빨갛게 물들어 가고 있었다. 그리고 해는 점점 산 너머로 지고 있었다. 해가 지는 쪽, 산 너머 아주 먼 바다에 할머니가 살던 섬이 있었다. 발레가 젖은 머리로 뛰어와 마르크의 장바구니를 기웃거렸다.	그런데 왜 바르셀로나였을까? 마르크가 물은 것은 그것이었다. 섬에 살던 할머니가 왜 이 도시까지 왔는지. 나는 모른다고 고개를 저었다. 바다 위로는 어느새 석양이 빨갛게 물들어가고 있었다. 그리고 해는 점점 산 너머로 지고 있었다. 해가 지는 쪽 산 너머 아주 먼 바다에 할머니가 살던 섬이 있었다. 달래가 젖은 머리로 뛰어와 마르크의 장바구니를 기웃거렸다. 안녕하세요.	ddd3af41a0a8b084
+39	1	vale	vale	es	True	1.0	3.72	2.21	plain	7	1	¿Qué es eso? ¿Un libro de amor?	¿Qué es eso? ¿Un libro de amor?	d4777af9ec5daf67
+40	1	marc	marc	es	True	1.0	2.15	1.64	plain	11	2	Es un libro de relojes.	Es un libro de relojes.	9adbdbe5f1fa8815
+41	1	vale	vale	es	True	1.0	2.35	1.57	plain	41	1	Ah. Menos interesante.	¡Ah! Menos interesante.	ca7c1ada6d5dec94
+42	1	narr	narr1	ko	True	1.0	23.76	24.15	plain	7	1	사랑 이야기 책이냐는 물음에 마르크는 시계 장부라고 했고, 발레는 그럼 덜 재밌다고 했다. 마르크가 아주 조금 웃었다. 나도 웃었다. 그러다 등이 아파서 다시 얼굴을 찡그렸다. 그날 밤 나는 화끈거리는 등을 참으며 일기를 적었다. 해변에서 배운 ‘더’라는 말 마스와 ‘덜’이라는 말	사랑 이야기 책이냐는 물음에 마르크는 시계 장부라고 했고 발레는 그럼 덜 재밌다고 했다. 마르크가 아주 조금 웃었다. 나도 웃었다. 그러다 등이 아파서 다시 얼굴을 찡그렸다. 그날 밤 나는 화끈거리는 등을 참으며 일기를 적었다. 해변에서 배운 더라는 말, 마스와 덜이라는 말.	2a3f4e7319335c0a
+42	2	narr	yunha	es	True	1.0	0.6	0.36	carrier	11	2	menos	Menos.	0d94e5d20eac5d0e
+42	3	narr	narr1	ko	True	0.918	2.35	2.77	plain	7	1	를 일기에 많이 쓰려고 노력했다.	를 이르게 많이 쓰려고 노력했다.	c8e4e4b7db1de9e0
+43	1	narr	yunha	es	True	1.0	4.56	3.93	carrier	11	4	Domingo. A las once, Santa Maria del Mar. Las campanas.	Domingo, a las 11 Santa María del Mar, Las Campanas.	53b9f108ab32ef2d
+44	1	narr	narr1	ko	True	0.976	4.87	4.0	carrier	7	1	일요일. 열한 시, 산타마리아 델마르. 종쏘리.	일요일 11시 산타마리아 델마르 종소리	3aaa9dcb1ab95d4b
+45	1	narr	yunha	es	True	1.0	5.45	5.64	plain	7	1	La playa de la Barceloneta. Hace calor. El agua está más fría que en mi cabeza.	La playa de la Barceloneta. Hace calor. El agua está más fría que en mi cabeza.	7cb09cfbb427e135
+46	1	narr	narr1	ko	True	1.0	4.98	4.77	carrier	11	1	바르셀로네타 해변. 덥다. 물은 내 생각보다 더 차갑다.	바르셀로네타 해변, 덥다. 물은 내 생각보다 더 차갑다.	8e41ee7e7489c135
+47	1	narr	yunha	es	True	1.0	3.97	4.5	plain	7	1	El sol de Barcelona es más fuerte que el sol de Milano. (Luca).	El sol de Barcelona es más fuerte que el sol de Milano. Luca.	0021f268e131e17d
+48	1	narr	narr1	ko	True	0.979	5.23	4.77	plain	7	1	바르셀로나의 해는 밀라노의 해보다 더 쎄다. 루카의 말.	바르셀로나의 해는 밀라노의 해보다 더 세다. 루카의 말	7734bfc17fd01c49
+49	1	narr	yunha	es	True	1.0	3.06	2.71	plain	41	1	El pan con tomate es mejor aquí. (yo).	El pan con tomate es mejor aquí. Yo.	4f7981c6f90eb857
+50	1	narr	narr1	ko	True	1.0	3.94	3.69	plain	7	1	토마토 빵은 여기가 더 좋다. 내가 한 말.	토마토빵은 여기가 더 좋다. 내가 한 말.	5fafd4dd39c19315
+51	1	narr	yunha	es	True	1.0	3.13	3.07	carrier	11	4	Me duele la espalda. Me duelen los hombros.	Me duele la espalda. Me duelen los hombros.	d759d8ee422b29fd
+52	1	narr	narr1	ko	True	1.0	2.95	2.46	plain	7	1	등이 아프다. 어깨도 아프다.	등이 아프다. 어깨도 아프다.	27184193f83ea119
+53	1	narr	yunha	es	True	1.0	4.47	3.0	plain	7	1	Vale tiene tres amigos: Luca, Sofía y Pau.	Vale tiene tres amigos, Luca, Sofía y Pau.	7cbaac68e1da2c46
+54	1	narr	narr1	ko	True	1.0	5.28	4.92	plain	7	1	발레에게는 친구가 셋 있다. 루카, 소피아, 그리고 파우.	발레에게는 친구가 셋 있다. 루카, 소피아, 그리고 파우.	0dbec301b9c7cc82
+55	1	narr	yunha	es	True	0.963	2.32	2.5	plain	7	1	Marc viene a la playa con el libro.	Mark viene a la playa con el libro.	605a83dd2d24191c
+56	1	narr	narr1	ko	True	1.0	2.95	2.92	plain	7	1	마르크가 장부를 들고 해변에 온다.	마르크가 장부를 들고 해변에 온다.	2c3e64d075b859d1
+57	1	narr	yunha	es	True	1.0	10.1	6.86	plain	7	1	La isla de mi abuela: Gran Canaria. La ciudad: Las Palmas. Más cerca de África que de Barcelona.	La isla de mi abuela. Gran Canaria. La ciudad. Las Palmas. Más cerca de África que de Barcelona.	b84efaaf940d6a3d
+58	1	narr	narr1	ko	True	0.988	8.24	7.23	plain	7	1	할머니의 섬은 그란카나리아. 도시는 라스팔마스. 바르셀로나보다 아프리카에 더 가깝다.	할머니의 섬은 그랑카나리아. 도시는 라스팔마스. 바르셀로나보다 아프리카에 더 가깝다.	3748a8a6114f2d9d
+59	1	narr	yunha	es	True	1.0	1.54	1.36	plain	11	2	¿Por qué Barcelona?	Porque Barcelona...	4dbce5d8c5f9e7ae
+60	1	narr	narr1	ko	True	1.0	2.19	1.69	plain	7	1	왜 바르셀로나였을까?	왜 바르셀로나였을까	88df43b38d42a3f8
+61	1	narr	yunha	es	True	1.0	2.92	2.64	carrier	7	3	Mi pregunta es más grande que el mar.	Mi pregunta es más grande que el mar.	38ad8924fef0538f
+62	1	narr	narr1	ko	True	1.0	3.06	2.46	plain	7	1	내 질문은 바다보다 더 크다.	내 질문은 바다보다 더 크다.	53743acfe278a702

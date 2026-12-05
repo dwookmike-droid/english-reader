@@ -1,0 +1,93 @@
+seg	piece	who	voice	lang	pass	score	sec	expect	mode	seed	tries	text	heard	key
+1	1	narr	narr1	ko	True	1.0	1.36	0.77	plain	7	1	이십이장.	22장	3a544249ba95f71e
+1	2	narr	yunha	es	True	1.0	1.01	0.57	carrier	23	3	¡Mírame!	Mírame.	99219fd1a3a6c7fd
+2	1	narr	narr1	ko	True	0.9	0.94	0.77	plain	7	1	몬세 집의	몬세집에	cfc6189f5877bda4
+2	2	narr	yunha	es	True	1.0	0.89	0.64	plain	7	1	la azotea	la azotea.	f5724ea223bb1050
+2	3	narr	narr1	ko	True	0.987	22.03	19.69	plain	11	2	는 내 피난처였다. 옥상. 복도 끝의 좁은 계단으로 올라가면 됐다. 위에는 빨래가 널린 줄과 제라늄 화분이 있었고, 티비다보까지 이어지는 지붕들이 보였다. 밤이면 불 밝힌 성당이 보였고, 통신탑의 빨간 불빛이 켜졌다 꺼졌다 했다.	는 내 피난처였다. 옥상. 복도 끝에 좁은 계단으로 올라가면 됐다. 위에는 빨래가 널린 줄과 제라늄 화분이 있었고 티비다보까지 이어지는 지붐들이 보였다. 밤이면 불밝힌 성당이 보였고 통신탑에 빨간 불빛이 켜졌다 꺼졌다 했다.	11878e174bfef17f
+2	4	narr	narr1	ko	True	0.938	1.25	1.08	carrier	11	4	카탈루냐어로는	카탈루냐우로는	8c684241e8e4ee81
+2	5	narr	yunha	es	True	1.0	0.66	0.43	carrier	7	1	terrat	Terrat.	5d5893eabcf8665e
+2	6	narr	narr1	ko	True	1.0	7.53	7.38	plain	7	1	이라고 불렀다. 몬세는 아침마다 빨래를 널러 올라갔다. 나는 밤마다 생각하러 올라갔다.	이라고 불렀다. 몬세는 아침마다 빨래를 널러 올라갔다. 나는 밤마다 생각하러 올라갔다.	592b9748a19aa6b2
+2	7	narr	yunha	es	True	1.0	2.59	2.07	plain	11	2	Yo subía cada noche a pensar.	Yo subía cada noche a pensar.	db85c8887884f572
+2	8	narr	narr1	ko	True	1.0	5.78	5.08	plain	7	1	그 토요일 밤은 선선했다. 시월이었고, 바르셀로나에서 마침내	그 토요일 밤은 선선했다. 10월이었고 바르셀로나에서 마침내	6c6b525a650dd79b
+2	9	narr	yunha	es	True	1.0	0.94	0.57	carrier	23	3	el otoño	El otoño.	8e9fb5d400dbe14c
+2	10	narr	narr1	ko	True	1.0	2.26	1.69	plain	7	1	냄새가 났다. 가을.	냄새가 났다 가을	2fb85093b264a4b8
+2	11	narr	yunha	es	True	1.0	2.46	2.21	plain	23	5	Barcelona por fin olía a otoño.	Barcelona por fin olía a otoño.	07a58ea64bd092db
+2	12	narr	narr1	ko	True	0.981	15.23	14.46	plain	7	1	나는 바닥에 앉아 벽에 등을 기대고, 티비다보 옆 탑의 빨간 불빛을 보고 있었다. 엄마는 아직 출생증명서를 보내지 않았다. «찾아볼게. 오래된 서류라서.» 그게 다였다.	나는 바닥에 앉아 벽에 등을 기대고 TV다보 옆 탑의 빨간 불빛을 보고 있었다. 엄마는 아직 출생증명서를 보내지 않았다. 찾아볼게. 오래된 서류라서. 그게 다였다.	1e4360bca554143f
+2	13	narr	yunha	es	True	1.0	3.04	3.21	plain	7	1	Mi madre todavía no había mandado la partida.	Mi madre todavía no había mandado la partida.	efe53f0737f62ab0
+3	1	narr	narr1	ko	True	1.0	5.35	4.92	plain	7	1	계단에서 발소리가 들렸다. 발레인 줄 알았다. 마르크였다.	계단에서 발소리가 들렸다. 발레인 줄 알았다. 마르크였다.	8cb4694734c2cf65
+4	1	marc	marc	es	True	0.983	2.78	2.57	plain	7	1	Montse me ha dicho que estabas aquí.	Montse, me has dicho que estabas aquí.	7dbcdcc072952c53
+5	1	yunha	yunha	es	True	0.938	1.99	1.43	plain	7	1	Montse lo sabe todo.	Monse, lo sabes todo.	e5b63950411fb49d
+6	1	marc	marc	es	True	1.0	12.08	9.14	plain	7	1	No todo. El reloj funciona, Yuna. Esta tarde lo he ajustado. Va perfecto. Te he esperado en el taller tres horas. No has venido.	No todo. El reloj funciona. Yuna. Esta tarde lo he ajustado. Va perfecto. Te he esperado en el taller tres horas. No has venido.	138d257e2e230bd1
+7	1	narr	narr1	ko	True	0.974	3.39	3.23	plain	7	1	마르크는 옥상 문간에 선 채로 말했다.	마르크는 옥상 문간에 손채로 말했다.	3f8b663392755f68
+7	2	narr	yunha	es	True	1.0	1.22	1.29	plain	11	2	El reloj funciona.	El reloj funciona.	1d25ccb232e95f32
+7	3	narr	narr1	ko	True	1.0	3.3	3.85	plain	7	1	그토록 기다리던 말인데, 나는 기쁘지 않았다.	그토록 기다리던 말인데 나는 기쁘지 않았다.	0a26416f2504c62e
+8	1	yunha	yunha	es	True	1.0	3.11	1.86	plain	7	1	Lo siento. Estaba cansada.	Lo siento. Estaba cansada.	a653f9f34e149405
+9	1	marc	marc	es	True	1.0	5.09	3.14	plain	7	1	No. Basta. Basta de «estoy cansada». Mírame.	No, basta. Basta de estoy cansada. Mírame.	d7e455f28ede83d0
+10	1	narr	yunha	es	True	1.0	0.85	0.43	carrier	7	1	basta.	Basta.	a910eca674020ed3
+10	2	narr	narr1	ko	True	1.0	6.41	5.54	plain	7	1	그만. 목소리는 차분했지만 단단했다. 나는 마르크를 보지 않았다.	그만. 목소리는 차분했지만 단단했다. 나는 마르크를 보지 않았다.	7bc6d14c67fb0a0b
+11	1	marc	marc	es	True	1.0	2.34	1.71	plain	7	1	Yuna. Mírame, por favor.	Yuna, mírame, por favor.	b6c37258690a1b5e
+12	1	narr	narr1	ko	True	1.0	8.24	8.92	plain	7	1	나는 마르크를 보았다. 얼굴이 굳어 있었다. 어느 때보다 굳어 있었다. 그런데 화가 난 얼굴은 아니었다.	나는 마르크를 보았다. 얼굴이 굳어있었다. 어느 때보다 굳어있었다. 그런데 화가 난 얼굴은 아니었다.	9af0ebf00d139318
+12	2	narr	yunha	es	True	1.0	2.65	2.43	plain	7	1	No estaba enfadado. Estaba triste.	No estaba enfadado. Estaba triste.	46aecb100fa4a4fc
+12	3	narr	narr1	ko	True	1.0	3.17	2.92	plain	7	1	슬픈 얼굴이었다. 그게 더 나빴다.	슬픈 얼굴이었다. 그게 더 나빴다.	7d6ca3d20f72020b
+13	1	marc	marc	es	True	1.0	12.21	8.86	plain	7	1	Dime qué pasa. Desde Sitges no me miras. Desde el cementerio no me das la mano. Dime qué he hecho. Si he hecho algo, dímelo.	Dime qué pasa. Desde Sitges no me miras. Desde el cementerio no me das la mano. Dime qué he hecho. Si he hecho algo, dímelo.	8b440138f85fbd1a
+14	1	narr	narr1	ko	True	1.0	9.28	8.62	plain	7	1	더는 버틸 수 없었다. 말이 저절로 쏟아졌다. 스페인어로, 뒤죽박죽으로, 상자에서 물건이 떨어지듯이.	더는 버틸 수 없었다. 말이 저절로 쏟아졌다. 스페인어로 뒤죽박죽으로 상자에서 물건이 떨어지듯이.	b0aa636bbf8b1c74
+15	1	yunha	yunha	es	False	0.992	25.33	23.71	plain	11	2	Tu abuelo estuvo en Las Palmas en mil novecientos setenta y cuatro. Mi madre nació en Las Palmas en febrero de mil novecientos setenta y cinco. Nueve meses, Marc. El fotógrafo escribió «Señor Puig, señora e hija». Joan dijo «la quería como a una hija». ¿Y si es verdad? ¿Y si tu abuelo es el padre de mi madre? ¿Y si tú y yo somos…?	Tu abuelo estuvo en Las Palmas en 1974. Mi madre nació en Las Palmas en febrero de 1975. Nueve meses. Mark. El fotógrafo escribió, Señor Puig, señora e hija. John dijo, la quería como a una hija. ¿Y si es verdad? ¿Y si tu abuelo es el padre de mi madre? ¿Y si tú y yo somos?	5a0b1e2ede7d4229
+16	1	narr	narr1	ko	True	1.0	5.52	5.38	plain	7	1	나는 끝까지 말하지 못했다. 마르크도 대신 끝맺어 주지 않았다.	나는 끝까지 말하지 못했다. 마르크도 대신 끝맺어주지 않았다.	26467b900a9b687a
+17	1	narr	narr1	ko	True	0.994	15.79	15.85	plain	7	1	아주 오랫동안 아무도 말하지 않았다. 아래 거리에서 누군가 웃었다. 개가 짖었다. 저 위 티비다보 옆에서 탑의 빨간 불빛이 멀리 켜졌다 꺼졌다 했다. 마침내 마르크가 아주 작게 말했다.	아주 오랫동안 아무도 말하지 않았다. 아래거리에서 누군가 웃었다. 개가 짖었다. 저 위 티비다보 옆에서 탑에 빨간 불빛이 멀리 켜졌다 꺼졌다 했다. 마침내 마르크가 아주 작게 말했다.	d92fe5508c512a3a
+18	1	marc	marc	es	True	1.0	4.62	3.93	carrier	7	3	¿Primos? ¿Eso es lo que piensas desde hace dos semanas?	Primos, ¿eso es lo que piensas desde hace dos semanas?	936d1825f75613a1
+19	1	narr	narr1	ko	True	1.0	2.25	2.77	plain	7	1	그 단어가 우리 사이에 떨어졌다.	그 단어가 우리 사이에 떨어졌다.	91682006edce95ce
+20	1	yunha	yunha	es	True	1.0	0.58	0.21	carrier	7	1	Sí.	Sí.	8af2a3e84a7cff23
+21	1	marc	marc	es	True	1.0	7.97	7.64	plain	7	1	¿Y no me lo dices? ¿Lo piensas sola, y me lo escondes, y me quitaste la mano en el cementerio de mi abuelo?	Y no me lo dices, lo piensas sola y me lo escondes y me quitaste la mano en el cementerio de mi abuelo.	f2b8c58359dcc207
+22	1	yunha	yunha	es	True	1.0	0.97	0.86	plain	11	2	Tenía miedo.	Tenía miedo.	33e087c31f877bf5
+23	1	marc	marc	es	True	1.0	5.45	5.5	plain	7	1	¡Yo también tengo miedo! Pero no te escondo nada. Nunca te he escondido nada.	Yo también tengo miedo, pero no te escondo nada. Nunca te he escondido nada.	7fc5ea37bd60d0c0
+24	1	narr	narr1	ko	True	1.0	9.66	9.38	plain	7	1	처음으로 마르크가 목소리를 높였다. 마르크는 두 손으로 머리를 쓸어 넘겼다. 옥상 끝까지 걸어갔다가 돌아왔다.	처음으로 마르크가 목소리를 높였다. 마르크는 두 손으로 머리를 쓸어 넘겼다. 옥상 끝까지 걸어갔다가 돌아왔다.	5484b9d76fb815d8
+25	1	marc	marc	es	True	1.0	14.37	13.21	plain	7	1	Escúchame. Mi abuelo escribió: «Desde el primer día. Desde el día en que llegaste al patio de Montse». ¿No le crees? ¿Crees que mentía? Él nunca mentía. Era lo único que no sabía hacer.	Escúchame. Mi abuelo escribió desde el primer día. Desde el día en que llegaste al patio de Montse. ¿No le crees? ¿Crees que mentía? Él nunca mentía. Era lo único que no sabía hacer.	fce9d1af3668c235
+26	1	narr	yunha	es	True	1.0	0.74	0.71	plain	7	1	escúchame.	Escúchame.	c393f5b382633c8f
+26	2	narr	narr1	ko	True	1.0	1.1	1.23	plain	7	1	내 말을 들어.	내 말을 들어.	badb027971959889
+26	3	narr	yunha	es	True	1.0	0.76	0.43	plain	11	5	crees.	Crees.	2973a2139d0d497d
+26	4	narr	narr1	ko	True	1.0	1.08	1.08	plain	7	1	너는 믿는다.	너는 믿는다.	039405c93b2457bc
+27	1	yunha	yunha	es	True	0.963	3.35	2.71	plain	11	2	No lo sé, Marc. No conocí a tu abuelo.	No lo sé, Mark. No conocí a tu abuelo.	a5b799f94f7c1404
+28	1	narr	narr1	ko	True	1.0	6.54	6.31	plain	7	1	그 말이 마르크를 아프게 했다. 나는 보았다. 사실이었지만, 아프게 했다.	그 말이 마르크를 아프게 했다. 나는 보았다. 사실이었지만 아프게 했다.	5cca35111a60c2e5
+29	1	marc	marc	es	True	1.0	18.52	13.64	plain	7	1	Tienes razón. No lo conociste. Entonces no lo juzgues. Pregúntale a Montse. Pide la partida de nacimiento a tu madre. Mira las fechas. Busca la verdad. Pero no me trates como a un sospechoso.	Tienes razón, no lo conociste. Entonces, no lo juzgues, pregúntale a Montse. Pide la partida de nacimiento a tu madre. Mira las fechas, busca la verdad. Pero no me trates como a un sospechoso.	09a5201c65593d83
+30	1	narr	narr1	ko	True	1.0	3.88	3.54	plain	7	1	목소리가 다시 차분해졌다. 너무 차분했다.	목소리가 다시 차분해졌다. 너무 차분했다.	d8daeffa213e1f51
+30	2	narr	yunha	es	True	1.0	0.44	0.36	carrier	7	1	pide.	Pide.	49531a549da1beb3
+30	3	narr	narr1	ko	True	1.0	0.88	0.92	plain	7	1	달라고 해.	달라고 해.	596340fd89c91da7
+31	1	yunha	yunha	es	True	1.0	3.91	2.43	plain	7	1	¡No te trato como a un sospechoso!	No te trato como a un sospechoso.	94bb5f6d03ad9fa6
+32	1	marc	marc	es	True	1.0	10.85	8.43	plain	7	1	Me quitas la mano. Me mientes. No vienes al taller. En castellano, eso se llama tratar a alguien como a un sospechoso.	Me quitas la mano. Me mientes. No vienes al taller. En castellano, eso se llama tratar a alguien como a un sospechoso.	70aeeee5f157ae10
+33	1	narr	narr1	ko	True	1.0	6.06	6.0	plain	7	1	나는 대답하지 못했다. 마르크는 기다렸다. 그러고는 계단 쪽으로 갔다.	나는 대답하지 못했다. 마르크는 기다렸다. 그러고는 계단 쪽으로 갔다.	0ab0973240918a90
+34	1	yunha	yunha	es	True	1.0	1.53	0.93	plain	7	1	Marc, espera.	Marc espera.	6d904f3b27e81408
+35	1	marc	marc	es	True	1.0	7.72	5.79	plain	7	1	No. Ahora no. El reloj está listo. Es tuyo. Ve cuando quieras. Yo no voy a estar.	No, ahora no. El reloj está listo. Es tuyo. Ve cuando quieras. Yo no voy a estar.	6b56f1e1d7e4eac7
+36	1	narr	narr1	ko	True	0.96	4.66	4.31	plain	7	1	마르크는 문간에서 등을 돌린 채 멈춰 서서 말했다.	마르크는 몸간에서 등을 돌린 채 멈춰서서 말했다.	27a15bb9bc96003e
+36	2	narr	yunha	es	True	1.0	0.81	0.79	plain	11	2	está listo.	Está listo.	32953dbf7fc7e3b8
+36	3	narr	narr1	ko	True	1.0	11.63	10.46	plain	7	1	다 됐다. 그리고 내려갔다. 계단을 내려가는 발소리가 점점 멀어졌다. 그다음, 길로 난 문. 그다음, 아무 소리도 없었다.	다 됐다. 그리고 내려갔다. 계단을 내려가는 발소리가 점점 멀어졌다. 그 다음 길로 난 문. 그 다음 아무 소리도 없었다.	143a04b092b282ac
+37	1	narr	narr1	ko	True	0.93	21.23	20.31	plain	7	1	나는 옥상에 혼자 남았다. 널린 빨래가 바람에 하얀 유령들처럼 흔들렸다. 울고 싶었는데 울 수가 없었다. 손이 주머니 속 열쇠를 찾아 꽉 쥐었다. 계단 문이 다시 열렸다. 이번에는 정말 발레였다. 잠옷 차림에, 마테 잔과 보온병을 들고.	나는 옥상에 혼자 남았다. 널린 빨래가 바람에 하얀 유령들처럼 흔들렸다. 울고 싶었는데 울 수가 없었다. 손이 주머니 속 열쇠를 찾아 꽉 쥐었다. 계단 문이 다시 열렸다. 이번에는 정말 빨래였다. 잠옷 차림에 마태장과 보험병을 들고.	98f807cfa179bb3b
+38	1	vale	vale	es	True	1.0	7.67	6.5	plain	7	1	Che… lo escuché todo. Perdoname. La ventana estaba abierta. Te juro que no quería escuchar.	¡Che! ¡Lo escuché todo! ¡Perdóname! La ventana estaba abierta. Te juro que no quería escuchar.	599e85deece7b134
+39	1	narr	narr1	ko	True	1.0	13.91	15.08	plain	7	1	발레는 내 옆 바닥에 앉아 마테 잔에 뜨거운 물을 붓고 나에게 건넸다. 쇠로 된 빨대가 꽂혀 있었다. 아침마다 부엌에서 보던 것이었지만, 마셔 본 적은 없었다. 쓰고 뜨거웠다.	발레는 내 옆바닥에 앉아 마태잔에 뜨거운 물을 붓고 나에게 건넸다. 쇠로 된 빨대가 꽂혀 있었다. 아침마다 부엌에서 보던 것이었지만 마셔본 적은 없었다. 쓰고 뜨거웠다.	2b228cb7df7827a7
+39	2	narr	yunha	es	True	1.0	1.61	1.57	plain	7	1	Era amargo y caliente.	Era amargo y caliente.	a81028ca82e34a61
+39	3	narr	narr1	ko	True	1.0	1.12	1.23	plain	7	1	마음에 들었다.	마음에 들었다.	3ad6c7668a3d9eb5
+40	1	vale	vale	es	False	0.67	19.49	13.0	plain	7	1	Tomá. Tomá despacio. Mirá, Yuna. No sé nada de tu abuela ni de su abuelo. Pero sé una cosa. Ese chico está loco por vos. Desde el primer día, como su abuelo. Y vos estás loca por él.	Ese chico está loco por vos, desde el primer día como su abuelo. Y vos estás loca por él.	9c2932ea0a0b6efe
+41	1	yunha	yunha	es	True	1.0	0.68	0.36	carrier	7	1	Vale…	¿Vale?	29cca094a05e3d41
+42	1	vale	vale	es	False	1.0	17.05	14.57	plain	23	5	Dejame terminar. Si tenés miedo, preguntá. Si no sabés, averiguá. Pero no te escondas. Esconderse es lo peor. Te lo digo yo, que le escondí algo a mi familia dos años. En Buenos Aires, en la misma ciudad.	Déjame terminar. Si tenés miedo, pregunta. Si no sabes, averigua, pero no te escondas. Esconderse es lo peor. Te lo digo yo, que le escondí algo a mi familia dos años. En Buenos Aires, en la misma ciudad.	c8160446e8b273e1
+43	1	yunha	yunha	es	True	0.882	4.73	1.79	plain	7	1	¿De tu familia? ¿Por qué?	Vé de familia. Por qué?	344a924d436bd0be
+44	1	narr	narr1	ko	True	1.0	4.01	3.38	plain	7	1	발레가 웃었다. 그런데 슬픈 웃음이었다.	발레가 웃었다. 그런데 슬픈 웃음이었다.	c182e93a6bebf880
+45	1	vale	vale	es	True	1.0	9.5	5.71	plain	7	1	Eso es otra historia. Hoy no. Hoy tomá el mate y mañana hablá con Montse. ¿Dale?	Eso es otra historia, hoy no. Hoy toma el mate y mañana habla con Montse. Dale.	393633565d5bb742
+46	1	yunha	yunha	es	True	1.0	0.47	0.36	carrier	7	1	Dale.	Dale.	75926bafe440e978
+47	1	narr	narr1	ko	True	1.0	1.73	1.85	plain	7	1	발레의 말로 대답했다.	발레의 말로 대답했다.	a76756bf0225f661
+48	1	narr	yunha	es	True	1.0	3.61	1.86	plain	23	5	Mírame. Dímelo. Escúchame.	Mirame, dimelo, escúchame.	599ae6629a663b2a
+48	2	narr	narr1	ko	True	1.0	7.71	8.46	plain	7	1	마르크가 무언가를 해 달라고 할 때는 작은 말이 동사 뒤에 딱 붙었고, 동사에 강세 표시가 생겼다.	마르크가 무언가를 해달라고 할 때는 작은 말이 동사 뒤에 딱 붙었고 동사에 강세 표시가 생겼다.	bb25bf8f84738d56
+48	3	narr	narr1	ko	True	1.0	0.79	0.46	carrier	7	1	그런데	그런데	6a4365d69a5f5dea
+48	4	narr	yunha	es	True	1.0	0.6	0.14	carrier	11	2	no	No.	c8ce186e1aabbec3
+48	5	narr	narr1	ko	True	1.0	2.2	2.46	plain	7	1	가 붙으면 모든 게 바뀌었다.	가붙으면 모든 게 바뀌었다.	fff632fd1318bd9c
+48	6	narr	yunha	es	True	1.0	1.93	1.93	carrier	11	4	no lo juzgues, no me trates	No lo juzgues, no me trates.	45806418e6ec02eb
+48	7	narr	narr1	ko	True	1.0	1.4	1.38	plain	7	1	그리고 발레가 한	그리고 발레가 한	3ebb4eaeb1644b4b
+48	8	narr	yunha	es	True	1.0	1.79	1.29	plain	11	2	no te escondas. no	No te escondas. No.	84cef78946d2874f
+48	9	narr	narr1	ko	True	0.909	1.1	0.77	plain	7	1	는 동사에	자는 동사에	fcc2726eb561793d
+48	10	narr	yunha	es	True	1.0	0.74	0.36	carrier	7	1	ojalá	Ojalá.	b83c07d36d648eb6
+48	11	narr	narr1	ko	True	0.923	1.99	2.15	plain	7	1	처럼 바람의 옷을 입혔다.	저런 바람의 옷을 입혔다.	2d0ac124d1c18f58
+48	12	narr	narr1	ko	True	1.0	1.13	1.08	plain	7	1	그리고 발레는	그리고 발레는	8bab57023810eaea
+48	13	narr	yunha	es	True	0.923	1.2	1.0	carrier	7	3	preguntá, tomá	Preguntar. Tomar.	5fd58ac10358463a
+48	14	narr	narr1	ko	True	1.0	6.52	6.62	plain	7	1	처럼 끝에 강세를 두고 말했다. 발레의 스페인어에는 자기만의 명령형이 있었다.	처럼 끝에 강세를 두고 말했다. 발레의 스페인어에는 자기만의 명령형이 있었다.	f49de9114499e246
+49	1	narr	narr1	ko	True	1.0	2.26	2.0	plain	7	1	내일 몬세와 이야기하자.	내일 몬세와 이야기하자.	9d62ac98cc8c4374
+49	2	narr	yunha	es	True	1.0	1.97	1.86	plain	7	1	Mañana hablaré con Montse.	Mañana hablaré con Montse.	b17358e37d62da18
+49	3	narr	narr1	ko	True	1.0	6.73	6.62	plain	7	1	내일. 그리고 엄마에게 다시 출생증명서를 달라고 하자. 이번에는 거짓말 없이.	내일. 그리고 엄마에게 다시 출생증명서를 달라고 하자. 이번에는 거짓말 없이.	db9726357b60b987
+50	1	narr	yunha	es	True	0.988	34.38	32.21	plain	7	1	Sábado, diecisiete de octubre. El reloj funciona. Yo no he ido. Marc está enfadado. No, está triste. Marc ha dicho: «Mírame. Dime qué pasa. Pregúntale a Montse. Busca la verdad». Le he contado todo. Él ha dicho: «No me trates como a un sospechoso». Se ha ido. «Yo no voy a estar.» Tengo miedo de que no vuelva. Vale ha dicho: «No te escondas. Preguntá. Averiguá». Mañana: pregúntale a Montse. Pide la partida a tu madre. Busca la verdad. Sin mentiras.	Sábado, 17 de octubre. El reloj funciona. Yo no he ido. Mark está enfadado. No, está triste. Mark ha dicho, mírame, dime qué pasa. Pregúntale a Montse. Busca la verdad. Le he contado todo. Él ha dicho, no me trates como a un sospechoso. Se ha ido. Yo no voy a estar. Tengo miedo de que no vuelva. Vale, ha dicho, no te escondas. Pregunta. Averigua. Mañana, pregúntale a Monche. Pide la partida a tu madre. Busca la verdad. Sin mentiras.	a646489168ede13e

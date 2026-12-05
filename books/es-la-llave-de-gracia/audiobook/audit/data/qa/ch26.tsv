@@ -1,0 +1,121 @@
+seg	piece	who	voice	lang	pass	score	sec	expect	mode	seed	tries	text	heard	key
+1	1	narr	narr1	ko	True	1.0	1.37	0.77	plain	7	1	이십육장.	26장	c19a69d7a6a24430
+1	2	narr	yunha	es	False	1.0	1.31	0.93	plain	7	1	Si te quedas.	Si te quedas.	d980951fb1f0641f
+2	1	narr	narr1	ko	True	1.0	5.86	4.92	plain	7	1	화요일 저녁 일곱 시, 나는 다시 공방 지하실에 내려갔다.	화요일 저녁 일곱시 나는 다시 공방 지하실에 내려갔다.	1889696e6e8049a5
+2	2	narr	yunha	es	True	1.0	12.87	14.57	plain	7	1	El martes, a las siete de la tarde, bajé otra vez al sótano del taller. Marc había encendido la bombilla y la lámpara del banco de trabajo. El reloj estaba contra la pared, limpio, alto, de madera oscura.	El martes, a las siete de la tarde, bajé otra vez al sótano del taller. Marc había encendido la bombilla y la lámpara del banco de trabajo. El reloj estaba contra la pared, limpio, alto, de madera oscura.	bd284315085d10ad
+2	3	narr	narr1	ko	True	1.0	2.2	1.54	plain	7	1	이제 천은 없었다.	이제 천은 없었다.	4fd4a7e63eb75e58
+2	4	narr	yunha	es	True	1.0	1.96	1.57	plain	7	1	Ya no tenía la sábana.	Ya no tenía la sábana.	bcc9b270da7877fa
+2	5	narr	narr1	ko	True	1.0	6.19	6.31	plain	7	1	유리 뒤에 조안의 진자가 꽃잎 다섯 장의 꽃을 달고 가만히 매달려 있었다.	유리 뒤에 조안의 진자가 꽃잎 다섯 장의 꽃을 달고 가만히 매달려 있었다.	0b240d7baef52621
+2	6	narr	yunha	es	True	1.0	3.88	3.07	plain	7	1	Las agujas marcaban las doce. No se movían.	Las agujas marcaban las doce. No se movían.	1d943340f861856b
+3	1	marc	marc	es	True	1.0	6.17	5.43	plain	7	1	Lo paré a las doce. Para ti. Está listo. Si le das cuerda ahora, funcionará.	Lo paré a las 12. Para ti, está listo. Si le das cuerda ahora, funcionará.	1c57ec15ef882c87
+4	1	narr	narr1	ko	True	1.0	4.89	4.31	plain	7	1	나는 주머니에서 열쇠를 꺼냈다. 늘 가지고 다녔다.	나는 주머니에서 열쇠를 꺼냈다. 늘 가지고 다녔다.	7d866fa053d0e16f
+4	2	narr	yunha	es	True	1.0	1.57	1.79	plain	11	2	La tenía siempre conmigo.	La tenía siempre conmigo.	1a6c4066760c6cd7
+4	3	narr	narr1	ko	True	1.0	1.91	2.15	plain	7	1	마르크가 내 손을 보았다.	마르크가 내 손을 보았다.	65e9110a26621608
+5	1	marc	marc	es	True	0.984	18.6	17.29	carrier	11	4	Pero si esperamos ocho días, será el once de noviembre. Sant Martí. El santo de mi abuelo. Montse hacía una comida ese día, cuando vivía mi abuelo. Si lo ponemos en marcha el once, Montse estará aquí. Y Vale. Y Joan, si puede venir de Sitges.	Pero si esperamos ocho días, será el 11 de noviembre. Saint-Martin, el santo de mi abuelo. Monse hacía una comida ese día, cuando vivía mi abuelo. Si lo ponemos en marcha el 11, Monse estará aquí. Y vale. Y Joan, si puede venir de Sitlés.	9190a77af2bc467b
+6	1	narr	narr1	ko	True	1.0	1.83	2.15	plain	7	1	나는 열쇠를 다시 넣었다.	나는 열쇠를 다시 넣었다.	ad63c172cb88f08b
+6	2	narr	yunha	es	True	1.0	1.99	1.71	plain	7	1	Guardé la yave otra vez.	Guardé la llave otra vez.	e96c92243cb4bff1
+7	1	yunha	yunha	es	True	0.985	3.11	3.07	plain	7	1	Si esperamos, ¿me prometes que no lo tocas?	Así esperamos. Me prometes que no lo tocas.	db8f2aff0df83d01
+8	1	marc	marc	es	True	1.0	2.9	2.14	plain	7	1	Si lo toco, me cortas la mano.	Si lo toco, me cortas la mano.	77dc5da3c230f3d6
+9	1	yunha	yunha	es	True	1.0	1.53	0.36	plain	11	5	Vale.	¿Vale?	e6a4c8b1f7049831
+10	1	narr	yunha	es	True	1.0	1.08	0.86	plain	7	1	Marc sonrió.	Marc sonrió.	6ad5af8d7aa60331
+10	2	narr	narr1	ko	True	1.0	4.14	4.77	plain	7	1	그러고는 나를 보지 않고, 작업대의 등을 끄면서 말했다.	그러고는 나를 보지 않고 작업대의 등을 끄면서 말했다.	e07840e4c84386e1
+11	1	marc	marc	es	True	1.0	6.11	5.5	plain	7	1	El domingo. Parque de la Ciutadella. A las once, delante del Arco de Triunfo.	El domingo, Parque de la Ciutadella. A las 11, delante del Arco de Triunfo.	d96716371531b3fd
+12	1	yunha	yunha	es	True	1.0	0.72	0.71	carrier	7	1	¿Para qué?	para que	2e1afc0581beab2d
+13	1	narr	narr1	ko	True	1.0	4.03	3.85	plain	7	1	마르크는 스위치에 손을 얹은 채 잠깐 멈췄다.	마르크는 스위치에 손을 얹은 채 잠깐 멈췄다.	183c3f6d06ff92dd
+14	1	marc	marc	es	True	1.0	3.71	3.14	plain	7	1	Para pasear. Para hablar. Es una cita, Yuna.	para pasear, para hablar. Es una cita yuna.	6dc9e25089df7a15
+15	1	narr	narr1	ko	True	1.0	7.69	6.77	plain	7	1	그리고 불을 껐다. 어둠 속이라 마르크는 내 얼굴을 볼 수 없었다. 다행이었다.	그리고 불을 껐다. 어둠 속이라 마르크는 내 얼굴을 볼 수 없었다. 다행이었다.	6de9e4810293b771
+15	2	narr	yunha	es	True	1.0	0.67	0.43	carrier	7	1	Mejor.	mejor.	8737bbd24aa97999
+16	1	narr	narr1	ko	True	1.0	3.62	3.23	plain	7	1	일요일, 나는 옷을 세 번 갈아입었다.	일요일 나는 옷을 세 번 갈아입었다.	da8e0b5ea375301f
+16	2	narr	yunha	es	True	1.0	2.13	2.07	plain	11	2	Me cambié de ropa tres veces.	Me cambié de ropa tres veces.	fa6c9bf690e58720
+16	3	narr	narr1	ko	True	0.982	4.44	5.08	plain	7	1	발레가 마테 잔을 들고 내 침대에 앉아 하나하나 평을 했다.	발레가 마트에 잔을 들고 내 침대에 앉아 하나하나 평을 했다.	9a52308b9bb4053f
+17	1	vale	vale	es	True	1.0	7.48	6.36	carrier	7	3	Ese no. Ese tampoco. Ese sí. ¿Ves? Si te ponés el verde, te brillan los ojos. Es ciencia.	Ese no, ese tampoco. Ese sí, ¿ves? Si te pones el verde, te brillan los ojos. Es ciencia.	10be8942f67daf19
+18	1	yunha	yunha	es	True	0.9	2.29	1.0	plain	7	1	No es ciencia.	es ciencia.	42ff28f2ab3e145e
+19	1	vale	vale	es	True	0.947	3.18	1.5	plain	23	5	Es ciencia argentina.	es ciencia argentina. ¡Ah!	788dd208fb3ca339
+20	1	narr	narr1	ko	True	1.0	10.07	10.77	plain	7	1	몬세는 부엌 문간에서 나를 위아래로 훑어보고는 아무 말도 하지 않았다. 그런데 내가 나갈 때, 몬세가 노래하는 소리가 들렸다.	몬세는 부엌 문간에서 나를 위아래로 훑어보고는 아무 말도 하지 않았다. 그런데 내가 나갈 때 몬세가 노래하는 소리가 들렸다.	5faae8ef5a17104c
+20	2	narr	yunha	es	True	1.0	1.01	0.93	plain	7	1	La oí cantar.	La oí cantar.	f7c634f17fcaecfc
+21	1	narr	narr1	ko	True	0.995	16.61	17.69	plain	7	1	개선문은 거대한 붉은 벽돌 문이었다. 양쪽으로 야자수가 늘어선 아주 넓은 산책로가 그 문에서 시작했다. 천팔백팔십팔년 만국박람회 때 세운 문이었다. 전쟁을 기념하려고 만든 게 아니었다. 그게 마음에 들었다.	개선문은 거대한 붉은 벽돌 문이었다. 양쪽으로 야자수가 늘어선 아주 넓은 산책로가 그 문에서 시작했다. 1888년 망국박람회 때 세운 문이었다. 전쟁을 기념하려고 만든 게 아니었다. 그게 마음에 들었다.	69ac84d06bc3efad
+21	2	narr	yunha	es	True	1.0	2.27	2.29	carrier	7	3	Un arco de triunfo sin soldados.	un arco de triunfo sin soldados.	158903403c9974b7
+21	3	narr	narr1	ko	True	1.0	2.19	1.54	plain	7	1	군인 없는 개선문.	군인 없는 개선문	cf78b7f80de823c5
+21	4	narr	yunha	es	True	0.933	1.7	1.43	carrier	7	3	Marc ya estaba allí.	Mark ya estaba allí.	84ba2a0a6b8eb2fb
+21	5	narr	narr1	ko	True	1.0	10.67	10.31	plain	7	1	이번에는 짙은 재킷이 아니라 회색 스웨터 차림에, 양손에 커피를 한 잔씩 들고 있었다. 나를 보자 한 잔을 들어 보였다.	이번에는 짙은 재킷이 아니라 회색 스웨터 차림에 양손에 커피를 한 잔씩 들고 있었다. 나를 보자 한 잔을 들어 보였다.	133f09277efa83b6
+22	1	marc	marc	es	True	1.0	3.21	1.64	plain	7	1	Uno con leche. Para ti.	Uno con leche. Para ti.	fd8802b5341229ef
+23	1	narr	yunha	es	True	1.0	2.62	2.79	plain	11	2	Caminamos por el paseo hasta el parque.	Caminamos por el paseo hasta el parque.	e2a39a7a151a5270
+23	2	narr	narr1	ko	True	1.0	14.82	15.23	plain	7	1	일요일이라 바르셀로나 사람들이 다 나와 있었다. 자전거를 탄 가족들, 나무 밑에서 북을 치는 젊은이들, 아이들에게 커다란 비눗방울을 만들어 주는 아저씨, 잔디밭의 연인들, 개들.	일요일이라 바르셀로나 사람들이 다 나와있었다. 자전거를 탄 가족들, 나무 밑에서 북을 치는 젊은이들, 아이들에게 커다란 비눗방울을 만들어주는 아저씨, 잔디밭의 연인들, 개들.	bfc3a99d463e997c
+23	3	narr	yunha	es	True	1.0	3.05	3.21	carrier	7	3	En las palmeras gritaban unos pájaros verdes.	En las palmeras gritaban unos pájaros verdes.	2bac800147cfcfb1
+24	1	marc	marc	es	True	1.0	11.71	8.14	plain	7	1	Cotorras. Antes no había. Se escaparon de las tiendas de animales hace años. Ahora hay miles. Vienen de Argentina.	¡Cotorras! Antes no había. Se escaparon de las tiendas de animales hace años. Ahora hay miles. Vienen de Argentina.	8c8b7c4590dc96e4
+25	1	yunha	yunha	es	True	1.0	2.19	1.79	plain	7	1	¿De Argentina? Como Vale.	de Argentina, como vale	de4315c235853f73
+26	1	marc	marc	es	True	1.0	4.59	3.64	plain	7	1	Como Vale. Hacen mucho ruido y viven muy bien aquí.	Como vale, hacen mucho ruido y viven muy bien aquí.	bc7b1e781e6bad0c
+27	1	narr	narr1	ko	True	1.0	3.76	3.23	plain	7	1	나는 너무 웃어서 커피를 조금 쏟았다.	나는 너무 웃어서 커피를 조금 쏟았다.	73dd444fec7ae59f
+27	2	narr	yunha	es	True	1.0	2.68	3.14	plain	7	1	Me reí tanto que se me cayó un poco de café.	Me reí tanto que se me cayó un poco de café.	54f1d6a6d487109d
+27	3	narr	narr1	ko	True	1.0	15.09	13.69	plain	7	1	공원 안쪽에는 계단과 기둥과 조각이 있는 커다란 분수가 있었다. 맨 위에는 말이 끄는 금빛 마차가 햇빛에 빛났다. 물이 바위를 타고 폭포처럼 연못으로 쏟아졌다.	공원 안쪽에는 계단과 기둥과 조각이 있는 커다란 분수가 있었다. 맨 위에는 말이 끄는 금빛 마차가 햇빛에 빛났다. 물이 바위를 타고 폭포처럼 연못으로 쏟아졌다.	f58109e841ef4b4f
+28	1	marc	marc	es	True	1.0	10.88	9.14	plain	7	1	La Cascada. Cuando la construyeron, Gaudí era estudiante. Trabajó aquí, en algunas piedras. Uno de sus primeros trabajos, dicen.	La cascada. Cuando la construyeron, Gaudí era estudiante. Trabajó aquí, en algunas piedras. Uno de sus primeros trabajos, dicen.	d60ab1e57efe569a
+29	1	yunha	yunha	es	True	0.867	2.52	2.71	plain	11	2	Si lo ves desde aquí, no parece Gaudí.	Si lo veste hasta aquí, no parece Gaudí.	8d6a12f5a1ef87af
+30	1	marc	marc	es	True	1.0	4.05	3.5	plain	7	1	Si fuera de Gaudí, no podríamos entrar sin pagar.	Si fuera de Gaudí, no podríamos entrar sin pagar.	c6b0a2a6e9afa0a8
+31	1	narr	narr1	ko	True	1.0	2.58	2.77	plain	7	1	맞는 말이었다. 나는 또 웃었다.	맞는 말이었다. 나는 또 웃었다.	564978afdeb8327b
+32	1	narr	narr1	ko	True	1.0	11.2	12.0	plain	7	1	공원 호수에서 노 젓는 배를 빌려주고 있었다. 아이들과 할아버지들이 짧게 줄을 서 있었다. 마르크가 돈을 내고, 우리는 초록색 배에 올랐다.	공원 호수에서 노 젓는 배를 빌려주고 있었다. 아이들과 할아버지들이 짧게 줄을 서 있었다. 마르크가 돈을 내고 우리는 초록색 배에 올랐다.	9cd7630e1932bc96
+32	2	narr	yunha	es	True	1.0	3.34	2.64	plain	7	1	Subimos a una barca verde. Él remaba.	Subimos a una barca verde. Él remaba.	41e4c543e6044d8c
+32	3	narr	narr1	ko	True	0.966	6.14	6.62	plain	7	1	나는 마르크 맞은편에 무릎 위로 손을 모으고 앉아, 어디를 봐야 할지 몰랐다.	나는 마르크 맞은편에 물을 위로 손을 모으고 앉아 어디를 봐야 할지 몰랐다.	48c5452c8e452bef
+32	4	narr	yunha	es	True	1.0	1.01	0.5	carrier	7	1	El lago	El lago.	922dbb87d654dfea
+32	5	narr	narr1	ko	True	1.0	9.01	8.92	plain	7	1	한가운데에서 마르크가 노를 멈췄다. 호수. 배는 오리들 사이, 노랗게 물든 나무 아래 가만히 떠 있었다.	한가운데에서 마르크가 노를 멈췄다. 호수. 배는 오리들 사이 노랗게 물든 나무 아래 가만히 떠 있었다.	007c95aae1986f09
+32	6	narr	yunha	es	True	1.0	1.39	1.79	plain	7	1	La barca se quedó quieta.	La barca se quedó quieta.	068a9f4a3dfbb032
+33	1	marc	marc	es	True	1.0	3.93	2.71	plain	7	1	Tengo que decirte una cosa. Dos cosas.	Tengo que decirte una cosa. Dos cosas.	e240f7e2e3e59a64
+34	1	yunha	yunha	es	True	1.0	1.53	0.36	plain	11	5	Vale.	¿Vale?	e6a4c8b1f7049831
+35	1	marc	marc	es	True	0.997	21.67	17.64	plain	7	1	La primera. Este verano, antes de que vinieras, iba a vender el taller. Mi padre quería venderlo. Yo dije que sí. Una empresa quería poner una tienda de móviles. Tenía los papeles en un cajón. Iba a firmar en septiembre. Nadie lo sabía. Ni Montse.	La primera. Este verano, antes de que vinieras, iba a vender el taller. Mi padre quería venderlo. Yo dije que sí. Una empresa quería poner una tienda de móviles. Tenía los papeles en un cajón. Iba a firmar en septiembre. Nadie lo sabía, ni Monse.	54e942558facdb71
+36	1	narr	narr1	ko	True	1.0	2.51	2.31	plain	7	1	마르크는 물을 보며 말했다.	마르크는 물을 보며 말했다.	bb35229b7fcb177c
+37	1	yunha	yunha	es	True	1.0	1.65	1.07	plain	7	1	¿Y no firmaste?	y no firmaste?	54973b5decb7896d
+38	1	marc	marc	es	True	1.0	21.22	16.43	plain	7	1	No. Llegaste tú, con la yave. Y pensé: si vendo el taller, las cajas de mi abuelo se van a la basura. Su libreta. «No se vende». Y mi abuelo. Si no hubieras venido, ahora habría una tienda de móviles detrás de la plaza de la Vila.	No llegaste tú con la llave. Y pensé, si vendo el taller, las cajas de mi abuelo se van a la basura. Su libreta no se vende. Y mi abuelo. Si no hubieras venido, ahora habría una tienda de móviles detrás de la Plaza de la Vila.	54b0f774d79887a4
+39	1	narr	narr1	ko	True	1.0	17.99	16.62	plain	7	1	마르크가 눈을 들었다. 또 하나의 휴대폰 가게. 마르티의 공방이 있던 시계공 거리처럼. 뭐라고 해야 할지 몰랐다. 첫날 시장이 떠올랐다. 웃지도 않고, 나를 어린애 대하듯 말하던 무뚝뚝한 남자.	마르크가 눈을 들었다. 또 하나의 휴대폰 가게. 마르티의 공방이 있던 시계공 거리처럼. 뭐라고 해야 할지 몰랐다. 첫날 시장이 떠올랐다. 웃지도 않고 나를 어린에 대하듯 말하던 무뚝뚝한 남자.	4050729c46b9d56d
+40	1	yunha	yunha	es	True	1.0	2.59	2.93	carrier	11	4	Por eso eras tan antipático al principio.	Por eso eras tan antipático al principio.	2719326b793c8c42
+41	1	marc	marc	es	True	1.0	6.08	5.14	plain	7	1	No. Era antipático porque soy antipático. Pero un poco, también por eso.	No, era antipático, porque soy antipático, pero un poco. También por eso.	8993855c50ed96cc
+42	1	narr	narr1	ko	True	1.0	2.71	2.31	plain	7	1	마르크가 거의 웃을 뻔했다.	마르크가 거의 웃을 뻔했다.	92ff37aa8e373860
+43	1	yunha	yunha	es	True	1.0	1.86	1.36	plain	7	1	¿Y la segunda cosa?	Y la segunda cosa.	3998f67497c23e2d
+44	1	narr	narr1	ko	True	1.0	7.03	8.0	plain	7	1	마르크는 아주 오래 대답하지 않았다. 오리 한 마리가 엿들으려는 듯 천천히 배 옆을 지나갔다.	마르크는 아주 오래 대답하지 않았다. 오리 한 마리가 엿들으려는 듯 천천히 배 옆을 지나갔다.	b2b0e4354f48e088
+45	1	marc	marc	es	True	1.0	23.39	16.64	plain	7	1	Si te vas a Corea, lo entenderé. Tienes a tu madre. Tienes tu vida. Si te vas, no te voy a pedir que te quedes. Pero si te quedas… si te quedas, me harías muy feliz. Me gustas, Yuna. Desde el mercado. Desde «doscientos». Eso es todo.	Si te vas a Corea, lo entenderé. Tienes a tu madre. Tienes tu vida. Si te vas, no te voy a pedir que te quedes. Pero si te quedas, si te quedas, me harías muy feliz. Me gustas, Yuna. Desde el mercado. Desde 200. Eso es todo.	34f4135db4a80fcb
+46	1	narr	narr1	ko	True	1.0	4.7	4.77	plain	7	1	마르크는 판결을 기다리는 사람처럼 진지하게 나를 보았다.	마르크는 판결을 기다리는 사람처럼 진지하게 나를 보았다.	30d41ab3a77dd3ac
+47	1	narr	narr1	ko	True	1.0	19.87	20.31	plain	7	1	한꺼번에 많은 것이 떠올랐다. 돌아가는 표 없는 편도 비행기표. 부산의 엄마. 석 달째 비어 있는 서울의 내 집. 천구백칠십팔년 십일월에 떠나 다시 돌아오지 않은 할머니. 평생을 기다린 마르티. 그리고 나는 평생을 기다리고 싶지 않았다.	한꺼번에 많은 것이 떠올랐다. 돌아가는 표 없는 편도 비행기 표, 부산의 엄마, 석 달째 비어있는 서울의 내 집, 1978년 11월에 떠나 다시 돌아오지 않은 할머니, 평생을 기다린 마르티, 그리고 나는 평생을 기다리고 싶지 않았다.	feb874177d775388
+47	2	narr	yunha	es	True	1.0	1.86	2.29	plain	7	1	Y no quise esperar toda la vida.	Y no quise esperar toda la vida.	1944294aa286b30c
+48	1	yunha	yunha	es	True	1.0	6.35	5.71	plain	7	1	Tú también me gustas. Mucho. Desde la Vespa, creo. Desde las luces de la fiesta.	Tú también me gustas. Mucho. Desde la vespa, creo. Desde las luces de la fiesta.	dbfda83d2ff088fd
+49	1	narr	narr1	ko	True	1.0	5.15	5.38	plain	7	1	스페인어로 말했다. 단어를 찾지 않았다. 단어들이 거기 있었다.	스페인어로 말했다. 단어를 찾지 않았다. 단어들이 거기 있었다.	ed3f22ab2dffd2af
+49	2	narr	yunha	es	True	0.979	4.58	4.43	plain	7	1	Estaban allí. Marc soltó los remos. La barca se movió un poco.	Estaban allí. Mark soltó los remos. La barca se movió un poco.	ddb6884df68b47af
+49	3	narr	narr1	ko	True	1.0	13.73	15.08	plain	7	1	물가에서 아이가 소리를 지르고, 그 아이의 할아버지가 웃었다. 마르크가 나에게 몸을 숙여 입을 맞췄다. 커피와 가을 맛이 나는, 짧은 입맞춤. 그 순간에는 사전이 필요 없었다.	물가에서 아이가 소리를 지르고 그 아이의 할아버지가 웃었다. 마르크가 나에게 몸을 숙여 입을 맞췄다. 커피와 가을 맛이 나는 짧은 입맞춤. 그 순간에는 사전이 필요 없었다.	95cea962832f762b
+50	1	yunha	yunha	es	True	1.0	3.12	2.79	plain	7	1	Si nos caemos al agua, será culpa tuya.	Si nos caemos al agua, será culpa tuya.	9fea86a1cfea9d55
+51	1	marc	marc	es	True	1.0	2.83	2.29	plain	11	2	Si nos caemos al agua, te salvo.	Si nos caemos al agua, te salvo.	4ef3af41156e58b9
+52	1	yunha	yunha	es	True	1.0	1.18	1.07	carrier	7	3	No sabes nadar.	No sabes nadar.	43628dbc2804b2fb
+53	1	marc	marc	es	True	1.0	1.65	1.07	plain	11	2	¿Cómo lo sabes?	¿Cómo lo sabes?	aaced9c835eca8ea
+54	1	yunha	yunha	es	True	1.0	2.91	2.79	plain	7	1	No lo sé. Pero tienes cara de no saber.	No lo sé, pero tienes cara de no saber.	d9736eb75a838f17
+55	1	narr	narr1	ko	True	0.979	4.71	4.46	plain	7	1	마르크가 웃었다. 오리들이 놀랄 만큼 크게, 진짜로.	마르크가 웃었다. 우리들이 놀랄 만큼 크게 진짜로.	03ee3c0e933c25fd
+56	1	narr	yunha	es	True	1.0	3.89	3.93	plain	11	2	No le contesté lo más importante. Él no me lo preguntó.	No le contesté lo más importante. Él no me lo preguntó.	4e9ee8f650183f42
+56	2	narr	narr1	ko	True	0.96	8.32	7.85	plain	7	1	우리는 노를 하나씩 나눠 잡고 천천히 물가로 돌아왔다. 배가 조금 비뚤게 갔다. 상관없었다.	우리는 노를 하나씩 나눠잡고 천천히 물가로 돌아왔다. 배가 조금 빗돌게 같다. 상관없었다.	6133763200d7ff6b
+56	3	narr	yunha	es	True	1.0	4.05	3.64	plain	7	1	Nos daba igual. Comimos dos bocadillos en un banco.	Nos daba igual. Comimos dos bocadillos en un banco.	03a86d2abc070950
+56	4	narr	narr1	ko	True	1.0	8.7	8.92	plain	7	1	오후에는 버스만 한 돌 매머드 옆 벤치에서 샌드위치를 먹었다. 아이들이 매머드에 기어오르려 하고 있었다.	오후에는 버스만한 돌메머드 옆 벤치에서 샌드위치를 먹었다. 아이들이 메머드에 기어오르려 하고 있었다.	fffa0a03e2443e20
+56	5	narr	yunha	es	True	1.0	2.07	2.29	plain	7	1	Hablamos de todo menos de Corea.	Hablamos de todo menos de Corea.	9b49b1f98e526f52
+56	6	narr	narr1	ko	True	0.951	3.89	3.69	plain	7	1	몬세, 발레, 조안, 그리고 십일월 십일일.	몬세의 발레의 조안 그리고 11월 11일	3010a5c7eab78c9a
+57	1	narr	yunha	es	True	1.0	2.8	3.5	plain	7	1	Por la noche, en mi habitación, abrí el cuaderno.	Por la noche, en mi habitación, abrí el cuaderno.	42d8555927c2ccdc
+57	2	narr	narr1	ko	True	1.0	1.53	1.38	plain	7	1	페이지 한가운데에	페이지 한가운데에	e729d59db79d5a7f
+57	3	narr	yunha	es	True	1.0	0.47	0.14	carrier	11	2	si	Sí.	d9f40c148b3deef6
+57	4	narr	narr1	ko	True	1.0	4.04	3.69	plain	7	1	이라고 썼다. 아주 작은 말. 글자 두 개.	이라고 썼다. 아주 작은 말. 글자 두 개.	809c789f1afbc50f
+57	5	narr	yunha	es	True	1.0	5.01	4.43	plain	7	1	Si te quedas, me harás feliz. Si te quedaras, me harías feliz.	Si te quedas, me harás feliz. Si te quedarás, me harías feliz.	ec7907d2cfed6728
+57	6	narr	narr1	ko	True	1.0	3.08	2.77	plain	7	1	첫 문장에서는 모든 게 가능하다.	첫 문장에서는 모든 게 가능하다.	7e5170832c8d70fb
+57	7	narr	narr1	ko	True	1.0	1.0	0.92	plain	7	1	두 번째처럼	두 번째처럼	ab47710ab199c80c
+57	8	narr	yunha	es	True	1.0	0.47	0.14	carrier	11	2	si	Sí.	d9f40c148b3deef6
+57	9	narr	narr1	ko	True	1.0	0.84	0.31	carrier	7	1	뒤에	뒤에	808abcd7a61f13d6
+57	10	narr	yunha	es	True	0.8	0.54	0.14	plain	7	4	ra	DRA	cd803f032ac6bb83
+57	11	narr	narr1	ko	True	0.989	9.23	8.77	plain	7	1	로 끝나는 모양이 오면, 문이 더 닫혀 있거나 더 멀리 있다. 마르크는 호수에서 두 모양을 섞어 썼다.	루 끝나는 모양이 오면 문이 더 닫혀 있거나 더 멀리 있다. 마르크는 호수에서 두 모양을 섞어 썼다.	c418b97d83ced669
+57	12	narr	yunha	es	True	1.0	1.87	2.14	plain	7	1	si te quedas, me harías feliz.	Si te quedas, me harías feliz.	a3967293192c0403
+57	13	narr	narr1	ko	True	1.0	1.22	1.08	plain	7	1	교과서대로라면	교과서대로라면	1f6eee81d41c354f
+57	14	narr	yunha	es	False	1.0	0.69	0.57	carrier	7	1	me harás	Me harás.	43ec2de92105df38
+57	15	narr	narr1	ko	True	1.0	3.04	2.62	plain	7	1	다. 시험이었다면 틀린 답이다.	다 시험이었다면 틀린 답이다	983fa7d23f7bcb07
+57	16	narr	yunha	es	True	1.0	2.32	2.07	plain	7	1	En un examen, sería un error.	En un examen sería un error.	006c29232fe629d9
+57	17	narr	narr1	ko	True	1.0	2.49	3.08	plain	7	1	그런데 호수에서는 틀린 게 아니었다.	그런데 호수에서는 틀린 게 아니었다.	0d9ef67defdf670d
+57	18	narr	yunha	es	True	1.0	2.27	2.0	plain	7	1	En el lago, no era un error.	En el lago no era un error.	a48e24c4b73bb17e
+57	19	narr	narr1	ko	True	1.0	9.8	9.23	plain	7	1	두려움이었다. 가능하다고 믿고 싶으면서도 믿고 싶지 않은 마음. 그리고 세 번째, 가장 슬픈 모양이 있었다.	두려움이었다. 가능하다고 믿고 싶으면서도 믿고 싶지 않은 마음. 그리고 세 번째, 가장 슬픈 모양이 있었다.	5903c4c97e05d17b
+57	20	narr	yunha	es	True	1.0	0.47	0.14	carrier	11	2	si	Sí.	d9f40c148b3deef6
+57	21	narr	narr1	ko	True	1.0	0.84	0.31	carrier	7	1	뒤에	뒤에	808abcd7a61f13d6
+57	22	narr	yunha	es	True	1.0	0.87	0.5	carrier	23	3	hubiera	hubiera.	2bbce186f5fc8058
+57	23	narr	narr1	ko	True	0.9	1.75	1.08	plain	7	1	와 과거분사.	과거 분사	d4d849c14342d5a1
+57	24	narr	yunha	es	True	1.0	3.64	4.14	plain	11	2	Si no hubieras venido, ahora habría una tienda de móviles.	Si no hubieras venido, ahora habría una tienda de móviles.	3dc67613ab6610c4
+57	25	narr	narr1	ko	True	1.0	4.14	4.0	plain	7	1	일어나지 않은 일. 이제는 일어날 수 없는 일.	일어나지 않은 일, 이제는 일어날 수 없는 일	c9032989d643fe70
+58	1	narr	yunha	es	True	1.0	6.5	7.0	plain	7	1	Esa noche no supe qué iba a hacer. Si te quedas. Las palabras del lago daban vueltas en mi cabeza.	Esa noche no supe qué iba a hacer. Si te quedas. Las palabras del lago daban vueltas en mi cabeza.	81e363fa158e5aa1
+58	2	narr	narr1	ko	True	1.0	13.78	13.69	plain	7	1	그날 밤 나는 내가 어떻게 할지 알지 못했다. 하지만 한 가지는 알았다. 질문은 더 이상 ‘나는 여기서 뭘 하고 있나?’가 아니었다. ‘나는 뭘 원하나?’였다.	그날 밤 나는 내가 어떻게 할지 알지 못했다. 하지만 한 가지는 알았다. 질문은 더 이상 나는 여기서 뭘 하고 있나가 아니었다. 나는 뭘 원하나였다.	c3748fefb50a7307
+58	3	narr	yunha	es	True	1.0	1.27	0.86	carrier	7	3	¿Qué quiero?	¿Qué quiero?	d2b57438cf41721c
+59	1	narr	yunha	es	True	0.912	51.73	47.36	plain	7	1	Domingo, ocho de noviembre. Parque de la Ciutadella. Arco de Triunfo de ladrillo rojo. Cotorras verdes, de Argentina, como Vale. La Cascada: Gaudí trabajó allí de estudiante. Una cita. Una barca en el lago. Marc remaba. Marc iba a vender el taller. No firmó. «Si no hubieras venido…» Marc: «Si te vas, no te voy a pedir que te quedes. Pero si te quedas, me harías muy feliz. Me gustas». Yo: «Tú también me gustas». En español. No «te quiero». Todavía no. Marc no es antipático. Bueno, un poco. Marc y yo no somos primos. Nunca lo fuimos. Si te quedas: posible. Si te quedaras: más lejos. Si no hubieras venido: ya pasó. ¿Quedarme? Me encantaría. Pero ¿qué quiero?	Domingo, 8 de noviembre. Parque de la Ciutadela. Arco de Triunfo de Ladrillo Rojo. Cotorras Verdes, de Argentina, como vale. La cascada, Gaudí trabajó allí de estudiante. Una cita. Una barca en el lago. Mark remaba. Mark iba a vender el taller. No firmó. Si no hubieras venido, Mark, si te vas, no te voy a pedir que te quedes. Pero si te quedas, me harías muy feliz. Me gustas. Yo. Tú también me gustas. En español. No te quiero. Todavía no. Mark. No es antipático. Bueno, un poco. Mark y yo no somos primos. Nunca lo fuimos. Si te quedas, posible. Si te quedarás más lejos. Si no hubieras venido, ya pasó. Quedarme, me encantaría. ¿Pero qué quiero?	152dc337468bbd03

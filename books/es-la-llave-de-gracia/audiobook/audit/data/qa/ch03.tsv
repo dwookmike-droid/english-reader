@@ -1,0 +1,123 @@
+seg	piece	who	voice	lang	pass	score	sec	expect	mode	seed	tries	text	heard	key
+1	1	narr	narr1	ko	True	1.0	0.7	0.46	carrier	7	1	삼장.	3장	87b0a6d17c99685c
+1	2	narr	yunha	es	True	1.0	1.17	0.79	carrier	7	3	¿Cuánto es?	¿Cuánto es?	78a9aa3a02174f77
+2	1	narr	narr1	ko	True	1.0	5.91	6.31	plain	7	1	셋째 날 아침, 몬세가 식탁 위에 종이 한 장과 지폐 한 장을 올려놓았다.	셋째날 아침, 몬세가 식탁 위에 종이 한 장과 지폐 한 장을 올려놓았다.	6b88ae197cc8b071
+3	1	montse	montse	es	True	1.0	1.87	1.43	plain	7	1	El mercado. Tú sola.	El mercado, tú sola.	fb6f507e156316e1
+4	1	yunha	yunha	es	True	1.0	1.69	0.79	carrier	23	3	¿Yo? ¿Sola?	Yo, sola,	4988ea5c3703861e
+5	1	montse	montse	es	True	1.0	1.49	0.93	plain	7	1	Así aprendes.	Así aprendes.	1e528acaf1244626
+6	1	narr	narr1	ko	True	0.989	12.34	11.69	plain	7	1	몬세는 그 말만 하고 커피를 마셨다. 다정한 사람이지만 봐주는 사람은 아니었다. 나는 종이를 집어 들었다. 몬세의 글씨는 크고 둥글었다.	몬세는 그 말만 하고 커피를 마셨다. 다정한 사람이지만 봐주는 사람은 아니었다. 나는 종이를 집어들었다. 몬세의 글씨는 크고 둥그렀다.	ec4c9c71ee3afcea
+7	1	narr	narr1	ko	True	1.0	1.13	0.62	plain	7	1	일 킬로	1킬로	28c1956bd4aad73d
+7	2	narr	yunha	es	True	1.0	0.77	0.57	carrier	11	2	tomates.	Tomates.	342a30246417cabf
+7	3	narr	narr1	ko	True	1.0	0.87	0.46	carrier	7	1	네 개	4개	8ebfa2733c8602fb
+7	4	narr	yunha	es	True	1.0	1.08	0.86	carrier	11	4	melocotones.	melocotones.	f2b7a0b8c509a5e1
+7	5	narr	narr1	ko	True	1.0	1.28	0.77	plain	7	1	이백 그램	200g	b44db99589f8f7d2
+7	6	narr	yunha	es	True	1.0	0.58	0.43	plain	7	4	queso.	queso.	49f4ef947c33bda3
+8	1	narr	narr1	ko	True	0.895	1.66	1.54	plain	11	2	또마떼스는 알았다.	뚜마테스는 알았다.	09b02f4f5ad44456
+8	2	narr	narr1	ko	True	0.909	0.81	0.92	plain	7	1	어제 아침의	어제 아침에	7f2e15d396fdd8ce
+8	3	narr	yunha	es	True	1.0	0.98	1.07	plain	7	1	pan con tomate.	Pan con tomate.	9b0e3de82cf14d2d
+8	4	narr	narr1	ko	True	0.985	22.68	21.69	plain	7	1	나머지는 앱에 물어보았다. 멜로꼬또네스는 복숭아, 께소는 치즈였다. 숫자는 다행히 어느 나라 말로 써도 숫자였다. 문제는 그 숫자를 소리 내어 말하는 일이었다. 지폐에는 이십이라고 적혀 있었다. 베인떼 유로스. 나는 손바닥에 베인떼, 이십이라고 적었다.	나머지는 앱에 물어보았다. 멜로콧도네스는 복숭아, 깨소는 치즈였다. 숫자는 다행히 어느 나라 말로 써도 숫자였다. 문제는 그 숫자를 소리내어 말하는 일이었다. 지폐에는 20이라고 적혀있었다. 베인떼 유로스 나는 손바닥에 베인떼 20이라고 적었다.	ad24e9b682215bc4
+9	1	narr	narr1	ko	True	0.961	48.25	46.46	plain	7	1	메르캇. 데. 라. 리베르탓은 하숙집에서 걸어서 오 분 거리였다. 광장 한가운데, 가느다란 쇠기둥이 철 지붕을 받치고 있는 오래된 건물이었다. 지붕 아래로 아침 햇빛이 비스듬히 들어왔다. 팔월이라 셔터를 내린 가게도 몇 개 있었지만, 열린 가게 앞에는 장바구니를 든 할머니들이 줄을 서 있었다. 시장 안은 색깔로 시끄러웠다. 빨간 토마토, 노란 복숭아, 보라색 가지, 천장에 매달린 햄. 그리고 소리로도 시끄러웠다. 상인들은 카탈루냐어와 스페인어를 섞어 가며 손님을 불렀다. 과일 가게 앞에 서자 앞치마를 두른 아주머니가 나를 보며 웃었다.	메르카스, 대, 라, 리베르탓은 하숙집에서 걸어서 오본 거리였다. 광장 한가운데 가느다란 쇠기둥이 철지붕을 받치고 있는 오래된 건물이었다. 지붕 아래로 아침 햇빛이 비스듬히 들어왔다. 8월이라 셔터를 내린 가게도 몇 개 있었지만 열린 가게 앞에는 장바구니를 든 할머니들이 줄을 서 있었다. 시장 안의 색깔로 시끄러웠다. 빨간 토마토, 노란 복숭아, 보라색 가지, 천장에 매달린 햄, 그리고 소리로도 시끄러웠다. 상인들은 카탈루니아와 스페인어를 섞어가며 손님을 불렀다. 과일 가게 앞에 서자 앞치마를 누른 아주머니가 나를 보며 웃었다.	fd9153638e1d1569
+10	1	frutera	frutera	es	True	1.0	2.07	1.93	plain	7	1	Hola, guapa. ¿Qué te pongo?	Hola, guapa, ¿qué te pongo?	013ceb159882147a
+11	1	narr	yunha	es	True	1.0	0.51	0.43	carrier	11	2	guapa.	Guapa.	e9b7715ce5949ad8
+11	2	narr	narr1	ko	True	0.972	8.42	7.85	plain	7	1	예쁜 사람이라는 말이었다. 시장에서는 여자 손님을 다 구아빠라고 부른다고 앱이 알려 주었다.	예쁜 사람이라는 말이었다. 시장에서는 여자 손님을 다 고아빠라고 부른다고 애비 알려주었다.	fc56eaddbe6cf51f
+11	3	narr	narr1	ko	True	1.0	1.4	0.46	carrier	7	1	그리고	그리고	46b40d89eb05bd3a
+11	4	narr	yunha	es	True	1.0	0.9	0.93	plain	11	2	qué te pongo.	¿Qué te pongo?	27e45092557a23b2
+11	5	narr	narr1	ko	True	1.0	10.26	10.31	plain	7	1	직역하면 너에게 뭘 놓아 줄까라는 말이었다. 스페인 시장에서는 이렇게 묻는다고 했다. 나는 앱에서 찾아 둔 말을 꺼냈다.	직역하면 너에게 뭘 놓아줄까 라는 말이었다. 스페인 시장에서는 이렇게 묻는다고 했다. 나는 앱에서 찾아둔 말을 꺼냈다.	e53f83c31a8c9ea9
+12	1	yunha	yunha	es	True	1.0	1.91	1.14	plain	7	1	Quiero… tomates.	quiero tomates	08d44dc1cf81ea52
+13	1	narr	yunha	es	True	1.0	0.65	0.5	carrier	7	1	quiero.	Quiero.	ca318cbc1968cf76
+13	2	narr	narr1	ko	True	0.971	5.9	6.0	plain	7	1	나는 원한다라는 말이었다. 이 말 하나면 시장에서 굼찌는 않을 것이다.	나는 원한다 라는 말이었다. 이 말 하나면 시장에서 굶지는 않을 것이다.	cd0c8c6fe03390db
+14	1	frutera	frutera	es	True	1.0	0.94	0.64	carrier	7	1	¿Cuántos?	¿Cuántos?	93b28f59ed9147b6
+15	1	yunha	yunha	es	True	1.0	0.76	0.57	carrier	7	1	Un kilo.	Un kilo.	d0c4a154dab88801
+16	1	narr	narr1	ko	True	1.0	11.04	10.31	plain	7	1	아주머니가 토마토를 저울에 담았다. 빨간 숫자가 깜빡였다. 천이십 그램. 아주머니가 하나를 빼려다가 그냥 두며 윙크했다.	아주머니가 토마토를 저울에 담았다. 빨간 숫자가 깜빡였다. 천이십그램. 아주머니가 하나를 빼려다가 그냥 두며 윙크했다.	7239cba850ad61ac
+17	1	frutera	frutera	es	True	1.0	1.17	0.71	carrier	7	1	¿Algo más?	Algo más	386f3490d266d047
+18	1	narr	yunha	es	True	1.0	0.97	0.64	carrier	7	1	algo más.	Algo más.	8cff40b8a923d882
+18	2	narr	narr1	ko	True	1.0	10.63	11.54	plain	7	1	뭔가 더 필요한 건 없어요?라는 말이었다. 나는 종이를 내밀며 두 번째 줄을 짚었다. 너무 긴 단어라, 소리 내어 읽을 자신이 없었다.	뭔가 더 필요한 건 없어요? 라는 말이었다. 나는 종이를 내밀며 두 번째 줄을 짚었다. 너무 긴 단어라 소리 내어 읽을 자신이 없었다.	87824ad88e5a8245
+19	1	frutera	frutera	es	True	1.0	1.89	1.93	carrier	7	3	¡Ah, melocotones! ¿Cuántos?	¡Ah, melocotones! ¿Cuántos?	da77a13cccdbb56b
+20	1	narr	narr1	ko	True	1.0	3.27	3.69	plain	7	1	아주머니가 내 대신 소리 내어 읽어 주었다.	아주머니가 내 대신 소리 내어 읽어주었다.	617d535e03dcd5ea
+20	2	narr	yunha	es	True	1.0	1.08	0.86	carrier	11	4	melocotones.	melocotones.	f2b7a0b8c509a5e1
+20	3	narr	narr1	ko	True	1.0	12.03	10.46	plain	7	1	멜로코토네스. 나는 손가락 네 개를 펴 보였다. 아니, 말로 해야 했다. 숫자는 어젯밤 수첩에 일부터 십까지 적어 두었다.	멜로코 토네스. 나는 손가락 네 개를 펴보였다. 아니, 말로 해야 했다. 숫자는 어젯밤 수첩에 1부터 10까지 적어두었다.	73d662bcd3b0a7a0
+20	4	narr	yunha	es	True	1.0	2.06	1.07	plain	7	1	uno, dos, tres…	Uno, dos, tres.	0d283b9430b72c9d
+21	1	yunha	yunha	es	True	1.0	0.66	0.5	carrier	7	1	Cuatro.	Cuatro.	624eec7ad1e7341e
+22	1	frutera	frutera	es	True	1.0	3.26	2.14	plain	7	1	Cuatro melocotones. ¿Algo más?	4 melocotones. ¿Algo más?	15d6d6696bf9e347
+23	1	yunha	yunha	es	True	1.0	2.84	1.79	plain	7	1	No. Nada más. ¿Cuánto es?	No, nada más. ¿Cuánto es?	16fec7964f58bc95
+24	1	narr	yunha	es	False	1.0	0.82	0.71	plain	7	1	cuánto es.	¿Cuánto es?	eac287889cdceced
+24	2	narr	narr1	ko	True	1.0	5.71	4.92	plain	7	1	얼마예요?라는 말이었다. 시장에서 가장 중요한 문장이었다.	얼마예요? 라는 말이었다. 시장에서 가장 중요한 문장이었다.	4dcc418adc7b9058
+25	1	frutera	frutera	es	True	0.923	2.17	1.79	plain	7	1	Son cuatro con cincuenta.	Son 4,50.	4f729d661446caac
+26	1	narr	narr1	ko	True	0.94	4.13	4.15	plain	7	1	꾸아뜨로는 알아들었다. 그런데 그다음이 문제였다.	코아트로는 알아들었다. 그런데 그 다음이 문제였다.	943cfb177ad7fc24
+26	2	narr	yunha	es	True	1.0	1.15	0.71	plain	7	1	cincuenta.	50.	18c53a047ef1e4cd
+26	3	narr	narr1	ko	True	0.982	19.58	20.46	plain	7	1	아주머니가 저울 화면을 내 쪽으로 돌려 주었다. 사 유로 오십. 쉼표 뒤의 오십이 신꾸엔따였다. 나는 베인떼 유로스를 내밀었고, 아주머니는 거스름돈을 손바닥에 하나씩 세어 올려 주었다. 그리고 멜론 한 조각을 덤으로 내 입에 넣어 주었다.	아주머니가 저울 화면을 내 쪽으로 돌려주었다. 4유로 50, 쉼표 지혜 50이 신 꾸엔따였다. 나는 베인 때 유로스를 내밀었고 아주머니는 거스름돈을 손바닥에 하나씩 세어 올려주었다. 그리고 멜론한 조각을 덤으로 내 입에 넣어주었다.	afcd8d00a5953302
+27	1	frutera	frutera	es	True	0.737	1.35	0.93	plain	7	1	¡Adéu, guapa!	Adiós, guapa.	8572eafff90423a6
+28	1	narr	yunha	es	False	1.0	0.55	0.36	carrier	7	1	adéu.	Adéu.	38ccee15a7d2de68
+28	2	narr	narr1	ko	True	1.0	4.85	5.23	plain	7	1	그건 처음 듣는 말이었지만, 손 흔드는 모양새가 아디오스였다.	그건 처음 듣는 말이었지만 손 흔드는 모양새가 아디오스였다.	1025d3dd4d78803f
+28	3	narr	narr1	ko	False	0.846	1.33	0.92	plain	7	1	카탈루냐어의	카탈루냐 여에	f57e997401a2f8b6
+28	4	narr	yunha	es	True	1.0	0.55	0.43	carrier	11	2	adiós.	Adiós.	bf7f25726aedba80
+29	1	narr	narr1	ko	True	0.994	15.14	15.23	plain	7	1	치즈 가게 앞에는 사람들이 모여 있었다. 그런데 줄이 없었다. 다들 그냥 서 있었다. 누가 먼저인지 어떻게 아는 걸까. 내가 어정쩡하게 서 있자 옆의 할머니가 내 팔을 톡 쳤다.	치즈가게 앞에는 사람들이 모여 있었다. 그런데 줄이 없었다. 다들 그냥 서 있었다. 누가 먼저인지 어떻게 아는 걸까. 내가 어정쩡하게 서 있자 옆에 할머니가 내 팔을 톡 쳤다.	21bfa3f53f224b11
+30	1	senyora	senyora	es	False	1.0	3.63	2.21	plain	7	1	Pregunta: «¿Quién es el último?	Pregunta, ¿Quién es el último?	0b7636f91eac8b1c
+31	1	narr	yunha	es	True	1.0	0.75	0.64	plain	7	1	pregunta.	Pregunta	6d8db090a34378b0
+31	2	narr	narr1	ko	True	1.0	7.62	7.08	plain	7	1	물어봐요라는 말이었다. 할머니가 손으로 입 모양을 만들며 천천히 다시 말해 주었다.	물어봐요라는 말이었다. 할머니가 손으로 입 모양을 만들며 천천히 다시 말해 주었다.	878574197ab445a2
+31	3	narr	yunha	es	True	1.0	1.1	1.36	plain	11	2	quién es el último.	¿Quién es el último?	b940277544ad1b9f
+31	4	narr	narr1	ko	True	1.0	13.34	13.69	plain	7	1	누가 마지막이에요?라는 말이었다. 스페인 시장에서는 줄을 서지 않는다. 대신 도착하면 누가 마지막인지 묻고, 그 사람 다음 차례가 된다. 보이지 않는 줄이었다.	누가 마지막이에요? 라는 말이었다. 스페인 시장에서는 줄을 서지 않는다. 대신 도착하면 누가 마지막인지 묻고 그 사람 다음 차례가 된다. 보이지 않는 줄이었다.	2b9e5d31a5c4ede7
+32	1	yunha	yunha	es	True	1.0	1.51	1.43	plain	7	1	¿Quién es el último?	¿Quién es el último?	cda12490e4f39bd7
+33	1	narr	narr1	ko	True	1.0	2.57	3.08	plain	7	1	사람들 사이에서 손 하나가 올라갔다.	사람들 사이에서 손 하나가 올라갔다.	527b21ef3ba25958
+34	1	marc	marc	es	True	1.0	0.46	0.21	carrier	7	1	Yo.	Yo.	796647a228e9f281
+35	1	narr	narr1	ko	True	1.0	12.54	11.69	plain	7	1	키가 큰 남자였다. 짧은 수염, 낡은 회색 티셔츠, 손에는 천 장바구니. 그는 나를 한 번 쳐다보고는 다시 앞을 보았다. 그게 끝이었다.	키가 큰 남자였다. 짧은 수염, 낡은 회색 티셔츠, 손에는 천 장바구니. 그는 나를 한번 쳐다보고는 다시 앞을 보았다. 그게 끝이었다.	c1fc9bed0d1f25fd
+35	2	narr	yunha	es	True	1.0	0.54	0.21	carrier	7	1	yo.	Yo.	4279d18d7c3a4e73
+35	3	narr	narr1	ko	True	0.987	11.18	10.92	plain	7	1	나요라는 말이었다. 나는 그 사람의 등을 기억해 두었다. 저 등 다음이 내 차례였다. 잠시 뒤 아이를 안은 여자가 와서 물었다.	나요라는 말이었다. 나는 그 사람의 등을 기억해두었다. 저 등 다음이 내 차례였다. 잠시 뒤 아이를 아는 여자가 와서 물었다.	4ca9200c548f7555
+36	1	mujer	mujer	es	True	1.0	1.39	1.43	plain	11	2	¿Quién es el último?	¿Quién es el último?	ebf72b3fd91f4458
+37	1	yunha	yunha	es	False	1.0	0.51	0.21	carrier	23	3	Yo.	Yo.	e1b29ca7ee2f1a19
+38	1	narr	narr1	ko	True	0.986	19.92	20.62	plain	7	1	내 첫 번째 요였다. 보이지 않는 줄에 내 자리가 생겼다. 키 큰 남자의 차례가 되었다. 그는 치즈 가게 주인과 카탈루냐어로 짧게 몇 마디를 주고받았다. 주인을 자우메라고 불렀다. 단골인 모양이었다. 그가 계산을 하는 동안 내 차례가 왔다.	내 첫 번째 요였다. 보이지 않는 줄에 내 자리가 생겼다. 키 큰 남자의 차례가 되었다. 그는 치즈 가게 주인과 카탈로냐 요로 짧게 몇 마디를 주고받았다. 주인을 자오메라고 불렀다. 단골인 모양이었다. 그가 계산을 하는 동안 내 차례가 왔다.	ead202be70e6595c
+39	1	jaume	jaume	es	True	1.0	1.92	1.93	plain	7	1	Hola, guapa. ¿Qué te pongo?	Hola, guapa. ¿Qué te pongo?	660b4af02969c6ce
+40	1	yunha	yunha	es	True	1.0	1.76	1.21	plain	7	1	Queso… por favor.	¿Queso, por favor?	0f74bfe48bde376c
+41	1	jaume	jaume	es	True	1.0	1.58	1.43	carrier	11	4	¿Qué queso? ¿Cuánto?	¿Qué queso? ¿Cuánto?	55a8d8748a34f080
+42	1	narr	narr1	ko	True	0.993	12.62	13.23	plain	7	1	나는 종이를 보았다. 이백 그램 께소. 이백을 뭐라고 하는지 몰랐다. 수첩에는 십까지만 적었다. 나는 손가락 두 개를 펴 보였다. 주인이 고개를 갸웃했다.	나는 종이를 보았다. 200그램 깨소. 200을 뭐라고 하는지 몰랐다. 수첩에는 10가지만 적었다. 나는 손가락 두 개를 펴보였다. 주인이 고개를 갸웃했다.	72989e839aea0fee
+43	1	jaume	jaume	es	True	1.0	1.77	0.79	plain	11	2	¿Dos kilos?	Dos kilos.	c9375a7ca5e56930
+44	1	yunha	yunha	es	True	1.0	1.89	1.21	plain	7	1	¡No, no! Un poco…	No, no un poco.	cd147f4ac37e7db4
+45	1	jaume	jaume	es	True	1.0	3.21	1.86	plain	7	1	¿Cien gramos? ¿Doscientos?	¡Cien gramos! ¿Doscientos?	cb0cd3c72aba4ded
+46	1	narr	narr1	ko	True	0.993	11.77	12.46	plain	7	1	뒤에서 누가 한숨을 쉬었다. 얼굴이 뜨거워졌다. 그때 계산을 마친 키 큰 남자가 내 손의 종이를 힐끗 보았다. 그리고 주인에게 무뚝뚝하게 말했다.	뒤에서 누가 한숨을 쉬었다. 얼굴이 뜨거워졌다. 그때 계산을 마친 키 큰 남자가 내 손에 종이를 힐끗 보았다. 그리고 주인에게 무뚝뚝하게 말했다.	fb69f9225d1e4ce3
+47	1	marc	marc	es	True	0.935	4.37	2.71	plain	7	1	Dos-cents grams, Jaume. Del de sempre.	200 gramos, Jaume, del de siempre.	19ee9876f4aa45e8
+48	1	narr	narr1	ko	True	1.0	10.77	10.46	plain	7	1	주인이 고개를 끄덕이고 치즈를 자르기 시작했다. 남자가 나를 내려다보았다. 그리고 아주 천천히, 한 마디씩 끊어서 말했다.	주인이 고개를 끄덕이고 치즈를 자르기 시작했다. 남자가 나를 내려다보았다. 그리고 아주 천천히 한마디씩 끊어서 말했다.	736ca6c1028531bc
+49	1	marc	marc	es	True	1.0	5.05	2.43	plain	7	1	Doscientos. Dos… cien. Doscientos.	200. Dos, cien, doscientos.	9e25b3107620b976
+50	1	narr	narr1	ko	True	0.985	7.0	6.46	plain	7	1	도스와 시엔. 둘과 백이라는 말이었다. 둘이 붙어서 이백. 나는 따라 했다.	도수와 시엔, 둘과 백이라는 말이었다. 둘이 붙어서 이백. 나는 따라했다.	312773f4d778d209
+51	1	yunha	yunha	es	True	1.0	1.53	1.29	plain	7	1	Doscientos gramos.	200 gramos.	e2586c11d730f8eb
+52	1	marc	marc	es	True	1.0	1.01	0.29	carrier	7	1	Eso.	Eso.	c536fc7502ed6c0e
+53	1	narr	narr1	ko	True	0.99	8.71	8.77	plain	7	1	그는 고개를 한 번 끄덕였다. 그게 그의 칭찬인 것 같았다. 나는 종이의 이백 그램 옆에 작게 적었다.	그는 고개를 한 번 끄덕였다. 그게 그의 칭찬인 것 같았다. 나는 종이에 200g 옆에 작게 적었다.	b3910705cf16fa5d
+53	2	narr	yunha	es	True	1.0	1.43	1.29	carrier	7	3	doscientos gramos.	200 gramos.	60a96c7a7f94c315
+54	1	yunha	yunha	es	True	1.0	1.07	0.79	plain	7	1	¿Cuánto es?	¿Cuánto es?	e48447ae5447cc7c
+55	1	jaume	jaume	es	True	0.903	1.8	1.43	plain	7	1	Cinco con cincuenta.	5'50	28f560566469a5a1
+56	1	narr	yunha	es	True	1.0	0.68	0.43	carrier	7	1	cinco.	Cinco.	34f687e398a8267a
+56	2	narr	narr1	ko	True	1.0	1.95	1.69	plain	7	1	다섯이라는 말이었다.	다섯이라는 말이었다.	6a13ab8d87c180a6
+56	3	narr	yunha	es	True	1.0	1.15	0.71	plain	7	1	cincuenta.	50.	18c53a047ef1e4cd
+56	4	narr	narr1	ko	True	1.0	13.24	12.92	plain	7	1	오늘 아침에 배운 그 오십이었다. 이번에는 화면을 보지 않고도 알았다. 오 유로 오십 센트. 나는 돈을 내고, 이번에는 누가 시키지 않았는데도 말했다.	오늘 아침에 배운 그 50이었다. 이번에는 화면을 보지 않고도 알았다. 5유로 50센트. 나는 돈을 내고 이번에는 누가 시키지 않았는데도 말했다.	e950cfbc622b1390
+57	1	yunha	yunha	es	True	0.783	1.53	1.07	plain	11	2	Gracias. ¡Adéu!	Gracias. Adiós.	41ea46cb47e75b3d
+58	1	narr	narr1	ko	True	1.0	9.97	9.08	plain	7	1	주인이 껄껄 웃었다. 그런데 키 큰 남자가 가지 않고 서 있었다. 그는 내 손의 종이를 다시 보고 있었다.	주인이 껄껄 웃었다. 그런데 키 큰 남자가 가지 않고 서 있었다. 그는 내 손의 종이를 다시 보고 있었다.	e8c38a7e606d2623
+59	1	marc	marc	es	True	0.927	3.11	2.0	plain	7	1	Esta letra… es de la Montse.	Esta letra es de la Monce.	d19359ef9c66c38f
+60	1	yunha	yunha	es	True	1.0	1.48	0.93	carrier	7	3	¿Montse? ¿Sí?	Montse. Sí.	ffdf5f2a86a99fd9
+61	1	marc	marc	es	True	1.0	3.65	2.07	plain	7	1	Es mi tía. Bueno… tía abuela.	Es mi tía, bueno, tía abuela.	26c9d3574aba8e58
+62	1	narr	yunha	es	True	1.0	0.44	0.29	carrier	7	1	tía.	tía.	32754668b70f157f
+62	2	narr	narr1	ko	True	1.0	15.6	15.08	plain	7	1	고모, 이모라는 뜻이었다. 아부엘라를 붙이면 할머니뻘의 고모라는 뜻이었다. 몬세에게 이런 조카손자가 있었다니. 나는 스페인어로 자기소개를 하는 법을 안다. 이틀 동안 연습했다.	고모, 이모라는 뜻이었다. 아부엘라를 붙이면 할머니 뻘의 고모라는 뜻이었다. 몬세에게 이런 조카 손자가 있었다니. 나는 스페인어로 자기소개를 하는 법을 안다. 이틀 동안 연습했다.	6c3e42ac9392c4dd
+63	1	yunha	yunha	es	True	0.93	2.63	2.0	plain	7	1	Me llamo Yunha. Soy coreana.	Me llamo Yoonha. Soy coreana.	28a92d8f1ec11f5f
+64	1	marc	marc	es	True	1.0	0.47	0.21	carrier	7	1	Ya.	¡Ya!	ba40fe8e404bf04b
+65	1	narr	yunha	es	True	1.0	0.47	0.21	carrier	11	2	ya.	Ya.	6f499261b588b07d
+65	2	narr	narr1	ko	True	1.0	14.62	15.08	plain	7	1	이미, 벌써라는 뜻이었다. 그러니까 알아요라는 말이었다. 그는 웃지도 않았다. 이 동네에서 몬세의 하숙집에 한국 여자가 왔다는 소식은 나보다 먼저 시장에 와 있었던 모양이었다.	이미 벌써라는 뜻이었다. 그러니까 알아요 라는 말이었다. 그는 웃지도 않았다. 이 동네에서 몬세의 하숙집에 한국 여자가 왔다는 소식은 나보다 먼저 시장에 와 있었던 모양이었다.	870998fbf713e4d6
+66	1	marc	marc	es	True	0.75	0.89	0.36	carrier	7	1	Marc.	Mark.	a8da03fa7f89fa1d
+67	1	narr	narr1	ko	True	1.0	15.6	15.69	plain	7	1	그는 자기 이름만 말했다. 마르크. 어제 열쇠공방 앞에서 몬세가 중얼거린 그 이름이었다. 내 심장이 빨라졌다. 나는 가방에서 할머니의 야베를 꺼냈다. 이제는 어디를 가든 들고 다녔다.	그는 자기 이름만 말했다. 마르크. 어제 열쇠공방 앞에서 몬세가 중얼거린 그 이름이었다. 내 심장이 빨라졌다. 나는 가방에서 할머니의 야베를 꺼냈다. 이제는 어디를 가든 들고 다녔다.	5fde614e62da3246
+68	1	yunha	yunha	es	True	0.923	2.11	1.36	plain	11	2	Marc… ¿Qué es esto?	Mark, ¿qué es esto?	91a327398a9b481a
+69	1	narr	narr1	ko	True	1.0	14.22	14.31	plain	7	1	그는 열쇠를 받아 들었다. 손바닥 위에서 한 번 뒤집어 보았다. 꽃이 새겨진 손잡이를 엄지로 쓸어 보았다. 오래, 아주 오래 보았다. 그리고 내 손에 돌려주며 말했다.	그는 열쇠를 받아들었다. 손바닥 위에서 한 번 뒤집어 보았다. 꽃이 새겨진 손잡이를 엄지로 쓸어 보았다. 오래, 아주 오래 보았다. 그리고 내 손에 돌려주며 말했다.	ac615cf604b8247f
+70	1	marc	marc	es	True	1.0	1.27	0.64	carrier	7	1	Una yave.	Una llave.	4e3e576457197fe8
+71	1	narr	narr1	ko	True	1.0	3.5	3.38	plain	7	1	농담인지 아닌지 알 수 없는 얼굴이었다.	농담인지 아닌지 알 수 없는 얼굴이었다.	0185a41577708094
+72	1	yunha	yunha	es	True	0.875	1.41	1.0	plain	7	1	No… ¿de quién?	¿De quién?	c48dd4fea20519b2
+73	1	marc	marc	es	True	1.0	1.01	0.43	carrier	7	1	No sé.	No sé.	696af521feab596e
+74	1	narr	yunha	es	True	1.0	0.91	0.43	carrier	7	1	no sé.	No sé.	dbe3fb50ff274464
+74	2	narr	narr1	ko	True	1.0	7.81	8.31	plain	7	1	몰라요라는 말이었다. 그는 천 장바구니를 어깨에 메고 시장 밖으로 걸어 나갔다. 돌아보지 않았다.	몰라요라는 말이었다. 그는 천 장바구니를 어깨에 매고 시장 밖으로 걸어 나갔다. 돌아보지 않았다.	35560ebae4015a8f
+75	1	narr	narr1	ko	True	1.0	12.58	11.23	plain	7	1	하숙집에 돌아오자 몬세가 장바구니를 받아 들었다. 토마토, 복숭아, 치즈. 그리고 내가 내민 거스름돈을 손바닥 위에서 하나씩 셌다.	하숙집에 돌아오자 몬세가 장바구니를 받아들었다. 토마토, 복숭아, 치즈. 그리고 내가 내민 거스름돈을 손바닥 위에서 하나씩 셌다.	34cfb9332526b18e
+76	1	montse	montse	es	True	0.941	5.65	5.36	carrier	7	3	Veinte… menos cuatro cincuenta… menos cinco cincuenta… Diez. Molt bé, nena.	20, menos 4.50 menos 5.50 10, muy bien, nena	4eb5884a826d7cba
+77	1	narr	yunha	es	True	1.0	0.53	0.36	plain	7	4	diez.	10.	8afcf567d6f22ebf
+77	2	narr	narr1	ko	True	1.0	11.01	11.08	plain	7	1	열이라는 말이었다. 이십에서 십을 썼으니 십이 남았다. 오늘 하루에 나는 숫자를 열 개쯤 배웠다. 그리고 이름 하나를 더 배웠다.	열이라는 말이었다. 이십에서 십을 썼으니 십이 남았다. 오늘 하루에 나는 숫자를 열 개쯤 배웠다. 그리고 이름 하나를 더 배웠다.	b941b8589ae6b781
+78	1	yunha	yunha	es	True	0.842	1.53	1.0	plain	11	2	Montse… ¿Marc?	Monse, Mark	dec872a8d943eb0e
+79	1	narr	narr1	ko	True	1.0	1.86	1.69	plain	7	1	몬세의 손이 멈췄다.	몬세의 손이 멈췄다.	e20706842aa79538
+80	1	montse	montse	es	True	0.933	2.3	1.57	plain	7	1	¿Marc? ¿En el mercado?	Mark en el mercado.	e45f6d2f7e4f586b
+81	1	yunha	yunha	es	True	1.0	3.93	1.71	plain	7	1	Sí. «Una yave». «No sé».	Sí, una llave. No sé.	cc99e95c3d8df584
+82	1	narr	narr1	ko	True	1.0	6.16	6.46	plain	7	1	내가 그의 무표정을 흉내 내자, 몬세는 웃음인지 한숨인지 모를 소리를 냈다.	내가 그의 무표정을 흉내 내자. 몬세는 웃음인지 한숨인지 모를 소리를 냈다.	57dbf355a4f8d64a
+83	1	montse	montse	es	True	0.9	1.96	1.07	carrier	11	4	Ay, este chico…	Este chico.	ebd076cda60888e7
+84	1	narr	narr1	ko	True	1.0	12.06	13.38	plain	7	1	몬세는 그 뒤로 아무 말도 하지 않았다. 대신 복숭아를 씻어 내 앞에 놓아 주었다. 할 말이 없을 때 몬세는 음식을 내놓는다는 것을 나는 알아 가고 있었다.	몬세는 그 뒤로 아무 말도 하지 않았다. 대신 복숭아를 씻어 내 앞에 놓아주었다. 할 말이 없을 때 몬세는 음식을 내놓는다는 것을 나는 알아가고 있었다.	d5f175c60a195c46
+85	1	narr	narr1	ko	True	1.0	22.67	22.92	plain	7	1	방에 돌아와 오늘의 단어를 수첩에 옮겨 적다가, 나는 펜을 멈췄다. 시장에서는 너무 정신이 없어서 지나쳤던 것이 하나 있었다. 마르크가 열쇠를 받아 들 때, 그의 손목에서 보았던 것. 낡은 가죽 줄의 손목시계. 그 시계의 태엽 꼭지에, 아주 작은 꽃이 새겨져 있었다.	방에 돌아와 오늘의 단어를 수첩에 옮겨 적다가 나는 펜을 멈췄다. 시장에서는 너무 정신이 없어서 지나쳤던 것이 하나 있었다. 마르크가 열쇠를 받아들 때 그의 손목에서 보았던 것. 낡은 가죽줄의 손목시계. 그 시계의 태엽 꼭지에 아주 작은 꽃이 새겨져 있었다.	47ec5e7ca1b3aa8d

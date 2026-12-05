@@ -1,0 +1,87 @@
+seg	piece	who	voice	lang	pass	score	sec	expect	mode	seed	tries	text	heard	key
+1	1	narr	narr1	ko	True	1.0	0.78	0.62	plain	11	2	십오장.	15장	6eb35ac065f5f390
+1	2	narr	yunha	es	False	1.0	1.23	1.07	plain	7	1	Fuimos felices.	Fuimos felices.	f7d8994836eca17c
+2	1	narr	narr1	ko	True	0.995	19.38	19.69	plain	7	1	일주일 뒤 일요일, 마르크가 나를 티비다보에 데려갔다. 바르셀로나에서 가장 높은 산이었다. 도시 뒤쪽에 서 있어서, 그라시아의 골목 여기저기에서도 올려다보였다. 꼭대기에는 동상을 얹은 성당이 있고, 그 옆에 작은 관람차가 있었다.	일주일 뒤 일요일 마르크가 나를 티비다 보호에 데려갔다. 바르셀로나에서 가장 높은 산이었다. 도시 뒤쪽에 서 있어서 그라시아의 골목 여기저기에서도 올려다보였다. 꼭대기에는 동상을 얹은 성당이 있고 그 옆에 작은 관람차가 있었다.	56191a0b16e9313b
+2	2	narr	yunha	es	True	1.0	4.38	4.36	plain	7	1	Desde muchas calles se veía, arriba, una iglesia y una noria.	Desde muchas calles se veía, arriba, una iglesia y una noria.	694c020283491147
+2	3	narr	narr1	ko	True	1.0	2.74	3.08	plain	7	1	버스 안에서 마르크가 설명해 주었다.	버스 안에서 마르크가 설명해 주었다.	80f12041e77aea8f
+3	1	marc	marc	es	True	1.0	5.68	4.57	plain	7	1	Es un parque de atracciones. Muy viejo. Más viejo que mi abuelo.	Es un parque de atracciones, muy viejo, más viejo que mi abuelo.	7429970035d596ab
+4	1	narr	narr1	ko	True	0.989	12.18	12.62	plain	7	1	우리가 왜 가는지 나는 알고 있었다. 며칠 전에 다섯 번째 편지를 읽었다. 그리고 마르크에게 전화해서 한마디만 했다. 티비다보. 마르크는 대답했다.	우리가 왜 가는지 나는 알고 있었다. 며칠 전에 다섯 번째 편지를 읽었다. 그리고 마르크에게 전화해서 한마디만 했다. 팁이다 보. 마르크는 대답했다.	8154eb7337858510
+4	2	narr	yunha	es	True	1.0	0.82	0.79	plain	7	1	El domingo.	El domingo.	b6061c9172c27d05
+4	3	narr	narr1	ko	True	1.0	4.46	3.08	plain	7	1	일요일에요. 편지는 이렇게 시작했다.	일요일에요 편지는 이렇게 시작했다	d554dbab379357cf
+5	1	marti	marti	es	True	0.993	13.81	12.86	plain	11	2	Barcelona, catorce de enero de mil novecientos setenta y nueve. Querida Sulé: Hoy he subido solo al Tibidabo. Hacía frío y el parque estaba casi vacío, pero yo quería ver el avión.	Barcelona, 14 de enero de 1979. Querida Sule, hoy he subido solo al Tividabo. Hacía frío y el parque estaba casi vacío, pero yo quería ver el avión.	c857e5367d4afaef
+6	1	narr	narr1	ko	True	0.975	7.73	7.38	plain	7	1	일월의 티비다보. 춥고, 놀이공원은 거의 비어 있었다. 그래도 마르티는 혼자 올라갔다.	1월에 티비다보. 춥고 놀이공원은 거의 피어 있었다. 그래도 마르티는 혼자 올라갔다.	481a243e3830cd31
+6	2	narr	yunha	es	False	1.0	0.7	0.64	carrier	7	1	el avión.	El avión.	7b60e5a25297a6b3
+6	3	narr	narr1	ko	True	1.0	1.48	1.85	plain	7	1	비행기를 보고 싶어서.	비행기를 보고 싶어서	73f2d533362191be
+7	1	marti	marti	es	True	1.0	16.97	14.93	plain	7	1	¿Te acuerdas de aquel domingo de septiembre? Subimos en el funicular. La niña tenía miedo y te cogía de la mano. Arriba, quería subir al avión rojo. Yo le dije: «Es un avión que no se va. Da vueltas y vuelve».	¿Te acuerdas de aquel domingo de septiembre? Subimos en el funicular. La niña tenía miedo y te cogía de la mano. Arriba, quería subir al avión rojo. Yo le dije, es un avión que no se va. Da vueltas y vuelve.	f6ec53a9fb98d70e
+8	1	narr	yunha	es	True	1.0	0.94	0.93	plain	7	1	el funicular.	El funicular.	f4bed6465337861d
+8	2	narr	narr1	ko	True	0.994	16.42	16.46	plain	7	1	산을 오르는 작은 기차. 아이는 무서워서 할머니 손을 꼭 잡았다. 그래도 위에 올라가서는 빨간 비행기를 타고 싶어 했다. 마르티가 아이에게 말했다. 떠나지 않는 비행기야. 빙빙 돌다가 돌아와.	산을 오르는 작은 기차. 아이는 무서워서 할머니 손을 꼽 잡았다. 그래도 위에 올라가서는 빨간 비행기를 타고 싶어 했다. 마르티가 아이에게 말했다. 떠나지 않는 비행기야. 빙빙 돌다가 돌아와.	ba901404f0584e80
+9	1	marti	marti	es	True	1.0	10.17	9.5	plain	11	2	Ella no entendió, pero subió. Tú también subiste. Yo las miraba desde abajo. Las dos os reíais en el cielo, encima de toda Barcelona.	Ella no entendió, pero subió. Tú también subiste. Yo las miraba desde abajo. Las dos os reíais en el cielo, encima de toda Barcelona.	535c70a1b5da291f
+10	1	narr	yunha	es	True	1.0	0.77	0.57	carrier	11	2	subiste.	Subiste.	96251b8dcbef707a
+10	2	narr	narr1	ko	True	0.95	5.02	4.62	plain	7	1	너도 탔다. 마르티는 아래에서 두 사람을 올려다보았다.	너도 탔다. 마르틴은 아래에서 두 사람을 올라다 보았다.	09498265e71086e4
+10	3	narr	yunha	es	True	1.0	1.32	0.71	plain	7	1	encima de.	Encima de.	d7708961270345cd
+10	4	narr	narr1	ko	True	1.0	5.7	5.08	plain	7	1	~위에서. 바르셀로나 전체 위, 하늘에서 두 사람이 웃었다.	위에서 바르셀로나 전체 위 하늘에서 두 사람이 웃었다.	9fbcde8cfc3ea666
+11	1	marti	marti	es	True	1.0	20.09	19.0	plain	7	1	Después un fotógrafo nos hizo una foto delante del avión. Tú, la niña y yo. Pagué la foto, pero el fotógrafo dijo: «Vuelvan a las seis». A las cinco bajamos juntos: tenías que estar en casa, tu marido volvía del dique. Yo nunca volví a buscar la foto. No tuve valor.	Después, un fotógrafo nos hizo una foto delante del avión. Tú, la niña y yo. Pagué la foto. Pero el fotógrafo dijo, vuelvan a las seis. A las cinco bajamos juntos. Tenías que estar en casa. Tu marido volvía del dique. Yo nunca volví a buscar la foto. No tuve valor.	1ddb0b7d150b5a2a
+12	1	narr	narr1	ko	True	0.996	23.98	25.08	plain	7	1	사진사 한 사람이 비행기 앞에서 세 사람의 사진을 찍었다. 할머니, 아이, 마르티. 마르티는 돈을 냈지만 사진사는 여섯 시에 다시 오라고 했다. 다섯 시에 셋은 함께 내려왔다. 할머니는 집에 있어야 했다. 외할아버지가 도크에서 돌아올 시간이었다. 마르티는 그 사진을 찾으러 다시 가지 않았다.	사진사 한 사람이 비행기 앞에서 세 사람의 사진을 찍었다. 할머니, 아이, 마르티. 마르티는 돈을 냈지만 사진사는 6시에 다시 오라고 했다. 5시에 셋은 함께 내려왔다. 할머니는 집에 있어야 했다. 외할아버지가 도쿄에서 돌아올 시간이었다. 마르티는 그 사진을 찾으러 다시 가지 않았다.	11dac196ecf8ad61
+12	2	narr	yunha	es	True	1.0	1.03	1.0	plain	11	2	No tuve valor.	No tuve valor.	1d625fc9e1b8290a
+12	3	narr	narr1	ko	True	1.0	2.06	1.85	plain	7	1	용기가 없었다고 썼다.	용기가 없었다고 썼다.	cf2ac76ea8964c3a
+13	1	marti	marti	es	True	0.966	4.79	4.29	plain	7	1	Aquel día fuimos felices. Solo un día. Pero fue verdad. Eme.	Aquel día fuimos felices, solo un día, pero fue verdad.	e7f916e4a7eccc1b
+14	1	narr	yunha	es	True	1.0	1.08	1.07	carrier	7	3	fuimos felices.	Fuimos felices.	94f9621dc2f1a5a2
+14	2	narr	narr1	ko	True	1.0	5.59	4.62	plain	7	1	우리는 행복했다. 하루뿐이었다. 그래도 그건 진짜였다.	우리는 행복했다. 하루뿐이었다. 그래도 그건 진짜였다.	97dfd0616d6a8228
+15	1	narr	narr1	ko	True	1.0	5.62	6.0	plain	7	1	사진사. 비행기 앞에서 찍은 사진 한 장. 아무도 찾아가지 않은 사진.	사진사 비행기 앞에서 찍은 사진 한 장 아무도 찾아가지 않은 사진	6766c11a3d751876
+15	2	narr	yunha	es	True	1.0	1.87	1.93	plain	7	1	Una foto que nadie recogió.	Una foto que nadie recogió.	f7d28931203b5180
+15	3	narr	narr1	ko	True	1.0	6.94	6.92	plain	7	1	마흔여덟 해 전 어느 사진사의 서랍 속에, 할머니와 엄마와 마르티가 함께 있었다.	마흔여덟 해 전 어느 사진사의 서랍 속에 할머니와 엄마와 마르티가 함께 있었다.	de0daf4d7a2bd097
+16	1	narr	narr1	ko	True	1.0	19.05	19.08	plain	7	1	푸니쿨라는 새것이었다. 거의 다 유리로 되어 있었다. 그래도 천구백칠십팔년과 같은 선로를 따라, 소나무 사이로 올라갔다. 뒤쪽으로 도시가 점점 작아졌다. 처음에는 거리, 다음에는 동네, 마지막에는 바다까지 바르셀로나 전체.	푸니쿨라는 새것이었다. 거의 다 유리로 되어 있었다. 그래도 1978년과 같은 선로를 따라 소나무 사이로 올라갔다. 뒤쪽으로 도시가 점점 작아졌다. 처음에는 거리, 다음에는 동네, 마지막에는 바다까지. 바르셀로나 전체.	e06bf7573a18b412
+16	2	narr	yunha	es	True	1.0	4.38	4.64	plain	7	1	Primero las calles, después los barrios, al final toda la ciudad.	Primero las calles, después los barrios, al final toda la ciudad.	1b796a273e0a3b9c
+17	1	marc	marc	es	True	1.0	1.99	1.0	plain	23	5	¿Tienes miedo?	¿Tienes miedo?	405126b74e1d36a5
+18	1	yunha	yunha	es	True	1.0	2.11	1.64	plain	7	1	Un poco. Pero es igual.	Un poco, pero es igual.	ef856dad7adf5616
+19	1	narr	narr1	ko	True	0.981	4.17	4.62	plain	7	1	마르크가 웃었다. 케이블카에서 마르크가 했던 말이었다.	마르크가 웃었다. 케이블카에서 마르크가 했단 말이었다.	b06256a93de072ae
+19	2	narr	yunha	es	True	1.0	0.87	0.64	carrier	7	1	es igual.	Es igual.	89df824c2c5f760b
+19	3	narr	narr1	ko	True	1.0	6.7	6.92	plain	7	1	그때 그 말은 ‘똑같다’였다. 지금 나에게는 ‘괜찮다’, ‘상관없다’이기도 했다.	그때 그 말은 똑같다였다. 지금 나에게는 괜찮다, 상관없다 이기도 했다.	8709ffed416be1c6
+19	4	narr	yunha	es	True	1.0	6.71	5.5	plain	7	1	Entonces, es igual quería decir «es lo mismo». Ahora quería decir «no importa	Entonces, es igual quería decir es lo mismo. Ahora quería decir no importa.	8965368e02087127
+19	5	narr	narr1	ko	True	0.985	18.11	17.54	plain	7	1	꼭대기의 놀이공원은 가족들로 가득했다. 축제 음악, 팝콘 냄새, 아이들의 소리. 놀이기구는 제각각이었다. 새롭고 빠른 것도 있고, 낡고 느린 것도 있었다. 마르크는 다른 건 쳐다보지도 않고 곧장 걸어갔다.	꼭대기의 놀이공원은 가족들로 가득했다. 축제 음악, 팝콘 냄새, 아이들의 소리. 놀이기구는 제각각이었다. 새로 꽃바른 것도 있고 낡고 느린 것도 있었다. 마르크는 다른 건 쳐다보지도 않고 곧장 걸어갔다.	000fd51e4f917965
+19	6	narr	yunha	es	True	0.987	3.81	3.64	plain	11	2	Marc caminó hacia el borde de la montaña. el borde.	Mar caminó hacia el borde de la montaña, el borde.	843d94f4bf0d38e0
+19	7	narr	narr1	ko	True	1.0	2.91	2.62	plain	7	1	가장자리. 그리고 거기 있었다.	가장자리. 그리고 거기 있었다.	662fb4df4a834ce4
+19	8	narr	yunha	es	True	1.0	1.31	1.0	plain	7	1	Y allí estaba.	Y allí estaba.	e06060a53a6100ef
+19	9	narr	narr1	ko	True	1.0	10.22	10.46	plain	7	1	빨간 비행기 한 대가 쇠로 된 팔에 매달려 허공에 떠 있었다. 도시를 아래에 두고, 아주 높은 곳에서 천천히 돌고 있었다.	빨간 비행기 한 대가 쇠로 된 팔에 매달려 허공에 떠 있었다. 도시를 아래에 두고 아주 높은 곳에서 천천히 돌고 있었다.	3cd18062655ae12b
+20	1	marc	marc	es	True	1.0	5.82	4.21	plain	11	2	L'Avió. Es de mil novecientos veintiocho. Todavía funciona.	La vio. Es de 1928. Todavía funciona.	20fe1db58a54804a
+21	1	narr	yunha	es	False	1.0	0.9	0.5	carrier	11	2	L'Avió.	La vio.	9803ee2142fee351
+21	2	narr	narr1	ko	True	0.857	2.27	1.69	plain	11	2	카탈루냐어로 비행기.	카탈루니아으로 비행기.	a046866cded4dab6
+22	1	yunha	yunha	es	True	1.0	1.88	1.93	carrier	7	3	Como el reloj de tu abuelo.	como el reloj de tu abuelo.	4d19c909f1184ffe
+23	1	marc	marc	es	True	1.0	2.58	1.93	carrier	7	3	Como el reloj de mi abuelo.	Como el reloj de mi abuelo.	4dc2b0229d23dbb4
+24	1	narr	narr1	ko	True	1.0	1.83	1.54	plain	7	1	우리는 줄을 섰다.	우리는 줄을 섰다.	a66be5943713fb5f
+24	2	narr	yunha	es	True	1.0	0.97	0.93	plain	11	2	Hicimos cola.	Hicimos cola.	852951742676b59f
+24	3	narr	narr1	ko	True	1.0	10.12	10.31	plain	7	1	우리 뒤에 서너 살쯤 된 여자아이가 엄마와 함께 서 있었다. 아이는 타고 싶으면서도 무서워했다. 엄마가 아이에게 말했다.	우리 뒤에 서너 살쯤 된 여자아이가 엄마와 함께 서 있었다. 아이는 타고 싶으면서도 무서워했다. 엄마가 아이에게 말했다.	243470fdfdcff7a3
+24	4	narr	yunha	es	True	1.0	0.93	0.93	plain	7	1	No pasa nada.	No pasa nada.	6e8cf3f51fb908f5
+24	5	narr	narr1	ko	True	1.0	5.19	5.38	plain	7	1	괜찮아. 나는 두 사람을 바라보며 서 있었다. 마르크도 그랬다.	괜찮아. 나는 두 사람을 바라보며 서 있었다. 마르크도 그랬다.	94909fbb1f498dfb
+25	1	narr	narr1	ko	True	1.0	1.5	1.38	plain	7	1	비행기에 올랐다.	비행기에 올랐다.	462d4af6b579fbc7
+25	2	narr	yunha	es	True	1.0	1.51	1.21	plain	7	1	Subimos al avión.	Subimos al avión.	e81e095b4588ef84
+25	3	narr	narr1	ko	True	0.993	14.75	13.69	plain	7	1	안은 좁았고 좌석도 작았다. 비행기가 움직이기 시작하자 허공 위로 미끄러져 나갔다. 발아래에는 아무것도 없었다. 공기와 나무, 그리고 아주 아래쪽에 도시 전체.	안은 좁았고 좌석도 작았다. 비행기가 움직이기 시작하자 호공 위로 미끄러져 나갔다. 발 아래에는 아무것도 없었다. 공기와 나무 그리고 아주 아래쪽에 도시 전체.	2c3d23732c40bc62
+26	1	yunha	yunha	es	True	0.929	1.86	1.29	plain	7	1	Marc… tengo miedo.	Mark, tengo miedo.	3586a701d3e98c1b
+27	1	narr	yunha	es	True	1.0	0.89	0.57	carrier	7	1	Esta vez	Esta vez.	82242e0d9ffe3085
+27	2	narr	narr1	ko	True	1.0	9.37	8.77	plain	7	1	이번에는 정말이었다. 마르크는 아무 말도 하지 않았다. 내 손 위에 자기 손을 얹었다. 잡지는 않았다.	이번에는 정말이었다. 마르크는 아무 말도 하지 않았다. 내 손 위에 자기 손을 얹었다. 잡지는 않았다.	c0ade4ff13084d72
+27	3	narr	yunha	es	True	1.0	2.34	1.29	plain	23	5	La dejó ahí. dejó.	La dejó ahí. Dejó.	19ca6c269dff75e0
+27	4	narr	narr1	ko	True	1.0	0.79	0.62	carrier	7	1	두었다.	두었다.	333094dadc82b5a5
+27	5	narr	yunha	es	True	1.0	0.78	0.29	carrier	7	1	ahí.	ahí	9561828a95ee16eb
+27	6	narr	narr1	ko	True	0.996	25.58	25.08	plain	7	1	거기에. 탁자 위에 놓인 열쇠처럼. 아래를 내려다보았다. 바르셀로나는 거대하면서 동시에 작았다. 크레인을 단 사그라다 파밀리아가 보였다. 바다가 보였다. 몬주익이 보였다. 그라시아를 찾았지만 찾지 못했다. 그래도 그곳에 있다는 건 알았다. 바에서 일요일의 베르무트를 마시고 있을 몬세와 함께.	거기에 탁자 위에 놓인 열쇠처럼 아래를 내려다보았다. 바르셀로나는 거대하면서 동시에 작았다. 크레인을 단 사그라다 파밀리아가 보였다. 바다가 보였다. 몬주익이 보였다. 그라시아를 찾았지만 찾지 못했다. 그래도 그곳에 있다는 건 알았다. 바에서 일요일에 베르무트를 마시고 있을 몬세와 함께.	89b97c916d220785
+28	1	narr	narr1	ko	True	1.0	14.65	15.08	plain	7	1	생각했다. 마흔여덟 해 전, 할머니와 엄마가 이 비행기에 타고 있었다. 마르티는 아래에서 두 사람을 올려다보았다. 그리고 지금, 마르티의 손자가 내 손 위에 손을 얹고 있었다.	생각했다. 마흔 여덟 해 전 할머니와 엄마가 이 비행기에 타고 있었다. 마르티는 아래에서 두 사람을 올려다보았다. 그리고 지금 마르티의 손자가 내 손 위에 손을 얹고 있었다.	1de023ac546b18af
+28	2	narr	yunha	es	True	1.0	4.03	4.0	plain	7	1	Ahora su nieto tenía la mano encima de la mía. su nieto.	Ahora su nieto tenía la mano encima de la mía. Su nieto.	8d4f05b901a700d2
+28	3	narr	narr1	ko	True	1.0	16.89	17.23	plain	7	1	그의 손자. 비행기는 두 바퀴를 돌고 돌아왔다. 마르티가 말한 대로였다. 떠나지 않는 비행기. 비행기가 멈췄을 때 마르크는 바로 손을 떼지 않았다. 조금 뒤에야 뗐다. 우리는 둘 다 다른 쪽을 보았다.	그의 손자, 비행기는 두 바퀴를 돌고 돌아왔다. 마르티가 말한 대로였다. 떠나지 않는 비행기. 비행기가 멈췄을 때 마르크는 바로 손을 떼지 않았다. 조금 뒤에야 뗐다. 우리는 둘 다 다른 쪽을 보았다.	8be0b7aeaa4014f7
+29	1	narr	narr1	ko	True	1.0	7.46	7.08	plain	7	1	우리는 산 가장자리의 벤치에 앉았다. 마르크가 샌드위치 두 개와 물 두 병을 샀다.	우리는 산 가장자리의 벤치에 앉았다. 마르크가 샌드위치 두 개와 물 두 병을 샀다.	242560211ee1a053
+29	2	narr	yunha	es	True	1.0	2.19	1.93	plain	23	5	Dos bocadillos y dos aguas.	dos bocadillos y dos aguas.	efad5810240e809f
+29	3	narr	narr1	ko	True	1.0	5.79	6.46	plain	7	1	우리는 말없이 먹었다. 다 먹고 나서 마르크가 도시를 바라보며 입을 열었다.	우리는 말없이 먹었다. 다 먹고 나서 마르크가 도시를 바라보며 입을 열었다.	fc84d8932048b8de
+30	1	marc	marc	es	True	1.0	6.29	5.64	plain	7	1	Yo venía aquí con mi abuelo. Cuando era pequeño. Todos los años, en septiembre.	yo venía aquí con mi abuelo, cuando era pequeño. Todos los años, en septiembre.	7f60d37b8e911969
+31	1	yunha	yunha	es	True	1.0	2.78	1.07	plain	7	1	¿En septiembre?	En septiembre...	b79207d7fe2184eb
+32	1	marc	marc	es	True	1.0	14.99	11.36	plain	11	2	Siempre en septiembre. Él subía al avión solo. Nunca conmigo. Yo lo miraba desde abajo. Después nos comprábamos un helado y volvíamos a casa. No hablaba mucho.	Siempre en septiembre. Él subía al avión solo, nunca conmigo. Yo lo miraba desde abajo. Después nos comprábamos un helado y volvíamos a casa. No hablaba mucho.	cc27551384548615
+33	1	yunha	yunha	es	True	1.0	0.91	0.57	plain	37	7	Como tú.	Como tú.	84ddcadc72614132
+34	1	marc	marc	es	True	1.0	0.68	0.57	carrier	7	1	Como yo.	Como yo.	f902326a3fea7ad5
+35	1	narr	narr1	ko	True	1.0	5.3	5.85	plain	7	1	마르크는 한동안 말이 없었다. 그러다 내가 생각지도 못한 말을 했다.	마르크는 한동안 말이 없었다. 그러다 내가 생각지도 못한 말을 했다.	c407d6d07b22af5c
+36	1	marc	marc	es	True	0.984	11.66	9.21	plain	7	1	Una vez le pregunté: «Avi, ¿por qué subes siempre solo?». Y él me dijo: «Porque aquí fui feliz un día. Y quiero recordarlo bien».	Una vez le pregunté, «Abi, ¿por qué sube siempre solo?» Y él me dijo, «Porque aquí fui feliz un día, y quiero recordarlo bien».	d3a9270bbf966382
+37	1	narr	yunha	es	False	0.667	0.51	0.29	carrier	11	2	avi.	Abí.	3ff67d5f44a63ad0
+37	2	narr	narr1	ko	True	0.926	8.01	7.08	plain	7	1	카탈루냐어로 할아버지. 마르크는 나에게 카탈루냐어를 거의 쓰지 않았다. 오늘까지는.	카탈로니아어로 할아버지. 마르크는 나에게 카탈로니아어를 거의 쓰지 않았다. 오늘까지는	79e88e3f85951fbf
+37	3	narr	yunha	es	True	1.0	6.03	5.57	plain	11	2	Aquí fui feliz un día. Aquel día fuimos felices. Solo un día. Pero fue verdad.	Aquí fui feliz un día. Aquel día fuimos felices. Solo un día. Pero fue verdad.	2b05ad64ebb0d776
+37	4	narr	narr1	ko	True	0.99	23.25	23.54	plain	7	1	마르티는 같은 말을 두 번 했다. 한 번은 할머니에게 편지로, 한 번은 손자에게. 나는 아무 말도 할 수 없었다. 주머니에서 편지를 꺼내 마르크에게 건넸다. 마르크는 나처럼 단어 밑에 손가락을 대고 천천히 읽었다. 끝까지 읽고 나서, 아주 조심스럽게 편지를 접어 돌려주었다.	마르틴은 같은 말을 두 번 했다. 한 번은 할머니에게 편지로 한 번은 손자에게. 나는 아무 말도 할 수 없었다. 주머니에서 편지를 꺼내 마르크에게 권냈다. 마르크는 나처럼 단어 밑에 손가락을 대고 천천히 읽었다. 끝까지 읽고 나서 아주 조심스럽게 편지를 접어 돌려주었다.	17ee6ee70aefb8d5
+38	1	marc	marc	es	True	1.0	2.87	1.86	plain	7	1	La foto. Nunca la recogió.	la foto. Nunca la recogió.	8ee710061255d4ff
+39	1	yunha	yunha	es	True	1.0	0.71	0.43	carrier	7	1	Nunca.	Nunca.	c063afe3fee59d9a
+40	1	marc	marc	es	True	1.0	2.74	1.5	plain	7	1	¿Y si todavía existe?	¿Y si todavía existe?	165acc93309eba85
+41	1	narr	narr1	ko	True	1.0	7.02	6.62	plain	7	1	나는 마르크를 보았다. 마르크는 웃고 있지 않았다. 그런데 눈은 웃고 있었다.	나는 마르크를 보았다. 마르크는 웃고 있지 않았다. 그런데 눈은 웃고 있었다.	27e5017885480d1d
+42	1	narr	yunha	es	True	0.998	35.43	38.86	plain	11	2	Domingo, trece de septiembre. Hemos subido al Tibidabo en el funicular. Tenía miedo. Pero era igual. La quinta carta: un domingo de septiembre de mil novecientos setenta y ocho, mi abuela y mi madre subieron al avión rojo. Martí las miraba desde abajo. Un fotógrafo les hizo una foto a los tres. Nadie la recogió. Hoy yo he subido al avión. Marc ha puesto su mano encima de la mía. Yo sonreí. Martí subía al avión solo, cada septiembre. «Porque aquí fui feliz un día». Fuimos felices. Solo un día. Pero fue verdad. ¿Y si la foto todavía existe?	Domingo, 13 de septiembre. Hemos subido al Tibidabo en el funicular. Tenía miedo. Pero era igual. La quinta carta, un domingo de septiembre de 1978, mi abuela y mi madre subieron al avión rojo. Martí las miraba desde abajo. Un fotógrafo les hizo una foto a los tres. Nadie la recogió. Hoy yo he subido al avión. Mark ha puesto su mano encima de la mía. Yo sonreí. Martí subía al avión solo, cada septiembre. Porque aquí fui feliz un día. Fuimos felices. Solo un día. Pero fue verdad. ¿Y si la foto todavía existe?	ed00e13779652df5

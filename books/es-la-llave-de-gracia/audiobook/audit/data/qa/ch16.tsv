@@ -1,0 +1,71 @@
+seg	piece	who	voice	lang	pass	score	sec	expect	mode	seed	tries	text	heard	key
+1	1	narr	narr1	ko	True	1.0	1.3	0.62	plain	7	1	십육장.	십육장	b5fa76b0c793f4a2
+1	2	narr	yunha	es	True	1.0	1.34	1.21	carrier	7	3	Hace muchos años.	Hace muchos años.	a06f6657c8c734cb
+2	1	narr	narr1	ko	True	1.0	9.73	9.69	plain	7	1	수요일 밤, 몬세가 내 방문을 두드렸다. 파란 원피스를 입고 향수를 살짝 뿌린 몬세였다. 그런 몬세는 처음이었다.	수요일 밤, 몬세가 내 방문을 두드렸다. 파란 원피스를 입고 향수를 살짝 뿌린 몬세였다. 그런 몬세는 처음이었다.	65edbf30c131aee0
+2	2	narr	yunha	es	True	1.0	1.84	1.57	carrier	23	6	Nunca la vi así antes.	Nunca la vi así antes.	9342631d745726e9
+3	1	montse	montse	es	True	0.986	4.57	3.43	plain	11	2	Esta noche salimos. Tú, yo y Vale. Al Paral·lel.	Esta noche salimos tú, yo y Vale al Paralel.	aab32dbe92935f43
+4	1	yunha	yunha	es	True	1.0	2.62	1.5	plain	7	1	¿Qué es el Paral·lel?	¿Qué es el paral-lel?	7eec15e36431a075
+5	1	montse	montse	es	True	1.0	5.87	5.5	plain	7	1	Una avenida. Hace muchos años, era la avenida de los teatros. Allí fui joven.	Una avenida. Hace muchos años era la avenida de los teatros. Allí fui joven.	1c64a691085e99fc
+6	1	narr	narr1	ko	True	1.0	5.96	5.23	plain	7	1	몬세가 젊었던 거리. 발레가 머리가 젖은 채로 방에서 나왔다.	몬세가 젊었던 거리 발레가 머리가 젖은 채로 방에서 나왔다.	bf22287d9cd609e4
+7	1	vale	vale	es	True	0.974	5.1	2.07	plain	7	1	¿Salimos? ¿Con Montse? ¡Dale!	Salimos con Monse. ¡Dale!	e66339db15b32ee5
+8	1	narr	narr1	ko	True	0.995	9.26	8.77	plain	7	1	우리는 지하철을 타고 파랄렐까지 갔다. 거리로 나오니 이미 밤이었다. 넓고 긴 대로에 불빛이 가득했다.	우리는 지하철을 타고 파랄레까지 갔다. 거리로 나오니 이미 밤이었다. 넓고 긴 대로에 불빛이 가득했다.	7c9ef307b7a38273
+8	2	narr	yunha	es	True	1.0	3.67	3.29	carrier	11	4	Era una avenida ancha y larga, llena de luces.	Era una avenida ancha y larga, llena de luces.	e992a8a08016e7d5
+8	3	narr	narr1	ko	True	1.0	4.73	4.92	plain	7	1	조금 더 가니 아주 오래된 높은 굴뚝 세 개가 서 있었다.	조금 더 가니 아주 오래된 높은 굴뚝 3개가 서 있었다.	24924fb34a2bd4f4
+8	4	narr	yunha	es	True	1.0	3.15	2.79	plain	11	2	Había tres chimeneas altas, muy viejas.	Había tres chimeneas altas, muy viejas.	0f3e5bfb613cec73
+8	5	narr	narr1	ko	True	0.986	12.52	12.0	plain	7	1	몬세는 늘 그렇듯 빠른 걸음으로 앞장섰다. 그러다 정면에 빨간 풍차를 단 건물 앞에서 멈췄다. 풍차 날개에 달린 불빛이 켜졌다 꺼졌다 했다.	문세는 늘 그렇듯 빠른 걸음으로 앞장섰다. 그러다 정면에 빨간 풍차를 단 건물 앞에서 멈췄다. 풍차 날개 달린 불빛이 켜졌다. 꺼졌다 했다.	a654257325584cd1
+9	1	montse	montse	es	True	1.0	16.05	14.5	plain	7	1	El Molino. Cuando yo tenía veinte años, veníamos aquí los sábados. Mis amigas y yo. Era un teatro de cabaret, y todavía lo es. Había música, plumas, chistes… Cosas que no se podían decir en otros sitios.	El Molino, cuando yo tenía 20 años, veníamos aquí los sábados. Mis amigas y yo. Era un teatro de cabaret, y todavía lo es. Había música, plumas, chistes, cosas que no se podían decir en otros sitios.	7a62534a2c982d17
+10	1	narr	narr1	ko	True	1.0	1.17	1.23	plain	7	1	발레가 물었다.	발레가 물었다.	d6bbdde68fd4c760
+11	1	vale	vale	es	True	1.0	2.71	2.0	plain	7	1	¿Por qué no se podían decir?	¿Por qué no se podían decir?	f30676f2139d5a5c
+12	1	montse	montse	es	True	0.995	8.91	8.57	plain	7	1	Porque eran otros tiempos. Franco todavía vivía. Pero aquí, en el Paral·lel, la gente se reía de todo. Por eso veníamos.	porque eran otros tiempos. Franco todavía vivía. Pero aquí, en el paralel, la gente se reía de todo. Por eso veníamos.	f5f360dcb56753e3
+13	1	narr	narr1	ko	True	1.0	7.04	6.46	plain	7	1	몬세는 한동안 풍차를 바라보았다. 날개의 불빛이 천천히 켜졌다 꺼졌다 했다.	몬세는 한동안 풍차를 바라보았다. 날개의 불빛이 천천히 켜졌다 꺼졌다 했다.	a2a06bcac3e943c9
+13	2	narr	narr1	ko	True	1.0	0.72	0.46	carrier	7	1	그러다	그러다	6878425cbde04bf7
+13	3	narr	yunha	es	True	1.0	1.11	0.71	plain	7	1	de repente	De repente.	3a0678fc477e0378
+13	4	narr	narr1	ko	True	1.0	1.7	1.38	plain	7	1	갑자기, 말했다.	갑자기 말했다.	33ba36db564d1e0f
+14	1	montse	montse	es	True	0.938	1.96	1.5	plain	7	1	Una vez traje a Sulé.	Una vez traje azulé.	629c400be46dc95f
+15	1	narr	narr1	ko	True	0.968	2.91	2.62	plain	7	1	나는 몬세 쪽으로 몸을 돌렸다.	나는 몸새 쪽으로 몸을 돌렸다.	8306a0b309f95c6c
+16	1	yunha	yunha	es	True	1.0	2.67	1.43	carrier	11	4	¿A mi abuela? ¿Aquí?	A mi abuela, aquí.	61ee2df32fff760f
+17	1	montse	montse	es	True	1.0	21.11	19.71	plain	11	2	Aquí. En agosto de mil novecientos setenta y ocho. Ella no entendía los chistes, claro. Pero se reía cuando todo el mundo se reía. Y aplaudía muy fuerte. Al salir, me dijo: «Montse, en Corea no hay sitios como este». Yo le dije: «En Barcelona tampoco, casi». Nos reímos mucho.	Aquí, en agosto de 1978. Ella no entendía los chistes, claro. Pero se reía cuando todo el mundo se reía. Y aplaudía muy fuerte. Al salir me dijo, Montse, en Corea no hay sitios como este. Yo le dije, en Barcelona tampoco, casi. Nos reímos mucho.	5dbbbde7a34fb8b5
+18	1	narr	narr1	ko	True	0.953	14.34	15.08	plain	7	1	할머니가 카바레에 있는 모습을 떠올려 보았다. 한국에서는 밤에 한 번도 나가지 않던 할머니. 부엌에서 요리하며 노래하던 할머니. 그런 할머니가 이 거리에서는 스물일곱 살이었고,	할머니가 카발에 있는 모습을 떠올려 보았다. 한국에서는 밤에 한 번도 나가지 않던 할머니, 부엌에서 요리하며 노래하던 할머니, 그런 할머니가 이 거리에서는 27살이었고.	da51592b3879280a
+18	2	narr	yunha	es	True	1.0	0.91	0.93	plain	11	2	todo el mundo	Todo el mundo.	2805a3dedfb7a5e3
+18	3	narr	narr1	ko	True	0.933	3.98	4.62	plain	7	1	가 웃을 때 알아듣지 못하는 농담에 따라 웃고 있었다.	카오 술 때 알아듣지 못하는 농담에 따라 웃고 있었다.	b9cd8f81eb5555b8
+19	1	narr	narr1	ko	True	0.918	8.67	8.46	plain	7	1	할머니에게도 스물일곱 살이 있었다. 물론 알고 있었다. 그런데 이 거리에서, 처음으로 그게 아팠다.	할머니에게도 27살이 있었다. 물론 알고 있었다. 그런데 이 거리에서 처음으로 크게 아팠다.	6fef8736fc6b88c5
+20	1	narr	narr1	ko	True	1.0	4.06	4.15	plain	7	1	그다음 우리는 근처 골목으로 저녁을 먹으러 갔다.	그 다음 우리는 근처 골목으로 저녁을 먹으러 갔다.	4f5e83dade532c68
+20	2	narr	yunha	es	True	1.0	1.8	1.57	plain	7	1	Fuimos a cenar. cenar.	Fuimos a cenar. Cenar.	168640d9d9b8cf6d
+20	3	narr	narr1	ko	True	0.962	2.97	3.38	plain	7	1	저녁을 먹다. 포블레 섹이라는 동네였다.	저녁을 먹다. 포블레 세기라는 동네였다.	0cf2ff4077ef0ae0
+20	4	narr	yunha	es	True	0.962	2.49	2.43	plain	11	2	El barrio de Poble Sec. el barrio.	El barrio de Poblesek, el barrio.	3aae6a55a080add9
+20	5	narr	narr1	ko	True	0.994	21.12	20.92	plain	7	1	동네. 좁은 골목은 젊은 사람들로 가득했다. 바마다 문을 열어 두었고, 카운터에는 핀초가 잔뜩 놓여 있었다. 하몬을 얹은 빵, 토르티야를 얹은 빵, 피망이나 생선을 얹은 빵. 핀초마다 이쑤시개가 하나씩 꽂혀 있었다. 발레가 방법을 알려 주었다.	동네, 좁은 골목은 젊은 사람들로 가득했다. 밤마다 문을 열어두었고 카운터에는 핀초가 잔뜩 놓여있었다. 하몬을 얹은 빵, 토르티아를 얹은 빵, 피망이나 생선을 얹은 빵, 핀초마다 이쑤시개가 하나씩 꽂혀있었다. 발레가 방법을 알려주었다.	367c3a3629131ca1
+21	1	vale	vale	es	True	1.0	5.72	4.43	plain	7	1	Comés lo que querés. Y al final, cuentan los palillos y pagás.	comes lo que querés. Y al final, cuentan los palillos y pagás.	df42f7bc9791a041
+22	1	narr	narr1	ko	True	1.0	7.27	6.62	plain	7	1	세 번째 바 앞에서 누군가 손을 흔들었다. 마르크였다. 몬세가 불렀을 것이다.	세 번째 바 앞에서 누군가 손을 흔들었다. 마르크였다. 몬세가 불렀을 것이다.	425aee4f9ff4cb9b
+22	2	narr	yunha	es	True	1.0	0.96	0.93	plain	7	1	Por supuesto.	Por supuesto.	e0e360e22d934a4c
+22	3	narr	narr1	ko	True	1.0	3.83	3.38	plain	7	1	물론이지. 우리는 카운터에 서서 먹었다.	물론이지. 우리는 카운터에 서서 먹었다.	c98c2eb6a9e2627b
+22	4	narr	yunha	es	True	1.0	1.86	2.0	plain	7	1	Comimos de pie, en la barra.	Comimos de pie en la barra.	2b4633071ef31a51
+22	5	narr	narr1	ko	True	0.995	17.35	17.23	plain	7	1	발레는 부에노스아이레스 이야기를 했고, 마르크는 들었다. 몬세는 조금 먹고 많이 보았다. 나는 초록 피망과 치즈를 얹은 핀초를 하나 먹고, 안초비를 얹은 것도 하나 먹었다. 안초비는 입에 맞지 않았다.	발레는 부에노스 아이레스 이야기를 했고 마르크는 들었다. 문세는 조금 먹고 많이 보았다. 나는 초록 피망과 치즈를 얹은 핀초를 하나 먹고 안초비를 얹은 것도 하나 먹었다. 안초비는 입에 맞지 않았다.	e80562dd7922a0b7
+22	6	narr	yunha	es	True	1.0	2.12	1.79	plain	11	2	El de anchoa no me gustó.	El de anchoa no me gustó.	6c7148cb06938ceb
+22	7	narr	narr1	ko	True	1.0	3.55	3.54	plain	7	1	마르크가 아무 말 없이 그걸 먹어 주었다.	마르크가 아무 말 없이 그걸 먹어주었다.	073d1f0e978e1046
+22	8	narr	yunha	es	True	1.0	2.24	2.14	plain	7	1	Al final pagamos. No era caro.	Al final pagamos. No era caro.	db5c3ecb77c7fabd
+23	1	narr	narr1	ko	True	1.0	5.66	6.15	plain	7	1	발레가 화장실에 가자, 몬세가 잔을 카운터에 내려놓고 우리 둘을 보았다.	발레가 화장실에 가자 몬세가 잔을 카운터에 내려놓고 우리 둘을 보았다.	c263c9f13d21b7ff
+24	1	montse	montse	es	True	1.0	4.02	4.29	plain	7	1	Os voy a contar una cosa. Hace muchos años que no la cuento.	Os voy a contar una cosa. Hace muchos años que no la cuento.	053ca58c5aad1d9f
+25	1	narr	narr1	ko	True	1.0	2.91	2.31	plain	7	1	마르크가 먹던 것을 멈췄다.	마르크가 먹던 것을 멈췄다.	e1ca178233e7c4e7
+25	2	narr	narr1	ko	True	0.947	1.58	1.38	plain	7	1	몬세가 말한 것은	문세가 말한 것은	01cb63cb1ac1e49b
+25	3	narr	yunha	es	True	1.0	0.95	0.71	plain	7	1	un secreto	Un secreto.	2f470acafed98aae
+25	4	narr	narr1	ko	True	1.0	1.62	1.23	plain	7	1	이었다. 비밀.	이었다. 비밀.	b604ee7c8b08bbbe
+26	1	montse	montse	es	True	1.0	14.99	15.79	plain	7	1	Sulé no se fue por su marido. Bueno, también. Pero sobre todo se fue por la niña. Una noche, en mi cocina, me dijo: «Montse, si me quedo, la niña pierde a su padre. Y su padre es un buen hombre». Yo no supe qué contestar.	Sule no se fue por su marido. Bueno, también, pero sobre todo se fue por la niña. Una noche en mi cocina me dijo, Montse, si me quedo, la niña pierde a su padre. Y su padre es un buen hombre. Yo no supe qué contestar.	c7b5e8a62fa9f315
+27	1	narr	narr1	ko	True	0.968	6.96	7.23	plain	7	1	아무도 말하지 않았다. 등 뒤의 바는 시끄러웠지만, 우리 셋 사이에는 소리가 없었다.	아무도 말하지 않았다. 등 뒤에 반은 시끄러웠지만 우리 셋 사이에는 소리가 없었다.	9aede32b97a004d0
+28	1	montse	montse	es	True	1.0	5.81	6.57	carrier	11	4	Martí lo sabía. Él nunca le dijo: «Quédate». Nunca. Solo le hizo el reloj. Y le dio la yave.	Martí lo sabía. Él nunca le dijo, quédate nunca. Solo le hizo el reloj y le dio la llave.	521d866f85efbaf3
+29	1	yunha	yunha	es	True	1.0	1.85	1.64	plain	7	1	¿Y dónde está el reloj?	¿Y dónde está el reloj?	8d6883fb0b52b92c
+30	1	montse	montse	es	True	0.966	1.67	1.43	plain	7	1	Eso, otro día, nena.	Beso otro día, nena.	c6b4f59ad14ca7f9
+31	1	yunha	yunha	es	True	1.0	2.58	1.29	plain	7	1	¿Por qué un reloj?	¿Por qué un reloj?	1f450f1163985a1e
+32	1	narr	narr1	ko	True	1.0	2.48	1.69	plain	7	1	몬세가 살짝 웃었다.	몬세가 살짝 웃었다.	4896613f28620b42
+33	1	montse	montse	es	True	1.0	6.36	4.36	plain	7	1	Porque era relojero, nena. Era lo único que sabía decir bien.	Porque era relojero. Nena. Era lo único que sabía decir bien.	ac14331b7c27203f
+34	1	narr	narr1	ko	True	1.0	9.89	9.38	plain	7	1	발레가 아르헨티나 노래를 부르며 화장실에서 돌아왔다. 몬세는 다시 잔을 들었다. 더는 아무 말도 하지 않았다.	발레가 아르헨티나 노래를 부르며 화장실에서 돌아왔다. 몬세는 다시 잔을 들었다. 더는 아무 말도 하지 않았다.	ea7cb28b55e9ab11
+35	1	narr	narr1	ko	True	1.0	5.38	5.38	plain	7	1	우리는 택시를 타고 집에 왔다. 몬세는 앞자리에서 잠이 들었다.	우리는 택시를 타고 집에 왔다. 몬세는 앞자리에서 잠이 들었다.	578dd645612eea38
+35	2	narr	yunha	es	True	0.977	2.23	2.0	plain	7	1	Montse se durmió en el taxi.	Monse se durmió en el taxi.	3f71fbc875fd1833
+35	3	narr	narr1	ko	True	0.99	12.52	13.38	plain	7	1	발레는 휴대폰을 보았다. 마르크는 자기 베스파를 타고 돌아갔다. 택시에서 내리기 직전에 몬세가 잠에서 깨어, 아주 작은 목소리로 한 가지를 더 말해 주었다.	발렌은 휴대폰을 보았다. 마르크는 자기 베스파를 타고 돌아갔다. 택시에서 내리기 직전에 몬세가 잠에서 깨어 아주 작은 목소리로 한 가지를 더 말해주었다.	0e8962660c4e81a2
+36	1	montse	montse	es	True	0.985	15.79	16.14	plain	7	1	Marc me contó lo de la foto. El fotógrafo del Tibidabo… tenía una tienda allí, en el Paral·lel. «Foto Avenida». Ya no existe. Pero su hijo vende cosas viejas en el mercado de Sant Antoni. Los domingos. Fotos, postales, libros…	Mark me contó lo de la foto. El fotógrafo del Tibidabo tenía una tienda allí en el Paralel. Foto Avenida ya no existe, pero su hijo vende cosas viejas en el mercado de San D'Antoni los domingos. Fotos, postales, libros.	2d7911d40b7369eb
+37	1	yunha	yunha	es	True	1.0	1.76	1.07	plain	7	1	¿Cómo lo sabes?	¿Cómo lo sabes?	0081c168d739ef7b
+38	1	montse	montse	es	True	1.0	9.39	9.57	plain	7	1	Porque Martí, años después, buscó la tienda. Ya estaba cerrada. Y él no quiso preguntar más. Yo conozco al hijo de vista. Del mercado.	Porque Martí, años después, buscó la tienda. Ya estaba cerrada. Y él no quiso preguntar más. Yo conozco al hijo de vista del mercado.	af0a84de0211a3de
+39	1	narr	narr1	ko	True	0.988	10.64	11.08	plain	7	1	몬세는 택시에서 내려 뒤도 돌아보지 않고 집으로 들어갔다. 발레가 뒤따라 들어갔다. 나는 문 앞에 서서 텅 빈 거리를 바라보았다.	몬센은 택시에서 내려 뒤도 돌아보지 않고 집으로 들어갔다. 발레가 뒤따라 들어갔다. 나는 문 앞에 서서 텅 빈 거리를 바라보았다.	a42e0ea0ac1ebbae
+39	2	narr	yunha	es	True	1.0	3.93	3.86	carrier	7	3	Me quedé delante de la puerta, mirando la calle vacía.	Me quedé delante de la puerta mirando la calle vacía.	881ed1cfc12514c0
+40	1	narr	narr1	ko	True	0.99	5.3	4.92	plain	7	1	일요일. 산트 안토니. 아무도 찾아가지 않은 사진 한 장.	일요일 산트 안토니 아무도 찾아가지 않은 사진 한자	6ea6623df2c2d56f
+40	2	narr	yunha	es	True	1.0	4.82	3.71	plain	7	1	El domingo. Sant Antoni. Una foto que nadie recogió.	El domingo. Sant Antoni. Una foto que nadie recogió.	e7785eaf9daa9dce
+41	1	narr	yunha	es	True	0.938	42.92	43.79	plain	7	1	Miércoles, dieciséis de septiembre. Hace muchos años, Montse iba al Paral·lel los sábados. Allí fue joven. En agosto de mil novecientos setenta y ocho llevó a mi abuela al Molino. Mi abuela se reía de los chistes que no entendía. Hemos cenado pintxos en Poble Sec. El de anchoa no me ha gustado. Marc se lo ha comido. Montse nos ha contado un secreto: mi abuela se fue por la niña. Por mi madre. Martí nunca le dijo «quédate». Solo le hizo un reloj. «Era lo único que sabía decir bien.» El fotógrafo tenía una tienda en el Paral·lel. Su hijo vende cosas viejas en Sant Antoni, los domingos. El domingo vamos a ir.	miércoles 16 de septiembre hace muchos años montse iba al paralel los sábados allí fue joven en agosto de 1978 llevó a mi abuela al molino mi abuela se reía de los chistes que no entendía Hemos cenado pintoresos en Poblesec. El de anchoa no me ha gustado. Marc se lo ha comido. Monse nos ha contado un toque, pues mi abuela se fue por la niña. Por mi madre. Martín nunca le dijo, quédate. Solo le hizo un reloj. Era lo único que sabía decir bien. El fotógrafo tenía una tienda en el Parallel. Su hijo vende cosas viejas en Sant Antoni, los domingos. El domingo vamos a ir.	edda8e8536d180f5

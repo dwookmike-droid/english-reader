@@ -1,0 +1,126 @@
+seg	piece	who	voice	lang	pass	score	sec	expect	mode	seed	tries	text	heard	key
+1	1	narr	narr1	ko	True	1.0	1.27	0.46	carrier	7	1	팔장.	8장	4aac19079654b48f
+1	2	narr	yunha	es	True	1.0	0.94	1.0	plain	7	1	Voy a comprar.	Voy a comprar.	13e988d38e87258d
+2	1	narr	narr1	ko	True	1.0	3.1	2.77	plain	7	1	수요일, 발레가 큰 결심을 했다.	수요일 발레가 큰 결심을 했다.	4f3e3694c8b6434e
+3	1	vale	vale	es	True	1.0	6.3	4.64	carrier	41	1	Esta noche voy a hacer un asado para Montse. ¡Un asado argentino!	Esta noche voy a hacer un asado para Montse, un asado argentino.	ea32afc37e8c38c2
+4	1	narr	narr1	ko	True	0.986	6.26	6.31	plain	7	1	오늘 밤 몬세에게 아사도를, 아르헨티나식 고기구이를 해 주겠다는 말이었다.	오늘 밤 몬스에게 아사도를 아르헨티나식 고기구이를 해주겠다는 말이었다.	0c450e87dbfc77b2
+4	2	narr	yunha	es	True	1.0	0.7	0.79	carrier	11	4	voy a hacer	Voy a hacer.	cccb538e425a86e3
+4	3	narr	narr1	ko	True	1.0	3.83	3.85	carrier	7	1	이라는 말이 귀에 밟혔다. 앱이 알려 주었다.	이라는 말이 귀에 밟혔다. 앱이 알려주었다.	84e22e9682e736eb
+4	4	narr	yunha	es	True	1.0	2.47	0.86	plain	7	1	voy a, vas a	Voy a... Vas a...	d70678f03c2c3968
+4	5	narr	narr1	ko	True	1.0	3.76	3.54	plain	7	1	뒤에 동사를 붙이면 앞으로 할 일이 된다.	뒤에 동사를 붙이면 앞으로 할 일이 된다.	5f2d29a96a9e8862
+4	6	narr	yunha	es	True	1.0	0.91	0.79	carrier	7	3	voy a comer	Voy a comer.	74b23e8c8adba71a
+4	7	narr	narr1	ko	True	1.0	0.79	0.92	plain	7	1	먹을 거야.	먹을 거야.	22aa3355701a5ef6
+4	8	narr	yunha	es	True	1.0	0.88	0.86	carrier	7	3	voy a dormir	Voy a dormir.	5066dc0c8b0759ce
+4	9	narr	narr1	ko	True	1.0	4.99	5.23	plain	7	1	잘 거야. 지금까지 배운 말 중에 가장 쓸모 있는 공식이었다.	잘 거야. 지금까지 배운 말 중에 가장 쓸모있는 공식이었다.	9de80f83166cfc9a
+5	1	yunha	yunha	es	True	1.0	2.11	2.29	plain	7	1	¿Y dónde vas a comprar la carne?	¿Y dónde vas a comprar la carne?	76b3180e50fe3f07
+6	1	vale	vale	es	True	1.0	2.81	2.57	plain	41	1	¡En la Boqueria! Dale, vamos juntas.	En la boquería, dale. ¡Vamos juntas!	8184ada2cf32cfd7
+7	1	narr	narr1	ko	True	1.0	5.73	5.54	plain	7	1	방금 배운 공식으로 내가 먼저 물었다. 고기는 어디서 살 거냐고.	방금 배운 공식으로 내가 먼저 물었다. 고기는 어디서 살 거냐고.	33fd016bc12cfacf
+7	2	narr	narr1	ko	True	1.0	2.84	2.15	plain	23	1	보케리아 시장에서, 그리고	보케리아 시장에서 그리고	5dbf288315c2a174
+7	3	narr	yunha	es	True	1.0	1.19	0.86	plain	11	2	vamos juntas	Vamos juntas.	3254b95b7624ac23
+7	4	narr	narr1	ko	True	1.0	4.53	4.46	plain	7	1	같이 가자고 했다. 발레는 신이 났다. 나도 그랬다.	같이 가자고 했다. 발레는 신이 났다. 나도 그랬다.	2ee9f410f6d1e304
+8	1	narr	narr1	ko	True	1.0	23.4	21.54	plain	7	1	람블라는 바르셀로나에서 가장 유명한 길이었다. 길 한가운데로 넓은 산책로가 나 있고, 양쪽으로 플라타너스가 늘어서 있었다. 산책로 위로는 사람들이 강물처럼 흘렀다. 관광객, 관광객, 그리고 또 관광객. 그 사이에 꽃 가게와 가판대가 섬처럼 떠 있었다.	람블라는 바르셀로나에서 가장 유명한 길이었다. 길 한가운데로 넓은 산책로가 나있고 양쪽으로 플라타너스가 늘어서 있었다. 산책로 위로는 사람들이 강물처럼 흘렀다. 관광객, 관광객, 그리고 또 관광객. 그 사이에 꽃가게와 가판대가 섬처럼 떠있었다.	1f0ab1b3d913eb11
+9	1	vale	vale	es	True	1.0	7.17	5.5	plain	131	1	Ojo, Yuna. En la Rambla hay muchos carteristas. ¿Vos tenés el bolso adelante?	¡Ojo, Yuna! En la Rambla hay muchos carteristas. ¿Vos tenés el bolso adelante?	11cc31ba77509070
+10	1	narr	narr1	ko	True	1.0	4.06	4.31	plain	7	1	발레는 자기 눈 밑을 손가락으로 끌어내리며 말했다.	발레는 자기 눈 밑을 손가락으로 끌어내리며 말했다.	547a309ee74e5c2c
+10	2	narr	yunha	es	True	1.0	0.55	0.21	carrier	11	2	ojo	Ojo.	aa4dca95ae23134f
+10	3	narr	narr1	ko	True	0.993	12.56	13.23	plain	7	1	눈. 눈 뜨고 조심하라는 뜻이었다. 까르떼리스따스는 몰랐다. 하지만 발레가 가방을 앞으로 돌려 메는 걸 보고 알았다. 람블라에 소매치기가 많다는 말이었다.	눈, 눈뜨고 조심하라는 뜻이었다. 까르떼리스타스는 몰랐다. 하지만 발레가 가방을 앞으로 돌려매는 걸 보고 알았다. 람블라에 소매치기가 많다는 말이었다.	aa411149d231ba8b
+10	4	narr	narr1	ko	True	1.0	1.4	0.46	carrier	7	1	그리고	그리고	46b40d89eb05bd3a
+10	5	narr	yunha	es	True	1.0	0.8	0.36	carrier	7	1	bolso	Bolso.	14514be453747ed3
+10	6	narr	narr1	ko	True	0.983	52.54	51.23	plain	7	1	가방은 앞으로 메라는 것이었다. 나는 할머니의 야베가 든 바지주머니를 손으로 한 번 눌렀다. 그건 늘 몸에 붙이고 다녔다. 휴대폰과 지갑은 어깨에 멘 천 가방 속에 있었다. 보케리아 시장 입구는 커다란 철 아치였다. 스테인드글라스로 된 간판이 햇빛에 반짝였다. 안으로 들어가자 리베르타트 시장과는 또 다른 세상이었다. 형형색색의 과일 주스 컵이 줄지어 서 있었고, 종이 꼬깔에 담긴 하몽과, 치즈를 든, 관광객들이 사진을 찍었다. 가게 주인들은 영어와 스페인어와 카탈루냐어를 동시에 했다. 시장은 컸고, 과일과 하몽 냄새가 났다. 발레는 관광객뇽 가게들을 지나 시장 안쪽의 정육점으로 곧장 갔다.	가방은 앞으로 매라는 것이었다. 나는 할머니의 야베 같은 바지 주머니를 손으로 한 번 눌렀다. 그건 늘 몸에 붙이고 다녔다. 휴대폰과 지갑은 어깨에 맨 천 가방 속에 있었다. 포케리아 시장 입구는 커다란 철아치였다. 스테인드 글라스로 된 간판이 햇빛에 반짝였다. 안으로 들어가자 리베르타트 시장과는 또 다른 세상이었다. 형형색색의 과일 주스컵이 줄지어 서 있었고 종이 꽃갈에 담긴 하몽과 치즈를 든 관광객들이 사진을 찍었다. 가게 주인들은 영어와 스페인어와 카탈로니아어를 동시에 했다. 시장은 컸고 과일과 하몽 냄새가 났다. 발레는 관광객용 가게들을 지나 시장 안쪽에 정육점으로 곧장 갔다.	367c72ae94433868
+11	1	vale	vale	es	True	1.0	4.29	2.79	plain	7	1	Hola. Quiero… un kilo y medio de vacío.	Hola, quiero un kilo y medio de vacío.	0d4df5350a5d28a9
+12	1	carnicero	carnicero	es	True	1.0	5.58	2.93	plain	7	1	¿Vacío? Ah… aquí se llama «falda». A ver.	¡Vacío! ¡Ah! Aquí se llama falda. ¡A ver!	eac6fb57b3855865
+13	1	narr	narr1	ko	True	1.0	2.79	2.92	plain	7	1	발레가 달라고 한 것은 일킬로 반,	발레가 달라고 한 것은 1킬로 반.	5a49274207c286cc
+13	2	narr	yunha	es	True	1.0	1.2	1.14	carrier	7	3	un kilo y medio.	un kilo y medio.	2cef94d9939f511f
+13	3	narr	narr1	ko	True	1.0	2.6	2.15	plain	7	1	그런데 발레가 말한 부위,	그런데 발레가 말한 부위	c4c80a11c3c95337
+13	4	narr	yunha	es	True	1.0	0.77	0.43	carrier	23	3	vacío.	vacío.	97d8abd4a8c6d9f3
+13	5	narr	narr1	ko	True	1.0	1.94	1.54	plain	7	1	여기서는 그 부위를	여기서는 그 부위를	dcdb201367504ecd
+13	6	narr	yunha	es	True	1.0	0.68	0.36	plain	7	4	falda	Falda.	1bff8d8e8f750412
+13	7	narr	narr1	ko	True	0.976	12.04	11.23	plain	7	1	하고 불렀다. 같은 스페인어인데도. 발레와 정육점 주인은 한참 실랑이를 했다. 나는 옆 가게에서 주스를 한 컵 샀다. 망고와 딸기.	하고 불렀다. 같은 스페인어인데도. 발레와 정육점 주인은 한참 술냥이를 했다. 나는 옆 가게에서 주스를 한 컵 샀다. 망고와 딸기.	6083d067ea849ff5
+13	8	narr	yunha	es	True	1.0	0.97	0.64	plain	7	1	dos euros	Dos euros.	455f1dee935c3372
+13	9	narr	narr1	ko	True	0.971	4.45	3.08	plain	7	1	이유로였다. 숫자는 이제 문제없었다.	유로였다. 숫자는 이제 문제없었다.	ca3945367ef7b250
+14	1	narr	narr1	ko	True	1.0	7.94	8.62	plain	7	1	시장을 나와 람블라를 다시 걸어 올라갈 때였다. 사람이 가장 많은 곳에서 누군가 내 어깨에 부딪혔다.	시장을 나와 람블라를 다시 걸어 올라갈 때였다. 사람이 가장 많은 곳에서 누군가 내 어깨에 부딪혔다.	36265417255c7fb8
+15	1	hombre	hombre	es	True	1.0	1.84	1.07	plain	7	1	Perdón, perdón.	¡Perdón! ¡Perdón!	07f34aa31e813c88
+16	1	narr	narr1	ko	True	0.993	12.5	12.15	plain	7	1	남자는 웃으며 사과하고 사람들 사이로 사라졌다. 나는 아무렇지 않게 다시 걸었다. 열껄음쯤 갔을 때 어깨가 가벼웠다. 가방 끈이 잘려 있었다.	남자는 웃으며 사과하고 사람들 사이로 사라졌다. 나는 아무렇지 않게 다시 걸었다. 열 걸음쯤 갔을 때 어깨가 가벼웠다. 가방끈이 잘려 있었다.	3e2245f5bfc4e2d9
+16	2	narr	yunha	es	True	1.0	1.39	1.29	plain	7	1	No tengo el bolso.	No tengo el bolso.	a99b81a51ab46937
+16	3	narr	narr1	ko	True	1.0	1.16	1.23	plain	7	1	가방이 없었다.	가방이 없었다.	b318a3607f023077
+17	1	yunha	yunha	es	True	1.0	2.8	2.0	plain	7	1	¡Mi bolso! ¡Vale! ¡Mi bolso!	Mi bolso. Vale, mi bolso.	ea5018b06528efa4
+18	1	narr	narr1	ko	True	0.988	14.54	15.54	plain	7	1	발레가 돌아보았다. 내 얼굴을 보고, 끈만 남은 내 어깨를 보고, 그리고 사람들 사이로 빠르게 멀어지는 남자의 등을 보았다. 그녀는 고기 봉지를 내 손에 쑤셔 넣고 달리기 시작했다.	발레가 돌아보았다. 내 얼굴을 보고 끝만 남은 내 어깨를 보고 그리고 사람들 사이로 빠르게 멀어지는 남자의 등을 보았다. 그녀는 고기봉지를 내 손에 쑤셔놓고 달리기 시작했다.	4c394c50bf74dbdd
+19	1	vale	vale	es	True	1.0	3.75	3.0	plain	7	1	¡Al ladrón! ¡Al ladrón! ¡Paren a ese tipo!	¡Al ladrón! ¡Al ladrón! ¡Paren a ese tipo!	573ebd4a495b64f5
+20	1	narr	narr1	ko	True	1.0	15.27	15.54	plain	7	1	도둑이야, 저 사람 잡아요, 하는 외침이었다. 사람들이 돌아보았지만 아무도 움직이지 않았다. 남자는 골목으로 꺾어 사라졌다. 발레는 골목 입구까지 쫓아가다가 숨을 헐떡이며 돌아왔다.	도둑이야 저 사람 잡아요 하는 외침이었다 사람들이 돌아보았지만 아무도 움직이지 않았다 남자는 골목으로 꺾어 사라졌다 발레는 골목 입구까지 쫓아가다가 숨을 헐떡이며 돌아왔다	2fdb36f9f2f3e55a
+21	1	narr	narr1	ko	True	1.0	17.11	14.92	plain	7	1	나는 제일 먼저 바지주머니를 만졌다. 딱딱한 금속의 감촉. 할머니의 야베는 그대로 있었다. 그제야 숨이 쉬어졌다. 휴대폰도, 지갑도, 여권 사본도 없어졌지만, 열쇠는 있었다.	나는 제일 먼저 바지 주머니를 만졌다. 딱딱한 금속의 감촉. 할머니의 야베는 그대로 있었다. 그제야 숨이 쉬어졌다. 휴대폰도 지갑도 여권사본도 없어졌지만 열쇠는 있었다.	c94b291163e6532d
+22	1	vale	vale	es	True	1.0	3.57	2.43	carrier	7	3	¡Qué bronca! Perdón, Yuna. Perdón.	¡Qué bronca, perdón! ¡Yuna! ¿Perdón?	3c5b72247522aa67
+23	1	yunha	yunha	es	True	1.0	4.95	2.36	carrier	23	6	No pasa nada. La yave… está aquí.	No pasa nada. La llave está aquí.	d17b75d98a56bc7e
+24	1	narr	narr1	ko	True	0.991	16.19	16.0	plain	7	1	발레는 분해하며 거듭 미안하다고 했다. 내 입에서는 노 빠사 나다가 나왔다. 첫날 택시 기사 아저씨에게 배운, 괜찮다는 말이었다. 그러자 발레가 내 주머니를 보더니 내 어깨를 꽉 안았다.	발레는 분해하며 거듭 미안하다고 했다. 내 입에서는 노빠산하다가 나왔다. 첫날 택시기사 아저씨에게 배운 괜찮다는 말이었다. 그러자 발레가 내 주머니를 보더니 내 어깨를 꽉 안았다.	b59ed67d850b4a39
+25	1	narr	narr1	ko	False	0.334	30.52	30.46	carrier	11	4	경찰서는 람블라에서 몇 걸음 떨어진 거리에 있었다. 문 위에 카탈루냐 경찰의 이름이 적혀 있었다. 모수스 데스콰드라. 대기실에는 우리 말고도 관광객이 다섯 명이나 앉아 있었다. 모두 같은 얼굴이었다. 가방을 잃어버린 얼굴. 우리는 기다리고 또 기다렸다. 한참 뒤 젊은, 여자경찰관이 우리를 불렀다. 그녀는 처음에 영어로 말을 걸었다. 나는 고개를 저었다.	경찰서는 람블라에서 몇 걸음 떨어진 거리에 있었다. 문 위에 카탈루냐 경찰의 이름이 적혀 있었다. 모수스 데스쿼드라. 대기실에는 우리 말고도 관광객이 다섯 명이나 앉아 있었다. 모두 같은 얼굴이었다. 가방을 잃어버린 얼굴. 우리는 기다리고 또 기다렸다. 한참 뒤 젊은 여자 경찰관이 우리를 불렀다. 그녀는 처음에 영어로 말을 걸었다. 나는 고개를 저었다.	7e9c91aeb5817985
+26	1	yunha	yunha	es	True	1.0	3.1	2.29	plain	11	2	En español, por favor. Despacio.	En español, por favor, despacio.	b0318ef24a318d23
+27	1	narr	narr1	ko	True	1.0	3.6	3.54	plain	7	1	경찰관이 조금 놀란 얼굴을 하더니 웃었다.	경찰관이 조금 놀란 얼굴을 하더니 웃었다.	bf4af4a4a99f73ab
+27	2	narr	narr1	ko	True	1.0	1.24	1.08	plain	7	1	그리고 정말로	그리고 정말로.	fb9a8f0f0cbca774
+27	3	narr	yunha	es	True	1.0	1.0	0.57	plain	7	1	despacio	Despacio.	3cd99b9ad3a233b0
+27	4	narr	narr1	ko	True	1.0	1.46	1.69	plain	7	1	천천히 말해 주었다.	천천히 말해주었다.	41ad0f9695e2425e
+28	1	policia_mossos	policia_mossos	es	True	1.0	2.06	1.5	plain	7	1	Vale. ¿Qué ha pasado?	¿Vale? ¿Qué ha pasado?	df57eab1ea7fee5c
+29	1	narr	narr1	ko	True	1.0	7.47	8.46	plain	7	1	경찰관의 발레는 발레의 이름이 아니라 ‘좋아요’라는 말이었다. 이어서 무슨 일이 있었느냐고 물었다.	경찰관의 발레는 발레의 이름이 아니라 좋아요라는 말이었다. 이어서 무슨 일이 있었느냐고 물었다.	39705e1772fb94de
+29	2	narr	yunha	es	True	1.0	0.79	0.71	plain	7	1	ha pasado.	Ha pasado.	13fa19a7f68b84e0
+29	3	narr	narr1	ko	True	1.0	1.45	0.92	plain	7	1	그저께 배운	그저께 배운	c2af66cc28d34498
+29	4	narr	yunha	es	True	0.833	0.7	0.71	plain	67	1	he, hemos.	eemos.	65c7bd9c9dbcfb89
+29	5	narr	narr1	ko	True	1.0	4.77	4.92	plain	7	1	그것과 같은 표현이었다. 나는 대답을 머릿속에서 조립했다.	그것과 같은 표현이었다. 나는 대답을 머릿속에서 조립했다.	e22d4ac0ccc1fe5e
+30	1	yunha	yunha	es	True	1.0	3.73	3.43	plain	7	1	Me han robado el bolso. Un hombre. En la Rambla.	Me han robado el bolso, un hombre, en la rambla.	41630df9634f7cc1
+31	1	narr	narr1	ko	True	1.0	3.69	3.69	plain	7	1	대기실에서 발레가 일러 준 문장 그대로였다.	대기실에서 발레가 일러준 문장 그대로였다.	65a383dc8f6e60ba
+31	2	narr	yunha	es	True	1.0	1.11	0.93	plain	7	1	me han robado	Me han robado.	61bf52ff534b0106
+31	3	narr	narr1	ko	True	1.0	6.12	7.38	plain	7	1	누군가 나에게서 훔쳐 갔다. 누가 했는지 모를 때 스페인어는 ‘그들’이 했다고 말한다.	누군가 나에게서 훔쳐갔다. 누가 했는지 모를 때 스페인어는 그들이 했다고 말한다.	c574277ce7750d95
+32	1	policia_mossos	policia_mossos	es	True	1.0	1.18	1.29	plain	7	1	¿Cómo es el bolso?	¿Cómo es el bolso?	16e6bfd8eeb94976
+33	1	yunha	yunha	es	True	1.0	3.31	1.93	plain	11	2	Es… de tela. Azul. Pequeño.	Es de tela azul pequeño.	05d1604e022dfa42
+34	1	policia_mossos	policia_mossos	es	True	1.0	1.49	1.64	plain	7	1	¿Y qué hay en el bolso?	¿Y qué hay en el bolso?	fed3eacf898f4055
+35	1	yunha	yunha	es	True	1.0	4.35	3.43	plain	7	1	Mi móvil, mi cartera… y una copia del pasaporte.	mi móvil, mi cartera y una copia del pasaporte.	57cffce5d493f2a3
+36	1	narr	narr1	ko	True	1.0	9.28	8.46	plain	7	1	경찰관은 가방의 생김새와 안에 든 것을 차례로 물었다. 천으로 된 작은 파란 가방, 그 안에 휴대폰	경찰관은 가방의 생김새와 안에 든 것을 차례로 물었다. 천으로 된 작은 파란 가방, 그 안에 휴대폰.	709eaf8a06bcd6d4
+36	2	narr	yunha	es	True	1.0	0.93	0.36	carrier	7	1	móvil	Móvil.	0652678811cadf55
+36	3	narr	narr1	ko	True	1.0	0.54	0.31	carrier	11	2	지갑	지갑.	b12c17f1218f2434
+36	4	narr	yunha	es	True	1.0	0.71	0.57	plain	11	5	cartera.	cartera.	40dea152b7c54d9e
+36	5	narr	narr1	ko	True	1.0	10.55	11.69	plain	7	1	단어들이 하나씩 제자리를 찾아 나왔다. 경찰관은 내가 말할 때마다 컴퓨터에 받아 적었다. 그리고 마지막으로 서류 한 장을 출력해 주었다.	단어들이 하나씩 제자리를 찾아 나왔다. 경찰관은 내가 말할 때마다 컴퓨터에 받아 적었다. 그리고 마지막으로 서류 한 장을 출력해 주었다.	cb89eff0d0b0564d
+37	1	policia_mossos	policia_mossos	es	True	1.0	4.32	4.5	plain	7	1	Es la denuncia. Para el seguro y el consulado. Lo siento mucho.	Es la denuncia para el Seguro y el Consulado. Lo siento mucho.	92415ae79a7807aa
+38	1	narr	narr1	ko	True	1.0	4.22	4.31	plain	7	1	서류는 보험이나 영사관에 낼 때 필요한 신고서였다.	서류는 보험이나 영사관에 낼 때 필요한 신고서였다.	74d4376455e0724b
+38	2	narr	narr1	ko	True	1.0	1.4	0.46	carrier	7	1	그리고	그리고	46b40d89eb05bd3a
+38	3	narr	yunha	es	True	1.0	1.25	0.71	carrier	7	3	lo siento.	Lo siento.	2cb0a9afd40f9d45
+38	4	narr	narr1	ko	True	0.987	6.1	6.46	plain	7	1	그 남자의 페르돈과는 다른 미안함, 무언가를 잃은 사람에게 건네는 말이었다.	그 남자의 페르동과는 다른 미안함, 무언가를 잃은 사람에게 건네는 말이었다.	b23660fe8ae03c99
+39	1	yunha	yunha	es	True	1.0	2.93	3.14	plain	7	1	Gracias. Usted habla muy despacio. Muy bien.	Gracias. Usted habla muy despacio. Muy bien.	f58f64276914ae8b
+40	1	narr	narr1	ko	True	0.995	16.19	17.08	plain	7	1	천천히 말해 주셔서 좋다고 하자, 경찰관이 소리 내어 웃었다. 발레도 웃었다. 나는 그제야 깨달았다. 나는 지금 경찰서에서, 스페인어로만, 신고를 했다. 한 달 전의 나라면 상상도 못 했을 일이었다.	천천히 말해주셔서 좋다고 하자 경찰관이 소리 내어 웃었다. 발레도 웃었다. 나는 그제야 깨달았다. 나는 지금 경찰서에서 스페인어로만 신고를 했다. 한 달 전에 나라면 상상도 못했을 일이었다.	d4ccaaaf230aa91e
+41	1	narr	narr1	ko	True	1.0	2.79	2.92	plain	7	1	경찰서를 나오니 해가 지고 있었다.	경찰서를 나오니 해가 지고 있었다.	bd0e5cee86921fca
+41	2	narr	yunha	es	True	1.0	2.31	2.21	plain	11	2	Estoy cansada. Pero estoy bien.	Estoy cansada, pero estoy bien.	673c54b7f1e29e75
+41	3	narr	narr1	ko	True	1.0	14.73	15.08	plain	23	1	피곤했다. 그래도 괜찮았다. 골목 끝에 낯익은 하늘색 베스파가 서 있었다. 마르크가 헬멧을 들고 기다리고 있었다. 발레가 하숙집에 전화를 했고, 몬세가 마르크를 보낸 것이었다.	피곤했다. 그래도 괜찮았다. 골목 끝에 낯익은 하늘색 베스파가 서 있었다. 마르크가 헬멧을 들고 기다리고 있었다. 발레가 하숙집에 전화를 했고 몬세가 마르크를 보낸 것이었다.	bf9dc2de67712706
+42	1	marc	marc	es	True	1.0	1.33	0.86	plain	7	1	¿Estás bien?	¿Estás bien?	abe0da2d4da90836
+43	1	yunha	yunha	es	True	1.0	3.19	2.43	plain	7	1	Sí. Estoy bien. La yave está aquí.	Sí, estoy bien. La llave está aquí.	ba8cfa4ad6aa3da1
+44	1	narr	narr1	ko	True	0.989	8.6	9.23	plain	7	1	나는 주머니를 두드려 보였다. 마르크는 내 얼굴을 한 번 보고, 내 주머니를 한 번 보고, 고개를 끄덕였다.	나는 주머니를 두드려 보였다. 마레크는 내 얼굴을 한 번 보고 내 주머니를 한 번 보고 고개를 끄덕였다.	1f05210dfaededd3
+45	1	marc	marc	es	True	1.0	4.95	4.0	plain	11	1	Mañana te voy a traer un móvil. Uno viejo, de mi taller.	Mañana te voy a traer un móvil, uno viejo, de mi taller.	900d108c58534c48
+46	1	narr	narr1	ko	True	1.0	5.46	6.0	plain	7	1	내일 휴대폰을 하나 가져다주겠다는 말이었다. 공방에 있는 낡은 것으로.	내일 휴대폰을 하나 가져다 주겠다는 말이었다. 공방에 있는 낡은 것으로.	cfaf52e5f57c8fad
+47	1	yunha	yunha	es	True	1.0	1.16	0.57	carrier	7	1	Gracias…	¡Gracias!	8edf1134bfdee0c6
+48	1	marc	marc	es	True	1.0	1.45	0.86	plain	7	1	Y otra cosa.	Y otra cosa.	12a9972e52fe0f26
+49	1	narr	narr1	ko	True	1.0	7.09	7.54	plain	7	1	하나 더, 하고 그가 잠깐 말을 멈췄다. 마르크가 말을 고를 때는 늘 이렇게 조용해졌다.	하나 더 하고 그가 잠깐 말을 멈췄다. 마르크가 말을 고를 때는 늘 이렇게 조용해졌다.	8a30c4d32807974e
+50	1	marc	marc	es	True	1.0	6.63	5.5	plain	7	1	En el sótano del taller hay cajas. Cajas viejas de la relojería de mi abuelo.	En el sótano del taller hay cajas. Cajas viejas de la relojería de mi abuelo.	b4a543e3016a85a0
+51	1	narr	narr1	ko	True	1.0	5.13	5.38	plain	7	1	마르크가 손가락으로 바닥을 가리키고, 두 손으로 네모를 그렸다.	마르크가 손가락으로 바닥을 가리키고 두 손으로 네모를 그렸다.	c34001652d8c2a3f
+51	2	narr	narr1	ko	True	1.0	0.81	0.92	plain	7	1	바닥 아래,	바닥 아래.	7271d2c15812fec4
+51	3	narr	yunha	es	True	1.0	0.72	0.5	carrier	7	1	sótano.	Sótano.	c749511d19c47f1c
+51	4	narr	narr1	ko	True	1.0	0.97	1.08	plain	7	1	지하실이었다.	지하실이었다.	7698f18117728e04
+51	5	narr	narr1	ko	True	1.0	2.0	1.08	plain	7	1	네모는 상자,	네모는 상자	72e277e63becdb25
+51	6	narr	yunha	es	True	1.0	0.9	0.43	carrier	7	1	cajas.	Cajas.	f8a3648e1cccc6ff
+51	7	narr	narr1	ko	True	1.0	9.49	10.31	plain	7	1	공방 지하실에 할아버지의 시계방에서 나온 오래된 상자들이 있다고 했다. 기록보관소의 주소록에서 본 바로 그 시계방이었다.	공방 지하실에 할아버지의 시계방에서 나온 오래된 상자들이 있다고 했다. 기록보관소의 주소록에서 본 바로 그 시계방이었다.	f9f312fa1ca91993
+52	1	marc	marc	es	True	1.0	3.3	3.07	plain	7	1	Mi padre no las abre nunca. Voy a abrirlas.	Mi padre no las abre nunca. Voy a abrirlas.	9ad4d13e622d085e
+53	1	narr	narr1	ko	True	1.0	2.0	1.69	plain	7	1	아버지는 그 상자들을	아버지는 그 상자들을	415d0f2ea0b6e51c
+53	2	narr	yunha	es	True	1.0	0.56	0.36	carrier	7	1	nunca	Nunca.	f1648cbd3b50f362
+53	3	narr	narr1	ko	True	1.0	4.56	4.62	plain	7	1	한 번도 열지 않는다고 했다. 그래서 자기가 열겠다고.	한 번도 열지 않는다고 했다. 그래서 자기가 열겠다고	f61cdcecac4a770d
+53	4	narr	yunha	es	True	1.0	1.09	1.07	carrier	11	4	voy a abrirlas.	Voy a abrirlas.	315c10ab2f8159f3
+53	5	narr	narr1	ko	True	1.0	8.55	8.62	plain	7	1	아침에 배운 그 공식이었다. 나는 그의 얼굴을 보았다. 무표정했다. 하지만 이번에는 농담이 아니었다.	아침에 배운 그 공식이었다. 나는 그의 얼굴을 보았다. 무표정했다. 하지만 이번에는 농담이 아니었다.	f7194febb7c60453
+54	1	narr	narr1	ko	True	1.0	14.78	14.77	carrier	11	1	그날 밤 발레의 아사도는 조금 탔다. 몬세는 먹으면서 웃었고, 맛있다고 세 번 말했다. 나는 그날 일을 스페인어로 일기에 적었다. 가방은 잃었지만, 쓸 말은 많은 하루였다.	그날 밤 발레의 아사도는 조금 탔다. 몬세는 먹으면서 웃었고 맛있다고 세 번 말했다. 나는 그날 일을 스페인어로 일기에 적었다. 가방은 잃었지만 쓸 말은 많은 하루였다.	d9b25b8ce7331e26
+55	1	narr	yunha	es	True	1.0	4.39	3.64	plain	7	1	Miércoles. Hoy me han robado el bolso en la Rambla.	Miércoles. Hoy me han robado el bolso en la rambla.	62ccee18feeb1ced
+56	1	narr	narr1	ko	True	1.0	4.57	3.69	plain	7	1	수요일. 오늘 람블라에서 가방을 도둑맞았다.	수요일 오늘 람블라에서 가방을 도둑맞았다.	6a43fb476a52e1a1
+57	1	narr	yunha	es	True	1.0	2.71	2.36	plain	7	1	No tengo móvil. No tengo cartera.	No tengo móvil. No tengo cartera.	26b4e2664471f305
+58	1	narr	narr1	ko	True	1.0	2.57	2.46	plain	7	1	휴대폰이 없다. 지갑이 없다.	휴대폰이 없다. 지갑이 없다.	6f7777629dcdee7c
+59	1	narr	yunha	es	True	1.0	5.84	5.21	plain	11	2	Un hombre me ha robado el bolso. Me ha dicho «perdón». ¡Ojo con el bolso!	Un hombre me ha robado el bolso, me ha dicho, perdón, ojo con el bolso.	c50a268930c8f8d8
+60	1	narr	narr1	ko	True	1.0	7.7	7.08	plain	7	1	한 남자가 내 가방을 훔쳐 갔다. 그는 나에게 ‘미안해요’라고 말했다. 가방 조심!	한 남자가 내 가방을 훔쳐갔다. 그는 나에게 미안해요 라고 말했다. 가방 조심.	51002ace8561a831
+61	1	narr	yunha	es	True	1.0	1.32	1.36	plain	7	1	Pero tengo la yave.	Pero tengo la llave.	e25ec7055e04abef
+62	1	narr	narr1	ko	True	1.0	2.36	2.46	plain	7	1	하지만 나에게는 열쇠가 있다.	하지만 나에게는 열쇠가 있다.	e95ba0d3a380120c
+63	1	narr	yunha	es	True	1.0	3.96	3.93	plain	7	1	He hablado con la policía en español. ¡Solo en español!	He hablado con la policía en español. Solo en español.	77bb7860db64879b
+64	1	narr	narr1	ko	True	1.0	4.41	4.15	plain	7	1	나는 경찰과 스페인어로 이야기했다. 스페인어로만!	나는 경찰과 스페인어로 이야기했다. 스페인어로만	c8af93e8f4677302
+65	1	narr	yunha	es	True	1.0	4.93	5.14	plain	11	2	Esta noche Vale ha hecho un asado. Ha comprado un kilo y medio de carne.	Esta noche Vale ha hecho un asado. Ha comprado un kilo y medio de carne.	7b64187598b9872f
+66	1	narr	narr1	ko	True	1.0	5.05	4.77	plain	7	1	오늘 밤 발레가 아사도를 했다. 고기를 일킬로 반 샀다.	오늘 밤 발레가 아사도를 했다. 고기를 1킬로 반 샀다.	b725267bb3fd7c80
+67	1	narr	yunha	es	True	1.0	2.33	2.43	plain	7	1	Mañana voy a tener un móvil viejo.	Mañana voy a tener un móvil viejo.	285140b40d4afeed
+68	1	narr	narr1	ko	True	1.0	2.96	2.92	plain	7	1	내일 나는 오래된 휴대폰이 생긴다.	내일 나는 오래된 휴대폰이 생긴다.	c869a77a634e84d7
+69	1	narr	yunha	es	True	0.977	3.52	4.0	plain	11	2	Y Marc va a abrir las cajas del sótano de la cerrajería.	Y Mark va a abrir las cajas del sótano de la cerrajería.	627122b0f7e864cc
+70	1	narr	narr1	ko	True	1.0	5.07	4.62	plain	7	1	그리고 마르크는 열쇠공방 지하실의 상자들을 열 것이다.	그리고 마르크는 열쇠 공방 지하실의 상자들을 열 것이다.	3d0add9e1ba0b119

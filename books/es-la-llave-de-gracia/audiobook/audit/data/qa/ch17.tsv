@@ -1,0 +1,73 @@
+seg	piece	who	voice	lang	pass	score	sec	expect	mode	seed	tries	text	heard	key
+1	1	narr	narr1	ko	True	1.0	0.91	0.62	plain	7	1	십칠장.	십칠장	46aab424ca332a5c
+1	2	narr	yunha	es	True	1.0	1.34	1.21	plain	7	1	Estaba sonriendo.	Estaba sonriendo.	b76330a44890b8d6
+2	1	narr	narr1	ko	True	0.977	8.46	8.0	plain	7	1	일요일, 우리는 아주 일찍 일어났다. 아홉 시에 마르크와 나는 벌써 산트 안토니에 와 있었다.	일로일 우리는 아주 일찍 일어났다. 아홉 시에 마르크와 나는 벌써 산트 안토니에 와 있었다.	9d095e28a5c4229f
+2	2	narr	yunha	es	True	1.0	2.47	2.86	plain	7	1	A las nueve ya estábamos en Sant Antoni.	A las 9 ya estábamos en Sant Antoni.	7b74e0c659f6e1c6
+2	3	narr	narr1	ko	True	1.0	2.34	2.46	plain	7	1	몬세가 아는 건 하나뿐이었다.	몬세가 아는 건 하나뿐이었다.	514baf1a0d0433a6
+2	4	narr	yunha	es	True	1.0	2.98	2.0	plain	11	2	Vende fotos. Al fondo, creo.	Vende fotos. Al fondo, creo.	f84dcb6285a846ce
+2	5	narr	narr1	ko	True	1.0	12.86	11.38	plain	7	1	사진을 판대. 안쪽 끝일 거야. 시장은 동네 한가운데 십자 모양으로 놓인 커다란 철 건물이었다. 건물 바깥을 빙 둘러 하얀 차양을 친	사진을 판대. 안쪽 끝일 거야. 시장은 동네 한가운데 십자 모양으로 놓인 커다란 철 건물이었다. 건물 바깥을 빙 둘러 하얀 차양을 친	1cff2d2a0ca8f1a0
+2	6	narr	yunha	es	True	1.0	0.83	0.5	plain	7	4	puestos	puestos.	d6c5f6795d5f6d50
+2	7	narr	narr1	ko	True	0.977	14.72	14.15	plain	7	1	가 늘어서 있었다. 노점들. 일요일 장이었다. 헌책, 동전, 우표, 만화책, 레코드, 엽서. 사람들은 고개를 숙이고 천천히 걸으며 상자 속에서 무언가를 찾고 있었다.	가늘어서 있었다. 노점들. 이를 장이었다. 헌책, 동전, 우표, 만화책, 레코드, 엽서. 사람들은 고개를 숙이고 천천히 걸으며 상자 속에서 무언가를 찾고 있었다.	8f29dadc547ff7ad
+2	8	narr	yunha	es	True	1.0	4.1	3.71	plain	7	1	La gente caminaba despacio, buscando algo. buscando.	La gente caminaba despacio, buscando algo. Buscando.	c0f254897245e775
+2	9	narr	narr1	ko	True	1.0	0.99	0.77	plain	7	1	찾으면서.	찾으면서	a9268cabd6b2bf67
+3	1	yunha	yunha	es	True	1.0	3.91	3.14	plain	7	1	¿Cómo vamos a encontrarlo? Hay cien puestos.	¿Cómo vamos a encontrarlo? Hay cien puestos.	211cf14f4856541e
+4	1	marc	marc	es	True	1.0	2.37	1.43	plain	7	1	Muchos. Preguntando.	Muchos preguntando.	9ce9b2dae1a07974
+5	1	narr	narr1	ko	True	1.0	1.58	1.54	plain	7	1	우리는 물어보았다.	우리는 물어보았다.	44343d1d1b1c585c
+5	2	narr	yunha	es	True	1.0	0.92	0.86	plain	7	1	Preguntamos.	Preguntamos.	f3fd988e36aa9e9c
+5	3	narr	narr1	ko	True	1.0	3.9	4.15	plain	7	1	첫 번째 노점의 수염 난 아저씨는 고개를 저었다.	첫 번째 노점의 수염 난 아저씨는 고개를 저었다.	eb1f4c58b4f95521
+5	4	narr	narr1	ko	True	0.929	1.2	1.23	plain	7	1	두 번째 노점의	두 번째 노점에	f69e07fcc8981917
+5	5	narr	yunha	es	True	1.0	1.36	1.07	plain	7	1	una mujer joven	Una mujer joven.	8ad7dd515e2db5fa
+5	6	narr	narr1	ko	True	0.988	7.98	7.54	plain	7	1	은 어깨를 으쓱했다. 젊은 여자. 다섯 번째 노점에서 우표를 파는 남자가 고개를 들었다.	은 어깨를 우쓱했다. 젊은 여자. 다섯 번째 노점에서 우표를 파는 남자가 고개를 들었다.	f7ca61a82918e4ab
+6	1	vendedor	vendedor	es	True	1.0	7.73	7.79	plain	7	1	¿El hijo de Foto Avenida? El Quique. Al otro lado, al final. Vende fotos. Fotos de gente que no conoce nadie.	El hijo de Foto Avenida, el Quique, al otro lado, al final. Vende fotos. Fotos de gente que no conoce nadie.	54ff46152bffb2a8
+7	1	narr	narr1	ko	True	1.0	5.07	5.54	plain	7	1	아무도 모르는 사람들의 사진. 우리가 찾는 것도 그런 사진이었다.	아무도 모르는 사람들의 사진, 우리가 찾는 것도 그런 사진이었다.	e0b206f7b355d2b1
+8	1	narr	narr1	ko	True	0.98	10.26	11.23	plain	7	1	키케의 노점은 모퉁이에 있었다. 차양이 조금 찢어져 있었다. 탁자 위에 신발 상자가 잔뜩 놓여 있고, 상자마다 종이가 붙어 있었다.	종케의 노점은 모퉁이에 있었다. 차양이 조금 찢어져 있었다. 탁자 위에 신발 상자가 잔뜩 놓여 있고 상자마다 종이가 붙어 있었다.	df20038f5532ca14
+8	2	narr	yunha	es	True	0.951	8.34	7.71	plain	7	1	Bodas, mil novecientos sesenta y cinco a mil novecientos setenta», «Playa», «Niños», «Carnaval», «Montserrat	Bodas, 1965 a 1970. Playa, niños, carnaval, Manzarat.	39eac749dffe3d24
+8	3	narr	narr1	ko	True	0.99	22.79	23.08	plain	7	1	결혼식, 해변, 아이들, 카니발, 몬세라트. 일흔쯤 된 남자가 그 뒤에 앉아 신문을 읽고 있었다. 마르크가 모든 걸 설명했다. 티비다보, 천구백칠십팔년 구월, 한국 여자 한 명, 여자아이 한 명, 남자 한 명. 아무도 찾아가지 않은 사진. 키케가 신문을 천천히 접었다.	결혼식 해변 아이들 카니발 몬세라트 이른쯤 된 남자가 그 뒤에 앉아 신문을 읽고 있었다. 마르크가 모든 걸 설명했다. 티비다보 1978년 9월 한국 여자 1명 여자 아이 1명 남자 1명 아무도 찾아가지 않은 사진 키키가 신문을 천천히 접었다.	08a707923b674bbb
+9	1	quique	quique	es	True	1.0	16.83	11.93	plain	7	1	Mi padre guardaba todo. Todo. Las fotos que la gente no recogía, las guardaba en sobres, con el nombre y la fecha. Decía: «Un día alguien volverá». Nunca volvió nadie.	Mi padre guardaba todo, todo. Las fotos que la gente no recogía las guardaba en sobres, con el nombre y la fecha. Decía, un día alguien volverá. Nunca volvió nadie.	3ed2368c697dba34
+10	1	narr	narr1	ko	True	0.985	8.15	8.62	plain	7	1	키케가 탁자 밑으로 몸을 숙이더니 다른 것보다 큰 상자 하나를 꺼냈다. 종이에는 이렇게 쓰여 있었다.	곽키케가 탁자 밑으로 몸을 숙이더니 다른 것보다 큰 상자 하나를 꺼냈다. 종이에는 이렇게 쓰여 있었다.	3dd06c387b5cb2fc
+10	2	narr	yunha	es	True	0.865	1.88	1.64	carrier	23	6	Tibidabo. No recogidas.	Dividabo. No recogida.	fa5cfd14c1aec34c
+10	3	narr	narr1	ko	True	1.0	2.63	2.46	plain	11	2	티비다보. 찾아가지 않은 것.	티비다보. 찾아가지 않은 것.	6a861e3b69d648f9
+11	1	quique	quique	es	True	1.0	5.98	3.71	plain	11	2	Están ordenadas por años. Busquen el setenta y ocho.	Están ordenadas por años. Busquen el 78.	e9fa39e01fda1b77
+12	1	narr	narr1	ko	True	1.0	25.78	24.77	plain	7	1	손이 떨렸다. 마르크가 상자를 열었다. 안에는 똑같이 생긴 작은 갈색 봉투가 수백 장 들어 있었다. 봉투마다 연필로 몇 마디가 적혀 있었다. 우리는 천구백칠십팔년을 찾았다. 천구백칠십팔년 봉투만 해도 아주 많았다. 아무도 원하지 않은 한 여름치의 사진. 우리는 봉투를 하나씩 읽어 나갔다.	손이 떨렸다. 마르크가 상자를 열었다. 안에는 똑같이 생긴 작은 갈색 봉투가 수백 장 들어있었다. 봉투마다 연필로 몇 마디가 적혀있었다. 우리는 1978년을 찾았다. 1978년 봉투만 해도 아주 많았다. 아무도 원하지 않은 한 여름치의 사진. 우리는 봉투를 하나씩 읽어나갔다.	8454b5fdda6d5d2e
+12	2	narr	yunha	es	True	1.0	1.88	1.57	plain	11	2	Familia García, junio.	Familia García, Junio.	4a315f8713be6250
+12	3	narr	narr1	ko	True	1.0	1.84	1.85	plain	7	1	가르시아 가족, 유월.	가르시아 가족 6월	dae012de4157519c
+12	4	narr	yunha	es	True	1.0	1.65	1.36	plain	7	1	Dos novios, agosto.	Dos novios. Agosto.	d1e9a3eeafdcb4b8
+12	5	narr	narr1	ko	True	0.933	1.99	1.38	plain	7	1	연인 둘, 팔월.	연인툴 8월	b93228ae6e8e7e77
+12	6	narr	yunha	es	True	1.0	1.61	1.21	plain	7	1	Señora con perro.	Señora con perro.	9e26b926a00ff0bc
+12	7	narr	narr1	ko	True	1.0	1.43	1.85	plain	7	1	개를 데리고 온 부인.	개를 데리고 온 부인	2e6fc56788dfddd7
+12	8	narr	yunha	es	True	1.0	0.91	0.79	plain	11	2	La familia.	La familia.	11b6bb0017c7e18d
+12	9	narr	narr1	ko	True	0.966	7.61	6.77	plain	7	1	가족. 나는 아주 천천히 읽었다. 마르크는 빨리 읽고 나에게 봉투를 넘겨주었다.	나는 아주 천천히 읽었다. 마르크는 빨리 읽고 나에게 봉투를 넘겨주었다.	129b6fd4202659c9
+13	1	narr	narr1	ko	True	1.0	2.36	2.62	plain	7	1	그러다 갑자기 마르크가 멈췄다.	그러다 갑자기 마르크가 멈췄다.	f29ee153b97e2113
+13	2	narr	yunha	es	True	0.947	2.01	1.79	plain	7	1	De repente, Marc se paró.	De repente, Mark se paró.	08548653144ea8f1
+13	3	narr	narr1	ko	True	1.0	8.3	8.92	plain	7	1	손에 봉투 하나를 들고 있었다. 아무 말 없이 그걸 나에게 건넸다. 봉투에는 연필로 이렇게 적혀 있었다.	손에 봉투 하나를 들고 있었다. 아무 말 없이 그걸 나에게 건넸다. 봉투에는 연필로 이렇게 적혀 있었다.	a14ad28e4dbc0d75
+14	1	narr	yunha	es	True	1.0	6.25	4.93	plain	7	1	Señor Puig, señora e hija. Avión. Septiembre, setenta y ocho. Pagada.	Señor Puig, señora e hija, avión, septiembre, 78, pagada.	de82c086fb3ede9c
+15	1	narr	narr1	ko	True	0.981	7.39	5.69	plain	7	1	푸치 씨, 부인, 그리고 딸. 비행기. 칠십팔년 구월. 지불 완료.	부치씨, 부인, 그리고 딸. 비행기, 칠십팔년 구월. 지불 완료.	c2b82869a13300dc
+15	2	narr	yunha	es	True	1.0	0.74	0.57	carrier	7	1	su hija.	Su hija.	a37c69b68c36da6f
+15	3	narr	narr1	ko	True	1.0	0.83	0.77	carrier	7	1	그의 딸.	그의 딸	7510ed48b3ad0e88
+16	1	narr	narr1	ko	True	1.0	23.06	22.46	plain	7	1	봉투를 열었다. 안에는 가장자리가 하얀 작은 흑백 사진이 한 장 들어 있었다. 빨간 비행기 앞에, 사진 속에서는 회색인 비행기 앞에, 세 사람이 서 있었다. 왼쪽에는 키 크고 마른 젊은 남자. 검은 머리에 하얀 셔츠. 남자는 카메라가 아니라 여자를 보고 있었다.	봉투를 열었다. 안에는 가장자리가 하얀 작은 흑백 사진이 한 장 들어있었다. 빨간 비행기 앞에, 사진 속에서는 회색인 비행기 앞에 세 사람이 서있었다. 왼쪽에는 키 크고 마른 젊은 남자. 검은 머리에 하얀 셔츠. 남자는 카메라가 아니라 여자를 보고 있었다.	d31e4f74ee2f760d
+16	2	narr	yunha	es	True	1.0	1.97	1.86	carrier	7	3	Estaba mirando a la mujer.	estaba mirando a la mujer.	680ffb474fc7eff1
+16	3	narr	narr1	ko	True	0.893	21.59	20.92	plain	7	1	보고 있었다. 가운데에는 밝은 원피스를 입고 머리를 양 갈래로 묶은 작은 여자아이. 입을 크게 벌리고 웃고 있었다. 그리고 오른쪽에 할머니가 있었다. 할머니는 스물일곱 살이었다. 긴 치마에 잔꽃무늬 블라우스를 입고, 머리를 틀어 올리고 있었다.	보고 있었다. 가운데에는 밝은 원피스를 입고 머리를 양갈래로 볶은 작은 여자아이 입을 크게 벌리고 웃고 있었다. 그리고 오른쪽에 할머니가 있었다. 할머니는 27살이었다. 긴 치마에 장꽃무늬 블라우스를 입고 머리를 틀어 올리고 있었다.	54f522113c4ed733
+16	4	narr	yunha	es	True	1.0	2.48	1.93	plain	7	1	Mi abuela estaba sonriendo.	Mi abuela estaba sonriendo.	1e04f3213b278413
+16	5	narr	narr1	ko	True	1.0	9.64	9.38	plain	7	1	할머니가 웃고 있었다. 한국에서 보던 할머니의 웃음이 아니었다. 작고 지친 웃음이 아니었다. 다른 웃음이었다.	할머니가 웃고 있었다. 한국에서 보던 할머니의 웃음이 아니었다. 작고 지친 웃음이 아니었다. 다른 웃음이었다.	42f181ceb0975ae3
+16	6	narr	yunha	es	True	1.0	1.42	1.21	plain	7	1	Era otra sonrisa.	Era otra sonrisa.	8411eb59be0fee9a
+16	7	narr	narr1	ko	True	1.0	3.99	3.69	plain	7	1	내일을 생각하지 않는 사람의, 커다란 웃음.	내일을 생각하지 않는 사람의 커다란 웃음	a1e1324346fc4d69
+17	1	narr	narr1	ko	True	1.0	12.92	14.77	plain	7	1	할머니가 웃고 있었다. 내가 한 번도 본 적 없는 얼굴로. 나는 손으로 입을 막았다. 마르크가 내 어깨 너머로 사진을 보고 있었다. 마르크가 천천히 숨 쉬는 소리가 들렸다.	할머니가 웃고 있었다. 내가 한 번도 본 적 없는 얼굴로. 나는 손으로 입을 막았다. 마르크가 내 어깨 너머로 사진을 보고 있었다. 마르크가 천천히 숨쉬는 소리가 들렸다.	113e08473ebbf260
+18	1	marc	marc	es	True	1.0	6.52	5.43	plain	7	1	Es mi abuelo. Nunca lo he visto tan joven. En las fotos de casa ya es viejo.	Es mi abuelo. Nunca lo he visto tan joven. En las fotos de casa ya es viejo.	23ba2a5ec2c7b75b
+19	1	narr	narr1	ko	True	1.0	2.23	1.85	plain	7	1	목소리가 아주 낮았다.	목소리가 아주 낮았다.	bffc1ff2fa577a7e
+20	1	yunha	yunha	es	True	1.0	3.3	2.71	plain	11	2	Y es mi abuela. Y mi madre. Tres años.	Y es mi abuela y mi madre. Tres años.	2542b4e47f188a9d
+21	1	narr	narr1	ko	True	0.99	9.1	8.92	plain	7	1	키케가 의자에 앉은 채 우리를 보고 있었다. 아무것도 묻지 않았다. 내가 돈을 내려고 하자 손을 들었다.	가키케가 의자에 앉은 채 우리를 보고 있었다. 아무것도 묻지 않았다. 내가 돈을 내려고 하자 손을 들었다.	9c9ccd44532a5148
+22	1	quique	quique	es	True	1.0	8.98	7.14	plain	7	1	Está pagada. Desde mil novecientos setenta y ocho. Mi padre siempre lo decía: un día alguien vuelve.	Está pagada. Desde 1978. Mi padre siempre lo decía. Un día alguien vuelve.	3fb5aab7c4840dfd
+23	1	narr	narr1	ko	True	1.0	2.44	2.0	plain	7	1	키케가 봉투를 가리켰다.	키케가 봉투를 가리켰다.	d0e89f580bcb0b66
+23	2	narr	yunha	es	True	1.0	1.28	0.5	carrier	7	1	Pagada.	Pagada	19a258990df94024
+24	1	narr	narr1	ko	True	0.993	12.8	13.08	plain	7	1	우리는 시장 옆 벤치에 앉았다. 가까운 성당에서 종이 울렸다. 나는 사진에서 눈을 뗄 수가 없었다. 마르크가 봉투를 들고 다시 한 번 소리 내어 읽었다.	우리는 시장 옆 벤치에 앉았다. 가까운 성당에서 종이 울렸다. 나는 사진에서 눈을 댈 수가 없었다. 마르크가 봉투를 들고 다시 한번 소리 내어 읽었다.	c1b3d3a5df6fadb2
+25	1	marc	marc	es	True	0.85	2.71	1.93	plain	7	1	Señor Puig, señora e hija».	Señor Pueck, señora hija.	8c78740b7b3104a8
+26	1	narr	narr1	ko	True	0.964	2.66	2.31	plain	7	1	마르크는 잠깐 말이 없었다.	마리크는 잠깐 말이 없었다.	5dda6c003db91cfd
+27	1	marc	marc	es	True	1.0	3.35	2.86	plain	7	1	El fotógrafo pensó que eran una familia.	El fotógrafo pensó que eran una familia.	670bfc91cf62f5ea
+28	1	narr	narr1	ko	True	1.0	5.99	7.23	plain	7	1	나는 그 생각을 하고 싶지 않았다. 사십팔 년 전 사진사 한 사람의 착각일 뿐이었다.	나는 그 생각을 하고 싶지 않았다. 48년 전 사진사 한 사람의 착각일 뿐이었다.	92433b52aa14c984
+28	2	narr	yunha	es	True	1.0	1.15	1.0	plain	7	1	Solo un error.	Solo un error.	ac05c15305a9a6b6
+28	3	narr	narr1	ko	True	1.0	24.08	24.31	plain	7	1	실수. 그런데 그 말은 신발 속의 작은 돌처럼 머릿속에 남았다. 내 낡은 휴대폰으로는 사진을 보낼 수 없었다. 마르크가 자기 휴대폰으로 사진을 찍어 엄마에게 보냈다. 나는 그 아래에 한국어로 적었다. «엄마. 할머니랑 엄마야. 천구백칠십팔년 바르셀로나.» 한 시간 뒤에 답장이 왔다.	실수. 그런데 그 말은 신발 속의 작은 돌처럼 머릿속에 남았다. 내 낡은 휴대폰으로는 사진을 보낼 수 없었다. 마르크가 자기 휴대폰으로 사진을 찍어 엄마에게 보냈다. 나는 그 아래에 한국어로 적었다. 엄마, 할머니랑 엄마야. 1978년 바르셀로나. 한 시간 뒤에 답장이 왔다.	e587956ce7d2b1bc
+28	4	narr	yunha	es	True	1.0	4.08	3.57	plain	7	1	La respuesta llegó una hora después. la respuesta.	La respuesta llegó una hora después. La respuesta.	969928b9cd7b7922
+28	5	narr	narr1	ko	True	1.0	3.53	2.92	plain	7	1	답. 한국은 밤이 다 되어 있었다.	답 한국은 밤이 다 되어 있었다.	be66c0dcb48753f8
+29	1	narr	narr1	ko	True	1.0	14.44	12.77	plain	7	1	엄마다. 그리고… 나네. 이 아저씨는 누구야?» 나는 오랫동안 화면을 보았다. 답하지 않았다. 뭐라고 답해야 할지 몰랐다. 한국어로도, 스페인어로도.	엄마다. 그리고 나네. 이 아저씨는 누구야? 나는 오랫동안 화면을 보았다. 답하지 않았다. 뭐라고 답해야 할지 몰랐다. 한국어로도 스페인어로도.	f2a667da16f4fb83
+29	2	narr	yunha	es	True	1.0	2.15	2.0	plain	7	1	Ni en coreano ni en español.	Ni en coreano ni en español.	41c0192bdddc16f0
+30	1	narr	yunha	es	True	0.987	43.49	41.5	plain	7	1	Domingo, veinte de septiembre. Hemos ido al mercado de Sant Antoni a buscar la foto. ¿Cómo se llama el hijo del fotógrafo? Quique. Su padre guardaba las fotos que nadie recogía. «Un día alguien volverá.» Hemos encontrado la foto. Señor Puig, señora e hija. Pagada. ¿Cuántos años tiene la foto? Cuarenta y ocho. Martí estaba mirando a mi abuela. Mi madre estaba riéndose. Mi abuela estaba sonriendo. Nunca la he visto sonreír así. Yo también sonreí. El fotógrafo pensó que eran una familia. Para él, mi madre era su hija. Mi madre pregunta: «¿Quién es este señor?» No he contestado.	Domingo, 20 de septiembre. Hemos ido al mercado de Santa Antonia a buscar la foto. ¿Cómo se llama el hijo del fotógrafo? Quique. Su padre guardaba las fotos que nadie recogía. Un día alguien volverá. Hemos encontrado la foto. Señor Puig, señora e hija. Pagada. ¿Cuántos años tiene la foto? Cuarenta y ocho. Martí estaba mirando a mi abuela. Mi madre estaba riéndose. Mi abuela estaba sonriendo. Nunca la he visto sonreír así. Yo también sonreí. El fotógrafo pensó que eran una familia. Para él mi madre era su hija. Mi madre pregunta, ¿Quién es este señor? No he contestado.	940500ecc7ac2acd

@@ -1,0 +1,84 @@
+seg	piece	who	voice	lang	pass	score	sec	expect	mode	seed	tries	text	heard	key
+1	1	narr	narr1	ko	True	1.0	0.79	0.46	carrier	7	1	사장.	사장	1d72650270e0d089
+1	2	narr	yunha	es	True	1.0	0.91	0.79	plain	11	2	Todo recto.	Todo recto.	f35691a999eb63c4
+2	1	narr	narr1	ko	True	1.0	5.66	6.0	plain	7	1	일요일 아침, 발레가 내 방문을 두드렸다. 카페가 쉬는 날이라고 했다.	일요일 아침 발레가 내 방문을 두드렸다. 카페가 쉬는 날이라고 했다.	031650a97df2251f
+3	1	vale	vale	es	True	0.958	4.35	2.71	plain	7	1	¡Yuna!… Hoy, turismo. Vos y yo. ¡Dale!	Yuna, oye, turismo, vos y yo? Dale.	1ebe03f33f2f1e11
+4	1	yunha	yunha	es	True	1.0	0.64	0.43	plain	11	1	¿Dale?	Dale.	0dacc3e26f8de179
+5	1	vale	vale	es	True	1.0	2.9	2.14	plain	23	5	Dale… es «vale», en Argentina.	Dale es Vale en Argentina.	2df9e9f2ad96f80d
+6	1	narr	narr1	ko	True	1.0	1.04	0.46	carrier	7	1	발레가	발레가	fabe853d6e818337
+6	2	narr	yunha	es	True	1.0	0.63	0.29	carrier	7	1	vale	Vale.	0d9e09647d572965
+6	3	narr	narr1	ko	True	1.0	8.91	8.62	plain	7	1	대신 달레라고 했다. 이 집에서는 오케이 한마디도 사람마다 달랐다. 부엌에서 몬세가 고개를 내밀었다.	대신 달래라고 했다. 이 집에서는 오케이 한마디도 사람마다 달랐다. 부엌에서 몬세가 고개를 내밀었다.	edad6f0dbc4c980f
+7	1	montse	montse	es	True	1.0	5.47	3.57	plain	7	1	¿Turismo? Muy bien. Pero, Vale… despacio con Yuna.	Turismo. Muy bien. Pero vale, despacio con Yuna.	ffc404a0312a3dba
+8	1	narr	narr1	ko	True	0.971	6.1	5.54	plain	7	1	데스빠시오는 천천히라는 말이었다. 몬세는 발레를 아는 사람이었다.	네스파시오는 천천히라는 말이었다. 몬세는 발레를 아는 사람이었다.	a7c94cff3c4282a9
+9	1	narr	narr1	ko	True	0.991	29.25	31.23	plain	7	1	그라시아에서 가장 가까운 메뜨로역은 폰따나였다. 땅속으로 내려가는 계단 입구에 빨간 마름모 간판이 붙어 있었다. 안으로 들어가자 표 사는 기계가 줄지어 서 있었다. 화면에 언어를 고르는 버튼들이 떠 있었다. 카탈루냐어, 스페인어, 영어… 나는 영어를 누르려다 손가락을 멈췄다. 스페인어를 배우는 중이니까, 표 한 장도 스페인어로 사 보자. 나는 스페인어를 눌렀다.	그라시아에서 가장 가까운 메뚜오역은 폰따나였다. 땅 속으로 내려가는 계단 입구에 빨간 마름모 간판이 붙어 있었다. 안으로 들어가자 표 사는 기계가 줄지어 서 있었다. 화면에 언어를 고르는 버튼들이 떠 있었다. 카탈루냐여, 스페인어, 영어. 나는 영어를 누르려다 손가락을 멈췄다. 스페인어를 배우는 중이니까 표 한 장도 스페인어로 사보자. 나는 스페인어를 눌렀다.	4d1945791b20cc76
+10	1	vale	vale	es	True	0.919	3.22	1.71	plain	23	5	¿Qué querés? Un billete.	¿Qué querés? Un billete. Fan...	82ed28cea28a1d6c
+11	1	narr	narr1	ko	True	0.995	21.44	20.0	plain	7	1	께레스는 시장에서 배운 끼에로와 닮아 있었다. 뭘 원하냐는 말. 발레가 하면 끝이 조금 달라질 뿐이었다. 비예떼는 표라는 말이었다. 표 한 장. 거기에 공항에서 처음 배운 말을 붙이면 됐다. 나는 기계 앞에서 작게 소리 내어 말했다.	깨레스는 시장에서 배운 끼에로와 닮아있었다. 뭘 원하냐는 말. 발레가 하면 끝이 조금 달라질 뿐이었다. 비의 때는 표라는 말이었다. 표 한 장. 거기에 공항에서 처음 배운 말을 붙이면 됐다. 나는 기계 앞에서 작게 소리 내어 말했다.	33339744df8e55b9
+12	1	yunha	yunha	es	True	1.0	1.71	1.57	plain	7	1	Un billete, por favor.	Un billete, por favor.	9bd9813d43f53542
+13	1	narr	narr1	ko	True	1.0	18.79	19.08	plain	7	1	기계는 대답하지 않았다. 대신 표 한 장을 뱉어 냈다. 나는 그 표를 보란 듯이 들어 보였다. 발레가 웃었다. 벽에는 노선도가 있었다. 선마다 색이 달랐다. 초록색 선 위에 폰따나가 있었고, 그 아래로 역 이름이 이어졌다.	기계는 대답하지 않았다. 대신 표 한 장을 뱉어냈다. 나는 그 표를 보란 듯이 들어보였다. 발레가 웃었다. 벽에는 노선도가 있었다. 선마다 색이 달랐다. 초록색 선 위에 폰따나가 있었고 그 아래로 역 이름이 이어졌다.	6614f594926a449b
+13	2	narr	yunha	es	True	0.951	3.57	2.79	plain	11	2	Diagonal, Passeig de Gràcia, Catalunya…	Diagonal. Paseí de Gracia. Cataluña.	9ec97684d13ae0fc
+14	1	vale	vale	es	True	0.992	8.04	5.71	plain	37	7	La línea tres. La verde. Fontana, Diagonal… y Passeig de Gràcia. Dos estaciones.	La línea 3, La Verde, Fontana, Diagonal y Paseig de Gracia, dos estaciones.	17c214d421e4d349
+15	1	narr	narr1	ko	True	0.96	10.82	10.15	plain	7	1	리네아는 선, 노선이라는 말이었다. 에스따시온은 역. 여러 개면 에스따시오네스였다. 발레는 손가락 두 개를 펴 보였다.	리네아는 선, 노선이라는 말이었다. 에스다시온은 역. 여러 개면 에스다시온에 쓰였다. 발레는 손가락 두 개를 펴보였다.	f1f4631fa688a600
+15	2	narr	yunha	es	True	1.0	0.63	0.29	plain	37	7	dos.	2.	0382c49f6af13085
+15	3	narr	narr1	ko	True	0.984	6.95	5.69	plain	7	1	그건 이제 안다. 열차 안에서 안내 방송이 나왔다. 카탈루냐어였다.	그건 이제야 한다. 열차 안에서 안내 방송이 나왔다. 카탈루냐어였다.	77c37026bc47e3c5
+16	1	megafonia	fixed	es	True	1.0	2.18	0	fixed	0	0	Pròxima estació: Diagonal.	(녹음)	
+17	1	narr	narr1	ko	True	0.917	23.08	22.77	plain	7	1	앞부분은 알아듣지 못했다. 쁘록시마는 다음이라는 말이라고, 나중에 발레가 알려 주었다. 그런데 에스따시오는 방금 발레에게 배운 에스따시온처럼 들렸다. 끝의 디아고날도 들렸다. 역 이름만은 어느 말로 해도 역 이름이었다. 사흘 전이라면 그것도 그냥 소음이었을 것이다.	앞부분은 알아듣지 못했다. 푸룩시마는 다음이라는 말이라고 나중에 발레가 알려주었다. 그런데 에스타시온은 방금 발레에게 배운 에스타시온처럼 들렸다. 끝에 디아고나도 들렸다. 역이름만은 어느 말로 해도 역이름이었다. 사흘 전이라면 그것도 그냥 소음이었을 것이다.	1874a24c0d942967
+18	1	narr	narr1	ko	True	0.981	19.71	18.77	plain	7	1	빠세익 데 그라시아역에서 계단을 올라오자 세상이 갑자기 넓어졌다. 그라시아의 좁은 까예와는 전혀 다른 길이었다. 넓은 인도, 커다란 가로수, 반짝이는 상점들. 길은 사람들로 가득했고, 나는 그 사이에서 떠밀리듯 걸었다.	빠세익대 그라시아역에서 계단을 올라오자 세상이 갑자기 넓어졌다. 그라시아의 좁은 가해와는 전혀 다른 길이었다. 넓은 인도, 커다란 가로수, 반짝이는 상점들. 길은 사람들로 가득했고 나는 그 사이에서 떠밀리듯 걸었다.	4e57343b86e49284
+19	1	vale	vale	es	False	1.0	0.71	0.43	carrier	7	1	¡Mirá!	¡Mira!	98935e80d366ab60
+20	1	narr	narr1	ko	True	1.0	5.78	5.54	plain	7	1	발레가 길 건너편을 가리켰다. 똑같은 말을 몬세는 이렇게 말했다.	발레가 길 건너편을 가리켰다. 똑같은 말을 몬세는 이렇게 말했다.	fbc1e16d9a7dc46b
+20	2	narr	yunha	es	True	1.0	0.52	0.36	carrier	11	2	Míra.	Mira.	541cd38fb808988f
+20	3	narr	narr1	ko	True	1.0	1.72	0.92	plain	7	1	앞을 세게.	앞을 세게	c7280a49c4a97f98
+20	4	narr	narr1	ko	True	1.0	0.85	0.46	plain	7	1	발레는	발레는	7e07ce61b897fc7a
+20	5	narr	yunha	es	True	1.0	0.67	0.43	carrier	23	3	¡Mirá!	Mira.	686bacc1bacd5b6e
+20	6	narr	narr1	ko	True	0.944	25.18	22.77	plain	7	1	끝을 세게. 이것도 아르헨티나식이라고 했다. 길 건너편에 이상한 건물이 서 있었다. 벽은 물결처럼 휘어 있었고, 파랗고 초록빛인 조각들이 햇빛에 반짝였다. 발코니는 가면처럼 생겼고, 창틀을 받친 기둥은 뼈처럼 보였다. 지붕은 거대한 용의 등처럼 비늘이 덮여 있었다.	끝을 세게. 이것도 아르헨티나 시기라고 했다. 길 건너편에 이상한 건물이 서 있었다. 벽은 물결처럼 휘어있었고 파랗고 초록빛인 조각들이 햇빛에 반짝였다. 발코니는 가면처럼 생겼고 창틀을 바친 기둥은 뼈처럼 보였다. 지붕은 거대한 용이등처럼 비닐이 덮여있었다.	5ba3ad17ad5ab917
+21	1	vale	vale	es	True	0.98	4.85	2.43	plain	7	1	La Casa Bayó. De Gaudí. ¿Te gusta?	La Casa Bayou, de Gaudí. ¿Te gusta?	96ef3c8093a12324
+22	1	yunha	yunha	es	True	1.0	1.07	0.86	plain	7	1	¡Muy bonita!	Muy bonita.	a252543109cd1ee4
+23	1	narr	narr1	ko	True	1.0	2.07	2.31	plain	7	1	보니따는 예쁘다는 말이었다.	보니따는 예쁘다는 말이었다.	68998af9d86536b2
+23	2	narr	narr1	ko	True	0.958	2.79	1.85	plain	7	1	까사가 여성 낱말이니까	까까사가 여성 낱말이니까	bf014cfeb3af5550
+23	3	narr	yunha	es	True	1.0	0.75	0.5	carrier	11	2	bonita.	Bonita.	c3ce1f9f3e7eedf5
+23	4	narr	narr1	ko	True	0.989	8.17	7.85	plain	7	1	남성 낱말이라면 보니또였을 것이다. 나는 이제 말끝의 아와 오를 따지는 사람이 되어 있었다.	남성 낱말이라면 보니또였을 것이다. 나는 이제 말 끝에 아와 오를 따지는 사람이 되어 있었다.	184cfa53eba39335
+24	1	narr	narr1	ko	True	1.0	7.4	7.54	plain	7	1	건물 앞에는 긴 줄이 서 있었다. 표를 든 관광객들이 휴대폰을 높이 들고 사진을 찍었다.	건물 앞에는 긴 줄이 서 있었다. 표를 든 관광객들이 휴대폰을 높이 들고 사진을 찍었다.	c4fdf9b6d78d347d
+25	1	vale	vale	es	True	1.0	1.16	1.14	carrier	7	3	Hay mucha gente.	Hay mucha gente.	a4d9868e0ff90b9f
+26	1	narr	narr1	ko	True	1.0	8.45	9.08	plain	7	1	아이는 무엇무엇이 있다는 말이고, 무차 헨떼는 사람들이 많다는 말이었다. 발레는 줄을 보며 한숨을 쉬었다.	아이는 무엇무엇이 있다는 말이고 무차 헨떼는 사람들이 많다는 말이었다. 발레는 줄을 보며 한숨을 쉬었다.	c29cf0ee69d2a0f7
+27	1	vale	vale	es	False	1.0	4.55	2.71	plain	7	1	Hoy, no. Otro día. Vamos a La Pedrera.	¿Hoy? No, otro día. Vamos a la pedrera.	d34753fd6faed498
+28	1	narr	narr1	ko	True	0.966	8.2	8.46	plain	7	1	오이, 노는 오늘은 말고, 오뜨로 디아는 다른 날이라는 말이었다. 대신 라 페드레라로 가자고 했다.	오이노는 오늘은 말고 오뚜어디아는 다른 날이라는 말이었다. 대신 라페드레라로 가자고 했다.	c9f141cf3ac61e3e
+29	1	narr	narr1	ko	True	0.999	33.52	36.0	plain	7	1	우리는 빠세익 데 그라시아를 따라 위쪽으로 걸었다. 가로등 하나하나에도 무늬가 있었고, 육각형 보도블록에는 불가사리와 소용돌이 같은 바다 무늬가 찍혀 있었다. 발레는, 걸으면서 쉬지 않고 말했다. 몇 마디만 알아들었고, 나머지는 웃음으로 때웠다. 몇 블록을 걷자 모퉁이에 또 하나의 이상한 건물이 나타났다. 이번에는 색이 없었다. 하얀 돌로 된 벽 전체가 파도처럼 일렁였다. 철로 만든 발코니는 바다풀처럼 꼬여 있었다.	우리는 빠세익대 그라시아를 따라 위쪽으로 걸었다. 가로등 하나하나에도 무늬가 있었고 육각형 보도블록에는 불가사리와 소용돌이 같은 바다무늬가 찍혀 있었다. 발레는 걸으면서 쉬지 않고 말했다. 몇 마디만 알아들었고 나머지는 웃음으로 때웠다. 몇 블록을 걷자 모퉁이에 또 하나의 이상한 건물이 나타났다. 이번에는 색이 없었다. 하얀 돌로 된 벽 전체가 파도처럼 일렁였다. 철로 만든 발코니는 바닷풀처럼 꼬여 있었다.	93933cd12075cc42
+30	1	vale	vale	es	True	1.0	4.8	3.29	plain	7	1	La Pedrera. «Pedrera» es… un lugar de piedras.	La pedrera. Pedrera es un lugar de piedras.	98dfba44aa78358b
+31	1	narr	narr1	ko	True	1.0	13.8	14.77	plain	7	1	페드레라는 채석장이라는 말이었다. 사람들이 이 부드러운 건물을 채석장이라고 불렀다니. 나는 사진을 찍으려고 휴대폰을 들었다. 화면이 까맣게 꺼졌다. 배터리가 바닥나 있었다.	페드레라는 채석장이라는 말이었다. 사람들이 이 부드러운 건물을 채석장이라고 불렀다니. 나는 사진을 찍으려고 휴대폰을 들었다. 화면이 까맣게 꺼졌다. 배터리가 바닥나 있었다.	859241fe7a78e89d
+32	1	narr	narr1	ko	True	1.0	3.21	3.54	plain	7	1	그리고 고개를 들었을 때, 발레가 없었다.	그리고 고개를 들었을 때 발레가 없었다.	038ea3c7d7513b57
+33	1	narr	narr1	ko	True	1.0	20.52	19.54	carrier	7	3	나는 모퉁이에 서서 사방을 둘러보았다. 사람은 많았지만 곱슬머리는 없었다. 휴대폰은 꺼져 있었다. 앱도, 지도도, 번역기도 없었다. 내게 남은 건 손바닥의 단어들과 입뿐이었다. 나는 숨을 한 번 쉬고, 지나가던 남자를 붙잡았다.	나는 모퉁이에 서서 사방을 둘러보았다. 사람은 많았지만 곱슬머리는 없었다. 휴대폰은 꺼져 있었다. 앱도 지도도 번역기도 없었다. 내게 남은 건 손바닥의 단어들과 입 뿐이었다. 나는 숨을 한 번 쉬고 지나가던 남자를 붙잡았다.	0bee5f2943718b02
+34	1	yunha	yunha	es	True	1.0	1.82	1.29	plain	7	1	Perdón… ¿Me ayuda?	Perdón, ¿me ayuda?	a553d06932005712
+35	1	narr	narr1	ko	True	0.981	8.45	9.23	plain	7	1	메 아유다는 나를 도와주나요, 라는 말이었다. 어젯밤 수첩에 적어 둔 문장이었다. 쓸 일이 없기를 바랐는데.	메아이오다는 나를 도와주나요? 라는 말이었다. 어젯밤 수첩에 적어둔 문장이었다. 쓸 일이 없기를 바랐는데.	fe41f093c35af8bd
+36	1	hombre	hombre	es	True	1.0	2.06	1.5	plain	7	1	Sí, claro. ¿Qué pasa?	Sí, claro, ¿qué pasa?	34bb263eb5524e4f
+37	1	yunha	yunha	es	True	1.0	2.0	1.57	plain	11	2	El metro… ¿Dónde está?	¿El metro? ¿Dónde está?	7d57e222dfa5f4b1
+38	1	hombre	hombre	es	True	0.976	4.79	4.07	plain	23	1	¿El metro? Está serca. Todo recto, y luego, a la derecha.	El metro está cerca, todo recto y luego a la derecha.	411e57c1aabf2a6f
+39	1	narr	narr1	ko	True	0.988	16.77	14.46	plain	7	1	세르까는 가깝다, 또도 렉또는 똑바로, 루에고는 그다음에, 데레차는 오른쪽이라는 말이었다. 그는 손으로 앞을 가리켰다가 오른쪽으로 꺾어 보였다. 나는 손짓을 따라 했다.	세르카는 가깝다. 또도 렉도는 똑바로. 루에고는 그 다음에 데레차는 오른쪽이라는 말이었다. 그는 손으로 앞을 가리켰다가 오른쪽으로 꺾어 보였다. 나는 손짓을 따라 했다.	436bec3d50268990
+40	1	yunha	yunha	es	True	0.906	2.86	2.57	plain	7	1	Todo recto… y luego… ¿a la iskierda?	Todo recto. Y luego, a la izquierda.	79314f873ab12c01
+41	1	hombre	hombre	es	True	1.0	2.56	2.0	plain	7	1	¡No, no! Derecha. Esta mano.	No, no derecha. Esta mano.	99645353e6ff60f9
+42	1	narr	narr1	ko	True	0.971	14.5	12.62	plain	7	1	그는 내 오른손을 톡톡 쳤다. 데레차는 오른쪽, 이스끼에르다는 왼쪽. 나는 오른손 손등에 볼펜으로 디를 크게 적었다. 데레차의 디. 남자가 웃었다.	그는 내 오른손을 톡톡 쳤다. 데레차는 오른쪽, 이스키에르다는 왼쪽. 나는 오른손 손등에 볼펜으로 D를 크게 적었다. 데레차의 D. 남자가 웃었다.	2bacc15e7f4b5293
+43	1	yunha	yunha	es	True	1.0	2.31	1.71	carrier	7	3	Gracias. Muchas gracias.	Gracias. Muchas gracias.	a524143eaaebe423
+44	1	narr	narr1	ko	True	0.996	18.26	21.38	plain	7	1	나는 또도 렉또를 중얼거리며 걸었다. 그런데 걷다 보니 생각이 바뀌었다. 지하철을 타면 어디로 가야 하지? 역 이름은 폰따나였다. 그런데 거기서 하숙집까지 가는 길은 휴대폰이 알고 있었다. 나는 모른다. 하지만 아는 게 하나 있었다. 이 길의 이름.	나는 또도 렉도를 중얼거리며 걸었다. 그런데 걷다 보니 생각이 바뀌었다. 지하철을 타면 어디로 가야 하지? 역 이름은 폰따나였다. 그런데 거기서 하숙집까지 가는 길은 휴대폰이 알고 있었다. 나는 모른다. 하지만 아는 게 하나 있었다. 이 길의 이름.	9020e8a67da3f852
+44	2	narr	yunha	es	True	0.897	1.38	1.29	plain	7	1	Passeig de Gràcia.	Paséis de gracia.	b2350a080b719266
+44	3	narr	narr1	ko	True	1.0	11.97	12.31	plain	7	1	그라시아로 가는 길. 그렇다면 이 길을 따라 계속 위로 올라가면 되지 않을까. 길모퉁이 벤치에 할머니 한 분이 앉아 계셨다. 나는 다시 물었다.	그라시아로 가는 길. 그렇다면 이 길을 따라 계속 위로 올라가면 되지 않을까. 길모퉁이 벤치에 할머니 한 분이 앉아 계셨다. 나는 다시 물었다.	3b3e1f3bf122f94c
+45	1	yunha	yunha	es	True	0.982	3.53	2.64	plain	11	2	Perdone, señora. Gràcia… ¿Está lejos?	Perdone, señora. Gracias. ¿Está lejos?	6ebf563068b3b60f
+46	1	narr	narr1	ko	True	0.978	14.87	16.62	plain	7	1	레호스는 세르까의 반대였다. 아까 남자에게 세르까를 배우자, 어젯밤 수첩에 적어 둔 레호스가 앱 없이 떠올랐다. 그리고 모르는 어른에게는 페르돈보다 페르도네가 더 공손하다는 것도 수첩에 있었다.	레오스는 세르가의 반대였다. 아까 남자에게 세르가를 배우자 어젯밤 수첩에 적어둔 레오스가 앱없이 떠올랐다. 그리고 모르는 어른에게는 페르돈보다 페르도네가 더 공손하다는 것도 수첩에 있었다.	ecbde67a86b0f452
+47	1	senyora	senyora	es	True	0.979	6.55	4.64	plain	7	1	¿Gràcia? No, no está lejos. Todo recto, por aquí. Veinte minutos.	¿Cracia? No, no está lejos. Todo recto por aquí. Veinte minutos.	39c8ca470d63a9f7
+48	1	narr	narr1	ko	True	1.0	7.38	6.62	plain	7	1	베인떼는 이십, 그러니까 이십분이라는 말이었다. 할머니는 길 위쪽을 가리켰다.	배인 때는 20, 그러니까 20분이라는 말이었다. 할머니는 길 위쪽을 가리켰다.	f01a3bd7623349e3
+48	2	narr	yunha	es	True	1.0	1.11	0.79	plain	7	1	todo recto.	Todo recto.	887b4ba6ccbad20b
+48	3	narr	narr1	ko	True	1.0	10.26	9.38	plain	7	1	이번에는 오른쪽도 왼쪽도 없었다. 그냥 똑바로. 나는 웃었다. 이 도시에서 처음으로 길을 물어서 길을 찾았다.	이번에는 오른쪽도 왼쪽도 없었다. 그냥 똑바로. 나는 웃었다. 이 도시에서 처음으로 길을 물어서 길을 찾았다.	b5508c2ee0ab9296
+49	1	narr	narr1	ko	True	1.0	28.36	25.54	plain	7	1	정말 이십분이었다. 넓은 길이 끝나자 길은 좁아지고, 건물은 낮아지고, 발코니마다 빨래가 걸리기 시작했다. 그라시아였다. 나는 광장의 시계탑을 찾았다. 시계를 보자 나머지 길이 생각났다. 시계탑에서 골목 세 개. 하숙집 문을 열자. 발레가 부엌 의자에서 벌떡 일어났다. 얼굴이 하얗게 질려 있었다.	정말 20분이었다. 넓은 길이 끝나자 길은 좁아지고 건물은 낮아지고 발코니마다 빨래가 걸리기 시작했다. 그라시아였다. 나는 광장의 시계탑을 찾았다. 시계를 보자 나머지 길이 생각났다. 시계탑에서 골목 3개, 하숙집 문을 열자. 발래가 부엌 의자에서 벌떡 일어났다. 얼굴이 하얗게 질려 있었다.	490ff4ad41e2c08a
+50	1	vale	vale	es	True	1.0	3.89	2.0	plain	7	1	¡Yuna! ¡Por fin! ¡Qué susto!	¡Yuna! ¡Por fin! ¡Qué susto!	b34e31377a2af917
+51	1	narr	narr1	ko	True	1.0	13.12	13.54	plain	7	1	발레는 손짓을 섞어 가며 빠르게 설명했다. 사람들 틈에서 나를 놓쳤고, 전화는 꺼져 있었고, 한참 찾다가 혹시 집에 와 있나 해서 먼저 돌아왔다는 것 같았다.	발레는 손짓을 섞어가며 빠르게 설명했다. 사람들 틈에서 나를 놓쳤고 전화는 꺼져 있었고 한참 찾다가 혹시 집에 와있나 해서 먼저 돌아왔다는 것 같았다.	a591f3532f2533d8
+52	1	yunha	yunha	es	True	1.0	0.79	0.57	carrier	7	1	Perdida.	perdida.	3e00e7f6810e8507
+53	1	narr	narr1	ko	True	1.0	12.57	12.0	plain	7	1	페르디다는 길을 잃었다는 뜻이었다. 남자라면 페르디도였다. 내가 아는 말 중에 오늘 가장 정확한 말이었다. 몬세가 내 등을 토닥이며 웃었다.	페르디다는 길을 잃었다는 뜻이었다. 남자라면 페르디도였다. 내가 아는 말 중에 오늘 가장 정확한 말이었다. 몬세가 내 등을 토닥이며 웃었다.	c310d9a602087814
+54	1	montse	montse	es	True	1.0	3.13	2.71	plain	7	1	Perdida, pero en casa. Muy bien, nena.	Perdida, pero en casa. Muy bien, nena.	e640c90723dd6206
+55	1	narr	narr1	ko	True	0.986	13.66	12.15	plain	11	1	길은 잃었어도 집에는 왔다는 말이었다. 그리고 몬세는 식탁 위의 봉투 하나를 내 쪽으로 밀었다. 하얀 봉투였다. 앞면에 한 줄이 적혀 있었다.	길은 잃었어도 집에는 왔다는 말이었다. 그리고 문세는 식탁 위에 봉투 하나를 내 쪽으로 밀었다. 하얀 봉투였다. 앞면에 한 줄이 적혀 있었다.	330e9379767642e0
+56	1	narr	yunha	es	True	1.0	1.05	1.14	plain	7	1	Para la coreana.	para la coreana.	7125fa0bb286ad36
+57	1	montse	montse	es	True	0.962	2.44	2.64	carrier	7	3	Es del Marc. Hoy, aquí. Por la tarde.	Es del Mark hoy aquí, por la tarde.	e034cf096a430d7e
+58	1	narr	narr1	ko	True	0.996	18.0	20.62	plain	7	1	빠라는 누구에게라는 말이었다. 꼬레아나에게. 이 집에서 꼬레아나는 나 하나뿐이었다. 몬세의 말은 짧았다. 마르크가 오늘 오후에 여기 다녀갔다는 것. 나는 봉투를 열었다. 안에는 쪽지 한 장이 들어 있었다. 짧은 글씨였다. 아주 반듯한 글씨.	아빠라는 누구에게라는 말이었다. 꼬레아나에게. 이 집에서 꼬레아나는 나 하나뿐이었다. 몬세의 말은 짧았다. 마르크가 오늘 오후에 여기 다녀갔다는 것. 나는 봉투를 열었다. 안에는 쪽지 한 장이 들어있었다. 짧은 글씨였다. 아주 반듯한 글씨.	2642d0dff049f468
+59	1	narr	yunha	es	True	1.0	5.23	2.79	plain	7	1	Lunes. diez. Serralleria. Trae la yave.	Lunes. 10. Serrallería. Trae la llave.	cc775864fd726aab
+59	2	narr	narr1	ko	True	1.0	0.63	0.31	plain	23	6	엠.	엠	74bb4d2e813fe6ca
+60	1	narr	narr1	ko	True	1.0	2.9	2.62	plain	7	1	루네스는 월요일이라는 말이었다.	루네스는 월요일이라는 말이었다.	fe1e6391326c2c92
+60	2	narr	narr1	ko	True	1.0	2.01	1.54	plain	7	1	열 시는 스페인어로	10시는 스페인어로	af5653d13d9eb9ae
+60	3	narr	yunha	es	True	1.0	0.53	0.36	plain	7	4	diez.	10.	8afcf567d6f22ebf
+60	4	narr	narr1	ko	True	0.96	22.62	21.38	plain	7	1	야베는 열쇠. 세라예리아는 몬세에게 배운 말이었다. 열쇠 가게. 뜨라에는 앱을 찾아보니 가져오라는 말이었다. 월요일 열 시에, 열쇠를 가지고, 열쇠 가게로 오라는 것. 그리고 마지막 줄. 할머니의 편지 열한 통에 적혀 있던 것과 같은 한 글자. 엠.	야베는 열쇠, 세라에리아는 몬세에게 배운 말이었다. 열쇠 가게, 뜨라에는 앱을 찾아보니 가져오라는 말이었다. 월요일 10시에 열쇠를 가지고 열쇠 가게로 오라는 것. 그리고 마지막 줄, 할머니의 편지 11통에 적혀있던 것과 같은 한 글자, M.	1b8a09cdb766792f
+61	1	narr	narr1	ko	True	0.98	4.31	4.15	plain	7	1	몬세는 쪽지를 보지 않았다. 창밖을 보고 있었다.	문세는 쪽지를 보지 않았다. 창밖을 보고 있었다.	36a30623fbe8ae5d
