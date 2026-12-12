@@ -21,3 +21,13 @@
 
 2026-11-11 폴더 정리 전에는 그라시아가 저장소 맨 위 `spanish/`에 있었다. 옛 경로를 쓰는 스크립트·세션·문서를 위해
 `spanish` → `books/es-la-llave-de-gracia` 바로가기(심볼릭 링크)를 남겨 두었다. 새 작업은 새 경로를 쓴다.
+
+## 한 폴더에서 작업하기 (2026-12-12 정리)
+
+- 모든 책 작업은 이 폴더(`~/Developer/english-reader`), 브랜치 `books` 하나에서 한다. 두 책의 원고·도구·음원이 모두 여기 있어 세션끼리 서로의 자료를 바로 본다.
+- 세션은 일(책·역할)별로 나누되, 새 세션을 열 때 별도 작업 폴더(워크트리)를 만들지 않는다.
+- 세션은 자기 책 폴더만 고친다. 두 책이 함께 쓰는 파일(`books/README.md`, `books/_kit/`, 저장소 맨 위 파일)은 허브 세션만 고친다.
+- 같은 파일을 두 세션이 동시에 고치지 않는다.
+
+옛 작업 폴더 경로도 그대로 열린다. `.claude/worktrees/` 아래 옛 이름 7개(`audiobook-0749d8`, `en-ready-by-friday`, `en-audiobook-60672f`, `en-bgm-3c246b`, `en-review-796501`, `en-video-01b494`, `higgsfield-ch01`)는 이 폴더를 가리키는 링크다. 예: `.claude/worktrees/audiobook-0749d8/books/es-la-llave-de-gracia/...` = `books/es-la-llave-de-gracia/...`. 이 링크를 지우지 않는다. 앱의 작업 폴더 정리 기능도 쓰지 않는다.
+옮기기 전 작업 폴더 사본과 git 등록 정보는 `~/Developer/_books_backup_1212/`에 있다.
