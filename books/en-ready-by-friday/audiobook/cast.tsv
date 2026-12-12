@@ -1,0 +1,16 @@
+# 배역 → Gemini 기본 목소리(샘플용, cast.md ★) → Voicebox 언어. 11-14 Mike: 단계 A 없이 ★로 샘플.
+# 인물 설명(prompt)은 voicebox/scripts.txt의 prompt: 줄.
+narr	Despina	ko
+jisu	Despina	en
+uncle	Algenib	en
+uncle_ko	Algenib	ko
+rosa	Gacrux	en
+valeria	Leda	en
+marcus	Zubenelgenubi	en
+ruth	Vindemiatrix	en
+kevin	Algieba	en
+officer	Charon	en
+woman	Callirrhoe	en
+customer	Pulcherrima	en
+staff	Autonoe	en
+announcement	Alnilam	en

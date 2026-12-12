@@ -1,0 +1,187 @@
+{
+ "narr": {
+  "profile_id": "dbbe1233-8027-4277-966a-c814a9273f1f",
+  "name": "금요일 · 지수 서술",
+  "language": "ko",
+  "samples": [
+   "narr_01.wav",
+   "narr_02.wav",
+   "narr_03.wav",
+   "narr_04.wav",
+   "narr_05.wav"
+  ],
+  "sample_ids": [
+   "1546f5cb-b6eb-41f2-bee0-e1f572c2037d",
+   "f0611573-3ebc-4c78-9c0c-b83c17df3855",
+   "41458c98-1059-4c51-84ae-2dcb6ab60ad0",
+   "4e0a2e9a-ab57-4939-a026-5ff57639702d",
+   "bc469e00-bf6b-45a5-8f25-9c0fdc67d1e2"
+  ]
+ },
+ "jisu": {
+  "profile_id": "d8c874dc-4784-47ad-923f-ee2edafa62fe",
+  "name": "금요일 · 지수",
+  "language": "en",
+  "samples": [
+   "jisu_01.wav",
+   "jisu_02.wav",
+   "jisu_03.wav",
+   "jisu_04.wav",
+   "jisu_05.wav"
+  ],
+  "sample_ids": [
+   "bc272683-52a8-49fa-aac4-02640039c798",
+   "6bb3805e-0546-4cf8-a7ed-e8f052ca011d",
+   "04d85ede-419d-46fc-a2f3-c8d9cba8e187",
+   "7acf81eb-a69a-49da-a7a3-253942bf6d74",
+   "0ffc68d5-88e5-4716-9c1f-c5ec8f60babb"
+  ]
+ },
+ "uncle": {
+  "profile_id": "ecf97fd4-3bba-4ff8-8bef-f741ace896fa",
+  "name": "금요일 · 삼촌",
+  "language": "en",
+  "samples": [
+   "uncle_01.wav",
+   "uncle_02.wav",
+   "uncle_03.wav",
+   "uncle_04.wav",
+   "uncle_05.wav"
+  ],
+  "sample_ids": [
+   "2ffe830a-6e1d-4abb-b5c0-5a6b615c1d32",
+   "64dccd3f-188e-4deb-b1ed-fbb54cf28e44",
+   "564d0d41-77bf-4c2e-952b-45b0782683d0",
+   "7b3d434c-0def-4f26-9951-15b64e031114",
+   "16e6d825-3784-4bdb-9cc8-7f22f33dd9d1"
+  ]
+ },
+ "uncle_ko": {
+  "profile_id": "c711befb-97cd-40ff-9c1f-2f031caee86b",
+  "name": "금요일 · 삼촌(한국어)",
+  "language": "ko",
+  "samples": [
+   "uncle_ko_01.wav",
+   "uncle_ko_02.wav",
+   "uncle_ko_03.wav"
+  ],
+  "sample_ids": [
+   "e8f09cc0-e5e5-41f3-a95e-bf7fec7879a3",
+   "bbb55df9-9167-40d4-a176-eddbf6a62409",
+   "48919ec7-40ed-491c-a203-a536582a41e8"
+  ]
+ },
+ "rosa": {
+  "profile_id": "a3ede98b-9d5c-49e2-b566-7ad7d1f694b0",
+  "name": "금요일 · 로사",
+  "language": "en",
+  "samples": [
+   "rosa_01.wav",
+   "rosa_02.wav",
+   "rosa_03.wav",
+   "rosa_04.wav",
+   "rosa_05.wav"
+  ],
+  "sample_ids": [
+   "fa68fa0a-4480-4bc5-be78-8b767f08c63b",
+   "517bf536-9a53-46e9-aae2-5dd6771d7001",
+   "61b4a62f-1b26-4b22-8e1a-35c05782189b",
+   "d2a772db-f19a-4616-92ef-12ff34754e83",
+   "5a9d4475-e352-483d-ade2-0a44030e8a04"
+  ]
+ },
+ "valeria": {
+  "profile_id": "a2a84d37-0e6a-4091-9f9f-334bf84da195",
+  "name": "금요일 · 발레리아",
+  "language": "en",
+  "samples": [
+   "valeria_01.wav",
+   "valeria_02.wav",
+   "valeria_03.wav",
+   "valeria_04.wav",
+   "valeria_05.wav"
+  ],
+  "sample_ids": [
+   "45de401d-29b1-4e3f-b91c-b06becbf97a7",
+   "cfc2f6a1-93a1-4323-b829-89f9f76644bf",
+   "eab6abcb-8119-41ca-ada0-297fb901b8ef",
+   "fc456dad-ea2a-4996-a20d-c574b2921084",
+   "03404736-eabe-408a-8d05-a3b24abe5995"
+  ]
+ },
+ "marcus": {
+  "profile_id": "bdfc340c-faed-43dc-9bb9-9940654581bd",
+  "name": "금요일 · 마커스",
+  "language": "en",
+  "samples": [
+   "marcus_01.wav",
+   "marcus_02.wav",
+   "marcus_03.wav",
+   "marcus_04.wav"
+  ],
+  "sample_ids": [
+   "c066f731-d74b-4b86-b484-73c824e8d97e",
+   "e51f7f2a-8fd9-4b46-8e1d-fda5e974893b",
+   "dc54e057-8eaf-4e0b-a753-b62c81da51f1",
+   "4c7fab6d-d8c5-4ea6-9b25-1988cdc6acfe"
+  ]
+ },
+ "ruth": {
+  "profile_id": "68319f96-ec48-4e86-b6a2-91838f6bdcba",
+  "name": "금요일 · 루스",
+  "language": "en",
+  "samples": [
+   "ruth_01.wav",
+   "ruth_02.wav",
+   "ruth_03.wav",
+   "ruth_04.wav",
+   "ruth_05.wav"
+  ],
+  "sample_ids": [
+   "7959d55e-48aa-4b79-9aa9-4fd2c44210dd",
+   "0f88fb36-10d5-4aa9-a6a8-2c84cf109f71",
+   "2ef2f7e2-c290-4028-9ce8-07371d7ab05f",
+   "22f5191d-84c2-419f-a5fe-0e2bddbafcc2",
+   "c4b6361a-707e-4ed3-98eb-8e31f4173208"
+  ]
+ },
+ "kevin": {
+  "profile_id": "9560f586-8291-4696-9be2-98ad1a62125b",
+  "name": "금요일 · 케빈",
+  "language": "en",
+  "samples": [
+   "kevin_01.wav",
+   "kevin_02.wav",
+   "kevin_03.wav",
+   "kevin_04.wav"
+  ],
+  "sample_ids": [
+   "4765fa3b-20bf-4361-872d-e837785e430b",
+   "97018010-a883-41b3-a9d5-bd8c1f90cd13",
+   "3f94b154-97d0-435c-b20e-6302f0266ea7",
+   "f24da9e8-a7ba-4f48-b33a-df56d04c870c"
+  ]
+ },
+ "officer": {
+  "profile_id": "46fdbd59-b637-4db5-a797-9cd2c459c959",
+  "name": "금요일 · 입국심사관",
+  "language": "en",
+  "samples": [
+   "officer_01.wav"
+  ],
+  "sample_ids": [
+   "98a49109-7f27-4e16-993f-ba21d0ac4af9"
+  ]
+ },
+ "woman": {
+  "profile_id": "f77bf08b-5e5a-4ad4-ab95-cb3c2cd72e4d",
+  "name": "금요일 · 승강장 여자",
+  "language": "en",
+  "samples": [
+   "woman_01.wav"
+  ],
+  "sample_ids": [
+   "f9b87424-d62a-4602-b6fb-ca8c18b2e255"
+  ]
+ }
+}

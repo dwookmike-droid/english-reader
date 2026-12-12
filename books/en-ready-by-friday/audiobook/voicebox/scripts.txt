@@ -1,0 +1,322 @@
+# Ready by Friday — 배역별 Gemini 샘플 대본 (초안 2026-11-14, Mike 승인 전. 생성하지 않았다)
+# 형식(그라시아 voicebox/scripts.txt와 같고 prompt: 한 줄을 더함):
+#   "=== 이름" 다음 줄부터 한 줄 = 한 번에 말하는 덩어리.
+#   "prompt:" = 인물 설명(나이·출신·말 속도만. 연기 형용사 금지 — 그라시아 11-07/11-09 교훈).
+#   "scene:"  = 장면 설명(읽지 않음). "#"으로 시작하는 줄은 메모.
+# 목표: 한 요청에 한 배역을 길게(주역 3~4분, 단역 1분). 원고 대사 몇 줄 + 원고에 없는 말로
+#   숫자·요일·돈·이름 철자·물음·놀람·사과·명령·조용한 말까지 고루 담는다.
+# 숫자는 소리 규칙대로 글로 쓴다(영어 "twelve fifty", 한국어 "일곱 시").
+# 샘플용 글이라 원고와 똑같지 않아도 된다. 다만 인물 설정(CHARACTERS.md)과 어긋나지 않게 썼다.
+
+=== narr
+prompt: Jisu, a Korean woman in her mid-thirties from Seoul, telling her own story in Korean; natural audiobook pace; English words inside the Korean are read in plain American English
+scene: Jisu describes an ordinary day at her uncle's dry cleaner in Queens. Dry and quick, a little funny; quieter near the end.
+세탁소의 아침은 일곱 시에 시작한다. 셔터를 올리면 쇠 긁히는 소리가 길게 난다. 삼촌은 그 소리를 알람 대신 쓴다고 했다.
+카운터 위에는 영수증 뭉치, 볼펜 세 자루, 그리고 누가 두고 간 사탕 한 봉지가 있다. 나는 사탕부터 치웠다. 삼촌은 그것도 손님 물건이라고 했다.
+손님이 들어온다. Good morning. 나는 웃는다. 여기까지는 연습한 대로다. 문제는 그다음이다.
+손님은 숨도 안 쉬고 말한다. 셔츠 다섯 장, 풀은 약하게, 금요일까지. 나는 그중에 숫자 하나만 건진다. 다섯.
+영어는 늘 그렇다. 문장이 통째로 날아오고, 나는 낱말 한두 개를 줍는다. 줍다 보면 손님은 벌써 문밖에 있다.
+아, 진짜. 나는 한국어로 혼잣말을 삼킨다. 손님은 내가 웃는 줄 알았을 것이다.
+그래도 옷은 거짓말을 하지 않는다. 소매 끝이 반들반들하면 책상에서 일하는 사람이고, 무릎이 튀어나왔으면 아이를 자주 안는 사람이다.
+단추 하나가 다른 색 실로 달려 있다. 누군가 급하게, 아마 밤늦게, 혼자 달았을 것이다. 나는 그런 걸 보면 괜히 그 사람이 궁금해진다.
+점심은 열두 시 반. 뒷방 재봉틀 옆에 앉아 컵라면을 먹는다. 7호선이 지나갈 때마다 국물이 조금씩 흔들린다.
+오후 세 시가 되면 가게가 조용해진다. 그 틈에 나는 휴대폰 메모를 연다. 오늘 들은 말, 못 알아들은 말, 대답하지 못한 말.
+Pick up. 찾아가다. Drop off. 맡기다. 위로 들어 올리면 찾는 거고, 아래로 내려놓으면 맡기는 거다. 이렇게 외우니까 좀 낫다.
+솔직히 말하면 나는 지는 걸 싫어한다. 한국어로는 누구한테도 안 진다. 그런데 영어 앞에서는 매일 진다. 하루에 열두 번쯤.
+저녁 일곱 시, 셔터를 내린다. 오늘 번 돈은 삼백사십이 달러. 삼촌은 그걸 두 번 세고 고개를 한 번 끄덕였다. 칭찬이다. 아마도.
+이층으로 올라가는 계단은 열네 칸이다. 세 번째 칸이 삐걱거린다. 나는 이제 그 칸을 건너뛴다. 여기 온 지 겨우 일주일인데.
+뭐라고요? 다시요? 아니, 그게 아니라요. 오늘 하루 동안 속으로 한 말을 다 꺼내면, 아마 책 한 권은 될 것이다.
+밤에 창문을 열면 차가운 바람과 함께 전철 소리가 들어온다. 처음에는 그 소리 때문에 잠을 못 잤다. 지금은 그 소리가 없으면 오히려 이상하다.
+엄마가 전화로 물었다. 거기 어떠냐고. 나는 괜찮다고 했다. 정말 괜찮은지는, 아직 모르겠다.
+그래도 오늘 처음으로, 손님이 웃으면서 See you Friday, 하고 나갔다. 나는 그 말을 다 알아들었다.
+문이 닫히고 나서야, 나도 작게 따라 했다. See you Friday.
+다음 날 아침, 미청구 옷걸이 앞에서 오래 서 있었다. 찾아가지 않은 옷들이 비닐 속에서 조용히 기다리고 있었다. 일 년, 오 년, 어떤 건 이십 년도 넘게.
+옷마다 영수증 번호가 달려 있다. 사천사백십칠. 그 숫자를 소리 내어 읽어 보았다. 이상하게 그 숫자가 머릿속에 남았다.
+로사 아주머니가 뒷방에서 나를 불렀다. Mija! 나는 대답했다. 네, 아니, Yes! 한국어가 먼저 튀어나오는 건 아직 어쩔 수가 없다.
+다림질은 생각보다 어렵다. 깃부터, 그다음 소매, 그다음 몸판. 순서를 틀리면 처음부터 다시. 로사 아주머니는 세 번까지는 웃어 준다. 네 번째부터는 안 웃는다.
+위층 루스 할머니는 내 문장을 고친다. It's fewer, dear. 나는 고개를 끄덕이고, 속으로 생각한다. 영어 선생님은 어느 나라에나 있구나.
+서울에 있을 때 나는 옷 가게 사장이었다. 손님 얼굴만 봐도 무슨 옷을 찾는지 알았다. 여기서는 손님 얼굴을 보면, 무슨 말을 할지 몰라서 겁부터 난다.
+그래도 이상하다. 겁이 나는데, 재미있다. 매일 조금씩, 들리는 게 늘어난다. 어제는 낱말이 두 개 들렸고, 오늘은 세 개가 들렸다.
+삼촌은 여전히 말이 없다. 하지만 오늘 저녁, 내 앞에 귤 하나를 말없이 놓고 갔다. 나는 그걸 오래 손에 쥐고 있었다.
+
+=== jisu
+prompt: Jisu, the same Korean woman in her mid-thirties, speaking English as a learner; careful, a light Korean accent, short sentences, getting more confident toward the end
+scene: Jisu at the counter of a dry cleaner in Queens, on the phone, and later in harder conversations.
+Hi. Good morning. Drop off or pick up?
+Can I have your ticket, please? Thank you.
+Five shirts. Light starch. Ready by Friday. Is that okay?
+Sorry? Could you say that again, please? A little slower?
+Oh. Tuesday. Not Thursday. Tuesday. Okay, I got it.
+That's twelve fifty. Cash or card?
+Twenty-two dollars and forty cents. Here's your change.
+My name is Jisu. J-I-S-U. No, not Jesus. Jisu. Sue is okay. Yes, Sue.
+I'm from Seoul. I was born here, in Queens, but I grew up in Korea.
+Excuse me. Does this train stop at Woodside?
+Han's Cleaners, how can I help you?
+Could you hold on a second? Rosa! Phone for you!
+Let me check. Number four-four-one-seven. No, sorry. Four-one-four-seven.
+Hmm. I'm not sure. Maybe Wednesday? Let me ask my uncle.
+Is this yours? I found it in the pocket.
+There's a stain on the collar. Coffee, I think. I can take it out, but I can't promise.
+The sleeves are too long. We can take them in, about one inch. Come back on Monday.
+I'm sorry about the sweater. Can I see the label? Look, here. It says, dry clean only.
+I don't think this is our mistake. But I want to help you. Why don't we try to fix it?
+Wait. Wait a minute. This isn't your suit. Your suit is a little longer. Look at the sleeves.
+I had a vintage shop in Seoul for six years. I know old clothes. I know wool, and silk, and buttons.
+Ha! I understood everything. Every word!
+I'm so tired. My feet hurt. But it was a good day, I think.
+Uncle, listen to me. Please. Just listen, for one minute.
+I'm not leaving. I've decided to stay. I want to keep the shop.
+If you can give us five years, we will pay more rent. Not three times more. But more.
+Thank you. Really. Thank you so much.
+Good morning, Ruth. I brought your coat. The button is fixed.
+Is it fewer people or less people? Fewer. Fewer people. Okay. I will remember.
+Rosa, how do you say this in English? This part. The collar? Collar. Thank you.
+Valeria, slow down! I can't understand you. One more time, please.
+We open at seven and we close at seven. Saturday too. Sunday we are closed.
+No, I'm sorry, we can't do it today. The earliest is Thursday afternoon.
+I'll have it ready by Friday. I promise.
+What does expire mean? The lease expires. It means, it ends? Oh. Oh no.
+Excuse me, I'm looking for Grand Central. Which way is Forty-second Street?
+I'm late, I'm late! Sorry! Excuse me, sorry!
+I think he wanted to keep the ring, but he couldn't wear it. So I made a small pocket. Inside the jacket. Here.
+You knew. You knew this coat, and you never told me.
+Happy New Year, Uncle. Thank you for everything.
+This letter is from your grandfather. He wrote it in Korean. Let me read it for you. Slowly.
+He said, this shop is yours, for as long as you want it.
+Annyeonghaseyo. No, Kevin, bow a little lower. Like this. Good!
+
+=== uncle
+prompt: a Korean man in his late sixties who has run a dry cleaner in Queens for thirty years; quick, practical English with a light Korean accent and his own grammar; his Korean is short and blunt
+scene: Andy Han at his counter, his right wrist in a cast, talking to customers, to Rosa, and in Korean to his niece.
+Hello, Han's Cleaners. Yeah. Yeah. Friday. You pick up Friday, okay?
+No ticket, no clothes. Sorry. Rule is rule.
+Blue stripe, no starch, neck eighteen. Mister Kim, right? I know. I remember the shirt.
+Tuesday no. Wednesday no. Friday. Ready by Friday.
+This one. Twelve fifty. Thank you, thank you. Have a nice day.
+Pants too long? No problem. We take up one inch. Tomorrow after three.
+Stain is wine? Ah, red wine, very hard. I try. I don't promise.
+Hey, hey, careful! That machine is very hot. You burn your hand.
+Rosa, where is the green hanger? I tell you yesterday. Green hanger!
+My hand? Is okay. Little broken. Six weeks, doctor say.
+Thirty-six year I work here. Every day. Christmas, I work. New Year, I work.
+Too busy today. Come back tomorrow, okay? Tomorrow morning, seven o'clock.
+Sorry, sorry. My niece. She is new. She learn fast.
+Forty dollar. No, no. Forty. Four, zero.
+Andy. Just Andy. Everybody call me Andy.
+Ticket number? Four-four-one… no. Look again. Ah, okay. One minute.
+You want same day? Before nine, same day. After nine, tomorrow.
+Zipper is broken. Twenty-five dollar, new zipper. Okay? Okay.
+Hello? Hello? I can't hear. Speak loud, please. Han's Cleaners!
+Don't touch that coat. That one, no. Leave it.
+No sale today. Price is price. Every year same price, almost.
+Thank you, Mrs. Lee. Say hello to your husband. Long time no see him.
+Jisu, put this on the rack. Number sixty-two. No, sixty-two. Six, two.
+Snow tomorrow. Big snow. Everybody bring coat, coat, coat. Busy day.
+I'm fine. I'm fine! Don't worry about me. Go. Go home.
+
+=== uncle_ko
+prompt: the same Korean man in his late sixties, now speaking Korean to his niece; short, blunt sentences, an older man's plain Korean, unhurried
+scene: Andy Han talks to his niece in Korean, upstairs and at the counter after closing.
+왔냐. 밥은 먹었고.
+그거 만지지 마라. 손님 옷이다.
+내일 일곱 시. 늦지 마라.
+영어는 듣다 보면 된다. 책 보지 말고 귀로 들어.
+니 엄마는 잘 있냐. 전화 한번 하라 그래라.
+가게 일에 상관 마. 석 달 있다 갈 애가 뭘 안다고.
+됐다. 피곤하다. 올라가서 자라.
+이 가게, 내가 삼십육 년 했다. 하루도 안 쉬고.
+손목은 괜찮다. 의사가 육 주면 된다더라. 신경 쓰지 마라.
+셔츠는 깃부터 봐라. 깃이 누러면 손님이 화낸다. 거기서부터 다시 해.
+로사 말 잘 들어라. 뒷방은 로사가 사장이다. 나도 거기선 말 못 한다.
+저 옷걸이 끝에 있는 건 건드리지 마라. 물어보지도 말고.
+배고프면 냉장고에 김치 있다. 밥은 니가 해 먹어라. 나는 손이 이래서 못 한다.
+토요일은 다섯 시에 닫는다. 일요일은 쉰다. 그것만 알면 된다.
+니는 그 방에서 컸다. 두 살까지. 니 엄마가 문틀에 키를 그었다.
+됐다, 됐어. 고맙다는 말은 안 해도 된다. 내일 늦지나 마라.
+
+=== rosa
+prompt: Rosa, a woman in her late fifties from Cuenca, Ecuador, who has lived in New York for twenty years; working English with a light Ecuadorian Spanish accent, Spanish words pronounced natively; brisk
+scene: Rosa in the back room of the dry cleaner, at the steam press, teaching Jisu, scolding Andy, feeding everyone.
+Mija, come here. Mira. Like this. Steam first, then press.
+No, no, no. Too hot. You burn the silk. Again.
+Collar, then sleeves, then the body. Always the same. One, two, three.
+Ay, Andy. He never listen. Twenty years I tell him, fix the door. Twenty years!
+You eat? No? Here. Empanadas. My daughter make them this morning. Eat, eat.
+This stain is coffee. This one, wine. And this one, ay, Dios mío, I don't want to know.
+Cold water first. Never hot water for blood. Never. Remember.
+Valeria, ¿terminaste la tarea? Homework first, then phone.
+¿Qué pasó? Why you look so sad? Tell me.
+In Cuenca, my mother sew every day. Dresses, curtains, everything. I learn from her.
+Thursday I'm not here. Doctor. Friday I come early, six thirty.
+The hem is crooked. Look. Take it out, do it again. Slowly. Despacio.
+Let me see. Wool, eighty percent. Is okay. We can steam it.
+The machine is broken again. Andy! ¡Andy! The press!
+Good. Very good, mija. You have good hands.
+Gracias, mi amor. Que Dios te bendiga.
+Hold the shoulder here. With this hand. No, the other hand. Sí, así.
+Silk you press from inside. Always inside. Outside, it shine. Ugly.
+This dress, wedding on Saturday. Too big here and here. We take it in. Two hours. Maybe three.
+My granddaughter, she is very smart. Too smart. She correct my English every day.
+You know what Andy say to me first day? He say, you are slow. Slow! Me! Ha!
+Christmas time, the line go out the door. Everybody want everything yesterday.
+Come to my house Thursday. Thanksgiving. Turkey, rice, and my soup. You come, okay? No excuses.
+Ay, mija. Don't cry. Is only a coat. No, I know. Is not only a coat. Come here.
+Be careful with the steam. Look at my hand. Twenty years, many burns.
+Andy is stubborn, but he has a good heart. Don't tell him I say that.
+
+=== valeria
+prompt: Valeria, a ten-year-old girl born in Queens; fast New York kid's English; native Spanish when she switches
+scene: Valeria doing homework in the back room of her grandmother's workplace, correcting Jisu's English and wanting to play detective.
+Hi! I'm Valeria. I'm ten. Well, ten and a half.
+Abuela says I have to do my homework here. It's so boring.
+Wait, what? You don't know what random means? That's so random.
+No way. You had a store? In Korea? That's so cool.
+It's not, I am boring. It's, I am bored. Boring is like, my math homework.
+Okay, so, first you say excuse me, then you ask. Try it. Go.
+Abuela, ¿puedo comer una empanada? ¡Porfa!
+I'm gonna be a detective for Halloween. Or a cat. I don't know yet.
+Look! There's something in the pocket! Can I see? Please, please, please?
+My teacher says I talk too much. I don't talk too much. I talk the right amount.
+Seven times eight is fifty-six. I know that one. Seven times nine, sixty-three!
+She says thank you. She says you're very nice. Well, she said more, but that's the main part.
+Oh my gosh, it's snowing! Abuela, look! ¡Está nevando!
+Bye, Jisu! See you tomorrow! Don't forget!
+What are you going as? You have to be something. Everybody is something.
+Trick or treat! Thank you! Happy Halloween!
+Okay, clue number one. The pants are shorter. Clue number two. There's gum in the pocket. Grape.
+So the guy with the gum has the interview. Case closed.
+Why do you write everything on your phone? Oh. For English. That's actually smart.
+My best friend is Priya. She's from Queens too. Her family is from Bangladesh. We sit together at lunch.
+Abuela, dice que sí. She says yes. You can come for Thanksgiving.
+I'm not scared of Mister Han. Okay, maybe a little. He doesn't smile. Like, ever.
+That's not how you say it. It's gonna, not going to. Well, both are okay. But gonna is faster.
+Wait, you're crying? Are you okay? Do you want a tissue? I have one. It's clean. Mostly.
+
+=== marcus
+prompt: Marcus, a librarian in his mid-thirties born in Jamaica, Queens; fast, relaxed New York English; dry humor, never loud
+scene: Marcus, a regular customer, at the counter and at the library; he slows down when Jisu doesn't follow.
+Hey. You good? What do you need?
+Five shirts, light starch, same as always. Friday's fine. No rush.
+I'm Marcus. I work at the library, up on Greenpoint. Yeah, the one with the big windows.
+Sorry, I talk fast. Let me say that again. Slowly. Library. Card. You need. Proof. Of address.
+A piece of mail works. A bill, a bank letter, anything with your name on it.
+I'm gonna be honest with you. That receipt? Nineteen ninety-nine? That's kind of fascinating.
+We've got microfilm downstairs at Central. Old papers, back to the seventies. You'd be surprised what's in there.
+Nah, it's no trouble. Honestly, this is the most exciting thing that's happened to me all week.
+That was a joke. Mostly.
+You want coffee? There's a place on Skillman. Not fancy. Good, though.
+Gotta go. Story time at four. Twenty kids and one guy with a puppet. That's me. I'm the guy.
+Hey, your English is getting better. No, I mean it.
+Take care. See you Friday.
+So you just fill out this form. Name, address, phone number. Sign here. And here.
+Your card's ready. Welcome to Queens Library. Seriously, don't lose it. It's a whole thing.
+There's a conversation group. Free. It's for intermediate learners, but honestly, you'd be fine.
+Here. Look at this. December nineteen ninety-nine. A short obituary. Three lines. That's it.
+You found the Korean paper? Okay, that's better than anything I've got. Read it to me.
+No, you're right. I'm wrong. It happens. Once a year, usually around this time.
+Whaddaya mean you don't like coffee? Okay. Tea. I can work with tea.
+I'm not gonna push. But if you need help with the landlord thing, call me.
+Funny thing about receipts. People throw them away. Libraries keep everything.
+Happy New Year, Jisu. Glad you stayed.
+
+=== ruth
+prompt: Ruth, a woman in her mid-eighties, a retired high school English teacher who has lived in Queens all her life; precise older New York English; unhurried
+scene: Ruth in her apartment above the shop, giving Jisu an English lesson over tea.
+Come in, dear. Shoes on is fine. Sit, sit.
+It's fewer, dear, not less. Fewer people, less noise. One you can count, one you can't.
+I taught English for thirty-five years. Thirty-five years of tenth graders. I've heard every excuse.
+Sol used to say I corrected the television. He was right. I still do.
+Now. Read it again. Slowly. Every word has a job.
+I am exciting? No, dear. You are excited. The parade is exciting.
+I've lived in this building for sixty years. I've seen everybody come and go.
+When I was a girl, this street had a bakery, a shoe repair, and a man who sold newspapers on the corner.
+My knees aren't what they used to be. Would you be a dear and come with me to the market on Tuesday?
+Seven across. A word for patience. Eight letters. Hmm.
+Don't apologize for your accent. Apologize for being late. You were four minutes late.
+That's a lovely sentence. Simple, clear, true. That's all good writing is.
+Good night, dear. Lock the door downstairs. Twice.
+Present perfect. I have found. I have never seen. Something that started then and isn't finished now.
+You may borrow the dictionary. You may not dog-ear the pages.
+The gray coat. Yes. I remember that coat. A tall man, very polite. He always tipped his hat.
+It was December. Nineteen ninety-nine. Just before Christmas. I remember the ambulance.
+If he had come back for it, everything would have been different. That's the past perfect, dear. And it's also true.
+Light the first candle for me, would you? My hands shake now. There. Thank you.
+Happy Hanukkah, dear. And Merry Christmas. In this building, we do both.
+Your English is not bad. It's young. That's a different thing.
+Write one page every night. Not for me. For you.
+I don't need help. Well. Perhaps a little. Just the stairs.
+
+=== kevin
+prompt: Kevin, a Korean American man in his early forties from New Jersey who works at a Manhattan real estate firm; smooth, polished American English; any Korean words are slow and unsure
+scene: Kevin at the shop and in a Manhattan meeting room, polite and careful, a little uncomfortable.
+Hi, Kevin Cho. Thanks for making the time.
+I hear you. I do. But I have to look at the numbers.
+Let's circle back to this on Monday. I'll send you a follow-up email.
+The lease expires at the end of February. That's not me being difficult. That's the date.
+The market rate on this block is about three times what you're paying now.
+I'm not the bad guy here. My family's company made a decision, and I'm the one who has to carry it out.
+Can I be honest? I don't really know this building. My grandfather bought it in nineteen eighty-seven. I was a kid.
+Annyeong… haseyo? Did I say that right? My mom would be so embarrassed.
+I can't read this. I can read the numbers on it. That's it.
+What would you need to make it work? Walk me through it.
+Five years. Twelve percent in year one, then three percent a year. That's the best I can do.
+Okay. Okay. Let me take this to the partners.
+Thank you for translating. Really. I didn't know he wrote like that.
+Can I drop these off? Three shirts. Medium starch. Whenever's fine.
+Sorry, I don't speak Korean. I understand a little. Like, food words. Kimchi. Bulgogi. That's about it.
+My grandmother used to call me Kyunghoon. Nobody calls me that anymore.
+Let me be clear about where we are. The partners want a decision by the twenty-first.
+I'm going to push back on that a little. A delivery service costs money before it makes money.
+What if we split the difference? Year one at ten percent, and we review after twenty-four months.
+Okay. I think we have a deal. Let me get the paperwork started.
+Saebok… saebok mani badeuseyo. Did I get it? Happy New Year. Thank you for having me.
+I came for the coat. Ticket number four-four-one-seven. I think it's been waiting a while.
+
+=== officer
+prompt: a U.S. passport officer in his fifties at JFK airport; quick, routine New York English
+scene: At the immigration booth, routine questions, one short laugh.
+Hi there. Passport? Born in Queens, huh?
+Where are you coming from? And how long were you away?
+Anything to declare? Food, plants, more than ten thousand dollars in cash?
+Okay. Look at the camera for me. Right there. Perfect.
+That's a long trip. Welcome home.
+Next! Sir, step up to the line, please. Behind the yellow line.
+
+=== woman
+prompt: a woman in her thirties commuting through Jamaica station in Queens; casual, kind, quick
+scene: On a train platform, she takes off one side of her headphones to help a lost traveler.
+Woodside? Yeah, this one stops at Woodside. Maybe eight minutes.
+You good? You look a little lost. It's okay, everybody gets lost at Jamaica.
+See the board up there? That's the track. That's us.
+Oh, you're going to Sunnyside? Nice. My cousin lives there.
+At Woodside the seven is upstairs. Just follow the purple signs.
+Good luck! Welcome to New York!
+
+=== customer
+prompt: a regular customer in her fifties from Queens; friendly, ordinary pace
+scene: Picking up a dress at the dry cleaner, chatting with Andy and meeting his niece.
+Hi, Andy! Oh no, look at your hand! What happened?
+And who's this? Your niece? From Korea? Oh, how nice!
+Nice to meet you! I've been coming here for twenty years, you know.
+This dress is for my daughter's graduation on Saturday. It has to be perfect.
+Twelve fifty? Here's fifteen. Keep the change, sweetheart.
+You take care of that hand, okay? See you next week!
+
+=== staff
+prompt: an airport staff member at JFK directing passengers into lines; brief, brisk
+scene: In the immigration hall, pointing people to the right line.
+Ma'am, U.S. passport? Over there. Citizens to the left.
+Keep moving, please. Have your passports open to the photo page.
+Families can stay together. Next available officer, please.
+Sir, no phones in this area. Thank you.
+Line five is open. Line five. Go ahead.
+
+=== announcement
+prompt: a recorded New York City subway announcement; neutral, clear, even pace
+scene: Recorded announcements on an elevated 7 train in Queens.
+This is a Flushing-bound seven local train. The next stop is Forty-sixth Street, Bliss Street.
+This is Forty-sixth Street, Bliss Street. Stand clear of the closing doors, please.
+The next stop is Fifty-second Street.
+This is a Manhattan-bound seven express train. The next stop is Queensboro Plaza.
+Please be courteous. Let others off the train before you board.
