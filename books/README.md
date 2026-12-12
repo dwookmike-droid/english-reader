@@ -6,6 +6,7 @@
 | 폴더 | 책 | 언어 | 상태 | 주요 문서 |
 |---|---|---|---|---|
 | `es-la-llave-de-gracia/` | 그라시아의 열쇠 (La llave de Gracia) | 스페인어 | 책 PDF·EPUB 완료, 오디오북 1–30장 완성(11-15), 매주 월요일 발행 중 | HANDOFF.md, AUDIOBOOK.md, audiobook/VIDEO.md, audiobook/PLAYBOOK_다음책.md |
+| `en-ready-by-friday/` | 금요일까지 됩니다 (Ready by Friday) | 영어 | 인물·세계 설정 초안 | CHARACTERS.md, PLAN.md |
 
 ## 규칙
 
