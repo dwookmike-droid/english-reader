@@ -85,7 +85,14 @@ def ko_digits(s):
     # 시각은 고유어로: '10:00'이 '십:영', '9시'가 '구시'로 읽혔다(11-13 4–30장 점검)
     s = re.sub(r'(\d{1,2}):(\d{2})', lambda m: hour(int(m.group(1))) + ('' if m.group(2) == '00' else f' {sino(int(m.group(2)))} 분'), s)
     s = re.sub(r'(\d{1,2})\s*시(?!간|대|장|작|절|티|도|민)', lambda m: hour(int(m.group(1))), s)
-    return re.sub(r'\d+', lambda m: sino(int(m.group(0))), s)
+    # 12-02 Mike: 연도는 '천구백 칠십팔년'처럼 백 자리 뒤에서 띄어 읽는다(전 장)
+    def year(m):
+        n = int(m.group(1)); hi, lo = n // 100 * 100, n % 100
+        return sino(hi) + (' ' + sino(lo) if lo else '')
+    s = re.sub(r'(?<!\d)(\d{4})(?=년)', year, s)
+    s = re.sub(r'\d+', lambda m: sino(int(m.group(0))), s)
+    # 12-05 Mike: 기간 뒤의 '동안'은 된소리로 붙여 읽는다(일 분 동안 → 일 분똥안). '하는 동안', '한동안', '오랫동안'은 그대로
+    return re.sub(r'(년|분|시간|달|주|주일|해|이틀|사흘|며칠|참|깐) 동안', r'\1똥안', s)
 
 
 def readings(ch):
@@ -102,6 +109,7 @@ KO_GLUE = [('였', '이었'), ('라고', '이라고'), ('란', '이란'), ('라�
 
 
 HANGUL = False   # --hangul(11-17 Mike): v4 그대로에 조사 붙은 낱말 한글 표기만 켠다
+MERGE = False    # --merge(12-05): 스페인어 낱말 앞 짧은 우리말 꼬리를 따로 떼지 않는다(톤이 3반음씩 떨어지던 토막, 1–10장 측정)
 SCRIPT = False   # --script(11-18 Mike 승인): 서술 조각 글을 voicebox/script/chNN_ko.tsv(음성용 대본, 한글 표기판)에서 읽는다
 V5 = False   # --v5(11-16 3장 시험): 조사 붙은 낱말 한글 표기·윤하 스페인어 한국어 기준 녹음·쉼 줄임·꼬리 검사
 
@@ -165,7 +173,7 @@ def pieces(text):
             # 문장이 끝난 뒤 스페인어 낱말 앞에 남은 짧은 꼬리("고맙습니다. 앱은")는 Qwen이 빼먹는다(11-11).
             # 꼬리를 따로 떼어 짧은 글 방식(carrier)으로 만든다.
             m = re.match(r'(.*[.?!…’”])\s+([^.?!…]{3,15})$', t)   # 2자 이하 꼬리는 떼면 더 어색(11-14)
-            if m and re.search(r'\w', m.group(2)) and not V5:      # CosyVoice는 꼬리를 빼먹지 않는다. 떼면 억양이 끊긴다(11-16)
+            if m and re.search(r'\w', m.group(2)) and not V5 and not MERGE:      # CosyVoice는 꼬리를 빼먹지 않는다. 떼면 억양이 끊긴다(11-16)
                 fixed += [(lang, m.group(1)), (lang, m.group(2))]
                 continue
         if re.search(r'\w', t):
@@ -183,8 +191,26 @@ def script_ko(ch):
 
 def spoken(seg, ch, tight=False):
     if SCRIPT and seg['who'] == 'narr' and seg['kind'] != 'title' and seg.get('_n') in script_ko(ch):
-        # 문단을 한국어 한 토막으로(‖에서만 나눔). 스페인어 토막 없음 → 이음매·목소리 바뀜 없음(11-17 샘플 ②)
-        return [('ko', ko_digits(re.sub(r'\s+', ' ', x).strip())) for x in script_ko(ch)[seg['_n']].split('‖') if x.strip()]
+        # 12-05 "다" 방식: ⟦es:…⟧는 따로 세운 스페인어 토막, 나머지는 한국어 토막(‖에서 나눔). 짧은 꼬리는 떼지 않는다
+        res = []
+        for x in script_ko(ch)[seg['_n']].split('‖'):
+            for m in re.finditer(r'⟦es:([^⟧]*)⟧|([^⟦]+)', re.sub(r'\s+', ' ', x)):
+                t = (m.group(1) if m.group(1) is not None else m.group(2)).strip()
+                if not re.search(r'\w', t):
+                    continue
+                if m.group(1) is not None:
+                    res.append(('es', t))
+                    continue
+                if '¦' in t:                      # ¦ = 쉼은 그대로, 토막만 끊는다(지금 방식과 같게)
+                    res.extend(('ko', ko_digits(q.strip())) for q in t.split('¦')[:-1] if re.search(r'\w', q))
+                    t = t.split('¦')[-1]
+                ps = t.split('⏸')               # ⏸ = 1초 쉼: 토막을 끊고 표시를 앞 토막 끝에 남긴다(아래 지금 방식과 같게)
+                for k, pt in enumerate(ps):
+                    if re.search(r'\w', pt):
+                        res.append(('ko', ko_digits(pt.strip()) + ('⏸' if k < len(ps) - 1 else '')))
+                    elif k < len(ps) - 1 and res and not res[-1][1].endswith('⏸'):   # 토막 첫머리 ⏸ → 앞 토막(스페인어여도) 뒤 쉼
+                        res[-1] = (res[-1][0], res[-1][1] + '⏸')
+        return res
     if seg['kind'] == 'title':
         n, es = re.match(r'(\d+)장\. (.*)$', seg['text']).groups()
         es = re.sub(r'([?!])\.$', r'\1', es)
@@ -199,6 +225,18 @@ def spoken(seg, ch, tight=False):
             x = re.sub(r'(\d{1,2}):(\d{2})', lambda m: es_num(int(m.group(1))) + ('' if m.group(2) == '00' else ' y ' + es_num(int(m.group(2)))), x)
             return re.sub(r'\d+', lambda m: es_num(int(m.group(0))), x)
         out = [(l, es_words(x) if l == 'es' else x) for l, x in out]
+    if any('¦' in x for _, x in out):     # 11-24: ¦ = 쉼은 그대로 두고 토막만 끊는다(말끝이 깎이지 않게, 5장 '돌렸다')
+        out = [(l, pt.strip()) for l, x in out for pt in x.split('¦') if pt.strip()]
+    if any('⏸' in x for _, x in out):     # 11-24 Mike: 낱말 설명과 설명 사이 1초 쉼. 읽기 표의 ⏸에서 토막을 끊고 표시를 앞 토막 끝에 남긴다
+        o2 = []
+        for l, x in out:
+            ps = x.split('⏸')
+            for k, pt in enumerate(ps):
+                if pt.strip():
+                    o2.append((l, pt.strip() + ('⏸' if k < len(ps) - 1 else '')))
+                elif k > 0 and o2 and not o2[-1][1].endswith('⏸'):
+                    o2[-1] = (o2[-1][0], o2[-1][1] + '⏸')
+        out = o2
     if V5 and seg['who'] == 'yunha':       # 한국어 기준 녹음은 'Yunha'를 '융가'로 읽는다. Yunja → '윤하'(11-16 후보 시험)
         out = [(l, x.replace('Yunha', 'Yunja') if l == 'es' else x) for l, x in out]
     return out
@@ -806,6 +844,30 @@ def breathe(pcm, min_gap, add):
     return bytes(out) + a[k:].tobytes()
 
 
+CROWD_SYNC = {(6, 'Cinc! Quatre! Tres! Dos! U!')}   # 11-25 Mike: 카운트다운은 여럿이 한꺼번에 — 숫자마다 토막(¦)을 끊고 앞 묵음을 깎아 거의 같이 시작
+
+
+def crowd_even(ps):
+    """11-25: 군중 한 목소리만 길게 끌거나 웃음이 붙으면가운데 길이의 1.2배(최대 0.8초)에서 자르고 0.08초로 줄인다."""
+    ls = sorted(len(p) for p in ps)
+    cap = min(int(ls[(len(ls) - 1) // 2] * 1.2), int(0.8 * A.RATE) * 2) // 2 * 2   # 아래쪽 가운데값 기준, 숫자 하나는 0.8초를 넘지 않게
+    out = []
+    for p in ps:
+        if len(p) > cap:
+            a = array('h', p[:cap]); n = min(len(a), int(0.08 * A.RATE))
+            for i in range(n):
+                a[len(a) - n + i] = int(a[len(a) - n + i] * (n - i) / n)
+            p = a.tobytes()
+        out.append(p)
+    return out
+
+
+def trim_lead(p, th=500):
+    a = array('h', p)
+    k = next((i for i, x in enumerate(a) if abs(x) > th), 0)
+    return a[max(0, k - int(0.01 * A.RATE)):].tobytes()
+
+
 def mix(pcms, step=0.12):
     """군중: 여러 목소리를 조금씩 어긋나게 겹친다."""
     n = max(len(p) // 2 + int(i * step * A.RATE) for i, p in enumerate(pcms))
@@ -823,18 +885,72 @@ def mix(pcms, step=0.12):
 # 같은 날 Mike: "방정은 폐기" → 택시 기사도 원래 말투 그대로. 틀은 남겨 둔다(비어 있으면 아무것도 안 함).
 VOICE_TONE = {}
 # 대사 한 줄만 감정 덮어쓰기: (장, 엔진에 넣는 글) → (감정 비율 또는 None=감정 없음, 세기). 11-18 Mike 2장 지적
-LINE_TONE = {(2, '¿Adónde?'): (None, 0.0),                                       # "너무 경쾌해"
+LINE_TONE = {(6, 'Montse… ¿Qué es esto?'): (None, 0.0),
+             (9, '¿El… qué?'): (None, 0.0),   # 12-03: 망설이는 말투 후보가 감정 없이에서 나옴                       # 11-25 Mike '윤하 말투 감정이 너무 과함'
+             (2, '¿Adónde?'): (None, 0.0),                                       # "너무 경쾌해"
              (2, '¡No es cashe! Calie. Ca-lie.'): ({'calm': 1.0}, 0.45),          # 너무 세지 않게 고쳐 주기
              (2, '¡Ay, cashe, calle… ¿cuál es la diferencia? ¡Es igualito!'): ({'happy': 0.6, 'calm': 0.4}, 0.45),
              (3, '¿Montse? ¿Sí?'): (None, 0.0),                                  # 윤하 톤이 너무 다름, 감정 과함
              (3, 'No… ¿de quién?'): ({'calm': 1.0}, 0.3),
              (3, 'Montse… ¿Marc?'): (None, 0.0),                                  # 감정 없이가 끝이 가장 올라감(+6.4반음)
              (3, '¿Quién es el último?'): (None, 0.0),
-             (4, '¿Dale?'): (None, 0.0)}                                         # 11-19 감정 과함 → 가벼운 질문
+             (4, '¿Dale?'): (None, 0.0),
+             (4, '¡Muy bonita!'): (None, 0.0),                                    # 11-23 윤하 성격에 맞게
+             (5, 'No sé.'): ({'calm': 1.0}, 0.3),
+             (5, '¿Qué reloj?'): ({'calm': 1.0}, 0.2)}                                         # 11-19 감정 과함 → 가벼운 질문
 # 대사 한 줄 빠르기(atempo, 1보다 작으면 느리게). 11-18 Mike 3장 "너무 빨리 말한다, 또박또박"
 LINE_TEMPO = {(3, '¿Quién es el último?'): 0.85}
 # 대사 한 줄을 후보 시험에서 고른 (mode, seed)로 먼저 만든다(11-19 4장). 키는 엔진에 넣는 글
-LINE_SEED = {(4, '¡Yuna! Hoy, turismo. Vos y yo. ¡Dale!'): ('plain', 23),     # 받아쓰기 "Yuna hoy"(다른 시드는 "Y una")
+LINE_SEED = {(6, '¿Seguro?'): ('plain', 11),
+             (10, '일요일 아침 열한 시, 나는 혼자 산타마리아 델마르 앞에 서 있었다. 누구를 기다리는 건 아니었다. 그냥, 편지 속 그 한 줄의 시간에 그 자리에 서 보고 싶었다.'): ('plain', 67),   # 12-03 Mike 10장 메모 뒤 재검수로 고름
+             (10, '이슬라는 ‘섬’이라는 뜻이고, 레호스는 멀다는 말이었다. 바르셀로나보다 아프리카에 더 가까운, 먼 섬이라고 했다.'): ('plain', 23),   # 12-03 Mike 10장 메모 뒤 재검수로 고름
+             (10, '그런데 왜 바르셀로나였을까. 마르크가 물은 것은 그것이었다. 섬에 살던 할머니가 왜 이 도시까지 왔는지. 나는 모른다고 고개를 저었다. 바다 위로는 어느새 석양이 빨갛게 물들어 가고 있었다. 그리고 해는 점점 산 너머로 지고 있었다. 해가 지는 쪽, 산 너머 아주 먼 바다에 할머니가 살던 섬이 있었다. 발레가 젖은 머리로 뛰어와 마르크의 장바구니를 기웃거렸다.'): ('plain', 23),   # 12-03 Mike 10장 메모 뒤 재검수로 고름
+             (10, '일요일. 열한 시, 산타마리아 델마르. 종쏘리.'): ('carrier', 7),   # 12-03 Mike 10장 메모 뒤 재검수로 고름
+             (10, '바르셀로네타 해변. 덥다. 물은 내 생각보다 더 차갑다.'): ('carrier', 11),   # 12-03 Mike 10장 메모 뒤 재검수로 고름
+             (9, '서 있는 시계, 그러니까 사람 키만 한 괘종시계였다. 받을 사람 자리에는 이름 첫 글자만 적혀 있었다. 에스에게. 그리고 맨 끝에는 큰 글씨로 이렇게 적혀 있었다.'): ('plain', 67),   # 12-03: 기본 시드는 첫 '서'가 빠짐
+             (9, '일요일, 열한 시, 산타마리아 델마르에서. 온세는 할머니의 편지를 세며 배운 열하나였다.'): ('plain', 67),   # 12-03: 기본 시드는 '델마레에서'로 들림
+             (9, '¿El… el qué?'): ('plain', 11),   # 12-03 Mike: 진짜 몰라서 망설이는 말투(톤·글 12가지×시드 3 시험)
+             (8, '이라는 말이 귀에 밟혔다. 앱이 알려 주었다.'): ('carrier', 7),   # 12-03: 가운데 쉼이 긴 기본 시드 대신
+             (8, '그날 밤 발레의 아사도는 조금 탔다. 몬세는 먹으면서 웃었고, 맛있다고 세 번 말했다. 나는 그날 일을 스페인어로 일기에 적었다. 가방은 잃었지만, 쓸 말은 많은 하루였다.'): ('carrier', 11),   # 12-03 Mike: '조금 탔다' 올라갔다 내려오게(음높이 재서 고름)
+             (7, 'relojero'): ('plain', 23),   # 12-03 Mike: 낱말 앞머리에 '아' 소리가 붙던 것(4:33) → 깨끗하게 시작하는 시드
+             (7, 'Calle del Relojero.'): ('plain', 11),   # 12-02 Mike: 끝에 '앙' 같은 소리 → 짧게 끝나는 시드
+             (7, '뿌치 시계방. 시계공의 거리. 칠번지. 뿌치는 마르크의 성이었고, 몬세의 성이기도 했다. 칠번지는 할머니의 봉투에 적힌 바로 그 번지였다. 마르크가 아주 작은 목소리로 말했다.'): ('plain', 67),   # 12-02 Mike: 거리·칠번지 내려 읽기(음높이 재서 고름)
+             (7, '나 혼자가 아니라, 우리가. 여자는 이번에는 두꺼운 책 한 권을 가져왔다. 천구백칠십팔년판 상점 주소록이었다. 마르크가 책장을 넘겼다. 손가락이 한 줄에서 멈췄다.'): ('plain', 23),   # 11-30 전체 검수: 두 받아쓰기 모두 원고와 맞는 시드
+             (8, '귀에 걸린 말은'): ('plain', 11),   # 11-30 전체 검수: 두 받아쓰기 모두 원고와 맞는 시드
+             (8, '¡En la Boqueria! Dale, vamos juntas.'): ('plain', 41),   # 11-30 전체 검수: 두 받아쓰기 모두 원고와 맞는 시드
+             (8, '보케리아 시장에서, 그리고'): ('plain', 23),   # 11-30 전체 검수: 두 받아쓰기 모두 원고와 맞는 시드
+             (8, '피곤했다. 그래도 괜찮았다. 골목 끝에 낯익은 하늘색 베스파가 서 있었다. 마르크가 헬멧을 들고 기다리고 있었다. 발레가 하숙집에 전화를 했고, 몬세가 마르크를 보낸 것이었다.'): ('plain', 23),   # 11-30 전체 검수: 두 받아쓰기 모두 원고와 맞는 시드
+             (8, 'Mañana te voy a traer un móvil. Uno viejo, de mi taller.'): ('plain', 11),   # 11-30 전체 검수: 두 받아쓰기 모두 원고와 맞는 시드
+             (9, '상자 안에는 장부 한 권. ‘괘종시계. 이니셜 에스에게. 팔지 않음.'): ('plain', 37),   # 11-30 전체 검수: 두 받아쓰기 모두 원고와 맞는 시드
+             (10, '나는 수건 위에 누워 하늘을 보았다. 구름이 하나도 없었다. 얼마 만인지 몰랐다. 아무 일도 하지 않고 누워 있는 것이. 한 시간 뒤, 등이 뜨거웠다. 이상하게 뜨거웠다. 일어나 앉으려는데 소피아가 내 등을 보고 소리를 질렀다.'): ('plain', 11),   # 11-30 전체 검수: 두 받아쓰기 모두 원고와 맞는 시드
+             (10, '¿No tenés protector? ¡Ay, Yuna!'): ('plain', 41),   # 11-30 전체 검수: 두 받아쓰기 모두 원고와 맞는 시드
+             (10, 'Es. — Las Palmas de Gran Canaria. Calle de… (puerto).'): ('plain', 11),   # 11-30 전체 검수: 두 받아쓰기 모두 원고와 맞는 시드
+             (10, '대성당 계단에서 마르티가 살아 계시냐고 물을 때 쓴 말이었다. 어디에 산다고 할 때도 같은 말을 썼다. 할머니는 바르셀로나에 오기 전에 섬에 살았다. 그 말을 하고 싶었다. 과거형을 몰라서, 내 문장 속의 할머니는 아직 섬에 살고 있었다.'): ('plain', 11),   # 11-30 전체 검수: 두 받아쓰기 모두 원고와 맞는 시드
+             (10, '그런데 왜 바르셀로나였을까. 마르크가 물은 것은 그것이었다. 섬에 살던 할머니가 왜 이 도시까지 왔는지. 나는 모른다고 고개를 저었다. 바다 위로는 해 대신 주황빛만 번지고 있었다. 해는 등 뒤의 산으로 지고 있었다. 해가 지는 쪽, 산 너머 아주 먼 바다에 할머니가 살던 섬이 있었다. 발레가 젖은 머리로 뛰어와 마르크의 장바구니를 기웃거렸다.'): ('plain', 37),   # 11-30 전체 검수: 두 받아쓰기 모두 원고와 맞는 시드
+             (10, '사랑 이야기 책이냐는 물음에 마르크는 시계 장부라고 했고, 발레는 그럼 덜 재밌다고 했다. 마르크가 아주 조금 웃었다. 나도 웃었다. 그러다 등이 아파서 다시 얼굴을 찡그렸다. 그날 밤 나는 화끈거리는 등을 참으며 일기를 적었다. 해변에서 배운 ‘더’와 ‘덜’을 잔뜩 써 보았다.'): ('plain', 23),   # 11-30 전체 검수: 두 받아쓰기 모두 원고와 맞는 시드
+             (10, 'El pan con tomate es mejor aquí. (yo).'): ('plain', 41),   # 11-30 전체 검수: 두 받아쓰기 모두 원고와 맞는 시드
+             (6, 'Montse. ¿Once?'): ('plain', 11),   # 11-26 일기 줄: 7시드 중 'Monse, once' 유일
+             (8, 'Esta noche voy a hacer un asado para Montse. ¡Un asado argentino!'): ('carrier', 41),   # 11-27 기본 7시드 모두 뒤 꼬리
+             (8, 'Ojo, Yuna. En la Rambla hay muchos carteristas. ¿Vos tenés el bolso adelante?'): ('plain', 131),   # 11-27 carrier 53은 속 끊김 1.5초
+             (8, 'he, hemos.'): ('plain', 67),   # 11-27 기본은 길이 2.4배
+             (9, '¿El… qué?'): ('plain', 67),   # 11-27 기본은 '¿Veis que?'
+             (9, 'Santa María del Mar… ¿Está cerca?'): ('plain', 79),   # 11-27 기본은 길이 2배, 꼬리 1.9초
+             (10, '¡Yuna! ¿Dónde estás? Vamos a la playa. Mis amigos y yo. ¡Dale, vení!'): ('carrier', 11),   # 11-27 20후보 모두 끝 급정지 판정, 길이 가장 가까운 것
+             (10, 'Ah. Menos interesante.'): ('plain', 41),   # 11-27 기본은 꼬리 2.1초
+             (6, '루이도는 소음이라는 뜻이었다.'): ('plain', 11),   # 11-26 Mike: plain 7은 '괄호이도'로 들림
+             (6, 'verde.'): ('plain', 11), (6, 'a mí también.'): ('plain', 11),   # 11-25 Mike '끝나고 잡음'
+             (6, '¡Qué lindo! ¡Re lindo!'): ('plain', 11),                    # 11-25 꼬리 2.6초                                 # 11-25 Mike '세구로 다음 인 발음이 끼어듦'
+             (5, '뿌에르따는 문이라는 말이었다. 문 열쇠가 아니라면 무엇일까. 마르크가 벽에 걸린 낡은 시계 하나를 내려 뒷면의 작은 구멍을 보여 주었다. 그리고 그 구멍에, 진열창의 열쇠를 꽂고, 천천히 돌렸다.'): ('carrier', 23),   # 11-24 Mike '돌렸다 다가 안 들림': 7시드 중 끝 음절이 가장 길게 잦아듦
+             (4, '¡Yuna!… Hoy, turismo. Vos y yo. ¡Dale!'): ('plain', 7),    # 11-23 메모: 유나와 오이가 붙음 → 띄움("Yuna, oye")
+             (4, '¡Muy bonita!'): ('plain', 7),                                # 11-23 메모: 윤하 톤(감정 없이)
+             (4, 'Todo recto… y luego… ¿a la iskierda?'): ('plain', 7),        # 11-23 메모: izquierda 발음
+             (4, 'Para la coreana.'): ('plain', 7),                            # 11-23 메모: 봉투 장면 잡음
+             (4, '길은 잃었어도 집에는 왔다는 말이었다. 그리고 몬세는 식탁 위의 봉투 하나를 내 쪽으로 밀었다. 하얀 봉투였다. 앞면에 한 줄이 적혀 있었다.'): ('plain', 11),
+             (5, 'Hola. … Sí. Las diez.'): ('plain', 7),                       # 11-23 메모: 올라.^ 시
+             (5, 'No sé.'): ('plain', 7),
+             (5, '¿Qué reloj?'): ('plain', 37),                                # 11-23 메모: 자연스러운 의문문(끝 +3.9반음)                                      # 11-23 메모: 질질 끌지 않게(calm)
+             (5, 'Es de mi abuelo.'): ('plain', 7),                            # 11-23 메모: 아구엘로로 들림
+             (4, '¡Yuna! Hoy, turismo. Vos y yo. ¡Dale!'): ('plain', 23),     # 받아쓰기 "Yuna hoy"(다른 시드는 "Y una")
              (4, '¿Dale?'): ('plain', 11),                                      # 감정 없음, 끝 +5.4반음
              (4, '¿Turismo? Muy bien. Pero, Vale… despacio con Yuna.'): ('plain', 7),   # despacio 또렷(v7은 "después yo")
              (4, 'La Casa Bayó. De Gaudí. ¿Te gusta?'): ('plain', 7),          # Batlló → '바요'
@@ -842,6 +958,48 @@ LINE_SEED = {(4, '¡Yuna! Hoy, turismo. Vos y yo. ¡Dale!'): ('plain', 23),     
 # 대사 한 줄을 생성하지 않고 정해진 녹음으로(11-19 Mike 4장 안내방송: 실제 TMB L3 녹음, 유튜브 D_3XyJ5fuU0에서 배경음 분리)
 LINE_FIXED = {(4, 'Pròxima estació: Diagonal.'): VB / 'fixed' / 'ch04_megafonia_diagonal.wav'}
 _CH = 0
+
+
+OVR_FILE = VB / 'overrides.json'
+
+
+def overrides(ch):
+    """통합 편집기에서 고른 토막별 덮어쓰기(11-20). (조각 글, 토막 번호) → dict(orig, text, emotion, alpha, tempo, mode, seed).
+    emotion: 'note'(대본 지시 그대로) / None(감정 없음) / {'calm': 1.0} 같은 비율."""
+    if not OVR_FILE.exists():
+        return {}
+    out = {}
+    for o in json.loads(OVR_FILE.read_text()):
+        if int(o['ch']) == ch and o.get('active', True):
+            out[(o['seg_text'], int(o['piece']))] = o
+    return out
+
+
+def apply_override(ch, o):
+    """덮어쓰기 하나를 LINE_SEED·LINE_TONE·LINE_TEMPO에 넣는다(키는 바뀐 엔진 글)."""
+    t = o['text']
+    if o.get('seed') is not None:
+        LINE_SEED[(ch, t)] = (o.get('mode') or 'plain', int(o['seed']))
+    if o.get('emotion', 'note') != 'note':
+        LINE_TONE[(ch, t)] = (o['emotion'], float(o.get('alpha') or 0.0))
+    if o.get('tempo') and float(o['tempo']) != 1.0:
+        LINE_TEMPO[(ch, t)] = float(o['tempo'])
+
+
+def release_workers():
+    """엔진 작업자를 끄고 gen.lock을 놓는다(편집기 서버가 다른 생성 작업을 막지 않게, 11-20)."""
+    global _lock
+    for eng, p in list(_procs.items()):
+        if p.poll() is None:
+            p.terminate()
+            try:
+                p.wait(30)
+            except subprocess.TimeoutExpired:
+                p.kill()
+        _procs.pop(eng, None)
+    if _lock is not None:
+        _lock.close()
+        _lock = None
 
 
 def inserts(ch):
@@ -953,6 +1111,7 @@ def build(ch, only=None, plan=False, pace=False, narr='narr', tag='', eng_narr='
         segs.insert(k + 1, dict(kind='narr', who='narr', text=text, pause='para', lang='ko'))
     for k, s in enumerate(segs, 1):
         s['_n'] = k                            # 조각 번호(1부터) — 음성용 대본 찾기
+    ovr = overrides(ch)
     if only:
         segs = segs[:only]
     if sel:
@@ -974,8 +1133,18 @@ def build(ch, only=None, plan=False, pace=False, narr='narr', tag='', eng_narr='
     pcm, tl, qa, scene, t0 = bytearray(), [], [], 1, time.time()
     last_ko_f0 = None
     for i, s in enumerate(segs, 1):
-        parts = []
+        parts, spans = [], []
+        prev_long = False
         for j, (lang, text) in enumerate(spoken(s, ch, tight=cosy)):
+            long_after = text.endswith('⏸')       # 이 토막 뒤 쉼을 1초로(⏸)
+            text = text.rstrip('⏸')
+            o = ovr.get((s['text'], j + 1))
+            if o:
+                if o['orig'] != text:              # 원고·읽기가 바뀌어 토막 글이 달라졌으면 덮어쓰지 않는다
+                    print(f'  ! 덮어쓰기 건너뜀(토막 글이 바뀜): {i}-{j + 1} {o["orig"][:30]} ≠ {text[:30]}', file=sys.stderr)
+                else:
+                    text = o['text']
+                    apply_override(ch, o)
             got = []
             for v in voices_of(s):
                 if v == 'narr' and lang == 'es':
@@ -1008,7 +1177,7 @@ def build(ch, only=None, plan=False, pace=False, narr='narr', tag='', eng_narr='
                     last_ko_f0 = f0_of(p) or last_ko_f0
                 got.append(p)
                 qa.append(dict(seg=i, piece=j + 1, who=s['who'], **m))
-            p = fade(A.level(got[0] if len(got) == 1 else mix(got)))
+            p = fade(A.level(got[0] if len(got) == 1 else mix(crowd_even([trim_lead(g) for g in got]), step=0.02) if (ch, s['text']) in CROWD_SYNC else mix(got)))
             if os.environ.get('ROOM'):              # 인물별 같은 녹음실 맞추기 시험(11-14, room_fx.py)
                 import room_fx
                 p = fade(room_fx.room(p, voices_of(s)[0] if voices_of(s)[0] != 'narr' else narr))
@@ -1020,17 +1189,22 @@ def build(ch, only=None, plan=False, pace=False, narr='narr', tag='', eng_narr='
                 gap = join['stop'] if re.search(r'[.?!…:]$', parts_text[-1]) else join['mid']
                 if stuck:
                     gap = GLUE['before']
+                if prev_long:
+                    gap = 1.0
                 parts.append(b'\0\0' * int(A.RATE * gap))
             else:
-                parts_text, parts_lang = [], []
+                parts_text, parts_lang, spans = [], [], []
+            spans.append((sum(len(x) for x in parts) / 2 / A.RATE, (sum(len(x) for x in parts) + len(p)) / 2 / A.RATE, text, lang))
             parts.append(p)
             parts_text.append(text)
             parts_lang.append(lang)
+            prev_long = long_after
         a = b''.join(parts)
         start = len(pcm) / 2 / A.RATE
         pcm += a
         tl.append(dict(start=round(start, 2), end=round(len(pcm) / 2 / A.RATE, 2), scene=scene, kind=s['kind'],
-                       who=s['who'], text=s['text'], **({'gloss': s['gloss']} if s.get('gloss') else {})))
+                       who=s['who'], text=s['text'], **({'gloss': s['gloss']} if s.get('gloss') else {}),
+                       parts=[[round(x0, 2), round(x1, 2), tx, lg] for x0, x1, tx, lg in spans]))   # 12-06 Mike "싱크 고쳐": 토막 시각(조각 시작 기준)
         if s['pause'] == 'scene' and s['kind'] != 'title':
             scene += 1
         nxt = segs[i] if i < len(segs) else None
@@ -1048,6 +1222,8 @@ def build(ch, only=None, plan=False, pace=False, narr='narr', tag='', eng_narr='
     if tempo != 1.0:                       # 시간표도 같은 비율로 늘린다
         for t in tl:
             t['start'], t['end'] = round(t['start'] / tempo, 2), round(t['end'] / tempo, 2)
+            for q in t.get('parts', []):
+                q[0], q[1] = round(q[0] / tempo, 2), round(q[1] / tempo, 2)
     (OUTV / f'{name}.timeline.json').write_text(json.dumps(tl, ensure_ascii=False, indent=1))
     cols = ['seg', 'piece', 'who', 'voice', 'lang', 'pass', 'score', 'sec', 'expect', 'mode', 'seed', 'tries', 'text', 'heard', 'key']
     (OUTV / f'{name}.qa.tsv').write_text('\t'.join(cols) + '\n' + ''.join(
@@ -1076,6 +1252,7 @@ def main():
     ap.add_argument('--engine-dlg', default='voicebox', choices=['voicebox', 'cosy', 'index'], help='대사 엔진')
     ap.add_argument('--glue', action='store_true', help='스페인어 낱말+조사는 붙이고 조사 뒤를 띄운다(11-14)')
     ap.add_argument('--v5', action='store_true', help='11-16 시험: 낱말+조사 한글 표기, 윤하 스페인어 한국어 기준 녹음, 쉼 0.6초, 꼬리 검사')
+    ap.add_argument('--merge', action='store_true', help='12-05: 짧은 우리말 꼬리를 따로 떼지 않는다')
     ap.add_argument('--hangul', action='store_true', help='11-17: 조사 붙은 스페인어 낱말만 한글 표기(hangul_es.tsv)로 한국어 토막에 넣는다')
     ap.add_argument('--pauses', action='store_true', help='11-18: 서술 토막 안 쉼표·마침표 쉼 늘리기')
     ap.add_argument('--script', action='store_true', help='11-18: 서술 조각 글을 voicebox/script/chNN_ko.tsv에서(없는 장은 지금 방식)')
@@ -1086,6 +1263,8 @@ def main():
     PAUSES = a.pauses
     SCRIPT = a.script
     HANGUL = a.hangul
+    global MERGE
+    MERGE = a.merge
     for c in a.chs:
         build(c, a.only, a.plan, a.pace, a.narr, a.tag, a.engine_narr, a.engine_dlg, a.segs, a.glue)
 

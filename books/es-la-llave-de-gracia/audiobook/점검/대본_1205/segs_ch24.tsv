@@ -1,0 +1,69 @@
+#n	kind	who	원고	읽기표적용
+1	title	narr	24장. La última carta.	=
+2	narr	narr	금요일 밤, 몬세가 말했다.	=
+3	say	montse	Mañana subimos a Montserrat. Tú y yo. Y trae la última carta.	=
+4	narr	narr	나는 아무것도 묻지 않았다. la última carta. 마지막 편지라는 뜻이었다. 내일 둘이서 몬세라트에 올라가자고 했다. 마지막 편지를 가져오라고. 석 달 가까이 기다려 온 순간이었다. Había esperado ese momento casi tres meses.	나는 아무것도 묻지 않았다. la última carta. 마지막 편지라는 뜻이었다.⏸ 내일 둘이서 몬세라트에 올라가자고 했다. 마지막 편지를 가져오라고. 석 달 가까이 기다려 온 순간이었다. Había esperado ese momento casi tres meses.
+5	narr	narr	우리는 아주 일찍 에스파냐 광장에서 출발했다. 카탈루냐 철도의 R5 노선이었다. 기차에서 커피와 샌드위치 냄새가 났다. 몬세는 등산화를 신고 작은 배낭을 메고 있었다. 더 젊어 보였다. Parecía más joven.	우리는 아주 일찍 에스파냐 광장에서 출발했다. 카탈루냐 철도의 알오 노선이었다. 기차에서 커피와 샌드위치 냄새가 났다. 몬세는 등산화를 신고 작은 배낭을 메고 있었다. 더 젊어 보였다. Parecía más joven.
+6	narr	narr	한 시간쯤 지나자 풍경이 바뀌었다. 건물이 사라지고 들판과 작은 마을들, 그리고 강이 나타났다. Aparecieron campos, pueblos pequeños y un río. un río. 강이라는 뜻이었다. 그리고 갑자기 우리 앞에 산이 나타났다. 보통 산이 아니었다. 회색과 분홍빛이 도는 거대한 바위 벽이었다. 손가락, 탑, 머리 같은 이상한 모양이 수백 개였다. 거인이 손으로 깎아 놓은 것 같았다.	한 시간쯤 지나자 풍경이 바뀌었다. 건물이 사라지고 들판과 작은 마을들, 그리고 강이 나타났다. Aparecieron campos, pueblos pequeños y un río. un río. 강이라는 뜻이었다.⏸ 그리고 갑자기 우리 앞에 산이 나타났다. 보통 산이 아니었다. 회색과 분홍빛이 도는 거대한 바위 벽이었다. 손가락, 탑, 머리 같은 이상한 모양이 수백 개였다. 거인이 손으로 깎아 놓은 것 같았다.
+7	say	montse	Montserrat. «Monte serrado». Una montaña cortada como con una sierra. Mi madre me puso su nombre. Aquí la llaman «la montaña sagrada».	=
+8	narr	narr	Montse. Montserrat. 몬세의 이름이 이 산에서 왔다. monte serrado. 톱으로 썬 산이라는 뜻이었다. la montaña sagrada. 성스러운 산이라는 말이었다. 여기 사람들은 그렇게 부른다고 했다.	Montse. Montserrat. 몬세의 이름이 이 산에서 왔다. monte serrado. 톱으로 썬 산이라는 뜻이었다.⏸ la montaña sagrada. 성스러운 산이라는 말이었다.⏸ 여기 사람들은 그렇게 부른다고 했다.
+9	narr	narr	모니스트롤에서 기차를 갈아탔다. 톱니바퀴 기차였다. 작은 기차가 바위 사이로 아주 천천히 산을 올랐다. 아래에서 강이 점점 작아졌다. El río se hacía cada vez más pequeño. 손이 차가웠다. 주머니에는 하얀 종이봉투가 있었다. 꼭대기에는 바위에 붙은 거대한 수도원이 있었다. 사람이 많았다. 버스, 기념품 가게. 몬세는 멈추지 않았다. 우리는 어둡고 금빛인 대성당의 옆문으로 들어가, 말없이 줄 선 사람들 틈에 끼어 좁은 계단을 올랐다. Hicimos cola en una escalera estrecha. 계단 끝, 유리 뒤에 작은 검은 성모상이 아기를 무릎에 앉히고 있었다. 성모의 손에 들린 구슬만 유리 밖으로 나와 있어서, 사람들이 지나가며 그 구슬을 만졌다.	=
+10	say	montse	La Moreneta. Mi madre la visitaba cada año. Yo, casi nunca. Hoy, sí.	=
+11	narr	narr	이 검은 성모를 모레네타라고 불렀다. 몬세의 어머니는 해마다 찾아왔고, 몬세는 거의 오지 않았다고 했다. 오늘은 왔다. 몬세가 손으로 구슬을 만졌다. 잠깐 눈을 감았다. 나는 기도할 줄 몰랐다. 나도 구슬을 만졌다. 차갑고 매끄러웠다. 수백만 개의 손에 닳아 있었다.	=
+12	narr	narr	그다음 우리는 산트 조안 푸니쿨라를 타고 더 높이, 전망이 트인 곳까지 올라갔다. 사람이 거의 없었다. 바람과 바위, 그리고 허공을 마주한 나무 벤치 하나뿐이었다. 멀리, 아주 멀리 파란 줄이 보였다. 바다였다. 바르셀로나는 저 산들 너머, 티비다보 아래에 있었다. 몬세가 앉았다. 나도 옆에 앉았다. 하얀 봉투를 건넸다. 몬세는 시체스에서 내가 진자를 받던 것처럼 두 손으로 봉투를 받았다.	=
+13	say	montse	Esta carta la escribí yo.	=
+14	narr	narr	la escribí yo. 내가 썼다는 말이었다. 이 편지는 자기가 썼다고 했다. 열한 번째 편지를 쓴 사람은 마르티가 아니라 몬세였다. 이미 알고 있었던 것 같다. 지하실에서부터, 그 ‘아직은 안 돼, 얘야’부터. 그래도 귀로 듣는 건 달랐다.	la escribí yo. 내가 썼다는 말이었다.⏸ 이 편지는 자기가 썼다고 했다. 열한 번째 편지를 쓴 사람은 마르티가 아니라 몬세였다. 이미 알고 있었던 것 같다. 지하실에서부터, 그 ‘아직은 안 돼, 얘야’부터. 그래도 귀로 듣는 건 달랐다.
+15	say	yunha	Ya lo sabía. Pero ¿por qué una M? ¿Y el sobre? El sobre tiene la letra de Martí.	Ya lo sabía. Pero ¿por qué una Em? ¿Y el sobre? El sobre tiene la letra de Martí.
+16	narr	narr	알고 있었다고 나는 말했다. 그런데 왜 이니셜 M이냐고 물었다. 그리고 봉투는 마르티의 글씨가 아니냐고.	=
+17	say	montse	M de Montse. Él me lo pidió. «Escríbele tú y firma con una M. Así sabrá que viene de esta casa». Y eso hice.	Em de Montse. Él me lo pidió. «Escríbele tú y firma con una Em. Así sabrá que viene de esta casa». Y eso hice.
+18	narr	narr	몬세의 M이었다. 마르티가 부탁했다고 했다. 네가 쓰고 M이라고 서명하라고, 그래야 이 집에서 온 편지인 줄 알 거라고.	=
+19	say	montse	El sobre lo escribió él, la última semana, con la mano temblando. Ya no podía escribir una carta. Un sobre, sí.	=
+20	narr	narr	con la mano temblando. 떨리는 손으로라는 뜻이었다. 봉투만은 마르티가 직접 썼다. 마지막 주에, 떨리는 손으로. 편지 한 통은 더 쓸 수 없어도 봉투 한 장은 쓸 수 있었다고. La firma. 서명이라는 뜻이었다. 마르티도 몬세도 이름이 M으로 시작했다. 몬세가 봉투를 열고 편지를 꺼냈다. 한 장뿐이었다. 마르티와 다른, 둥근 글씨였다. 몬세가 나에게 편지를 건넸다.	con la mano temblando. 떨리는 손으로라는 뜻이었다.⏸ 봉투만은 마르티가 직접 썼다. 마지막 주에, 떨리는 손으로. 편지 한 통은 더 쓸 수 없어도 봉투 한 장은 쓸 수 있었다고. La firma. 서명이라는 뜻이었다.⏸ 마르티도 몬세도 이름이 M으로 시작했다. 몬세가 봉투를 열고 편지를 꺼냈다. 한 장뿐이었다. 마르티와 다른, 둥근 글씨였다. 몬세가 나에게 편지를 건넸다.
+21	say	montse	Quiero que la leas tú. En voz alta. Ya puedes.	=
+22	narr	narr	en voz alta. 소리 내어라는 뜻이었다. 내가 읽었으면 한다고 했다. 소리 내어. 이제는 할 수 있지 않느냐고. 그랬다. 석 달 가까이 전에 나는 gracias도 제대로 말하지 못했다. 이제는 편지를 읽을 수 있었다. 모르는 동사 꼴이 두엇 있었지만 뜻은 따라갈 수 있었다. 나는 산 앞에서, 천천히, 소리 내어 읽었다. La leí despacio, en voz alta, delante de la montaña.	en voz alta. 소리 내어라는 뜻이었다.⏸ 내가 읽었으면 한다고 했다. 소리 내어. 이제는 할 수 있지 않느냐고. 그랬다. 석 달 가까이 전에 나는 gracias도 제대로 말하지 못했다. 이제는 편지를 읽을 수 있었다. 모르는 동사 꼴이 두엇 있었지만 뜻은 따라갈 수 있었다. 나는 산 앞에서, 천천히, 소리 내어 읽었다. La leí despacio, en voz alta, delante de la montaña.
+23	letter	montse	Barcelona, 5 de marzo de 2009. Querida Sun-rye: Soy Montse. No sé si te acuerdas de mí. Yo me acuerdo de ti cada día. De tu canción en mi patio, de la niña y mis gatos, de tu risa en el Molino.	Barcelona, 5 de marzo de 2009. Querida Sulé: Soy Montse. No sé si te acuerdas de mí. Yo me acuerdo de ti cada día. De tu canción en mi patio, de la niña y mis gatos, de tu risa en el Molino.
+24	narr	narr	te acuerdas. 기억하느냐는 말이었다. 마르티의 편지에서도 몇 번이나 본 말이었다. 몬세라고 했다. 나를 기억하느냐고. 자기는 날마다 할머니를 기억한다고. 마당에서 부르던 노래, 아이와 고양이들, 엘 몰리노에서의 웃음.	te acuerdas. 기억하느냐는 말이었다.⏸ 마르티의 편지에서도 몇 번이나 본 말이었다.⏸ 몬세라고 했다. 나를 기억하느냐고. 자기는 날마다 할머니를 기억한다고. 마당에서 부르던 노래, 아이와 고양이들, 엘 몰리노에서의 웃음.
+25	letter	montse	Te escribo para darte una noticia triste. Martí murió hace dos días, el 3 de marzo. Se fue tranquilo, en su cama, conmigo a su lado. Treinta y un años exactos desde el día que tu barco llegó al puerto. Él lo sabía. Me lo dijo por la mañana: «Hoy hace treinta y un años».	=
+26	narr	narr	슬픈 소식이었다. murió. 세상을 떠났다는 뜻이었다. 묘지에서 마르크에게 들은 말이었다. 마르티는 이틀 전, 삼월 삼일에 세상을 떠났다. 자기 침대에서, 조용히, 몬세 곁에서. 할머니의 배가 항구에 들어온 날로부터 꼭 서른한 해 되는 날이었다. 마르티도 알고 있었다. 그날 아침 몬세에게 말했다고 했다. 오늘로 서른한 해야.	슬픈 소식이었다. murió. 세상을 떠났다는 뜻이었다.⏸ 묘지에서 마르크에게 들은 말이었다.⏸ 마르티는 이틀 전, 삼월 삼일에 세상을 떠났다. 자기 침대에서, 조용히, 몬세 곁에서. 할머니의 배가 항구에 들어온 날로부터 꼭 서른한 해 되는 날이었다. 마르티도 알고 있었다. 그날 아침 몬세에게 말했다고 했다. 오늘로 서른한 해야.
+27	letter	montse	Antes de morir me pidió dos cosas. La primera: escribirte. La segunda: decirte que el reloj está en el sótano de la casa de su hijo, tapado con una sábana blanca, y que el péndulo lo tiene Joan, en Sitges. Si un día vienes tú, o alguien de tu familia, con la llave, todo estará esperando.	Antes de morir me pidió dos cosas. La primera: escribirte. La segunda: decirte que el reloj está en el sótano de la casa de su hijo, tapado con una sábana blanca, y que el péndulo lo tiene Joan, en Sitges. Si un día vienes tú, o alguien de tu familia, con la yave, todo estará esperando.
+28	narr	narr	마르티는 두 가지를 부탁했다. 하나, 할머니에게 편지를 쓸 것. 둘, 시계는 아들 집 지하실에 하얀 천을 덮어 두었고 진자는 시체스의 조안이 가지고 있다고 알릴 것. 언젠가 할머니나 할머니의 가족이 열쇠를 들고 오면, 모든 게 기다리고 있을 거라고. Todo estará esperando.	=
+29	letter	montse	Martí guardaba tu tarjeta de Navidad de 1985, la única que mandaste. Por eso tengo tu dirección. La tuvo encima de su banco de trabajo más de veinte años. No tienes que contestar. Él nunca esperó una respuesta. Solo esperaba que estuvieras bien. Un abrazo muy fuerte, amiga. M.	Martí guardaba tu tarjeta de Navidad de 1985, la única que mandaste. Por eso tengo tu dirección. La tuvo encima de su banco de trabajo más de veinte años. No tienes que contestar. Él nunca esperó una respuesta. Solo esperaba que estuvieras bien. Un abrazo muy fuerte, amiga. Em.
+30	narr	narr	1985년의 크리스마스카드. 할머니가 보낸 단 한 장. 마르티는 그걸 스무 해 넘게 작업대 위에 두었다. 그래서 몬세가 할머니의 주소를 알았다. tu dirección. 너의 주소라는 뜻이었다. 답장은 하지 않아도 된다고 했다. 마르티는 한 번도 답장을 기다리지 않았다고. 할머니가 잘 지내기만을 바랐다고.	1985년의 크리스마스카드. 할머니가 보낸 단 한 장. 마르티는 그걸 스무 해 넘게 작업대 위에 두었다. 그래서 몬세가 할머니의 주소를 알았다. tu dirección. 너의 주소라는 뜻이었다.⏸ 답장은 하지 않아도 된다고 했다. 마르티는 한 번도 답장을 기다리지 않았다고. 할머니가 잘 지내기만을 바랐다고.
+31	narr	narr	다 읽고 나서 나는 말을 할 수 없었다. 서명을 다시 보았다. 마르티의 M과는 다른, 둥근 M이었다. 바람이 내 손에 든 종이를 흔들었다. 몬세는 산 너머 바르셀로나 쪽을 보고 있었다.	=
+32	say	montse	La escribí en la cocina, de noche. Tardé tres días. Y cuando llegaste tú, con su caja y mis palabras dentro, no supe qué hacer.	=
+33	narr	narr	밤에 부엌에서, 사흘 걸려 쓴 편지라고 했다. 그런데 내가 그 편지가 든 상자를 들고 나타났을 때는 어찌해야 할지 몰랐다고.	=
+34	say	montse	Quería que conocieras primero a mi hermano. Sus diez cartas. Después, la mía. Espero que me perdones, nena. No sabía que ella la había guardado con las otras.	=
+35	narr	narr	espero que me perdones. 용서해 주기를 바란다는 말이었다. 묘지에서 마르크가 쓰던, 바라는 일을 말하는 그 모양이었다. 오빠의 열 통을 먼저 알게 하고 싶었다고 했다. 그리고 자기 편지가 그 상자에 함께 들어 있을 줄은 몰랐다고. 첫날 밤 열한 통이라는 말에 숨이 멎었다고. 한꺼번에 많은 것이 이해되었다. 종이가 왜 더 하얬는지. 봉투를 보았다. 소인에 2009라고 찍혀 있었다. 석 달 가까이 손에 들고 있었는데 한 번도 보지 않았다. 내가 편지가 열한 통이라고 했을 때 몬세의 얼굴이 왜 하얘졌는지. 지하실에서 왜 ‘아직은 안 돼, 얘야’라고 했는지. 그리고 2009년에 할머니가 왜 부엌에서 노래를 더 자주 불렀는지. 나는 스무 살이었고, 알아채지 못했다.	espero que me perdones. 용서해 주기를 바란다는 말이었다.⏸ 묘지에서 마르크가 쓰던, 바라는 일을 말하는 그 모양이었다.⏸ 오빠의 열 통을 먼저 알게 하고 싶었다고 했다. 그리고 자기 편지가 그 상자에 함께 들어 있을 줄은 몰랐다고. 첫날 밤 열한 통이라는 말에 숨이 멎었다고. 한꺼번에 많은 것이 이해되었다. 종이가 왜 더 하얬는지. 봉투를 보았다. 소인에 2009라고 찍혀 있었다. 석 달 가까이 손에 들고 있었는데 한 번도 보지 않았다. 내가 편지가 열한 통이라고 했을 때 몬세의 얼굴이 왜 하얘졌는지. 지하실에서 왜 ‘아직은 안 돼, 얘야’라고 했는지. 그리고 2009년에 할머니가 왜 부엌에서 노래를 더 자주 불렀는지. 나는 스무 살이었고, 알아채지 못했다.
+36	say	montse	Las cartas de ella, las pocas que llegaron, Martí las guardó siempre. Se fueron con él.	=
+37	narr	narr	할머니가 보낸 몇 통은 마르티가 평생 간직했고, 그와 함께 묻혔다고 했다.	=
+38	say	montse	Ella contestó. Una vez. Una postal. Tres palabras: «Gracias, Montse. Kwaenchanayo». La última, en coreano, escrita con nuestras letras. La tengo en mi mesita de noche.	=
+39	narr	narr	할머니는 몬세의 편지에 답장을 했다. 딱 한 번, 엽서 한 장으로. 고마워요, 몬세. 괜찮아요. 세 마디였다. 마지막 말은 한국어를 소리 나는 대로 이 나라 글자로 적은 것이었다. 그 엽서는 지금도 몬세의 침대 옆 탁자에 있다고 했다. 나는 웃으면서 울었다. 몬세가 꽃수가 놓인 낡은 천 손수건을 건네주었다.	=
+40	say	yunha	Montse. Ahora tienes que decírmelo. Lo de Las Palmas. Lo de 1974.	=
+41	narr	narr	이제는 말해 달라고 했다. 라스팔마스의 일을. 1974년의 일을. 몬세가 나에게로 몸을 돌렸다. 두려움 없이 내 눈을 보았다.	=
+42	say	montse	Te juro por la Moreneta, nena, por mi madre y por mi hermano, que Martí no conoció a tu abuela en Las Palmas.	=
+43	narr	narr	te juro. 맹세한다는 말이었다. 옥상에서 발레가 엿들은 걸 사과하며 쓴 말이었다. 맹세한다고 했다. 모레네타에 걸고, 어머니와 오빠에게 걸고. 마르티는 라스팔마스에서 할머니를 만나지 않았다고.	te juro. 맹세한다는 말이었다.⏸ 옥상에서 발레가 엿들은 걸 사과하며 쓴 말이었다.⏸ 맹세한다고 했다. 모레네타에 걸고, 어머니와 오빠에게 걸고. 마르티는 라스팔마스에서 할머니를 만나지 않았다고.
+44	say	montse	La conoció en mi patio, el día que llegó con la niña dormida y la maleta azul. Yo estaba allí. Lo vi. Lo vi en su cara: fue el primer día.	=
+45	narr	narr	두 사람은 몬세의 마당에서 처음 만났다. 할머니가 잠든 아이와 파란 가방과 함께 온 날. 몬세는 거기 있었고, 오빠의 얼굴에서 보았다고 했다. 그날이 첫날이었다고.	=
+46	say	yunha	Pero…	=
+47	say	montse	Pero tú necesitas papeles, no juramentos de una vieja. Lo entiendo. Yo también los necesitaría.	=
+48	narr	narr	papeles. 서류라는 뜻이었다. juramentos. 맹세들이라는 말이었다. 나에게 필요한 건 늙은이의 맹세가 아니라 서류일 거라고 했다. 이해한다고.	papeles. 서류라는 뜻이었다.⏸ juramentos. 맹세들이라는 말이었다.⏸ 나에게 필요한 건 늙은이의 맹세가 아니라 서류일 거라고 했다. 이해한다고.
+49	say	montse	Hay más cosas, nena. Pero esas no te las voy a decir yo. Te las dirán los papeles. Y dirán lo mismo que yo.	=
+50	narr	narr	이야기는 더 있다고 했다. 하지만 그건 자기가 아니라 서류가 말해 줄 거라고. 그리고 서류도 자기와 같은 말을 할 거라고.	=
+51	narr	narr	몬세가 내 손을 잡았다. 우리는 말없이 바르셀로나로 돌아왔다. 그런데 다른 침묵이었다. 아주 높은 곳까지 올라갔다 온, 지친 두 사람의 편안한 침묵. Un silencio cómodo. cómodo. 편안하다는 뜻이었다. 기차에서 낡은 휴대폰이 떨렸다. 발레의 문자였다.	=
+52	narr	narr	«Che, ¡llegó un sobre de Corea para vos! Lo trajo un mensajero. Lo dejé en tu cama. ¿Lo abro? (Mentira, no lo abro. Pero apurate.)» 야, 한국에서 너한테 봉투 왔어! 택배 기사가 가져왔어. 네 침대에 뒀어. 열어 볼까? (거짓말, 안 열어. 그래도 빨리 와.) 한국에서 온 봉투. 엄마가 보낸 출생증명서일 것이다. 그날 밤 나는 몬세라트에서 있었던 일을 스페인어로 일기에 적었다.	=
+53	letter	narr	Sábado, 24 de octubre.	=
+54	narr	narr	10월 24일, 토요일.	=
+55	letter	narr	Montserrat: la montaña cortada. Desde el tren se ve un río. Desde arriba se ve la costa. La Moreneta. He tocado su bola.	=
+56	narr	narr	몬세라트, 톱으로 자른 산. 기차에서 강이 보인다. 위에서는 해안이 보인다. 모레네타. 나는 그 구슬을 만졌다.	=
+57	letter	narr	Ya he podido leer una carta en voz alta. La última carta la escribió Montse. La firma: M de Montse. Marzo de 2009.	Ya he podido leer una carta en voz alta. La última carta la escribió Montse. La firma: Em de Montse. Marzo de 2009.
+58	narr	narr	나는 이제 편지 한 통을 소리 내어 읽을 수 있었다. 마지막 편지는 몬세가 썼다. 서명의 M은 몬세의 M이다. 2009년 3월.	=
+59	letter	narr	Martí murió el 3 de marzo. Treinta y un años después del barco.	=
+60	narr	narr	마르티는 3월 3일에 세상을 떠났다. 배가 들어오고 서른한 해 뒤였다.	=
+61	letter	montse	Martí guardaba la tarjeta de Navidad de mi abuela. Por eso Montse tenía su dirección.	=
+62	narr	narr	마르티는 할머니의 크리스마스카드를 간직하고 있었다. 그래서 몬세가 할머니의 주소를 알고 있었다.	=
+63	letter	narr	Mi abuela contestó una vez: «Gracias, Montse. Kwaenchanayo».	Mi abuela contestó una vez: «Gracias, Montse. ⟦ko:괜찮아요⟧.
+64	narr	narr	할머니는 한 번 답장을 했다. ‘고마워요, 몬세. 괜찮아요.’	=
+65	letter	narr	Montse lo ha jurado: «Martí la conoció en mi patio». Pero quiere que lo sepa por los papeles.	=
+66	narr	narr	몬세는 맹세했다. ‘마르티는 우리 마당에서 할머니를 만났어.’ 하지만 몬세는 내가 서류로 알기를 바란다.	=
+67	letter	narr	Ha llegado un sobre de Corea.	=
+68	narr	narr	한국에서 봉투가 왔다.	=

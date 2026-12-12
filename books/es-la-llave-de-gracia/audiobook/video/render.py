@@ -305,10 +305,55 @@ def speech_words(audio, ch):
     return words
 
 
-def split_by_speech(t0, t1, chunks, words):
+def covers(ws, t0, t1, text):
+    """받아쓰기 낱말이 조각을 제대로 덮는지: 첫 낱말이 앞쪽 1.5초 안, 글자 수가 원고의 75% 이상, 낱말 사이 4초 넘는 구멍 없음.
+    (11-23 Mike "2장 대사랑 자막 싱크 안 맞음": 장 전체 받아쓰기가 13–30초를 통째로 빠뜨려 쪽 넘김이 8초 늦었다)"""
+    if not ws:
+        return False
+    n = sum(len(re.sub(r'\W', '', w['w'])) for w in ws)
+    gaps = [b['s'] - a['e'] for a, b in zip(ws, ws[1:])]
+    return ws[0]['s'] - t0 <= 1.5 and n >= 0.75 * len(re.sub(r'\W', '', text)) and max(gaps, default=0) <= 4.0
+
+
+SLICE_AUDIO = None   # Chapter가 정한다: 구멍 난 조각만 따로 받아쓸 소리 파일
+
+
+def slice_words(t0, t1):
+    """소리의 [t0, t1]만 잘라 따로 받아쓴다(짧은 조각은 장 전체 받아쓰기보다 빠뜨리는 일이 적다). 캐시 out/words/slices.json."""
+    if SLICE_AUDIO is None:
+        return []
+    cache = HERE / 'out' / 'words' / 'slices.json'
+    d = json.loads(cache.read_text()) if cache.exists() else {}
+    st = SLICE_AUDIO.stat()
+    key = f'{SLICE_AUDIO.name}:{st.st_size}:{int(st.st_mtime)}:{t0:.2f}:{t1:.2f}'
+    if key not in d:
+        import tempfile, warnings
+        warnings.filterwarnings('ignore')
+        sys.path.insert(0, str(AB))
+        import voicebox_book as VB
+        wav = Path(tempfile.mkdtemp()) / 's.wav'
+        subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', f'{t0:.3f}', '-to', f'{t1:.3f}', '-i', str(SLICE_AUDIO),
+                        '-ac', '1', '-ar', '16000', str(wav)], check=True)
+        r = VB.whisper_model().transcribe(str(wav), language='ko', fp16=False, word_timestamps=True,
+                                          condition_on_previous_text=False)
+        d[key] = [dict(w=x['word'], s=round(t0 + x['start'], 2), e=round(t0 + x['end'], 2))
+                  for g in r['segments'] for x in g.get('words', [])]
+        cache.parent.mkdir(parents=True, exist_ok=True)
+        cache.write_text(json.dumps(d, ensure_ascii=False))
+    return d[key]
+
+
+def split_by_speech(t0, t1, chunks, words, text=''):
     """조각 [t0, t1] 안의 받아쓰기 낱말로 쪽 경계 시각을 정한다. 쪽 글자 비율만큼 낱말 글자가 지나간 자리의 다음 낱말 시작.
-    낱말이 모자라면 None(글자 수 비율로 돌아간다)."""
+    장 전체 받아쓰기가 조각을 덮지 못하면 그 조각만 다시 받아쓰고, 그래도 안 되면 None(글자 수 비율로 돌아간다)."""
     ws = [w for w in words if t0 - 0.1 <= w['s'] < t1]
+    if text and not covers(ws, t0, t1, text):
+        ws2 = slice_words(t0, t1)
+        if covers(ws2, t0, t1, text):
+            ws = ws2
+        else:
+            print(f'  ! 받아쓰기로 쪽을 못 나눔 {fmt(t0)}–{fmt(t1)} → 글자 수 비율: {text[:24]}')
+            return None
     if len(ws) < 2 * len(chunks):
         return None
     lens = [max(1, len(re.sub(r'\W', '', w['w']))) for w in ws]
@@ -316,14 +361,81 @@ def split_by_speech(t0, t1, chunks, words):
     acc = 0
     for x in lens:
         acc += x; cum.append(acc / tot)
+    # 11-23: 쪽 첫 글자를 받아쓰기 글자열에서 직접 찾는다(스페인어 낱말은 받아쓰기에서 한글로 적혀 글자 수 비율이 밀린다)
+    import difflib
+    nz = lambda s: re.sub(r'[^0-9a-z가-힣áéíóúñüàèòç]', '', s.lower())
+    hc, hw = [], []
+    for wi, w in enumerate(ws):
+        for x in nz(w['w']):
+            hc.append(x); hw.append(wi)
+    pc, first = [], []
+    for c in chunks:
+        first.append(len(pc)); pc.extend(nz(' '.join(c) if isinstance(c, (list, tuple)) else c))
+    m = {}
+    for a, b, n in difflib.SequenceMatcher(None, pc, hc, autojunk=False).get_matching_blocks():
+        if n >= 2:                                     # 한 글자짜리 우연 일치는 버린다
+            for q in range(n):
+                m[a + q] = hw[b + q]
     total = sum(weight(c) for c in chunks)
     bounds, f, j = [t0], 0.0, 0
-    for c in chunks[:-1]:
+    for ci, c in enumerate(chunks[:-1]):
         f += weight(c) / total
         while j < len(ws) - 1 and cum[j] < f - 1e-6:
             j += 1
         nxt = ws[min(j + 1, len(ws) - 1)]['s']
+        k0 = first[ci + 1]
+        hit = next((m[q] for q in range(k0, min(k0 + 12, len(pc))) if q in m), None)
+        if hit is not None:
+            nxt = ws[hit]['s']
+        else:
+            # 다음 쪽 첫머리가 스페인어라 못 찾으면, 앞쪽 끝 글자를 찾아 그 낱말 다음 낱말에서 넘긴다
+            tail = next((m[q] for q in range(k0 - 1, max(-1, k0 - 13), -1) if q in m), None)
+            if tail is not None and tail + 1 < len(ws):
+                # 스페인어 대목은 받아쓰기에서 통째로 빠지기도 한다 → 다음 낱말까지 멀면 앞 낱말 끝 바로 뒤에서 넘긴다
+                nxt = min(ws[tail + 1]['s'], ws[tail].get('e', ws[tail]['s']) + 0.5)
         bounds.append(max(bounds[-1] + 0.3, min(nxt, t1 - 0.3)))
+    bounds.append(t1)
+    return bounds
+
+
+def split_by_parts(it, chunks, wb=None):
+    """12-06 Mike "싱크 고쳐": 생성 때 적어 둔 토막 시각(it['parts'], 조각 시작 기준)으로 쪽 경계를 정한다.
+    쪽 첫 글자가 토막 첫머리(3글자 안)면 그 토막 시작 시각을 그대로 쓴다(스페인어로 시작하는 쪽이 받아쓰기로는 자주 어긋났다).
+    토막 가운데면 받아쓰기 경계(wb)가 토막 글자 비율 추정과 2초 안으로 맞을 때 받아쓰기를, 아니면 추정을 쓴다."""
+    import difflib
+    parts = it.get('parts') or []
+    if not parts:
+        return wb
+    nz = lambda s: re.sub(r'[^0-9a-z가-힣áéíóúñüàèòç]', '', s.lower())
+    hc, ht, hp, hd = [], [], [], []  # 글자, 추정 시각, (토막 안 위치), 토막 길이(초)
+    for x0, x1, tx, *_ in parts:
+        cs = nz(tx)
+        for k, c in enumerate(cs):
+            hc.append(c); ht.append(it['start'] + x0 + (x1 - x0) * k / max(1, len(cs))); hp.append(k); hd.append(x1 - x0)
+    pc, first = [], []
+    for c in chunks:
+        first.append(len(pc)); pc.extend(nz(' '.join(c) if isinstance(c, (list, tuple)) else c))
+    m = {}
+    for a_, b_, n in difflib.SequenceMatcher(None, pc, hc, autojunk=False).get_matching_blocks():
+        if n >= 2:
+            for q in range(n):
+                m[a_ + q] = b_ + q
+    t0, t1 = it['start'], it['end']
+    bounds = [t0]
+    for ci in range(1, len(chunks)):
+        k0 = first[ci]
+        q = next((qq for qq in range(k0, min(k0 + 12, len(pc))) if qq in m), None)
+        w = wb[ci] if wb else None
+        if q is None:
+            b = w if w is not None else t0 + (t1 - t0) * k0 / max(1, len(pc))
+        else:
+            h = m[q] - (q - k0)          # 쪽 첫 글자 자리(앞 몇 글자가 안 맞았으면 그만큼 당긴다)
+            h = max(0, min(h, len(hc) - 1))
+            if hp[h] <= 2:
+                b = ht[h - hp[h]]        # 토막 첫머리 → 토막 시작 시각
+            else:
+                b = w if (w is not None and abs(w - ht[h]) <= max(2.0, 0.12 * hd[h])) else ht[h]   # 12-10: 긴 토막(한 토막 60초)은 글자 비율 추정이 3초까지 틀린다 → 받아쓰기를 더 넓게 믿는다
+        bounds.append(max(bounds[-1] + 0.3, min(b, t1 - 0.3)))
     bounds.append(t1)
     return bounds
 
@@ -348,7 +460,9 @@ def make_pages(items, words=None):
         total = sum(weight(c) for c in chunks)
         t = it['start']
         span = it['end'] - it['start']
-        bounds = split_by_speech(it['start'], it['end'], chunks, words) if (words and len(chunks) > 1) else None
+        bounds = split_by_speech(it['start'], it['end'], chunks, words, text) if (words and len(chunks) > 1) else None
+        if it.get('parts') and len(chunks) > 1:
+            bounds = split_by_parts(it, chunks, bounds)
         for ci, c in enumerate(chunks):
             d = (bounds[ci + 1] - bounds[ci]) if bounds else span * weight(c) / total
             pages.append(Page(start=t, end=t + d, kind=k, who=it.get('who'), lines=c,
@@ -388,6 +502,63 @@ def placeholder(ch, scene, label):
     text(d, (W // 2, 590), '임시 그림', sd(34, 'regular'), (235, 230, 220), 'mm')
     im.save(path)
     return path
+
+
+def _grams(t):
+    t = re.sub(r'[^가-힣]', '', t)
+    return {t[i:i + 2] for i in range(len(t) - 1)}
+
+
+def diary_images(ch, items):
+    """일기 구간(그림 없는 장면의 letter 조각과 그 풀이)에 본문 장면 그림을 정해 it['img']에 적는다.
+    고르는 법: 일기 풀이(한국어)와 본문 장면 글의 두 글자 겹침(여러 장면에 흔한 말은 가볍게). 겹침이 약하면 앞 그림을 잇는다.
+    손으로 정하려면 video/diary_scenes.tsv(장, 일기 줄 순서, 장면 번호)."""
+    for it in items:
+        it['img'] = it['scene']
+    k = len(items)                                 # 일기 = 장 끝의 (letter + 바로 뒤 풀이) 줄들
+    while k > 0 and (items[k - 1]['kind'] == 'letter' or (k > 1 and items[k - 2]['kind'] == 'letter')):
+        k -= 1
+    has = lambda sc: (IMG / f'ch{ch:02d}_s{sc:02d}.png').exists()
+    body = sorted({it['scene'] for it in items[:k] if has(it['scene'])})
+    if not body:
+        return
+    for it in items[:k]:                           # 일기 도입 문장처럼 그림 없는 장면은 마지막 본문 그림
+        if not has(it['scene']):
+            it['img'] = body[-1]
+    todo = items[k:]
+    if sum(it['kind'] == 'letter' for it in todo) < 3:
+        return
+    items = items[:k] + [dict(scene=-1, kind='letter', text='')]   # 아래 본문 글은 일기 앞까지만
+    text = {s: _grams(' '.join(it['text'] for it in items if it['scene'] == s and it['kind'] != 'letter')) for s in body}
+    df = {}
+    for g in set().union(*text.values()):
+        df[g] = sum(g in text[s] for s in body)
+    fixed = {}
+    f = HERE / 'diary_scenes.tsv'
+    if f.exists():
+        for l in f.read_text().splitlines():
+            c = l.split('\t')
+            if len(c) >= 3 and c[0].strip().isdigit() and int(c[0]) == ch:
+                fixed[int(c[1])] = int(c[2])
+    groups = []                                    # 일기 한 줄 = letter 조각 + 뒤따르는 풀이
+    for it in todo:
+        if it['kind'] == 'letter':
+            groups.append([it])
+        else:
+            groups[-1].append(it)
+    cur, n = body[-1], 0
+    for g in groups:
+        if any(it['kind'] == 'letter' for it in g):
+            n += 1
+            ko = _grams(' '.join(it['text'] for it in g if it['kind'] != 'letter'))
+            score = {s: sum(1.0 / df[x] ** 2 for x in ko if x in text[s]) for s in body}
+            best = max(body, key=lambda s: score[s])
+            if n in fixed:
+                cur = fixed[n]
+            elif score[best] >= 1.0 and score[best] > 1.3 * max([score[s] for s in body if s != best] or [0]):
+                cur = best
+        for it in g:
+            it['img'] = cur
 
 
 def scene_image(ch, scene, labels):
@@ -565,6 +736,15 @@ def sub_text():
     return out
 
 
+def script_sub(ch):
+    """12-10 Mike "대본 글로 바꿔": 서술 자막을 음성용 대본 글로. 조각 번호(1부터) → 화면 글.
+    video/sub_script/chNN.tsv를 읽는다(tools/make_sub_script.py가 voicebox/script에서 만든다: 원어 철자·숫자·맞춤법을 화면용으로 되돌림)."""
+    f = HERE / 'sub_script' / f'ch{ch:02d}.tsv'
+    if not f.exists():
+        raise SystemExit(f'{ch}장: {f} 없음 — tools/make_sub_script.py {ch} 먼저')
+    return {int(a): b for a, b in (l.split('\t', 1) for l in f.read_text().splitlines() if l.strip())}
+
+
 class Chapter:
     def __init__(self, ch):
         self.ch = ch
@@ -582,24 +762,39 @@ class Chapter:
                 if it.get('gloss'):                     # 뜻풀이 자막도(11-19 4장 카사 바요 → 바트요)
                     it['gloss'] = it['gloss'].replace(a_, b_)
         self.duration = audio_duration(self.audio)
+        global SLICE_AUDIO
+        SLICE_AUDIO = self.audio
         words = speech_words(self.audio, ch) if os.environ.get('SUB_SYNC', '1') == '1' else None
+        book = {}
+        if os.environ.get('SUB_SCRIPT') == '1':        # 12-10: 서술 자막 = 음성용 대본 글(쪽 나눌 때만 바꾸고 되돌린다 → 일기 그림 고르기는 원고 그대로)
+            sc = script_sub(ch)
+            for k, it in enumerate(self.items, 1):
+                if k in sc and it.get('who') == 'narr' and it['kind'] != 'title':
+                    book[k] = it['text']
+                    it['text'] = sc[k]
         self.pages = make_pages(self.items, words)
+        for k, t in book.items():
+            self.items[k - 1]['text'] = t
         self.page_starts = [p.start for p in self.pages]
         labels = load_scenes()
         # 장면 시작 시각
-        first = {}
+        # 12-02 Mike: 일기 장면은 그 장에서 쓴 그림을 다시 보여 준다. 그림 구간(run) = 같은 그림이 이어지는 조각들
+        diary_images(ch, self.items)
+        runs = []                                      # [시작 시각, 그림 장면 번호]
         for it in self.items:
-            first.setdefault(it['scene'], it['start'])
-        self.scenes = sorted(first)
-        self.scene_start = {s: (0.0 if i == 0 else first[s]) for i, s in enumerate(self.scenes)}
-        self.scene_end = {s: (self.scene_start[self.scenes[i + 1]] if i + 1 < len(self.scenes) else self.duration)
-                          for i, s in enumerate(self.scenes)}
+            if not runs or runs[-1][1] != it['img']:
+                runs.append([it['start'], it['img']])
+        self.scenes = list(range(len(runs)))
+        self.run_img = [r[1] for r in runs]
+        self.reused = {i for i, r in enumerate(runs) if r[1] in self.run_img[:i]}
+        self.scene_start = {i: (0.0 if i == 0 else runs[i][0]) for i in self.scenes}
+        self.scene_end = {i: (self.scene_start[i + 1] if i + 1 < len(runs) else self.duration) for i in self.scenes}
         self.images, self.placeholders = {}, []
-        for s in self.scenes:
-            p, ph = scene_image(ch, s, labels)
-            self.images[s] = p
-            if ph:
-                self.placeholders.append(s)
+        for i in self.scenes:
+            p, ph = scene_image(ch, self.run_img[i], labels)
+            self.images[i] = p
+            if ph and self.run_img[i] not in self.placeholders:
+                self.placeholders.append(self.run_img[i])
         t = chapter_title(ch)
         title_item = next((x for x in self.items if x['kind'] == 'title'), None)
         self.title = t or (str(ch), title_item['text'] if title_item else '', '')
@@ -616,7 +811,7 @@ class Chapter:
 
     def bg_at(self, scene, t):
         s0, s1 = self.scene_start[scene] - XFADE, self.scene_end[scene]
-        prog = min(1.0, max(0.0, (t - s0) / max(1.0, s1 - s0)))
+        prog = min(1.0, max(0.0, (t - s0) / max(45.0 if scene in self.reused else 1.0, s1 - s0)))   # 다시 쓰는 짧은 구간은 확대를 천천히
         src = self.base(scene)
         # src는 W×H의 (1+ZOOM)배. z=1이면 W×H만큼(전체의 1/(1+ZOOM)), z=1+ZOOM이면 그보다 작게 잘라 확대.
         z = 1 + ZOOM * prog

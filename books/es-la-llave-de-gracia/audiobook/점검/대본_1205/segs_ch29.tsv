@@ -1,0 +1,103 @@
+#n	kind	who	원고	읽기표적용
+1	title	narr	29장. Hasta luego.	=
+2	narr	narr	십일월 이십일 금요일 아침 일곱 시, 마르크가 공방 승합차를 몬세의 집 앞에 세웠다. El viernes 20 de noviembre, a las siete de la mañana, Marc aparcó delante de la puerta con la furgoneta del taller. No era la de Martí. Esa se había roto hacía muchos años. 마르티의 승합차는 아니었다. 그 차는 오래전에 망가졌다. 옆면에 파란 글씨로 SERRALLERIA PUIG라고 적힌 하얀 승합차였다. 푸치 열쇠점이라는 뜻이었다. 그래도 여행 가방과 외투를 들고 올라탈 때 나는 그 다른 차를 생각했다. 칠월의 어느 밤. 열이 나는 아이와 노래하던 여자.	십일월 이십일 금요일 아침 일곱 시, 마르크가 공방 승합차를 몬세의 집 앞에 세웠다. El viernes veinte de noviembre, a las siete de la mañana, Marc aparcó delante de la puerta con la furgoneta del taller. No era la de Martí. Esa se había roto hacía muchos años. 마르티의 승합차는 아니었다. 그 차는 오래전에 망가졌다. 옆면에 파란 글씨로 Serrallería Puig라고 적힌 하얀 승합차였다. 푸치 열쇠점이라는 뜻이었다.⏸ 그래도 여행 가방과 외투를 들고 올라탈 때 나는 그 다른 차를 생각했다. 칠월의 어느 밤. 열이 나는 아이와 노래하던 여자.
+3	say	marc	¿Todo bien?	=
+4	say	yunha	Todo bien.	=
+5	narr	narr	todo bien. 다 괜찮다는 말이었다. 마르크는 묻고, 나는 대답했다. 몬세는 아직 밤인데도 선글라스를 쓰고 핸드백을 든 채 앞자리에 탔다. 발레와 나는 뒷자리에 바짝 붙어 앉았다. Vale y yo, en el asiento de atrás, con la maleta a los pies y una caja de herramientas al lado.	todo bien. 다 괜찮다는 말이었다.⏸ 마르크는 묻고, 나는 대답했다. 몬세는 아직 밤인데도 선글라스를 쓰고 핸드백을 든 채 앞자리에 탔다. 발레와 나는 뒷자리에 바짝 붙어 앉았다. Vale y yo, en el asiento de atrás, con la maleta a los pies y una caja de herramientas al lado.
+6	say	vale	Tío, esto huele a aceite.	=
+7	say	marc	Es una furgoneta de trabajo, no un taxi.	=
+8	say	vale	Ya sé, tío. Era un comentario, che.	=
+9	narr	narr	huele a aceite. 기름 냄새가 난다는 말이었다. una furgoneta de trabajo, no un taxi. 택시가 아니라 일하는 차라는 뜻이었다. 나는 웃었다. tío. 원래는 삼촌이라는 뜻이지만, 여기서는 친구를 부르는 말이었다. 발레가 카페 종업원들에게서 배운 말이었다. 이제 발레는 che만 쓰지 않았다. 한 문장 안에 che와 tío를 같이 썼다. 몬세는 그게 두 나라에 대한 범죄라고 했다.	huele a aceite. 기름 냄새가 난다는 말이었다.⏸ una furgoneta de trabajo, no un taxi. 택시가 아니라 일하는 차라는 뜻이었다.⏸ 나는 웃었다. tío. 원래는 삼촌이라는 뜻이지만, 여기서는 친구를 부르는 말이었다.⏸ 발레가 카페 종업원들에게서 배운 말이었다.⏸ 이제 발레는 che만 쓰지 않았다. 한 문장 안에 che와 tío를 같이 썼다. 몬세는 그게 두 나라에 대한 범죄라고 했다.
+10	narr	narr	Salimos de Gràcia por calles vacías. 디아고날을 지나, 탑과 꺼진 분수가 있는 에스파냐 광장을 지나, 공단 사이로 바다를 향해 길게 뻗은 도로를 달렸다. 우리 뒤쪽, 도시 쪽 하늘이 분홍빛으로 물들기 시작했다. El cielo empezaba a ponerse rosa detrás de nosotros. 석 달 반 전, 나는 이 길을 거꾸로 왔다. 흰머리의 택시 기사가 «Gràcia. Vale»라고 하고는 쉬지 않고 떠들던 택시를 타고. 나는 손바닥에 다섯 단어를 적고 있었고, vale가 무슨 뜻인지도 몰랐다.	=
+11	narr	narr	Ahora sabía muchas cosas. 지금은 많은 걸 알았다. vale는 ‘네’이고, ‘좋아’이고, ‘알았어’이고, ‘그만’이고, ‘알아’이고, 마르크가 나를 보지 않고 말할 때는 ‘사랑해’라는 것. venga는 ‘가자’이고, ‘힘내’이고, ‘서둘러’이고, ‘울지 마’라는 것. tío가 늘 삼촌인 건 아니라는 것. 아무나일 때도 있다. 사전이 아니라 사람들 입속에 있는 말들이 있다는 것. Hay palabras que no están en el diccionario, sino en la boca de la gente.	=
+12	say	marc	Venga, que llegamos.	=
+13	narr	narr	que llegamos. 다 왔다는 말이었다. 엘프라트 공항이 앞에 나타났다. 유리와 강철로 된 거대한 건물 뒤로, 잠든 새들처럼 하얀 비행기들이 서 있었다. Los aviones, blancos, como pájaros dormidos.	que llegamos. 다 왔다는 말이었다.⏸ 엘프라트 공항이 앞에 나타났다. 유리와 강철로 된 거대한 건물 뒤로, 잠든 새들처럼 하얀 비행기들이 서 있었다. Los aviones, blancos, como pájaros dormidos.
+14	narr	narr	En el mostrador, la chica de la aerolínea me pidió el pasaporte. Yo se lo di sin pensar. 항공사 카운터의 직원이 여권을 달라고 했다. 나는 생각할 것도 없이 내밀었다.	=
+15	say	azafata	¿Viaja usted sola?	=
+16	say	yunha	Sí.	=
+17	say	azafata	¿Factura esta maleta?	=
+18	say	yunha	Sí, esta. La pequeña la llevo conmigo.	=
+19	narr	narr	¿viaja usted sola? 혼자 여행하느냐는 말이었다. ¿factura esta maleta? 이 가방을 부치느냐는 말이었다. maleta는 바르셀로나에 온 첫날 공항에서 배운 말이었다. 지난여름이었다면 한 단어도 못 알아들었을 질문이었다.	¿viaja usted sola? 혼자 여행하느냐는 말이었다.⏸ ¿factura esta maleta? 이 가방을 부치느냐는 말이었다.⏸ maleta는 바르셀로나에 온 첫날 공항에서 배운 말이었다.⏸ 지난여름이었다면 한 단어도 못 알아들었을 질문이었다.
+20	say	azafata	Vale. Barcelona–Seúl, directo. Tiene usted también el vuelo de vuelta, el ocho de enero. ¿Quiere que le dé ya un asiento para la vuelta?	=
+21	narr	narr	el vuelo de vuelta. 돌아오는 항공편이라는 뜻이었다. 직원이 화면을 보며 말했다. 일월 팔일에 돌아오는 편도 있다고, 그 자리도 지금 정해 주겠느냐고 물었다.	el vuelo de vuelta. 돌아오는 항공편이라는 뜻이었다.⏸ 직원이 화면을 보며 말했다. 일월 팔일에 돌아오는 편도 있다고, 그 자리도 지금 정해 주겠느냐고 물었다.
+22	say	yunha	Sí, por favor. Ventanilla.	=
+23	say	azafata	¿Ventanilla? Para ver Barcelona al llegar.	=
+24	say	yunha	Eso es.	=
+25	narr	narr	ventanilla. 창가 자리라는 뜻이었다. al llegar. 도착할 때라는 말이었다. eso es. 바로 그거라는 뜻이었다. 창가로 달라고 했다. 도착할 때 바르셀로나를 보려는 것이냐고 직원이 물었다. 바로 그것이었다. 직원이 웃으며 la tarjeta de embarque를 건네주었다. 탑승권이라는 뜻이었다. 돌아오는 탑승권은 서울에서 받지만, 자리는 벌써 창가로 정해 두었다고 했다. Guardé la tarjeta de embarque en el pasaporte. 나는 탑승권을 여권에 끼우고, 그 뒤에 잘 접은 돌아오는 표를 넣었다.	ventanilla. 창가 자리라는 뜻이었다.⏸ al llegar. 도착할 때라는 말이었다.⏸ eso es. 바로 그거라는 뜻이었다.⏸ 창가로 달라고 했다. 도착할 때 바르셀로나를 보려는 것이냐고 직원이 물었다. 바로 그것이었다. 직원이 웃으며 la tarjeta de embarque를 건네주었다. 탑승권이라는 뜻이었다.⏸ 돌아오는 탑승권은 서울에서 받지만, 자리는 벌써 창가로 정해 두었다고 했다. Guardé la tarjeta de embarque en el pasaporte. 나는 탑승권을 여권에 끼우고, 그 뒤에 잘 접은 돌아오는 표를 넣었다.
+26	narr	narr	몬세는 꾹 다문 입으로 모든 걸 지켜보고 있었다. 승합차에서부터 거의 아무 말도 하지 않았다. 보안 검색대 앞에서 몬세가 핸드백을 열고 꽃무늬 종이로 싼 작은 꾸러미를 꺼냈다.	=
+27	say	montse	Para tu madre. Ábrelo con ella.	=
+28	narr	narr	para tu madre. 네 엄마 것이라는 말이었다. ábrelo con ella. 엄마와 같이 열라는 뜻이었다. 엄마에게 주는 것이라고 했다. 엄마와 같이 열어 보라고.	para tu madre. 네 엄마 것이라는 말이었다.⏸ ábrelo con ella. 엄마와 같이 열라는 뜻이었다.⏸ 엄마에게 주는 것이라고 했다. 엄마와 같이 열어 보라고.
+29	say	yunha	¿Qué es?	=
+30	say	montse	La postal. La de tu abuela. «Gracias, Montse. Kwaenchanayo». La he tenido en mi mesita diecisiete años.	=
+31	narr	narr	la postal. 엽서라는 뜻이었다. mi mesita. 침대 옆 작은 탁자라는 말이었다. 할머니의 엽서였다. 고마워요, 몬세. 괜찮아요. 몬세의 침대 옆 탁자에 열일곱 해 동안 놓여 있던 그 엽서.	la postal. 엽서라는 뜻이었다.⏸ mi mesita. 침대 옆 작은 탁자라는 말이었다.⏸ 할머니의 엽서였다. 고마워요, 몬세. 괜찮아요. 몬세의 침대 옆 탁자에 열일곱 해 동안 놓여 있던 그 엽서.
+32	say	montse	Ahora tiene que volver a casa un rato. Pero me la traes de vuelta, ¿eh? Es prestada.	=
+33	narr	narr	es prestada. 빌려준 것이라는 뜻이었다. me la traes de vuelta. 다시 가져오라는 말이었다. 이제 엽서도 잠깐 집에 다녀올 때라고 했다. 하지만 꼭 다시 가져와야 한다고. 주는 게 아니라 빌려주는 거라고. 몬세가 내 손을 꼭 쥐었다.	es prestada. 빌려준 것이라는 뜻이었다.⏸ me la traes de vuelta. 다시 가져오라는 말이었다.⏸ 이제 엽서도 잠깐 집에 다녀올 때라고 했다. 하지만 꼭 다시 가져와야 한다고. 주는 게 아니라 빌려주는 거라고. 몬세가 내 손을 꼭 쥐었다.
+34	say	yunha	Te la traigo. Te lo prometo.	=
+35	narr	narr	te la traigo. 가져오겠다는 말이었다. te lo prometo. 약속한다는 뜻이었다. Después me abrazó. Olía a jabón y a café, como el primer día. 꼭 가져오겠다고 약속하자 몬세가 나를 안았다. 첫날처럼 비누와 커피 냄새가 났다. 몬세는 내 귀에 아주 작게 카탈루냐어로 한마디를 하고, 이어서 스페인어로 말했다.	te la traigo. 가져오겠다는 말이었다.⏸ te lo prometo. 약속한다는 뜻이었다.⏸ Después me abrazó. Olía a jabón y a café, como el primer día. 꼭 가져오겠다고 약속하자 몬세가 나를 안았다. 첫날처럼 비누와 커피 냄새가 났다. 몬세는 내 귀에 아주 작게 카탈루냐어로 한마디를 하고, 이어서 스페인어로 말했다.
+36	say	montse	Ves amb compte, nena. Ten cuidado. Y no me digas adiós.	=
+37	narr	narr	Ves amb compte. 카탈루냐어로 조심하라는 말이었다. ten cuidado. 스페인어로 같은 뜻이었다. no me digas adiós. 나에게 잘 가라고 하지 말라는 말이었다. 조심하라고 했다. 그리고 자기에게 잘 가라는 인사는 하지 말라고.	Ves amb compte. 카탈루냐어로 조심하라는 말이었다.⏸ ten cuidado. 스페인어로 같은 뜻이었다.⏸ no me digas adiós. 나에게 잘 가라고 하지 말라는 말이었다.⏸ 조심하라고 했다. 그리고 자기에게 잘 가라는 인사는 하지 말라고.
+38	say	montse	Yo, a la gente que quiero que vuelva, no le digo adiós. Le digo «hasta luego».	=
+39	narr	narr	a la gente que quiero que vuelva. 돌아왔으면 하는 사람들에게, 라는 말이었다. 돌아왔으면 하는 사람에게 몬세는 잘 가라고 하지 않는다. 나중에 보자고 한다. hasta luego는 그런 인사였다.	a la gente que quiero que vuelva. 돌아왔으면 하는 사람들에게, 라는 말이었다.⏸ 돌아왔으면 하는 사람에게 몬세는 잘 가라고 하지 않는다. 나중에 보자고 한다. hasta luego는 그런 인사였다.
+40	say	yunha	Hasta luego, Montse.	=
+41	say	montse	Hasta luego, nena.	=
+42	narr	narr	발레가 나를 어찌나 세게 안았는지 발이 땅에서 떨어졌다.	=
+43	say	vale	Si no volvés, te mato. Si volvés, también, un poco, por hacerme llorar en un aeropuerto. Traeme algo coreano. Lo más picante que haya.	=
+44	narr	narr	si no volvés. 돌아오지 않으면이라는 말이었다. te mato. 죽여 버리겠다는 뜻이었다. lo más picante. 가장 매운 것이라는 말이었다. 발레는 소매로 얼굴을 닦았다. 돌아오지 않으면 죽여 버리겠다고 했다. 돌아와도 조금은 죽이겠다고, 공항에서 자기를 울렸으니까. 그리고 한국에서 제일 매운 걸 가져오라고.	si no volvés. 돌아오지 않으면이라는 말이었다.⏸ te mato. 죽여 버리겠다는 뜻이었다.⏸ lo más picante. 가장 매운 것이라는 말이었다.⏸ 발레는 소매로 얼굴을 닦았다. 돌아오지 않으면 죽여 버리겠다고 했다. 돌아와도 조금은 죽이겠다고, 공항에서 자기를 울렸으니까. 그리고 한국에서 제일 매운 걸 가져오라고.
+45	say	yunha	Vale.	=
+46	say	vale	Dale.	=
+47	say	yunha	Vale.	=
+48	say	vale	¡Dale, te dije!	=
+49	narr	narr	dale. 좋다는 뜻의 아르헨티나 말이었다. 몬세의 집에 온 지 얼마 안 되었을 때, 발레가 vale 대신 쓰는 걸 처음 들었다. 내가 vale, 하면 발레는 dale, 하고 받았다. 마지막에는 발레가 이겼다. 우리 둘은 여행 가방을 든 사람들 한가운데서, 바보 둘처럼 눈이 젖은 채 웃었다. Marc esperó hasta el final. Tenía las manos en los bolsillos de la chaqueta. 마르크는 끝까지 기다렸다. 재킷 주머니에 두 손을 넣은 채. 몬세와 발레가 출발 전광판을 보는 척하며 조금 물러나자, 마르크가 한 손을 꺼냈다. 손에 손목시계가 있었다. Un reloj de pulsera. 손목시계라는 뜻이었다. 오래된 강철 시계에, 아직 뻣뻣한 새 가죽 줄이 달려 있었다.	dale. 좋다는 뜻의 아르헨티나 말이었다.⏸ 몬세의 집에 온 지 얼마 안 되었을 때, 발레가 vale 대신 쓰는 걸 처음 들었다. 내가 vale, 하면 발레는 dale, 하고 받았다. 마지막에는 발레가 이겼다. 우리 둘은 여행 가방을 든 사람들 한가운데서, 바보 둘처럼 눈이 젖은 채 웃었다. Marc esperó hasta el final. Tenía las manos en los bolsillos de la chaqueta. 마르크는 끝까지 기다렸다. 재킷 주머니에 두 손을 넣은 채. 몬세와 발레가 출발 전광판을 보는 척하며 조금 물러나자, 마르크가 한 손을 꺼냈다. 손에 손목시계가 있었다. Un reloj de pulsera. 손목시계라는 뜻이었다.⏸ 오래된 강철 시계에, 아직 뻣뻣한 새 가죽 줄이 달려 있었다.
+50	say	marc	Es el mío. Bueno, era de mi abuelo. Después, mío. Le he puesto correa nueva. La vieja no aguantaba otro viaje.	=
+51	narr	narr	es el mío. 내 것이라는 말이었다. correa nueva. 새 시곗줄이라는 뜻이었다. no aguantaba otro viaje. 여행을 한 번 더 견디지 못한다는 말이었다. 자기 시계라고 했다. 아니, 할아버지의 것이었다가 자기 것이 된 시계. 낡은 줄은 여행을 한 번 더 견디지 못할 것 같아 새 줄을 달았다고. Lo cogí. Lo giré. 받아서 돌려 보았다. 용두에 아주 작은, 꽃잎 다섯 장의 꽃이 있었다. 시장에서 마르크가 이백이라고 말하는 법을 가르쳐 줄 때 손목에서 본 시계였다.	es el mío. 내 것이라는 말이었다.⏸ correa nueva. 새 시곗줄이라는 뜻이었다.⏸ no aguantaba otro viaje. 여행을 한 번 더 견디지 못한다는 말이었다.⏸ 자기 시계라고 했다. 아니, 할아버지의 것이었다가 자기 것이 된 시계. 낡은 줄은 여행을 한 번 더 견디지 못할 것 같아 새 줄을 달았다고. Lo cogí. Lo giré. 받아서 돌려 보았다. 용두에 아주 작은, 꽃잎 다섯 장의 꽃이 있었다. 시장에서 마르크가 이백이라고 말하는 법을 가르쳐 줄 때 손목에서 본 시계였다.
+52	say	yunha	Marc, no puedo…	=
+53	say	marc	Sí puedes. Para que cuentes los días. Lleva la hora de Barcelona. No lo cambies. Así sabrás qué hora es aquí.	=
+54	narr	narr	no puedo. 못 한다는 말이었다. para que cuentes los días. 날짜를 세라는 뜻이었다. no lo cambies. 바꾸지 말라는 말이었다. 받을 수 없다고 했지만 마르크는 받으라고 했다. 날짜를 세라고. 시계는 바르셀로나 시간에 맞춰져 있으니 바꾸지 말라고. 그래야 여기가 몇 시인지 알 테니까. Me lo puso él mismo en la muñeca. Sus dedos estaban fríos. 마르크가 직접 내 손목에 채워 주었다. 손가락이 차가웠다.	no puedo. 못 한다는 말이었다.⏸ para que cuentes los días. 날짜를 세라는 뜻이었다.⏸ no lo cambies. 바꾸지 말라는 말이었다.⏸ 받을 수 없다고 했지만 마르크는 받으라고 했다. 날짜를 세라고. 시계는 바르셀로나 시간에 맞춰져 있으니 바꾸지 말라고. 그래야 여기가 몇 시인지 알 테니까. Me lo puso él mismo en la muñeca. Sus dedos estaban fríos. 마르크가 직접 내 손목에 채워 주었다. 손가락이 차가웠다.
+55	say	yunha	¿Y tú qué reloj vas a llevar?	=
+56	say	marc	Tengo uno muy grande en el sótano. Da la hora con una canción.	=
+57	narr	narr	da la hora con una canción. 노래로 시간을 알려 준다는 뜻이었다. 그럼 당신은 무슨 시계를 차느냐고 물었다. 지하실에 아주 큰 게 하나 있다고 했다. 노래로 시간을 알려 주는 시계. 마르크가 나에게 입을 맞췄다. 몬세와 발레와 공항의 절반 앞에서. 호수에서처럼 짧은 입맞춤이었다. 하지만 그렇게 짧지는 않았다.	da la hora con una canción. 노래로 시간을 알려 준다는 뜻이었다.⏸ 그럼 당신은 무슨 시계를 차느냐고 물었다. 지하실에 아주 큰 게 하나 있다고 했다. 노래로 시간을 알려 주는 시계. 마르크가 나에게 입을 맞췄다. 몬세와 발레와 공항의 절반 앞에서. 호수에서처럼 짧은 입맞춤이었다. 하지만 그렇게 짧지는 않았다.
+58	say	marc	Venga. Que pierdes el avión.	=
+59	narr	narr	que pierdes el avión. 비행기를 놓치겠다는 뜻이었다. 그 말뿐이었는데, 목소리가 조금 이상했다.	que pierdes el avión. 비행기를 놓치겠다는 뜻이었다.⏸ 그 말뿐이었는데, 목소리가 조금 이상했다.
+60	say	yunha	Hasta luego, Marc.	=
+61	say	marc	Hasta luego, Yuna. Ocho de enero. Cuatro y media.	=
+62	say	yunha	Cuatro y media.	=
+63	narr	narr	hasta luego. 몬세에게 배운, 돌아올 사람에게 하는 인사였다. ocho de enero. 일월 팔일이라는 뜻이었다. cuatro y media. 네 시 반이라는 말이었다.	hasta luego. 몬세에게 배운, 돌아올 사람에게 하는 인사였다. ocho de enero. 일월 팔일이라는 뜻이었다.⏸ cuatro y media. 네 시 반이라는 말이었다.
+64	narr	narr	보안 검색대를 지나 한 번 뒤를 돌아보았다. Me di la vuelta una vez. 멀리 유리 너머에 세 사람이 아직 서 있었다. 핸드백을 든 몬세. 두 팔을 흔들며 뛰는 발레. 주머니에 손을 넣고 가만히 서 있는 마르크. 나는 시계를 찬 손목을 들어 올렸다. 마르크가 한 손을 들었다. En el control de pasaportes había un policía joven, con barba. 여권 심사대에는 수염을 기른 젊은 경찰관이 앉아 있었다. 내 여권을 보고, 나를 보았다.	=
+65	say	policia	¿Vuelve usted a Corea?	=
+66	say	yunha	Sí. Bueno… a ver a mi madre. Y vuelvo aquí en enero.	=
+67	narr	narr	¿vuelve usted a Corea? 한국으로 돌아가느냐는 말이었다. 한국으로 돌아가느냐고 물었다. 그렇다고 하려다 고쳐 말했다. 엄마를 보러 간다고. 일월에 여기로 돌아온다고. 경찰관이 여권에 찍힌 체류 연장 도장을 보았다.	¿vuelve usted a Corea? 한국으로 돌아가느냐는 말이었다.⏸ 한국으로 돌아가느냐고 물었다. 그렇다고 하려다 고쳐 말했다. 엄마를 보러 간다고. 일월에 여기로 돌아온다고. 경찰관이 여권에 찍힌 체류 연장 도장을 보았다.
+68	say	policia	Ah, ¿vive usted aquí?	=
+69	narr	narr	¿vive usted aquí? 여기 사느냐는 말이었다. 나는 잠깐 생각했다. 그렇게 물어본 사람은 아무도 없었다. 여기 사느냐고.	¿vive usted aquí? 여기 사느냐는 말이었다.⏸ 나는 잠깐 생각했다. 그렇게 물어본 사람은 아무도 없었다. 여기 사느냐고.
+70	say	yunha	Todavía no. En enero, con visado. Pero mi casa está en Gràcia.	=
+71	narr	narr	todavía no. 아직은 아니라는 뜻이었다. con visado. 비자를 받아서라는 말이었다. 아직은 아니라고 했다. 일월에 비자를 받아서 온다고. 그래도 내 집은 그라시아에 있다고. 경찰관이 눈썹을 올리고 웃었다.	todavía no. 아직은 아니라는 뜻이었다.⏸ con visado. 비자를 받아서라는 말이었다.⏸ 아직은 아니라고 했다. 일월에 비자를 받아서 온다고. 그래도 내 집은 그라시아에 있다고. 경찰관이 눈썹을 올리고 웃었다.
+72	say	policia	Pues hasta luego, vecina.	=
+73	narr	narr	vecina. 이웃이라는 뜻이었다. 경찰관의 인사는 그것이었다. 그럼 나중에 봐요, 이웃님. 그도 잘 가라는 인사 대신 hasta luego, 나중에 보자고 했다.	vecina. 이웃이라는 뜻이었다.⏸ 경찰관의 인사는 그것이었다. 그럼 나중에 봐요, 이웃님. 그도 잘 가라는 인사 대신 hasta luego, 나중에 보자고 했다.
+74	narr	narr	비행기 안에서 승무원이 카트를 밀고 지나갔다.	=
+75	say	azafata	¿Agua? ¿Café?	=
+76	say	yunha	Un café con leche, por favor. Y agua, gracias. ¿Me puede dar también una manta? Hace un poco de frío.	=
+77	say	azafata	Claro que sí. Ahora mismo se la traigo.	=
+78	narr	narr	una manta. 담요라는 뜻이었다. hace un poco de frío. 조금 춥다는 말이었다. ahora mismo. 지금 바로라는 뜻이었다. Me la trajo con una sonrisa. 커피와 물, 그리고 담요를 부탁한 참이었다. 승무원은 웃으며 담요를 가져다주었다. 나는 다른 승무원을 생각했다. 팔월에 나에게 물을 권했던, 내가 sí, gracias밖에 말하지 못했던 승무원. 같은 사람은 아니었지만, 그 사람에게도 고맙다고 하고 싶었다.	una manta. 담요라는 뜻이었다.⏸ hace un poco de frío. 조금 춥다는 말이었다.⏸ ahora mismo. 지금 바로라는 뜻이었다.⏸ Me la trajo con una sonrisa. 커피와 물, 그리고 담요를 부탁한 참이었다. 승무원은 웃으며 담요를 가져다주었다. 나는 다른 승무원을 생각했다. 팔월에 나에게 물을 권했던, 내가 sí, gracias밖에 말하지 못했던 승무원. 같은 사람은 아니었지만, 그 사람에게도 고맙다고 하고 싶었다.
+79	narr	narr	El avión despegó hacia el mar y después giró. Barcelona se hizo pequeña debajo de nosotros. 비행기는 바다 쪽으로 떠올라 크게 돌았다. 바르셀로나가 발아래에서 작아졌다. 바다, 항구, 사그라다 파밀리아의 탑들, 티비다보 산. 그 많은 지붕들 사이 어딘가에, 고양이가 있는 마당이 있었다. 빨래가 널린 옥상이 있었다. Una azotea con ropa tendida. 그리고 지하실에, 몇 분 뒤면 한국 노래로 열한 시를 알릴 시계가 있었다. 손목의 마르크 시계를 보았다. 바르셀로나 시간. Hora de Barcelona. 비행기 창밖으로 바다가 반짝였다. 석 달 반 전 나는 이 도시에 편도표 한 장과 다섯 단어를 들고 왔다. 이제 나는 돌아올 표와, 다섯 단어로는 다 적을 수 없는 것들을 들고 떠난다.	=
+80	narr	narr	Saqué un bolígrafo y escribí en la palma de la mano, como en agosto. Aunque ya no lo necesitaba. 나는 볼펜을 꺼내 팔월처럼 손바닥에 적었다. 이제는 그럴 필요가 없었지만. 다시 다섯 단어. 아니, 여섯.	=
+81	letter	narr	vale. venga. tío. hasta luego. volveré.	=
+82	narr	narr	그리고 수첩을 펴서, 오늘 있었던 일을 스페인어로 적었다.	=
+83	letter	narr	Viernes, 20 de noviembre. Aeropuerto de El Prat.	=
+84	narr	narr	십일월 이십일 금요일. 엘프라트 공항.	=
+85	letter	narr	Hoy tomo el avión. Marc nos ha llevado en la furgoneta del taller.	=
+86	narr	narr	오늘 비행기를 탄다. 마르크가 공방 승합차로 우리를 데려다주었다.	=
+87	letter	narr	«Vale», «venga», «tío»: las palabras de la calle.	=
+88	narr	narr	vale, venga, tío. 거리의 말들.	=
+89	letter	narr	¿Factura esta maleta? Sí. Ventanilla, para la vuelta. Tengo la tarjeta de embarque. La de la vuelta, en Seúl.	=
+90	narr	narr	이 가방 부치세요? 네. 돌아올 때는 창가 자리. 탑승권이 있다. 돌아오는 탑승권은 서울에서 받는다.	=
+91	letter	narr	A Montse: gracias por todo. Montse me ha dado la postal de mi abuela. Para mi madre. «Es prestada».	=
+92	narr	narr	몬세에게, 모든 게 고마워요. 몬세가 할머니의 엽서를 주었다. 엄마에게 주라고. ‘빌려주는 거야.’	=
+93	letter	narr	Vale: «Si no volvés, te mato».	=
+94	narr	narr	발레는 ‘안 돌아오면 죽여 버릴 거야.’	=
+95	letter	narr	Me voy, aunque quiero quedarme. Llamaré a Marc desde Corea. Tenemos una cita: el 8 de enero.	=
+96	narr	narr	남고 싶지만, 나는 간다. 한국에서 마르크에게 전화할 것이다. 우리는 일월 팔일에 만나기로 했다.	=
+97	letter	narr	Marc me ha dado el reloj de su abuelo. Un reloj de pulsera con una flor en la corona. Hora de Barcelona.	=
+98	narr	narr	마르크가 할아버지의 시계를 주었다. 용두에 꽃이 있는 손목시계. 바르셀로나 시간.	=
+99	letter	narr	El policía: «Hasta luego, vecina».	=
+100	narr	narr	경찰관은 ‘그럼 나중에 봐요, 이웃님.’	=
+101	letter	narr	Anoche no pude dormir. No me gusta decir adiós. Montse tampoco.	=
+102	narr	narr	어젯밤에는 잠을 자지 못했다. 나는 잘 가라는 말을 좋아하지 않는다. 몬세도 그렇다.	=

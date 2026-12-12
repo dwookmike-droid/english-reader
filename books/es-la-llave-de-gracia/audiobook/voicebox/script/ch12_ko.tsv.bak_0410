@@ -1,0 +1,38 @@
+# 12장 음성용 대본(12-06, 발음규칙서 5절 결정 반영). 열: 조각 번호(A.segments(12), 1부터) → 엔진에 넣을 글.
+# 서술 조각 중 스페인어·숫자가 든 것과 읽기표가 걸린 것만 적는다. 없는 조각(순 우리말 서술, 대사, 제목)은 지금 방식 그대로.
+# ⟦es:…⟧ = 따로 세운 스페인어 토막(서술자의 스페인어 목소리). 그 밖은 한국어 토막. ‖ = 한국어 토막을 나눠도 되는 자리.
+# 원고·자막(src/ch12.txt)은 그대로 둔다.
+2	구월 첫날 화요일. 바르셀로나의 아침 공기가 처음으로 조금 서늘했다. 라 람블라의 끝, 바다 앞 광장에 높은 기둥이 서 있었다. 기둥 꼭대기에서 콜럼버스 동상이 바다를 가리키고 있었다. ⟦es:Colón señala el mar.⟧ 마르크가 그 손가락을 올려다보며 말했다.
+6	⟦es:señala.⟧ 가리킨다는 뜻이었다.⏸ ⟦es:de verdad.⟧ 정말이냐는 말이었다.⏸ ⟦es:más o menos.⟧ 더 또는 덜, 그러니까 대충이라는 뜻이었다.⏸ 해변에서 배운 마스와 메노스, 그 두 말이었다.⏸ 무표정이었다. 나는 웃었다. 이제 마르크의 농담을 알아듣는 데 걸리는 시간이 조금씩 짧아지고 있었다.
+7	해양박물관은 기둥 앞 길 건너편에 있었다. ⟦es:Es un edificio muy viejo, de piedra. Las paredes son gruesas y el techo es muy alto.⟧ 아주 오래된 돌 건물이었다. 옛날 왕의 배를 만들던 조선소라고 했다. 안으로 들어가자 천장이 높은 돌 아치들이 끝없이 이어졌고, 그 아래에 거대한 나무배 한 척이 받침대 위에 놓여 있었다. 노가 수십 개 달린 붉고 금빛 나는 배였다. ⟦es:El barco es rojo y dorado. Es enorme.⟧ 정말 거대한 배였다. 하지만 우리는 배를 구경하러 온 게 아니었다. 오는 길에 나는 마르크에게 외할아버지 이야기를 했다. 외할아버지는 먼바다로 나가는 고깃배를 탔다. 엄마에게 들은 건 그것뿐이었다. ⟦es:Mi abuelo es pescador. Un barco de pesca. Pescador.⟧ 어부라는 뜻이었다.⏸ ⟦es:barco de pesca.⟧ 고깃배라는 말이었다.⏸ 마르크는 그 말을 듣고 고개를 끄덕였었다. 마르크는 안내 데스크에서 몇 마디를 나누더니 나를 건물 안쪽의 작은 도서실로 데려갔다. 책장 사이에 은발의 남자가 앉아 있었다.
+10	⟦es:un barco de pesca coreano.⟧ 한국 고깃배라는 말이었다.⏸ 남자는 안경을 고쳐 쓰고 잠시 생각했다. 그리고 컴퓨터 화면을 우리 쪽으로 돌렸다.
+12	⟦es:periódico.⟧ 신문이라는 뜻이었다.⏸ ⟦es:documentos.⟧ 서류라는 말이었다.⏸ ⟦es:todos los días.⟧ 날마다라는 뜻이었다.⏸ 항구 서류는 여기 없지만, 그해 신문에는 항구에 드나든 배가 날마다 다 실렸다고 했다. 화면에는 오래된 신문의 쪽들이 사진으로 떠 있었다. 바르셀로나의 신문이 백 년이 넘게 날마다 찍어 온 지면들이었다. 남자가 검색창에 단어 몇 개를 넣었다. ⟦es:pesquero. coreano. mil novecientos setenta y ocho.⟧ 어선, 한국의, 그리고 천구백 칠십팔년이었다.
+13	화면에 작은 글씨의 기사들이 줄지어 나타났다. ⟦es:Hay muchos artículos. Muchos barcos, muchos nombres.⟧ 기사가 많았다. 배도 많고, 이름도 많았다. 대부분은 아니었다. 남자는 하나씩 넘겼다. 나는 숨을 참고 화면을 보았다. 마르크도 말이 없었다. ⟦es:Los tres miramos la pantalla.⟧ 우리 셋은 화면을 보았다. 그리고 남자의 손이 멈췄다.
+14	⟦es:Cuatro de marzo de mil novecientos setenta y ocho. Ayer llegó a nuestro puerto el pesquero coreano «Dong Jae siete», procedente de Las Palmas, para reparaciones en dique seco. A bordo viajan, además de la tripulación, varias familias.⟧
+15	몇 단어만 알아볼 수 있었다. ⟦es:Mil novecientos setenta y ocho. Puerto. Coreano. Las Palmas. Familias.⟧ 그리고 낱말 두 개가 더 있었다. ⟦es:Ayer llegó.⟧ 뒤의 것은 처음 보는 모양이었다. 신문은 전날 일을 싣는다고 사서가 말했다. ⟦es:ayer.⟧ 어제라는 뜻이었다.⏸ 사일에 나온 신문의 어제였다. 그러니까 배는 삼월 삼일에 들어왔다.
+18	⟦es:llegar.⟧ 도착하다라는 동사였다. ⟦es:terminado.⟧ 끝났다는 뜻이었다.⏸ ⟦es:pasado.⟧ 과거라는 말이었다.⏸ 오늘의 일은 에, 아를 앞에 붙여 말할 수 있었다. 하지만 날짜가 박힌 지난 일은 말할 수 없었다. 내 문장 속에서는 할머니도 아직 섬에 살고 있었고, 천구백 칠십팔년의 몬세도 아직 스물다섯이었다. 그런데 이 한 단어로 진짜 과거가 생겼다. 그리고 마르크는 강세 하나의 차이도 짚어 주었다. ⟦es:llego.⟧ 내가 도착한다는 말이었다. ⟦es:llegó.⟧ 그가 도착했다는 뜻이었다. ⟦es:El barco llegó.⟧ 배는 도착했다. 오래전에. 이미 끝난 일로.
+21	⟦es:eso.⟧ 그거, 바로 그거라는 말이었다.⏸ 남자가 기사의 나머지를 천천히 읽어 주었다. 배는 수리를 위해 큰 도크에 들어갔다. ⟦es:dique.⟧ 선박을 고치는 큰 도크라는 뜻이었다. 선원들과 가족들이 함께 있었다. ⟦es:tripulación y familias. tripulación.⟧ 선원들이라는 뜻이었다.
+22	⟦es:familias.⟧ 가족들이라는 뜻이었다. 그 단어를 오래 보았다. 할머니는 남편의 배를 따라 왔다. 배가 고쳐지는 동안 바르셀로나에 살았다. 그래서 몬세의 집에 세 들어 살았다. 여덟 달똥안. 남자가 이번에는 배 이름으로 검색했다. 동해. 몇 분 뒤 또 하나의 짧은 기사가 떴다.
+23	⟦es:Catorce de noviembre de mil novecientos setenta y ocho. El domingo salió de nuestro puerto el pesquero coreano «Dong Jae siete», con destino a Las Palmas.⟧
+26	⟦es:salir. salió.⟧ 떠나다, 그리고 떠났다는 뜻이었다.⏸ ⟦es:el domingo doce.⟧ 십이일 일요일이라는 말이었다.⏸ ⟦es:en marzo.⟧ 삼월에라는 뜻이었다.⏸ ⟦es:en noviembre.⟧ 십일월에라는 말이었다.⏸ 나는 그 두 문장을 소리 내어 말했다. 내가 처음으로 한 과거형 문장이었다. 할머니가 바르셀로나에 머문 여덟 달이 두 문장 사이에 있었다.
+29	⟦es:vivió.⟧ 살았다는 뜻이었다.⏸ 이제야 내 문장 속의 할머니도 과거에 살 수 있었다.⏸ ⟦es:ocho meses.⟧ 여덟 달이라는 말이었다.⏸ ⟦es:hizo.⟧ 만들었다는 뜻이었다.⏸ 그건 아세르의 과거였다. 이건 모양이 완전히 달랐다. 마르크가 어깨를 으쓱했다. 자주 쓰는 동사일수록 제멋대로라고 했다. 사람처럼. 그리고 장부의 날짜가 떠올랐다. ⟦es:Octubre de mil novecientos setenta y ocho. Reloj de pie. Para ese.⟧ 천구백 칠십팔년 시월, 괘종시계, 이니셜 에스에게. 마르티는 할머니가 떠나기 한 달 전에 그 시계를 만들었다. 떠날 사람을 위해서. 남자가 기사 두 개를 출력해 주었다. 나는 종이를 받아 들고 고맙다는 말을 세 번 했다. 남자는 손을 내저으며 웃었다.
+31	⟦es:para eso estamos.⟧ 그러라고 우리가 있다는 말이었다.⏸ ⟦es:suerte.⟧ 행운이라는 뜻이었다.
+32	그날 저녁 나는 부엌 식탁에 출력한 종이 두 장을 올려놓았다. 몬세는 앞치마를 벗고 안경을 쓴 채 오래 읽었다. ⟦es:Montse lee despacio. Muy despacio.⟧ 몬세는 천천히, 아주 천천히 읽었다. 그리고 종이를 내려놓고 창밖을 보았다. 요즘 몬세는 자주 창밖을 보았다.
+34	⟦es:me acuerdo.⟧ 기억한다는 뜻이었다.⏸ ⟦es:del nombre.⟧ 그 이름을, 이라는 말이었다.⏸ 나는 몬세가 무언가 더 말하기를 기다렸다. 몬세는 한참 뒤에, 나를 보지 않고 말했다. 아주 천천히, 한 단어씩.
+36	⟦es:la niña.⟧ 그 여자아이라는 말이었다.⏸ ⟦es:tu madre.⟧ 너희 엄마라는 말이었다. ⟦es:tenía.⟧ 가지고 있었다는 뜻이었다.⏸ 스페인어에서는 나이도 가진다. 세 살이었다는 말이었다.⏸ ⟦es:jugaba.⟧ 놀았다, 늘 놀곤 했다는 뜻이었다.⏸ ⟦es:en el patio.⟧ 안마당에서라는 뜻이었다. ⟦es:con mis gatos.⟧ 내 고양이들과, 라는 말이었다.⏸ 둘 다 또 처음 보는 모양이었다. 하지만 이번에는 사전도 마르크도 필요 없었다. 몬세의 얼굴이 다 말해 주고 있었다. 오래전에 계속 그랬던 일을 말하는 모양이었다.
+41	⟦es:Martes, uno de septiembre.⟧
+42	날짜는 구월 일일, 화요일.
+43	⟦es:Hoy he aprendido el pasado. Más o menos.⟧
+45	⟦es:El barco llegó a Barcelona el tres de marzo de mil novecientos setenta y ocho.⟧
+46	배는 천구백 칠십팔년 삼월 삼일에 바르셀로나에 도착했다.
+47	⟦es:El barco salió el doce de noviembre de mil novecientos setenta y ocho.⟧
+48	배는 천구백 칠십팔년 십일월 십이일에 떠났다.
+49	⟦es:El museo es un edificio de piedra. Hay un barco rojo y dorado.⟧
+51	⟦es:Mi abuela vivió aquí ocho meses. Vivió: pasado. ¡Por fin!⟧
+53	⟦es:Martí hizo el reloj en octubre. Antes de la despedida.⟧
+54	마르티는 시월에 그 시계를 만들었다. 작별하기 전에.
+55	⟦es:Hacer: hizo. Vivir: vivió. Llegar: llegó. Salir: salió.⟧
+57	⟦es:Montse dice: «Tu madre tenía tres años. Jugaba en el patio.»⟧
+59	⟦es:Mi madre no sabe nada. Yo tampoco sé nada.⟧
+61	⟦es:Necesito buscar más papeles del barco.⟧
+63	⟦es:Mañana voy a llamar a mi madre. O pasado mañana.⟧

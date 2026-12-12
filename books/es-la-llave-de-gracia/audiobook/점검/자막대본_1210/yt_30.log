@@ -1,0 +1,20 @@
+Traceback (most recent call last):
+  File "/Users/dongwookkang/Developer/english-reader/.claude/worktrees/audiobook-0749d8/books/es-la-llave-de-gracia/audiobook/tools/yt_links.py", line 14, in <module>
+    by = {num(i['snippet']['title']): i['snippet']['resourceId']['videoId'] for i in items}
+          ~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/dongwookkang/Developer/english-reader/.claude/worktrees/audiobook-0749d8/books/es-la-llave-de-gracia/audiobook/tools/yt_links.py", line 13, in <lambda>
+    num = lambda t: int(re.search(r'(\d+)장', t).group(1))
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'group'
+[대기] ch30_final3: 그라시아의 열쇠 30장 · Bienvenida (비엔베니다) | 스페인어 듣는 소설 (0.48GB) → 그라시아의 열쇠 · 스페인어 듣는 소설
+업로드: 그라시아의 열쇠 30장 · Bienvenida (비엔베니다) | 스페인어 듣는 소설
+  13%
+  27%
+  41%
+  55%
+  69%
+  83%
+  97%
+  완료 https://youtu.be/iVT7qQJ59pU
+ 
+30장 새 영상 https://youtu.be/iVT7qQJ59pU 예약 2027-02-25T10:00:00Z / 옛 영상 https://youtu.be/03ZImvZH_Ac 비공개

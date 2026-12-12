@@ -1,0 +1,22 @@
+ch01_final4: 아직 처리 중(uploaded/processing) — 건너뜀
+ch01_final4: 아직 처리 중(uploaded/processing) — 건너뜀
+ch01_final4: 아직 처리 중(uploaded/processing) — 건너뜀
+ch01_final4: public https://youtu.be/zYAwSeqEUmk
+Traceback (most recent call last):
+  File "/Users/dongwookkang/Developer/english-reader/.claude/worktrees/audiobook-0749d8/books/es-la-llave-de-gracia/audiobook/tools/yt_links.py", line 14, in <module>
+    by = {num(i['snippet']['title']): i['snippet']['resourceId']['videoId'] for i in items}
+          ~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/dongwookkang/Developer/english-reader/.claude/worktrees/audiobook-0749d8/books/es-la-llave-de-gracia/audiobook/tools/yt_links.py", line 13, in <lambda>
+    num = lambda t: int(re.search(r'(\d+)장', t).group(1))
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'group'
+[대기] ch01_final4: 그라시아의 열쇠 1장 · Hola (올라) | 스페인어 듣는 소설 (0.38GB) → 그라시아의 열쇠 · 스페인어 듣는 소설
+업로드: 그라시아의 열쇠 1장 · Hola (올라) | 스페인어 듣는 소설
+  17%
+  35%
+  52%
+  70%
+  87%
+  완료 https://youtu.be/zYAwSeqEUmk
+ 
+1장 새 영상 https://youtu.be/zYAwSeqEUmk 예약 즉시 공개 / 옛 영상 https://youtu.be/dXK8F83lUlQ 비공개

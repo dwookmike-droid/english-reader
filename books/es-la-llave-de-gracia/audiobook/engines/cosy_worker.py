@@ -1,5 +1,6 @@
 """CosyVoice 3 작업자: 표준입력 JSON 한 줄 → wav 파일 → 표준출력 JSON 한 줄. CosyVoice venv로 실행.
 작업: {"voice","text","ref","ref_text","instruct"(없으면 zero-shot),"seed","out"}. 출력은 24 kHz 모노 16비트.
+음색 변환: {"vc": true, "src"(바꿀 wav), "ref"(목표 음색 wav), "seed", "out"} → inference_vc(11-17 2장 전환 시험).
 - 맥 GPU(MPS) 사용, 보코더(hift)만 CPU(COSY_HIFT_CPU). 보코더까지 GPU면 음색이 바뀐다(닮음 0.91→0.65, 11-13).
 - 기준 녹음은 10초 안팎(voicebox/ref/short). 27초 기준은 생성마다 2–5배 느렸다.
 - 목소리마다 기준 처리 결과를 한 번 만들어 재사용(add_zero_shot_spk)."""
@@ -23,13 +24,17 @@ reply({'ready': True, 'device': str(m.model.device)})
 for line in sys.stdin:
     j = json.loads(line); t = time.time()
     try:
-        sid = f"{j['voice']}|{j['ref']}"
-        if sid not in spk:
-            m.add_zero_shot_spk(f"{P}<|endofprompt|>{j['ref_text']}", j['ref'], sid); spk.add(sid)
-        set_all_random_seed(int(j.get('seed', 7)))
-        if j.get('instruct'):
-            g = m.inference_instruct2(j['text'], f"{P} {j['instruct']}<|endofprompt|>", '', zero_shot_spk_id=sid, stream=False)
+        if j.get('vc'):
+            set_all_random_seed(int(j.get('seed', 7)))
+            g = m.inference_vc(j['src'], j['ref'], stream=False)
         else:
+          sid = f"{j['voice']}|{j['ref']}"
+          if sid not in spk:
+            m.add_zero_shot_spk(f"{P}<|endofprompt|>{j['ref_text']}", j['ref'], sid); spk.add(sid)
+          set_all_random_seed(int(j.get('seed', 7)))
+          if j.get('instruct'):
+            g = m.inference_instruct2(j['text'], f"{P} {j['instruct']}<|endofprompt|>", '', zero_shot_spk_id=sid, stream=False)
+          else:
             g = m.inference_zero_shot(j['text'], '', '', zero_shot_spk_id=sid, stream=False)
         w = torch.cat([x['tts_speech'] for x in g], dim=1).cpu()
         w = torchaudio.functional.resample(w, m.sample_rate, 24000)

@@ -1,0 +1,20 @@
+Traceback (most recent call last):
+  File "/Users/dongwookkang/Developer/english-reader/.claude/worktrees/audiobook-0749d8/books/es-la-llave-de-gracia/audiobook/tools/yt_links.py", line 14, in <module>
+    by = {num(i['snippet']['title']): i['snippet']['resourceId']['videoId'] for i in items}
+          ~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/dongwookkang/Developer/english-reader/.claude/worktrees/audiobook-0749d8/books/es-la-llave-de-gracia/audiobook/tools/yt_links.py", line 13, in <lambda>
+    num = lambda t: int(re.search(r'(\d+)장', t).group(1))
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'group'
+[대기] ch29_final2: 그라시아의 열쇠 29장 · Hasta luego (아스타 루에고) | 스페인어 듣는 소설 (0.49GB) → 그라시아의 열쇠 · 스페인어 듣는 소설
+업로드: 그라시아의 열쇠 29장 · Hasta luego (아스타 루에고) | 스페인어 듣는 소설
+  13%
+  27%
+  40%
+  54%
+  68%
+  81%
+  95%
+  완료 https://youtu.be/z5AFlkJhX2A
+ 
+29장 새 영상 https://youtu.be/z5AFlkJhX2A 예약 2027-02-22T10:00:00Z / 옛 영상 https://youtu.be/GfPwpmgbSaE 비공개

@@ -1,0 +1,67 @@
+#n	kind	who	원고	읽기표적용
+1	title	narr	5장. ¿Qué hora es?.	=
+2	narr	narr	월요일 아침, 나는 일곱 시에 눈을 떴다. 아니, 일곱 시부터 천장을 보고 있었다. 머리맡에는 할머니의 llave와 마르크의 쪽지가 나란히 놓여 있었다. Lunes. 10:00. Trae la llave. 부엌에 나가자 몬세가 라디오를 켜 놓고 커피를 내리고 있었다.	월요일 아침, 나는 일곱 시에 눈을 떴다. 아니, 일곱 시부터 천장을 보고 있었다. 머리맡에는 할머니의 yave와 마르크의 쪽지가 나란히 놓여 있었다. Lunes. Diez. Trae la yave. 부엌에 나가자 몬세가 라디오를 켜 놓고 커피를 내리고 있었다.
+3	say	montse	Buenos días, nena. ¿Café?	=
+4	say	yunha	Sí, por favor. Montse… ¿Qué hora es?	=
+5	narr	narr	qué hora es는 몇 시예요, 라는 말이었다. 어젯밤 수첩에 적어 둔 문장이었다. 몬세가 벽시계를 가리켰다.	=
+6	say	montse	Son las ocho.	=
+7	narr	narr	son las ocho는 여덟 시라는 말이었다. 시각 앞에는 las가 붙었다.	=
+8	say	montse	Y Marc… ¿a qué hora?	=
+9	say	yunha	A las diez.	=
+10	say	montse	Tienes dos horas. Tranquila.	=
+11	narr	narr	tienes는 너는 가지고 있다는 말이었다. 두 시간을 가지고 있다. 스페인어에서는 시간도 가지고, 나이도 가지고, 더위도 가진다고 했다. 몬세는 그 말만 하고 라디오 소리를 조금 키웠다. 같이 가 주겠다는 말은 하지 않았다. 나도 묻지 않았다.	=
+12	narr	narr	열쇠공방의 셔터는 반쯤만 올라가 있었다. 문에는 아직 Tancat per vacances가 붙어 있었다. 나는 시계를 보았다. 9시 58분. 문을 두 번 두드렸다. 안에서 발소리가 났다. 마르크가 고개를 숙이고 셔터 아래로 나왔다. 오늘은 회색 티셔츠 대신 기름때 묻은 작업 앞치마를 두르고 있었다.	=
+13	say	marc	Hola. Las diez.	=
+14	say	yunha	Hola. Sí… las diez.	Hola. … Sí. Las diez.
+15	narr	narr	그는 손목시계를 한 번 보더니, 고개로 안쪽을 가리켰다. 들어오라는 뜻이었다. 공방 안은 서늘하고 어두웠다. 기름과 쇠 냄새가 났다. 한쪽 벽에는 수백 개의 열쇠가 고리에 걸려 있었고, 다른 쪽 벽에는 오래된 시계들이 걸려 있었다. 둥근 것, 네모난 것, 나무 상자에 든 것. 대부분 멈춰 있었다. 딱 하나, 문 위의 작은 시계만 똑딱거렸다.	=
+16	say	marc	¿Tienes la llave?	¿Tienes la yave?
+17	say	yunha	Sí. Tengo la llave.	Sí. Tengo la yave.
+18	narr	narr	tengo는 나는 가지고 있다는 말이었다. tienes의 짝이었다. 나는 할머니의 llave를 작업대 위에 올려놓았다. 마르크는 서랍을 열어 다른 열쇠 하나를 꺼냈다. 진열창에 있던 그 열쇠였다. 그는 두 열쇠를 나란히 놓았다. 똑같았다. 꽃잎 다섯 장, 휘어진 줄기, 손잡이 아래의 작은 흠집까지.	tengo는 나는 가지고 있다는 말이었다. tienes의 짝이었다. 나는 할머니의 yave를 작업대 위에 올려놓았다. 마르크는 서랍을 열어 다른 열쇠 하나를 꺼냈다. 진열창에 있던 그 열쇠였다. 그는 두 열쇠를 나란히 놓았다. 똑같았다. 꽃잎 다섯 장, 휘어진 줄기, 손잡이 아래의 작은 흠집까지.
+19	say	marc	Dos llaves. Iguales.	Dos yaves. Iguales.
+20	narr	narr	iguales는 똑같다는 말이었다. 나는 고개를 끄덕였다. 그는 확대경을 눈에 대고 열쇠의 끝을 오래 들여다보았다. 그리고 확대경을 내려놓고 말했다.	=
+21	say	marc	No es una llave de puerta.	No es una yave de puerta.
+22	narr	narr	puerta는 문이라는 말이었다. 문 열쇠가 아니라면 무엇일까. 마르크가 벽에 걸린 낡은 시계 하나를 내려 뒷면의 작은 구멍을 보여 주었다. 그리고 그 구멍에 진열창의 열쇠를 꽂고, 천천히 돌렸다. 끼릭, 끼릭. 태엽 감기는 소리가 났다.	puerta는 문이라는 말이었다. 문 열쇠가 아니라면 무엇일까. 마르크가 벽에 걸린 낡은 시계 하나를 내려 뒷면의 작은 구멍을 보여 주었다. 그리고 그 구멍에, 진열창의 열쇠를 꽂고, 천천히 돌렸다.¦ 끼릭, 끼릭. 태엽 감기는 소리가 났다.
+23	say	marc	Es una llave de reloj. Para dar cuerda.	Es una yave de reloj. Para dar cuerda.
+24	narr	narr	시계 열쇠. 할머니의 llave는 문을 여는 열쇠가 아니라, 시계를 다시 움직이게 하는 열쇠였다. 그런데 무슨 시계를?	시계 열쇠. 할머니의 yave는 문을 여는 열쇠가 아니라, 시계를 다시 움직이게 하는 열쇠였다. 그런데 무슨 시계를?
+25	say	yunha	¿Qué reloj?	=
+26	say	marc	No sé.	=
+27	narr	narr	그는 다시 no sé라고 말했다. 하지만 이번에는 시장에서 들은 no sé와는 다른 느낌이었다. 정말로 모르는 사람의 얼굴이었다. 그가 왼쪽 손목을 내밀었다. 낡은 가죽 줄의 손목시계. 태엽 꼭지에 작은 꽃.	=
+28	say	marc	Este reloj, también. La misma flor.	=
+29	narr	narr	también. 역시, 또한이라는 뜻이었다. la misma flor. 같은 꽃이라는 말이었다.	también. 역시, 또한이라는 뜻이었다.⏸ la misma flor. 같은 꽃이라는 말이었다.
+30	say	marc	Es de mi abuelo.	=
+31	narr	narr	abuelo. 할아버지라는 뜻이었다. 할머니, abuela의 남성형이었다. 나는 숨을 삼켰다.	abuelo. 할아버지라는 뜻이었다.⏸ 할머니, abuela의 남성형이었다. 나는 숨을 삼켰다.
+32	say	yunha	Tu abuelo… ¿Cómo se llama?	=
+33	say	marc	Martí.	=
+34	narr	narr	마르티. M. 나는 아무 말도 할 수 없었다. 마르크도 아무 말도 하지 않았다. 문 위의 작은 시계만 똑딱거렸다. 한참 뒤 마르크가 먼저 입을 열었다.	마르티. ⟦ko:엠.⟧ 나는 아무 말도 할 수 없었다. 마르크도 아무 말도 하지 않았다. 문 위의 작은 시계만 똑딱거렸다. 한참 뒤 마르크가 먼저 입을 열었다.
+35	say	marc	¿Tienes cartas?	=
+36	say	yunha	Sí. Once cartas.	=
+37	narr	narr	carta. 편지라는 말이었다. cartas. 편지들. once. 열하나라는 뜻이었다. 시장에서는 쓸 일이 없던 숫자였다. 할머니의 편지를 세며 수첩에 적어 둔 숫자였다.	carta. 편지라는 말이었다.⏸ cartas. 편지들.⏸ once. 열하나라는 뜻이었다. 시장에서는 쓸 일이 없던 숫자였다. 할머니의 편지를 세며 수첩에 적어 둔 숫자였다.
+38	say	marc	Mi tía Montse… sabe más.	=
+39	narr	narr	sabe. 안다는 말이었다. 모른다고 할 때 쓰는 no sé. 그 말과 같은 뿌리다. 몬세는 안다. 나는 이미 알고 있었다. 첫날 밤, 몬세가 이 llave를 그렇게 오래 바라보던 얼굴을 보았으니까.	sabe. 안다는 말이었다.⏸ 모른다고 할 때 쓰는 no sé. 그 말과 같은 뿌리다. 몬세는 안다. 나는 이미 알고 있었다. 첫날 밤, 몬세가 이 yave를 그렇게 오래 바라보던 얼굴을 보았으니까.
+40	narr	narr	하숙집에 돌아오니 몬세가 부엌에서 점심을 준비하고 있었다. 이 나라의 점심은 두 시가 넘어야 시작된다. 나는 식탁 위에 할머니의 llave를 올려놓았다. 몬세는 칼질을 멈추지 않았다.	하숙집에 돌아오니 몬세가 부엌에서 점심을 준비하고 있었다. 이 나라의 점심은 두 시가 넘어야 시작된다. 나는 식탁 위에 할머니의 yave를 올려놓았다. 몬세는 칼질을 멈추지 않았다.
+41	say	yunha	Montse. Martí…	=
+42	narr	narr	칼이 멈췄다. 몬세는 앞치마에 손을 닦고 창밖을 보았다. 햇빛이 하얗게 부서지고 있었다.	=
+43	say	montse	Hace calor.	=
+44	narr	narr	hace calor. 덥다는 말이었다. 내 말에 대한 답이 아니었다. 몬세는 점심을 다 차린 다음에야 말했다.	=
+45	say	montse	Más tarde, vamos al parque. Arriba hay viento.	=
+46	narr	narr	parque. 공원. arriba. 위. viento. 바람. 점심을 먹고 공원 위로 바람 쐬러 가자는 말 같았다. 우리는 말없이 점심을 먹었다. 그리고 더위가 조금 꺾인 오후 다섯 시에 집을 나섰다.	parque. 공원.⏸ arriba. 위.⏸ viento. 바람.⏸ 점심을 먹고 공원 위로 바람 쐬러 가자는 말 같았다. 우리는 말없이 점심을 먹었다. 그리고 더위가 조금 꺾인 오후 다섯 시에 집을 나섰다.
+47	narr	narr	그라시아에서 위로 올라가는 길은 점점 가팔라졌다. 몬세는 이번에도 나보다 빨랐다. 길 끝에서 에스컬레이터가 언덕을 따라 올라가고 있었다. 바르셀로나에는 길에도 에스컬레이터가 있었다. Park Güell. 구엘 공원이었다. 가우디의 공원. 모자이크 벤치와 도마뱀 분수가 있는 유명한 구역은 표를 사야 들어갈 수 있었다. 그 입구에는 관광객들이 줄을 서 있었다. 몬세는 그쪽을 쳐다보지도 않았다. 대신 소나무 사이로 난 흙길을 따라 계속 올라갔다.	그라시아에서 위로 올라가는 길은 점점 가팔라졌다. 몬세는 이번에도 나보다 빨랐다. 길 끝에서 에스컬레이터가 언덕을 따라 올라가고 있었다. 바르셀로나에는 길에도 에스컬레이터가 있었다. Park Güell. 구엘 공원이었다. 가우디의 공원. 모자이크 벤치와 도마뱀 분수가 있는 유명한 구역은 표를 사야 들어갈 수 있었다. 그 입구에는 관광객들이 줄을 서 있었다. 몬세는 그쪽을 쳐다보지도 않았다. 대신 소나무 사이로난 흙길을 따라 계속 올라갔다.
+48	say	montse	Los turistas, abajo. Nosotras, arriba.	=
+49	narr	narr	abajo. 아래. arriba. 위. nosotras. 우리. 여자들만 있는 우리. 나는 그 말이 좋았다. 언덕 꼭대기에는 돌로 쌓은 둔덕이 있었고, 그 위에 십자가 세 개가 서 있었다. 계단을 올라가자 바르셀로나 전체가 발아래 펼쳐졌다. 빽빽한 지붕들, 그 사이로 솟은 Sagrada Família의 탑들, 그리고 그 끝에 바다. 파란 지중해.	abajo. 아래.⏸ arriba. 위.⏸ nosotras. 우리. 여자들만 있는 우리. 나는 그 말이 좋았다. 언덕 꼭대기에는 돌로 쌓은 둔덕이 있었고, 그 위에 십자가 세 개가 서 있었다. 계단을 올라가자 바르셀로나 전체가 발아래 펼쳐졌다. 빽빽한 지붕들, 그 사이로 솟은 Sagrada Família의 탑들, 그리고 그 끝에 바다. 파란 지중해.
+50	say	montse	Mira. Toda Barcelona. Y el mar.	=
+51	narr	narr	mar. 바다라는 뜻이었다. 나는 숨이 차서 아무 말도 하지 못하고 고개만 끄덕였다. 땀이 흘렀다. 몬세가 가방에서 물병을 꺼내 내밀었다.	=
+52	say	montse	¿Tienes sed?	=
+53	say	yunha	Sí. Tengo sed. Y tengo calor.	=
+54	narr	narr	tengo sed. 나는 목마름을 가지고 있다. tengo calor. 나는 더위를 가지고 있다. 그런 말이었다. 스페인어는 정말로 모든 것을 가지는 말이었다. 몬세가 웃었다. 오늘 처음 보는 웃음이었다. 우리는 돌계단에 나란히 앉았다. 바람이 불었다. 몬세 말대로, 위에는 바람이 있었다. viento. 한참 뒤 몬세가 입을 열었다. 아주 천천히, 내가 알아듣도록.	tengo sed. 나는 목마름을 가지고 있다.⏸ tengo calor. 나는 더위를 가지고 있다. 그런 말이었다. 스페인어는 정말로 모든 것을 가지는 말이었다. 몬세가 웃었다. 오늘 처음 보는 웃음이었다. 우리는 돌계단에 나란히 앉았다. 바람이 불었다. 몬세 말대로, 위에는 바람이 있었다. viento. 한참 뒤 몬세가 입을 열었다. 아주 천천히, 내가 알아듣도록.
+55	say	montse	Yuna. Yo tengo setenta y tres años.	=
+56	narr	narr	años. 해, 혹은 나이라는 말이었다. 스페인어에서는 나이도 가진다. 일흔세 해를 가진 사람.	=
+57	say	montse	En 1978, tengo veinticinco años. Y tu abuela… Sun-rye… veintisiete.	En 1978, tengo veinticinco años. Y tu abuela… Sulé… veintisiete.
+58	narr	narr	몬세는 손가락으로 돌계단 위에 숫자를 썼다. 1, 9, 7, 8. 그리고 2와 5. 몬세는 1978년을 지금 일처럼 말했다. 앱은 나중에 알려 주었다. 스페인어 이야기꾼들은 옛날 일을 지금처럼 말하기도 한다고. 그 덕분에 나는 알아들었다. 1978년, 스물다섯 살의 몬세와 스물일곱 살의 할머니.	몬세는 손가락으로 돌계단 위에 숫자를 썼다. 1, 9, 7, 8. 그리고 2와 5. 몬세는 천구백 칠십팔 년을 지금 일처럼 말했다. 앱은 나중에 알려 주었다. 스페인어 이야기꾼들은 옛날 일을 지금처럼 말하기도 한다고. 그 덕분에 나는 알아들었다. 천구백 칠십팔 년, 스물다섯 살의 몬세와 스물일곱 살의 할머니.
+59	say	montse	Sun-rye vive en mi casa. Ocho meses. Es mi amiga.	Sulé vive en mi casa. Ocho meses. Es mi amiga.
+60	narr	narr	amiga. 친구, 여자 친구라는 말이었다. 할머니가 몬세의 집에 살았다. 지금 내가 사는 그 집에. 나는 몬세의 얼굴을 보았다. 몬세는 바다를 보고 있었다.	=
+61	say	montse	Y Martí… es mi hermano.	=
+62	narr	narr	hermano. 형제, 여기서는 오빠라는 말이었다. 마르티는 몬세의 오빠였다. 편지를 쓴 M.은 몬세의 오빠였다. 마르크의 할아버지는 몬세의 오빠였다. 나는 무엇을 물어야 할지 몰랐다. 아니, 물을 것은 백 가지였는데 아는 스페인어가 없었다. 몬세가 내 손을 잡았다. 첫날 밤처럼, 마른 손이었다.	hermano. 형제, 여기서는 오빠라는 말이었다. 마르티는 몬세의 오빠였다. 편지를 쓴 엠은 몬세의 오빠였다. 마르크의 할아버지는 몬세의 오빠였다. 나는 무엇을 물어야 할지 몰랐다. 아니, 물을 것은 백 가지였는데 아는 스페인어가 없었다. 몬세가 내 손을 잡았다. 첫날 밤처럼, 마른 손이었다.
+63	say	montse	Poco a poco, nena. Por hoy, nada más.	=
+64	narr	narr	poco a poco. 조금씩이라는 말이었다. 나는 고개를 끄덕였다. 해가 등 뒤의 산 쪽으로 기울고 있었다. 바다가 금빛으로 물들었다. 오늘이 월요일이라는 것이 믿기지 않았다. 아침 열 시에서 지금까지, 나는 마흔여덟 해를 건너온 것 같았다.	=
+65	letter	narr	lunes. llave de reloj — no de puerta. Martí = M. = abuelo de Marc = hermano de Montse. poco a poco.	lunes. yave de reloj — no de puerta. Martí. ⟦ko:엠.⟧ ⟦es:Abuelo de Marc. Hermano de Montse⟧. poco a poco.
+66	narr	narr	그날 밤 나는 수첩에 이렇게 적었다. 스페인어로. 처음으로 한국어를 한 글자도 쓰지 않았다. 우리말로 옮기면 이랬다. 월요일. 문 열쇠가 아니라 시계 열쇠. 마르티는 엠, 마르크의 할아버지, 몬세의 오빠. 조금씩.	=

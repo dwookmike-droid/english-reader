@@ -134,6 +134,8 @@ cinco. 다섯. cincuenta. 오늘 아침에 배운 그 50. 이번에는 화면을
 
 @marc —Esta letra… es de la Montse. :: 이 글씨… 몬세 거네.
 
+letra는 글씨였다. 그는 종이의 글씨만 보고 몬세가 쓴 것인 줄 알았다.
+
 @yunha —¿Montse? ¿Sí?
 
 @marc —Es mi {tía|*티*아}. Bueno… tía abuela. :: 우리 고모예요. 그러니까… 고모할머니.

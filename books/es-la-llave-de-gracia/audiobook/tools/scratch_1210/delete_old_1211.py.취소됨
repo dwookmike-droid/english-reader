@@ -1,0 +1,25 @@
+"""12-11: Mike "내일 마저 지워" — 12-10에 할당량 때문에 못 지운 그라시아 유튜브 옛 판 23개(비공개)를 지운다. 대상은 아래 고정 목록뿐.
+  cd video && ~/yt-pipeline/.venv/bin/python ../tools/scratch_1210/delete_old_1211.py"""
+import sys, json
+sys.path.insert(0, 'yt')
+from yt_upload import load_creds
+from googleapiclient.discovery import build
+OLD = {'ch14_final2': '97KkzRPb3HM', 'ch14_final3': 'jcjwnlGXFGQ', 'ch15_final': 'GTxXMWKgZMc', 'ch16_final2': 'rLgj3ZV-f0g', 'ch16_final3': 'eSRszhdY0P4', 'ch17_final2': '_vXp7-o4two', 'ch18_final': 'ELuuJyglaVE', 'ch19_final2': 'MzruVxmDtI8', 'ch19_final3': '2SOwyZow3sE', 'ch20_final2': 'Tn4j-pO0hg8', 'ch20_final3': 'za_KxaDfXOY', 'ch21_final2': '6OwelBnltIE', 'ch21_final3': 'z68TgJ2TCpY', 'ch22_final': 'u6sBI1wQACk', 'ch23_final': 'NfXhOYGZpsc', 'ch24_final2': 'zhYys_YocDY', 'ch24_final3': 'Z9-tVWTsZCU', 'ch25_final': 'o9ABZ9gmpjw', 'ch26_final': '6ase22chQtg', 'ch27_final2': 'fiNUowQoumk', 'ch28_final2': 'cYTRTcdIbk8', 'ch29_final': 'GfPwpmgbSaE', 'ch30_final2': '03ZImvZH_Ac'}
+KEEP = {'ch01_final4': 'zYAwSeqEUmk', 'ch02_final7': 'YseY9YvbIGE', 'ch03_final6': 'DyVny0ugPhg', 'ch04_final7': 'R7L9kAgBMk0', 'ch05_final6': 'J85UQijn7zI', 'ch06_final5': 'thmT0ILvO4U', 'ch07_final5': 'YGMJ2awO0j8', 'ch08_final5': 'Yxw0flrMirI', 'ch09_final4': 'E8j7gLTGz1I', 'ch10_final4': 'ZvZZP-fSvG0', 'ch11_final4': 'yJ1umB4dnxk', 'ch12_final4': 'u7vr-BnrEts', 'ch13_final3': 'bcobrgR5Cfo', 'ch14_final4': 'cSg7ANq63Do', 'ch15_final2': 'B0gX14ICtdA', 'ch16_final4': 'wpZwdUTwzbo', 'ch17_final3': '4a_2-G-cHjE', 'ch18_final2': 'k4Wdb9iUqFA', 'ch19_final4': 'jeuyt7jJ0fg', 'ch20_final4': 'rEgriz36lUM', 'ch21_final4': 'x16YVXrUq5c', 'ch22_final2': '5c0w1UDU7bg', 'ch23_final2': 'SnSBDfD8-A0', 'ch24_final4': 'YRH7jbk8tiE', 'ch25_final2': 'HMzEz6PT7rA', 'ch26_final2': '8tZ-C4N2Jg0', 'ch27_final3': 'RasInSSq1sE', 'ch28_final3': 'PDqKxkHbmJE', 'ch29_final2': 'z5AFlkJhX2A', 'ch30_final3': 'iVT7qQJ59pU'}
+assert not set(OLD.values()) & set(KEEP.values())
+yt = build('youtube', 'v3', credentials=load_creds(), cache_discovery=False)
+p = 'out/done.json'
+st = {x['id']: x['status'] for x in yt.videos().list(part='status', id=','.join(OLD.values())).execute()['items']}
+n, skip = 0, []
+for k, vid in OLD.items():
+    s = st.get(vid)
+    if s is None:
+        d = json.load(open(p)); d[k]['privacy'] = 'deleted'; json.dump(d, open(p, 'w'), ensure_ascii=False, indent=1); continue   # 이미 없음
+    if s['privacyStatus'] != 'private' or s.get('publishAt'):
+        skip.append(k); continue                      # 비공개가 아니면 건드리지 않는다
+    yt.videos().delete(id=vid).execute(); n += 1
+    d = json.load(open(p)); d[k]['privacy'] = 'deleted'; json.dump(d, open(p, 'w'), ensure_ascii=False, indent=1)
+left = [x['id'] for x in yt.videos().list(part='status', id=','.join(OLD.values())).execute()['items']]
+r = {x['id']: x['status'] for x in yt.videos().list(part='status', id=','.join(KEEP.values())).execute()['items']}
+print('지움', n, '/ 건너뜀', skip, '/ 아직 남은 옛 판', len(left))
+print('새 판', len(r), '/ 30 · 공개', sum(s['privacyStatus'] == 'public' for s in r.values()), '· 예약', sum(bool(s.get('publishAt')) for s in r.values()))

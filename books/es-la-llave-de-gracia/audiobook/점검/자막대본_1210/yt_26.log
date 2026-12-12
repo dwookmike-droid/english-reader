@@ -1,0 +1,21 @@
+Traceback (most recent call last):
+  File "/Users/dongwookkang/Developer/english-reader/.claude/worktrees/audiobook-0749d8/books/es-la-llave-de-gracia/audiobook/tools/yt_links.py", line 14, in <module>
+    by = {num(i['snippet']['title']): i['snippet']['resourceId']['videoId'] for i in items}
+          ~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/dongwookkang/Developer/english-reader/.claude/worktrees/audiobook-0749d8/books/es-la-llave-de-gracia/audiobook/tools/yt_links.py", line 13, in <lambda>
+    num = lambda t: int(re.search(r'(\d+)장', t).group(1))
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'group'
+[대기] ch26_final2: 그라시아의 열쇠 26장 · Si te quedas (시 테 케다스) | 스페인어 듣는 소설 (0.59GB) → 그라시아의 열쇠 · 스페인어 듣는 소설
+업로드: 그라시아의 열쇠 26장 · Si te quedas (시 테 케다스) | 스페인어 듣는 소설
+  11%
+  22%
+  34%
+  45%
+  56%
+  68%
+  79%
+  91%
+  완료 https://youtu.be/8tZ-C4N2Jg0
+ 
+26장 새 영상 https://youtu.be/8tZ-C4N2Jg0 예약 2027-02-11T10:00:00Z / 옛 영상 https://youtu.be/6ase22chQtg 비공개

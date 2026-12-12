@@ -1,0 +1,18 @@
+Traceback (most recent call last):
+  File "/Users/dongwookkang/Developer/english-reader/.claude/worktrees/audiobook-0749d8/books/es-la-llave-de-gracia/audiobook/tools/yt_links.py", line 14, in <module>
+    by = {num(i['snippet']['title']): i['snippet']['resourceId']['videoId'] for i in items}
+          ~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/dongwookkang/Developer/english-reader/.claude/worktrees/audiobook-0749d8/books/es-la-llave-de-gracia/audiobook/tools/yt_links.py", line 13, in <lambda>
+    num = lambda t: int(re.search(r'(\d+)장', t).group(1))
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'group'
+[대기] ch24_final4: 그라시아의 열쇠 24장 · La última carta (라 울티마 카르타) | 스페인어 듣는 소설 (0.40GB) → 그라시아의 열쇠 · 스페인어 듣는 소설
+업로드: 그라시아의 열쇠 24장 · La última carta (라 울티마 카르타) | 스페인어 듣는 소설
+  16%
+  33%
+  50%
+  67%
+  84%
+  완료 https://youtu.be/YRH7jbk8tiE
+ 
+24장 새 영상 https://youtu.be/YRH7jbk8tiE 예약 2027-02-04T10:00:00Z / 옛 영상 https://youtu.be/Z9-tVWTsZCU 비공개

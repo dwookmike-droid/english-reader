@@ -1,0 +1,23 @@
+Traceback (most recent call last):
+  File "/Users/dongwookkang/Developer/english-reader/.claude/worktrees/audiobook-0749d8/books/es-la-llave-de-gracia/audiobook/tools/yt_links.py", line 14, in <module>
+    by = {num(i['snippet']['title']): i['snippet']['resourceId']['videoId'] for i in items}
+          ~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/dongwookkang/Developer/english-reader/.claude/worktrees/audiobook-0749d8/books/es-la-llave-de-gracia/audiobook/tools/yt_links.py", line 13, in <lambda>
+    num = lambda t: int(re.search(r'(\d+)장', t).group(1))
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'group'
+[대기] ch25_final2: 그라시아의 열쇠 25장 · Ojalá te lo hubiera dicho (오할라 테 로 우비에라 디초) | 스페인어 듣는 소설 (0.71GB) → 그라시아의 열쇠 · 스페인어 듣는 소설
+업로드: 그라시아의 열쇠 25장 · Ojalá te lo hubiera dicho (오할라 테 로 우비에라 디초) | 스페인어 듣는 소설
+  9%
+  18%
+  28%
+  37%
+  47%
+  56%
+  65%
+  75%
+  84%
+  94%
+  완료 https://youtu.be/HMzEz6PT7rA
+ 
+25장 새 영상 https://youtu.be/HMzEz6PT7rA 예약 2027-02-08T10:00:00Z / 옛 영상 https://youtu.be/o9ABZ9gmpjw 비공개

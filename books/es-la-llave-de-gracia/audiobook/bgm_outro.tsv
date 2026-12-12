@@ -1,0 +1,31 @@
+# 11-18 Mike: 장별 아웃트로를 그 장 끝 분위기로, 30장 모두 다른 곡(이웃 장은 분위기도 겹치지 않게). 인트로는 매 장 시작 테마(2장부터 8초).
+# 열: 장 → 곡(cue) → 후보 번호(bgm/candidates/<cue>/<cue>_<번호>.wav) → 끝 장면
+1	B_mystery_a	4	할머니 주소의 거리가 없다
+2	B_mystery_b	3	닫힌 열쇠 가게 진열창
+3	C_tender_a	2	몬세의 웃음 반 한숨 반
+4	E_uneasy_b	1	마르크의 봉투, 조용한 긴장
+5	C_tender_a	1	세 십자가 언덕, 1978년 이야기
+6	E_uneasy_a	2	새벽 부엌, 몬세가 등을 돌림
+7	F_bittersweet	2	성당 계단, 마르티는 이미 없다
+8	B_mystery_b	1	경찰서 앞 해 질 녘, 가게 상자
+9	D_warm_a	2	산타 마리아 델 마르, 나란한 침묵
+10	A_light_a	2	해변, 라스팔마스 주소와 농담
+11	D_warm_b	2	돌아갈 표가 없다, Bien
+12	C_tender_b	1	엄마가 이 집 마당에 살았다
+13	D_warm_a	1	사그라다 파밀리아 연못, 위로
+14	C_tender_b	3	산트 파우 돌 벤치, 몬세의 기억
+15	D_warm_b	1	여기서 행복했으니까
+16	B_mystery_b	2	택시, 사진사 아들 단서
+17	E_uneasy_b	2	사진 속 세 사람이 가족처럼
+18	B_mystery_a	1	흰 천 아래 시계
+19	D_warm_a	3	멈춘 시계 곁, 수줍음
+20	E_uneasy_a	1	돌아오는 기차, 첫 거짓말
+21	C_tender_a	3	보가텔 해변, 멀찍이 앉음
+22	D_warm_b	3	폭풍 뒤 마테
+23	C_tender_b	2	작은 발코니, 서로의 상처
+24	B_mystery_b	4	한국에서 온 봉투 도착
+25	D_warm_a	4	옥상 화해
+26	D_warm_b	4	키스 뒤, 행복하지만 불확실
+27	A_light_b	1	왕복표를 삼
+28	A_light_a	3	왕복표 발표, 안도
+29	F_bittersweet	1	비행기, 바르셀로나가 작아짐

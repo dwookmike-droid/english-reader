@@ -1,0 +1,21 @@
+ch03_final6: 아직 처리 중(uploaded/processing) — 건너뜀
+ch03_final6: 아직 처리 중(uploaded/processing) — 건너뜀
+ch03_final6: 아직 처리 중(uploaded/processing) — 건너뜀
+ch03_final6: public https://youtu.be/DyVny0ugPhg
+Traceback (most recent call last):
+  File "/Users/dongwookkang/Developer/english-reader/.claude/worktrees/audiobook-0749d8/books/es-la-llave-de-gracia/audiobook/tools/yt_links.py", line 14, in <module>
+    by = {num(i['snippet']['title']): i['snippet']['resourceId']['videoId'] for i in items}
+          ~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/dongwookkang/Developer/english-reader/.claude/worktrees/audiobook-0749d8/books/es-la-llave-de-gracia/audiobook/tools/yt_links.py", line 13, in <lambda>
+    num = lambda t: int(re.search(r'(\d+)장', t).group(1))
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'group'
+[대기] ch03_final6: 그라시아의 열쇠 3장 · ¿Cuánto es? (쿠안토 에스) | 스페인어 듣는 소설 (0.31GB) → 그라시아의 열쇠 · 스페인어 듣는 소설
+업로드: 그라시아의 열쇠 3장 · ¿Cuánto es? (쿠안토 에스) | 스페인어 듣는 소설
+  21%
+  43%
+  65%
+  87%
+  완료 https://youtu.be/DyVny0ugPhg
+ 
+3장 새 영상 https://youtu.be/DyVny0ugPhg 예약 즉시 공개 / 옛 영상 https://youtu.be/VUZzkb-gnVM 비공개

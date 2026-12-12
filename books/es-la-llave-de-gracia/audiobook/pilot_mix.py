@@ -78,6 +78,31 @@ def cue(name, picks, length, fin, fout, speech):
     return m, f'{name}_{picks[name]}'
 
 
+INTRO_SHORT = 8.25        # 11-18 Mike: 2장부터도 매 장 시작 테마(1장과 같은 곡). 8.25초가 가장 조용(-27 dB)
+
+
+def outro_table():
+    """bgm_outro.tsv: 장 → (곡, 후보 번호). 11-18 Mike: 장별 끝 분위기, 30장 모두 다른 곡."""
+    f = AB / 'bgm_outro.tsv'
+    if not f.exists():
+        return {}
+    return {int(c[0]): (c[1], int(c[2])) for c in (l.split('\t') for l in f.read_text().splitlines()
+                                                    if l.strip() and not l.startswith('#'))}
+
+
+def take(name, n, fin, fout, speech, lo=10.0, hi=12.0):
+    """후보 곡 하나(bgm/candidates/<곡>/<곡>_<번호>.wav)를 lo–hi초 안 가장 조용한 곳에서 자르고 페이드."""
+    m = load(AB / 'bgm' / 'candidates' / name / f'{name}_{n}.wav')
+    w = int(0.1 * SR)
+    ks = range(int(lo * SR), min(len(m) - w, int(hi * SR)), w // 2)
+    if ks:
+        k = min(ks, key=lambda i: float((m[i:i + w] ** 2).mean()))
+        m = m[:k + w // 2]
+    m = fade(m, fin, fout)
+    m *= (speech * 10 ** (MUSIC_DB / 20)) / rms(m, 0.002)
+    return m, f'{name}_{n}'
+
+
 def true_peak_db(a):
     from scipy.signal import resample_poly
     return 20 * np.log10(np.abs(resample_poly(a, 4, 1)).max() + 1e-9)
@@ -94,6 +119,7 @@ def main():
     ap.add_argument('--vb', action='store_true',
                     help='새 음성(11-13): out_vb/chNN_v4a.m4a(Adobe 처리본, 없으면 _v4) → out/vb_final/. 옛 Gemini 최종본은 그대로 둔다')
     ap.add_argument('--tag', default='_v4', help='out_vb/chNN<tag>.wav (시험본 _v5test 등, 11-16)')
+    ap.add_argument('--intro', action='store_true', help='11-18: 매 장 시작 테마(2장부터 8초) + 장별 아웃트로(bgm_outro.tsv)')
     ap.add_argument('--out', help='출력 폴더(기본 out/vb_final). 시험본은 따로 둔다')
     a = ap.parse_args()
     picks = {}
@@ -130,12 +156,18 @@ def main():
         speech = load(src) if not a.vb else master_speech(src)
         lvl = rms(speech)
         parts, used, offset = [silence(0.8)], [], 0.8
-        if ch == 1 and 'open' in place:
+        if 'open' in place and (ch == 1 or a.intro):
             m, n = cue(place['open'], picks, 14, 0.3, 3, lvl)
+            if ch != 1:                                # 2장부터는 짧게(끝 2초 페이드)
+                m = fade(m[:int(INTRO_SHORT * SR)], 0, 2)
             parts += [m, silence(1.0)]; used.append(n); offset += len(m) / SR + 1.0
         parts.append(speech)
         key = 'close' if ch == 30 else f'after {ch:02d}'
-        if key in place:
+        outro = outro_table() if a.intro else {}
+        if ch in outro:
+            m, n = take(*outro[ch], 1, 3, lvl)
+            parts += [silence(0.8), m]; used.append(n)
+        elif key in place:
             m, n = cue(place[key], picks, 11 if key != 'close' else 40, 1, 3, lvl)
             parts += [silence(0.8), m]; used.append(n)
         parts.append(silence(2.0))

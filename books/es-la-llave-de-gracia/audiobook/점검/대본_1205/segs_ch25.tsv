@@ -1,0 +1,112 @@
+#n	kind	who	원고	읽기표적용
+1	title	narr	25장. Ojalá te lo hubiera dicho.	=
+2	narr	narr	한국에서 온 봉투는 일주일 동안 내 책상 위에 봉해진 채로 있었다. El sobre de Corea se quedó una semana encima de mi mesa, cerrado. 색색의 우표가 붙고 엄마 글씨가 적힌 큰 갈색 봉투였다. Cada mañana lo miraba. Cada noche lo miraba otra vez. 열지 않았다. No lo abría. 혼자 열었다가 날짜가 ‘그렇다’고 말하면, 다시는 마르크를 볼 수 없을 것 같았다. 마르크에게는 문자 하나만 보냈다. «Ha llegado. No lo he abierto. Quiero abrirlo contigo.» 왔어요. 아직 안 열었어요. 당신이랑 같이 열고 싶어요. 마르크의 답은 한마디였다. «Vale.» 수요일에 발레가 문간에서 물었다.	=
+3	say	vale	¿Lo vas a abrir o lo vas a empollar? Como una gallina.	=
+4	say	yunha	Tengo miedo.	=
+5	say	vale	Ya lo sé, che. Por eso te lo pregunto.	=
+6	narr	narr	empollar. 알을 품는다는 뜻이었다. gallina. 암탉이라는 말이었다. 봉투를 열지도 않고 암탉처럼 품고만 있을 거냐는 놀림이었다. tengo miedo. 무섭다는 말이었다. 케이블카 위에서 마르크에게 처음 했던 말이었다. 발레는 그걸 안다고 했다. por eso. 그러니까라는 뜻이었다. 그러니까 묻는 거라고. 그날 밤 몬세가 따뜻한 우유 두 잔을 들고 내 방에 왔다. Miró el sobre y no lo tocó. 봉투를 보더니 손대지 않았다.	empollar. 알을 품는다는 뜻이었다.⏸ gallina. 암탉이라는 말이었다.⏸ 봉투를 열지도 않고 암탉처럼 품고만 있을 거냐는 놀림이었다. tengo miedo. 무섭다는 말이었다.⏸ 케이블카 위에서 마르크에게 처음 했던 말이었다.⏸ 발레는 그걸 안다고 했다. por eso. 그러니까라는 뜻이었다.⏸ 그러니까 묻는 거라고. 그날 밤 몬세가 따뜻한 우유 두 잔을 들고 내 방에 왔다. Miró el sobre y no lo tocó. 봉투를 보더니 손대지 않았다.
+7	say	montse	El sábado es la Castanyada. La noche de las castañas. Ábrelo ese día, en mi mesa, con todos. Le he pedido a Marc que venga. Y que traiga una cosa del taller.	=
+8	narr	narr	토요일이 카스타냐다라고 했다. 군밤을 먹는 밤. castañas. 나무에 열리는 밤이라는 뜻이었다. ábrelo. 그걸 열라는 말이었다. 그날 자기 식탁에서, 다 같이 있을 때 봉투를 열라고 했다. 마르크도 불렀고, 공방에서 뭘 하나 가져오라고 일러 두었다고.	토요일이 카스타냐다라고 했다. 군밤을 먹는 밤. castañas. 나무에 열리는 밤이라는 뜻이었다.⏸ ábrelo. 그걸 열라는 말이었다.⏸ 그날 자기 식탁에서, 다 같이 있을 때 봉투를 열라고 했다. 마르크도 불렀고, 공방에서 뭘 하나 가져오라고 일러 두었다고.
+9	say	yunha	¿Qué cosa?	=
+10	say	montse	Una libreta de su abuelo. La de 1974.	=
+11	narr	narr	qué cosa. 무슨 물건이냐고 묻는 말이었다. una libreta. 수첩이라는 뜻이었다. 할아버지의 수첩이었다. 1974년의 것. 지하실 상자에는 없던 수첩이었다. 몬세가 일러 준 곳, 할아버지 작업대의 맨 아래 서랍 바닥에서야 나왔다고 했다. 나는 그대로 굳었다. 몬세가 잔을 두 손에 감싸 쥐고 천천히 내 침대에 앉았다.	qué cosa. 무슨 물건이냐고 묻는 말이었다.⏸ una libreta. 수첩이라는 뜻이었다.⏸ 할아버지의 수첩이었다. 1974년의 것. 지하실 상자에는 없던 수첩이었다. 몬세가 일러 준 곳, 할아버지 작업대의 맨 아래 서랍 바닥에서야 나왔다고 했다. 나는 그대로 굳었다. 몬세가 잔을 두 손에 감싸 쥐고 천천히 내 침대에 앉았다.
+12	say	montse	Nena, lo malo, mejor con castañas. Así se digiere mejor.	=
+13	narr	narr	lo malo. 나쁜 일이라는 뜻이었다. mejor. 더 낫다는 말이었다. 전에 마르크에게서도 들은 말이었다. 나쁜 일은 군밤과 같이 먹는 게 낫다고 몬세는 말했다. 그래야 소화가 잘된다고.	lo malo. 나쁜 일이라는 뜻이었다.⏸ mejor. 더 낫다는 말이었다.⏸ 전에 마르크에게서도 들은 말이었다.⏸ 나쁜 일은 군밤과 같이 먹는 게 낫다고 몬세는 말했다. 그래야 소화가 잘된다고.
+14	narr	narr	카스타냐다는 카탈루냐의 오래된 축제다. 시월 삼십일일 밤, 모든 성인의 날 전날 밤에 지낸다. La Castanyada es una fiesta antigua de Cataluña. 몬세는 찬장에서 설탕과 아몬드 가루와 커다란 잣 봉지를 꺼내면서 설명해 주었다.	=
+15	say	montse	Antes, en la noche de Todos los Santos, los campaneros tocaban las campanas por los muertos toda la noche. Y para no dormirse, comían castañas y bebían vino dulce.	=
+16	narr	narr	los campaneros. 종지기들이라는 뜻이었다. las campanas. 종이라는 말이었다. 옛날에는 그 밤에 종지기들이 죽은 이들을 위해 밤새 종을 쳤다고 했다. 졸지 않으려고 군밤을 먹고 단 포도주를 마셨다고. vino dulce. 단 포도주라는 뜻이었다.	los campaneros. 종지기들이라는 뜻이었다.⏸ las campanas. 종이라는 말이었다.⏸ 옛날에는 그 밤에 종지기들이 죽은 이들을 위해 밤새 종을 쳤다고 했다. 졸지 않으려고 군밤을 먹고 단 포도주를 마셨다고. vino dulce. 단 포도주라는 뜻이었다.
+17	say	montse	Ahora los niños se disfrazan de brujas, como en Estados Unidos. Pero en esta casa se hacen panellets.	=
+18	narr	narr	brujas. 마녀들이라는 뜻이었다. 요즘 아이들은 미국처럼 마녀 분장을 한다고 했다. 하지만 이 집에서는 파넬레츠를 만든다고. 몬세는 설명하는 동안에도 손을 멈추지 않았다. Mientras explicaba, trabajaba. Mientras yo escuchaba, ella cortaba. Mientras hablaba, sacaba cosas del armario. mientras. 무언가를 하는 동안이라는 뜻이었다. 몬세는 설명하는 동안 일했고, 내가 듣는 동안 자르고, 말하는 동안 찬장에서 물건을 꺼냈다. 파넬레츠는 아몬드로 만든 동글동글한 과자였다. 반죽에는 삶아서 으깬 고구마도 들어갔다. El boniato. 고구마라는 뜻이었다. 몬세는 카탈루냐어로 moniato라고 불렀다. Hicimos la masa entre las tres, en la mesa de la cocina, con las manos llenas de azúcar. 우리 셋은 부엌 식탁에서, 손에 설탕을 잔뜩 묻힌 채 반죽을 했다. 몬세, 발레, 나. 그다음 반죽을 동그랗게 빚어 달걀물을 바르고 잣을 하나하나 붙였다. 발레는 다섯 개에 하나씩 먹었다.	brujas. 마녀들이라는 뜻이었다.⏸ 요즘 아이들은 미국처럼 마녀 분장을 한다고 했다. 하지만 이 집에서는 파넬레츠를 만든다고. 몬세는 설명하는 동안에도 손을 멈추지 않았다. Mientras explicaba, trabajaba. Mientras yo escuchaba, ella cortaba. Mientras hablaba, sacaba cosas del armario. mientras. 무언가를 하는 동안이라는 뜻이었다.⏸ 몬세는 설명하는 동안 일했고, 내가 듣는 동안 자르고, 말하는 동안 찬장에서 물건을 꺼냈다. 파넬레츠는 아몬드로 만든 동글동글한 과자였다. 반죽에는 삶아서 으깬 고구마도 들어갔다. El boniato. 고구마라는 뜻이었다.⏸ 몬세는 카탈루냐어로 moniato라고 불렀다. Hicimos la masa entre las tres, en la mesa de la cocina, con las manos llenas de azúcar. 우리 셋은 부엌 식탁에서, 손에 설탕을 잔뜩 묻힌 채 반죽을 했다. 몬세, 발레, 나. 그다음 반죽을 동그랗게 빚어 달걀물을 바르고 잣을 하나하나 붙였다. 발레는 다섯 개에 하나씩 먹었다.
+19	say	montse	¡Valentina!	=
+20	say	vale	Es para probar, Montse. Control de calidad, che.	=
+21	narr	narr	control de calidad. 품질 검사라는 말이었다. 발레는 먹는 게 아니라 맛을 보는 거라고 우겼다.	control de calidad. 품질 검사라는 말이었다.⏸ 발레는 먹는 게 아니라 맛을 보는 거라고 우겼다.
+22	narr	narr	여섯 시에 몬세가 돈을 쥐여 주며 나를 그라시아의 빌라 광장으로 보냈다. Debajo de la torre del reloj había una castañera. 시계탑 아래에 군밤 장수가 있었다. 머리에 스카프를 두른 나이 든 여자가 연기 나는 쇠 화덕 앞에 앉아 있었다. 가을 냄새, 장작 냄새, 집 냄새가 났다. Olía a otoño, a leña, a casa.	=
+23	say	yunha	Una docena, por favor. Y dos boniatos.	=
+24	say	castanyera	¡Calentitas!	=
+25	narr	narr	una docena. 열두 개라는 뜻이었다. calentitas. 따끈따끈하다는 말이었다. 군밤 장수가 윙크를 했다. 밤과 고구마를 신문지 고깔에 싸 주었다. 뜨거웠다. 나는 밤을 가슴에 안고 뛰어서 돌아왔다. 살아 있는 무언가를 안고 가듯이. Como si llevara algo vivo.	una docena. 열두 개라는 뜻이었다.⏸ calentitas. 따끈따끈하다는 말이었다.⏸ 군밤 장수가 윙크를 했다. 밤과 고구마를 신문지 고깔에 싸 주었다. 뜨거웠다. 나는 밤을 가슴에 안고 뛰어서 돌아왔다. 살아 있는 무언가를 안고 가듯이. Como si llevara algo vivo.
+26	narr	narr	Marc llegó a las ocho. Tocó el timbre dos veces, como siempre. 마르크는 여덟 시에 왔다. 늘 그러듯 초인종을 두 번 눌렀다. 음악당에서 입었던 짙은 재킷을 입고, 옆구리에 검은 표지의 낡은 수첩을 끼고 있었다. La libreta de su abuelo.	=
+27	say	marc	Hola, Yuna.	=
+28	say	yunha	Hola.	=
+29	narr	narr	둘 다 그다음 할 말을 몰랐다. 몬세가 우리를 구해 주었다.	=
+30	say	montse	A la mesa. Las castañas frías no valen nada.	=
+31	narr	narr	a la mesa. 식탁으로 오라는 말이었다. frías. 식었다는 뜻이었다. 식은 군밤은 아무 쓸모가 없다고 몬세는 말했다. Comimos castañas, boniatos y panellets. 몬세는 축제 때만 꺼내는 작은 잔에 꿀빛 단 포도주를 따랐다. 발레가 부에노스아이레스 이야기로 우리를 웃겼다. Nadie habló del sobre. 아무도 봉투 이야기는 꺼내지 않았다. 그래도 봉투는 거기, 식탁 한가운데 검은 수첩 옆에 있었다. 말을 하지 않는 손님 둘처럼. Como dos invitados que no hablan. 마지막 파넬레츠를 다 먹자 몬세가 접시를 밀어 놓았다.	a la mesa. 식탁으로 오라는 말이었다.⏸ frías. 식었다는 뜻이었다.⏸ 식은 군밤은 아무 쓸모가 없다고 몬세는 말했다. Comimos castañas, boniatos y panellets. 몬세는 축제 때만 꺼내는 작은 잔에 꿀빛 단 포도주를 따랐다. 발레가 부에노스아이레스 이야기로 우리를 웃겼다. Nadie habló del sobre. 아무도 봉투 이야기는 꺼내지 않았다. 그래도 봉투는 거기, 식탁 한가운데 검은 수첩 옆에 있었다. 말을 하지 않는 손님 둘처럼. Como dos invitados que no hablan. 마지막 파넬레츠를 다 먹자 몬세가 접시를 밀어 놓았다.
+32	say	montse	Ahora.	=
+33	narr	narr	나는 엄마의 봉투를 열었다. 안에는 세 가지가 들어 있었다. Dentro había tres cosas.	=
+34	narr	narr	첫째는 네 겹으로 접힌 오래된 누런 종이였다. 스페인어로 쓰여 있었다. 맨 위에 도장이 찍혀 있었다. 그란카나리아 라스팔마스 호적 등기소.	=
+35	address	narr	Certificación de nacimiento. Fecha: dos de febrero de mil novecientos setenta y cinco. Lugar: Las Palmas de Gran Canaria.	=
+36	narr	narr	certificación de nacimiento. 출생증명서라는 뜻이었다. 날짜는 1975년 2월 2일, 장소는 라스팔마스였다. 그 아래에 부모의 이름이 있었다. 할머니의 이름. 그리고 할아버지의 이름. 라틴 문자로 적혀 있었는데, 여기서 늘 그러듯 우리 이름의 철자가 조금씩 틀려 있었다. 이 종이는 새로운 것을 아무것도 증명하지 않았다. 내가 이미 아는 날짜와, 처음부터 거기 적혀 있었을 이름뿐이었다. 둘째는 아주 얇아서 거의 비치는 작은 종이였다. 영수증. 이모가 할아버지의 상자에서 찾은 것이었다. 내가 편지에 쓴 Puig라는 이름이 찍혀 있어서 같이 넣는다고, 엄마가 귀퉁이에 적어 두었다.	certificación de nacimiento. 출생증명서라는 뜻이었다.⏸ 날짜는 1975년 2월 2일, 장소는 라스팔마스였다. 그 아래에 부모의 이름이 있었다. 할머니의 이름. 그리고 할아버지의 이름. 라틴 문자로 적혀 있었는데, 여기서 늘 그러듯 우리 이름의 철자가 조금씩 틀려 있었다. 이 종이는 새로운 것을 아무것도 증명하지 않았다. 내가 이미 아는 날짜와, 처음부터 거기 적혀 있었을 이름뿐이었다. 둘째는 아주 얇아서 거의 비치는 작은 종이였다. 영수증. 이모가 할아버지의 상자에서 찾은 것이었다. 내가 편지에 쓴 Puig라는 이름이 찍혀 있어서 같이 넣는다고, 엄마가 귀퉁이에 적어 두었다.
+37	address	narr	Relojería del puerto — Las Palmas. 20-Xi-1974. Reparación: reloj Seiko, cristal nuevo. Cliente: marinero, barco «Dong-Hae 7». Pagado. M. Puig.	Relojería del puerto — Las Palmas. veinte de noviembre de mil novecientos setenta y cuatro. Reparación: reloj Seiko, cristal nuevo. Cliente: marinero, barco «Dong-Hae 7». Pagado. Em. Puig.
+38	narr	narr	relojería del puerto. 항구 시계방이라는 뜻이었다. relojería. 시계방이라는 말은 기록보관소에서 옛 주소록을 넘기다 처음 배웠다. 날짜는 1974년 11월 20일. 세이코 시계를 고치고 유리를 새로 갈았다고 적혀 있었다. Cliente. 손님이라는 뜻이었다. 손님은 동해 7호의 선원이었다. 그리고 맨 아래에 서명이 있었다. 이니셜 M, 그리고 Puig. Marc se inclinó hacia el papel. Lo miró mucho tiempo. 마르크가 종이 쪽으로 몸을 숙였다. 오래 들여다보았다.	relojería del puerto. 항구 시계방이라는 뜻이었다.⏸ relojería. 시계방이라는 말은 기록보관소에서 옛 주소록을 넘기다 처음 배웠다. 날짜는 1974년 11월 20일. 세이코 시계를 고치고 유리를 새로 갈았다고 적혀 있었다. Cliente. 손님이라는 뜻이었다.⏸ 손님은 동해 7호의 선원이었다. 그리고 맨 아래에 서명이 있었다. 이니셜 엠, 그리고 Puig. Marc se inclinó hacia el papel. Lo miró mucho tiempo. 마르크가 종이 쪽으로 몸을 숙였다. 오래 들여다보았다.
+39	say	marc	Es su letra. Es la letra de mi abuelo.	=
+40	narr	narr	letra. 글씨라는 뜻이었다. 시장에서 마르크가 몬세의 종이를 보고 처음 했던 말이었다. 이번에는 할아버지의 글씨라고 했다. 셋째는 한국어로 쓴 엄마의 편지였다. 그건 마지막에 읽기로 했다.	letra. 글씨라는 뜻이었다.⏸ 시장에서 마르크가 몬세의 종이를 보고 처음 했던 말이었다.⏸ 이번에는 할아버지의 글씨라고 했다. 셋째는 한국어로 쓴 엄마의 편지였다. 그건 마지막에 읽기로 했다.
+41	narr	narr	마르크가 검은 수첩의 첫 장을 열었다. 편지와 같은 작은 마르티의 글씨였다. 하지만 더 젊고, 더 빨랐다.	=
+42	say	marc	Escucha. «12 de septiembre de 1974. Llegada a Las Palmas, con Joan. Primera vez en las islas. Mucho calor. Mañana empezamos en la relojería del puerto».	=
+43	narr	narr	구월이었다. Septiembre. 1974년 구월 십이일, 조안과 라스팔마스 도착. llegada. 도착이라는 뜻이었다. primera vez en las islas. 섬은 처음이라는 말이었다. mucho calor. 아주 덥다는 뜻이었다. 다음 날부터 항구 시계방에서 일한다고 적혀 있었다.	구월이었다. Septiembre. 1974년 구월 십이일, 조안과 라스팔마스 도착. llegada. 도착이라는 뜻이었다.⏸ primera vez en las islas. 섬은 처음이라는 말이었다.⏸ mucho calor. 아주 덥다는 뜻이었다.⏸ 다음 날부터 항구 시계방에서 일한다고 적혀 있었다.
+44	narr	narr	나는 시체스 기차에서처럼 식탁 밑에서 손가락으로 셌다. 하지만 이번에는 답이 무섭지 않았다. 1975년 이월에서 아홉 달을 빼면 1974년 오월. 1974년 오월에 마르티는 바르셀로나에 있었다. 라스팔마스를 몰랐다. 거기서 아무도 몰랐다. En mayo de 1974, Martí estaba en Barcelona. 그럴 수가 없었다. 처음부터 그럴 수가 없었다. No era posible. No había sido posible nunca. 마르크가 몇 장을 넘기다 한 장에서 멈췄다.	나는 시체스 기차에서처럼 식탁 밑에서 손가락으로 셌다. 하지만 이번에는 답이 무섭지 않았다. 1975년 이월에서 아홉 달을 빼면 1974년 오월. 1974년 오월에 마르티는 바르셀로나에 있었다. 라스팔마스를 몰랐다. 거기서 아무도 몰랐다. En mayo de mil novecientos setenta y cuatro, Martí estaba en Barcelona. 그럴 수가 없었다. 처음부터 그럴 수가 없었다. No era posible. No había sido posible nunca. 마르크가 몇 장을 넘기다 한 장에서 멈췄다.
+45	say	marc	Hay más. Noviembre. «Hoy ha venido otra vez el marinero coreano del Seiko. Habla poco, pero sonríe mucho».	=
+46	narr	narr	noviembre. 십일월이라는 뜻이었다. el marinero coreano. 한국인 선원이라는 말이었다. 십일월의 어느 날, 세이코 시계의 한국인 선원이 또 왔다고 적혀 있었다. sonríe mucho. 잘 웃는다는 뜻이었다. 말수는 적지만 잘 웃는 사람이라고.	noviembre. 십일월이라는 뜻이었다.⏸ el marinero coreano. 한국인 선원이라는 말이었다.⏸ 십일월의 어느 날, 세이코 시계의 한국인 선원이 또 왔다고 적혀 있었다. sonríe mucho. 잘 웃는다는 뜻이었다.⏸ 말수는 적지만 잘 웃는 사람이라고.
+47	say	marc	«Me ha enseñado una foto de su mujer. Esperan un hijo para febrero. Le he dicho que, si algún día va a Barcelona, me busque en el taller».	=
+48	narr	narr	su mujer. 그의 아내라는 뜻이었다. esperan un hijo. 아이를 기다린다는 말이었다. 곧 아이가 태어난다는 뜻이었다. 선원은 마르티에게 아내의 사진을 보여 주었다. 이월에 아이가 태어난다고 했다. febrero. 이월이라는 말이었다. 마르티는 언젠가 바르셀로나에 오면 공방으로 찾아오라고 했다. Nadie dijo nada. Vale se tapó la boca con las dos manos. 아무도 말하지 않았다. 발레가 두 손으로 입을 막았다.	su mujer. 그의 아내라는 뜻이었다.⏸ esperan un hijo. 아이를 기다린다는 말이었다.⏸ 곧 아이가 태어난다는 뜻이었다.⏸ 선원은 마르티에게 아내의 사진을 보여 주었다. 이월에 아이가 태어난다고 했다. febrero. 이월이라는 말이었다.⏸ 마르티는 언젠가 바르셀로나에 오면 공방으로 찾아오라고 했다. Nadie dijo nada. Vale se tapó la boca con las dos manos. 아무도 말하지 않았다. 발레가 두 손으로 입을 막았다.
+49	say	yunha	Esperan un hijo para febrero. Tu abuelo lo sabía. Antes de conocer a mi abuela. Mi madre ya existía.	=
+50	narr	narr	이월에 태어날 아이. 엄마였다. 마르티는 할머니를 만나기도 전에 그 아이를 알고 있었다. antes de conocer. 만나기 전에라는 말이었다. ya existía. 이미 있었다는 뜻이었다. 첫날 밤 몬세에게 들은 ya no existe, 이제 없다는 말과 같은 낱말이었다. 엄마는 그때 이미 있었다.	이월에 태어날 아이. 엄마였다. 마르티는 할머니를 만나기도 전에 그 아이를 알고 있었다. antes de conocer. 만나기 전에라는 말이었다.⏸ ya existía. 이미 있었다는 뜻이었다.⏸ 첫날 밤 몬세에게 들은 ya no existe, 이제 없다는 말과 같은 낱말이었다.⏸ 엄마는 그때 이미 있었다.
+51	say	montse	Y el marinero lo buscó. Tu abuelo coreano. En marzo del setenta y ocho.	=
+52	narr	narr	lo buscó. 그를 찾아왔다는 말이었다. marzo. 삼월이라는 뜻이었다. 그 선원이 내 할아버지였다. 그리고 그는 정말로 마르티를 찾아왔다. 칠십팔 년 삼월에.	lo buscó. 그를 찾아왔다는 말이었다.⏸ marzo. 삼월이라는 뜻이었다.⏸ 그 선원이 내 할아버지였다. 그리고 그는 정말로 마르티를 찾아왔다. 칠십팔 년 삼월에.
+53	say	montse	Su barco llegó al puerto para reparaciones, y él fue al taller de Martí, con su gorra en la mano. Necesitaban una habitación para unos meses.	=
+54	narr	narr	reparaciones. 수리라는 뜻이었다. con su gorra en la mano. 모자를 손에 들고, 라는 말이었다. 배가 수리를 받으러 항구에 들어왔고, 그는 모자를 손에 든 채 마르티의 공방에 나타났다고 했다. 몇 달 지낼 방이 필요했다. una habitación. 방이라는 뜻이었다.	reparaciones. 수리라는 뜻이었다.⏸ con su gorra en la mano. 모자를 손에 들고, 라는 말이었다.⏸ 배가 수리를 받으러 항구에 들어왔고, 그는 모자를 손에 든 채 마르티의 공방에 나타났다고 했다. 몇 달 지낼 방이 필요했다. una habitación. 방이라는 뜻이었다.
+55	say	montse	Y Martí vino a mi casa y me dijo: «Montse, tienes una habitación vacía». Así llegó tu abuela a mi patio. No por casualidad. Por un reloj.	=
+56	narr	narr	habitación vacía. 빈방이라는 뜻이었다. 마르티는 동생을 찾아가 말했다. 몬세, 너한테 빈방이 있잖아. 할머니는 그렇게 몬세의 마당에 왔다. por casualidad. 우연히라는 말이었다. 우연이 아니었다. 시계 때문이었다. por un reloj. 시계 하나 때문이라는 뜻이었다. 마지막 말은 아주 작았다. 이 이야기 전부가 먼 항구의 깨진 시계 유리 한 장에서 시작되었다.	habitación vacía. 빈방이라는 뜻이었다.⏸ 마르티는 동생을 찾아가 말했다. 몬세, 너한테 빈방이 있잖아. 할머니는 그렇게 몬세의 마당에 왔다. por casualidad. 우연히라는 말이었다.⏸ 우연이 아니었다. 시계 때문이었다. por un reloj. 시계 하나 때문이라는 뜻이었다. 마지막 말은 아주 작았다. 이 이야기 전부가 먼 항구의 깨진 시계 유리 한 장에서 시작되었다.
+57	say	yunha	¿Tú lo sabías? ¿Lo de Las Palmas?	=
+58	say	montse	Sabía que el marinero era un cliente de mi hermano, de Canarias. Pero ¿en qué mes se fue Martí a las islas? No me acordaba seguro. Por eso quería la libreta.	=
+59	narr	narr	tú lo sabías. 알고 있었느냐는 말이었다. un cliente. 손님이라는 뜻이었다. 영수증에서 본 그 말이었다. 선원이 오빠의 손님이었다는 건 알았다고 했다. 다만 오빠가 섬에 간 게 몇 월이었는지가 확실하지 않았다고. no me acordaba. 기억이 나지 않았다는 뜻이었다. 그래서 수첩을 기다렸다고.	tú lo sabías. 알고 있었느냐는 말이었다.⏸ un cliente. 손님이라는 뜻이었다.⏸ 영수증에서 본 그 말이었다.⏸ 선원이 오빠의 손님이었다는 건 알았다고 했다. 다만 오빠가 섬에 간 게 몇 월이었는지가 확실하지 않았다고. no me acordaba. 기억이 나지 않았다는 뜻이었다.⏸ 그래서 수첩을 기다렸다고.
+60	say	montse	Ojalá te lo hubiera dicho el primer día, nena. Lo del cliente. Quizás no habrías sufrido tanto.	=
+61	narr	narr	ojalá te lo hubiera dicho. 너에게 말해 줬더라면 좋았을걸, 하는 말이었다. ojalá는 마르티의 묘지에서 날짜를 보며 처음으로 이해한 말이었다. 그때는 사실이 아니기를 바라는 말이었다. 이번에는 이미 지나간 일을 아쉬워하는 말이었다. 첫날 말해 줄 걸 그랬다고 했다. 손님 이야기만이라도. 그랬으면 내가 그렇게 괴롭지 않았을지도 모른다고. 몬세가 안경을 벗었다.	ojalá te lo hubiera dicho. 너에게 말해 줬더라면 좋았을걸, 하는 말이었다.⏸ ojalá는 마르티의 묘지에서 날짜를 보며 처음으로 이해한 말이었다.⏸ 그때는 사실이 아니기를 바라는 말이었다.⏸ 이번에는 이미 지나간 일을 아쉬워하는 말이었다.⏸ 첫날 말해 줄 걸 그랬다고 했다. 손님 이야기만이라도. 그랬으면 내가 그렇게 괴롭지 않았을지도 모른다고. 몬세가 안경을 벗었다.
+62	say	yunha	No. Ojalá yo te lo hubiera preguntado antes. La respuesta estaba en el taller, a dos calles de aquí. Y yo, esperando un sobre de Corea.	=
+63	narr	narr	ojalá yo te lo hubiera preguntado antes. 내가 먼저 물어봤더라면 좋았을걸, 이라는 말이었다. 아니라고 했다. 내가 먼저 물었어야 했다고. a dos calles de aquí. 여기서 두 골목 떨어진 곳이라는 뜻이었다. 답은 여기서 두 골목 떨어진 공방에 있었는데, 나는 한국에서 올 봉투만 기다리고 있었다. 몬세가 눈가가 젖은 채로 웃었다.	ojalá yo te lo hubiera preguntado antes. 내가 먼저 물어봤더라면 좋았을걸, 이라는 말이었다.⏸ 아니라고 했다. 내가 먼저 물었어야 했다고. a dos calles de aquí. 여기서 두 골목 떨어진 곳이라는 뜻이었다.⏸ 답은 여기서 두 골목 떨어진 공방에 있었는데, 나는 한국에서 올 봉투만 기다리고 있었다. 몬세가 눈가가 젖은 채로 웃었다.
+64	say	montse	Las dos somos tontas, entonces. Pero tontas con castañas.	=
+65	narr	narr	tontas. 바보들이라는 뜻이었다. 그럼 우리 둘 다 바보라고, 그래도 밤을 먹는 바보라고 몬세는 말했다.	tontas. 바보들이라는 뜻이었다.⏸ 그럼 우리 둘 다 바보라고, 그래도 밤을 먹는 바보라고 몬세는 말했다.
+66	narr	narr	그다음 엄마의 편지를 열었다. 먼저 나 혼자 작게 읽었다.	=
+67	letter	mama	윤하야. 서류는 이모가 찾아 줬어. 영수증은 외할아버지 상자에 있더라. 이모 말로는 외할아버지가 그 시계를 돌아가실 때까지 차셨대. 전에 말한 그 병원 얘기 있잖아. 자세한 건 이모가 외할머니한테 들었대. 그날 밤 시계방 아저씨가 차로 엄마를 병원에 데려가서, 밤새 곁에 있어 줬대. 그 아저씨 아니었으면 큰일 날 뻔했다고. 그 사진 속 아저씨가 그분이구나. 고맙다고 전해 줘. 엄마는 그분 얼굴을 기억 못 하지만, 고맙다고. 그리고 바보야, 무서우면 엄마한테 먼저 물어봐.	=
+68	narr	narr	나는 편지를 다시 읽었다. 이번에는 소리 내어, 스페인어로. 단어를 찾아 가며, 천천히. 나의 첫 번역이었다. Mi primera traducción.	=
+69	say	yunha	Mi madre dice: «Aquella noche del hospital, el hombre del taller me llevó en su furgoneta y se quedó a mi lado toda la noche. Dile gracias de mi parte. No me acuerdo de su cara, pero gracias».	=
+70	narr	narr	furgoneta. 승합차라는 뜻이었다. 네 번째 편지에서 마르티가 몰았던 공방의 그 차였다. de mi parte. 내 대신이라는 말이었다. 엄마는 시계방 아저씨에게 대신 고맙다고 전해 달라고 했다. 네 번째 편지의 그 밤이었다. 산트 파우 벤치의 그 밤. 엄마는 몰랐다. 그 편지를 읽은 건 엄마가 아니라 나였으니까. 몬세가 가슴에 손을 얹었다.	furgoneta. 승합차라는 뜻이었다.⏸ 네 번째 편지에서 마르티가 몰았던 공방의 그 차였다. de mi parte. 내 대신이라는 말이었다.⏸ 엄마는 시계방 아저씨에게 대신 고맙다고 전해 달라고 했다. 네 번째 편지의 그 밤이었다. 산트 파우 벤치의 그 밤. 엄마는 몰랐다. 그 편지를 읽은 건 엄마가 아니라 나였으니까. 몬세가 가슴에 손을 얹었다.
+71	say	montse	Los tres en aquel banco. Hasta las seis de la mañana. Martí no se movió de su lado.	=
+72	narr	narr	banco. 벤치라는 뜻이었다. 그 벤치에 셋이 있었다고 했다. 아침 여섯 시까지. no se movió de su lado. 곁에서 움직이지 않았다는 말이었다. 마르티는 아이 곁을 떠나지 않았다고.	banco. 벤치라는 뜻이었다.⏸ 그 벤치에 셋이 있었다고 했다. 아침 여섯 시까지. no se movió de su lado. 곁에서 움직이지 않았다는 말이었다.⏸ 마르티는 아이 곁을 떠나지 않았다고.
+73	say	montse	Desde aquella noche la llamaba «mi niña». Como si fuera suya. Pero no era suya, nena. Era vuestra.	=
+74	narr	narr	mi niña. 내 아이라는 뜻이었다. 시체스에서 조안에게 듣고 나를 그토록 무섭게 했던 바로 그 말이었다. 그날 밤부터 마르티는 엄마를 ‘내 아이’라고 불렀다. 자기 아이인 것처럼. 하지만 자기 아이는 아니었다고 몬세는 말했다. vuestra. 너희의 것이라는 뜻이었다. 우리 집 아이였다고. 몬세가 앞치마로 눈을 닦았다. 마르크는 아무 말도 하지 않았다. 그래도 아무도 깨우지 않으려고 문을 닫듯이, 할아버지의 수첩을 아주 조심스럽게 덮었다.	mi niña. 내 아이라는 뜻이었다.⏸ 시체스에서 조안에게 듣고 나를 그토록 무섭게 했던 바로 그 말이었다.⏸ 그날 밤부터 마르티는 엄마를 ‘내 아이’라고 불렀다. 자기 아이인 것처럼. 하지만 자기 아이는 아니었다고 몬세는 말했다. vuestra. 너희의 것이라는 뜻이었다.⏸ 우리 집 아이였다고. 몬세가 앞치마로 눈을 닦았다. 마르크는 아무 말도 하지 않았다. 그래도 아무도 깨우지 않으려고 문을 닫듯이, 할아버지의 수첩을 아주 조심스럽게 덮었다.
+75	narr	narr	조금 뒤 우리는 옥상에 올라갔다. 마르크와 나, 둘만. 같은 옥상, 티비다보 옆 탑의 같은 빨간 불빛, 같은 빨래. 그런데 같은 침묵은 아니었다. Pero no el mismo silencio.	=
+76	say	yunha	Lo siento, Marc. Lo de Sitges. Lo del cementerio. Todo.	=
+77	narr	narr	lo siento. 미안하다는 말이었다. 가방을 도둑맞은 날 경찰서에서 배운 말이었다. 미안하다고 했다. 시체스의 일도, 묘지의 일도, 전부. el cementerio. 묘지라는 뜻이었다.	lo siento. 미안하다는 말이었다.⏸ 가방을 도둑맞은 날 경찰서에서 배운 말이었다.⏸ 미안하다고 했다. 시체스의 일도, 묘지의 일도, 전부. el cementerio. 묘지라는 뜻이었다.
+78	say	marc	Ya me lo dijiste en el Palau.	=
+79	say	yunha	Te lo digo otra vez. Ahora puedo.	=
+80	narr	narr	ya me lo dijiste. 이미 말했다는 뜻이었다. otra vez. 다시라는 말이었다. 마르크가 잠깐 불빛을 보았다. 음악당에서 이미 들은 사과라고 했지만, 나는 다시 말했다. 이제는 할 수 있었으니까.	ya me lo dijiste. 이미 말했다는 뜻이었다.⏸ otra vez. 다시라는 말이었다.⏸ 마르크가 잠깐 불빛을 보았다. 음악당에서 이미 들은 사과라고 했지만, 나는 다시 말했다. 이제는 할 수 있었으니까.
+81	say	marc	Si yo fuera tú, también habría tenido miedo. Quizás más. Pero no me habría callado tanto tiempo.	=
+82	narr	narr	si yo fuera tú. 내가 당신이라면, 이라는 말이었다. 사실이 아닌 일을 가정하는 말이었다. 자기가 나였어도 무서웠을 거라고 했다. 어쩌면 더. 그래도 그렇게 오래 입을 다물고 있지는 않았을 거라고.	si yo fuera tú. 내가 당신이라면, 이라는 말이었다.⏸ 사실이 아닌 일을 가정하는 말이었다.⏸ 자기가 나였어도 무서웠을 거라고 했다. 어쩌면 더. 그래도 그렇게 오래 입을 다물고 있지는 않았을 거라고.
+83	say	yunha	Ya lo sé.	=
+84	say	marc	Ya sé que lo sabes.	=
+85	narr	narr	ya sé que lo sabes. 당신이 안다는 걸 나도 안다는 말이었다. 그리고 웃었다. 마침내. Y sonrió. Por fin. Me dio la mano. 마르크가 내 손을 잡았다. Esta vez no di ningún paso atrás. 이번에는 한 걸음도 물러서지 않았다. 마르크의 손은 따뜻했고, 마지막 파넬레츠의 설탕이 아직 조금 묻어 있었다.	ya sé que lo sabes. 당신이 안다는 걸 나도 안다는 말이었다.⏸ 그리고 웃었다. 마침내. Y sonrió. Por fin. Me dio la mano. 마르크가 내 손을 잡았다. Esta vez no di ningún paso atrás. 이번에는 한 걸음도 물러서지 않았다. 마르크의 손은 따뜻했고, 마지막 파넬레츠의 설탕이 아직 조금 묻어 있었다.
+86	say	marc	El martes. En el taller. El reloj te espera.	=
+87	say	yunha	El martes.	=
+88	narr	narr	el reloj te espera. 시계가 당신을 기다린다는 말이었다. 화요일, 공방에서. 시계가 나를 기다린다고 했다.	el reloj te espera. 시계가 당신을 기다린다는 말이었다.⏸ 화요일, 공방에서. 시계가 나를 기다린다고 했다.
+89	narr	narr	아래 부엌에서 발레가 아르헨티나 음악을 틀었고, 몬세는 소리를 줄이라고 했다. Montse le decía que bajara el volumen. 아무도 소리를 줄이지 않았다. Como si llevara algo vivo. 그날 밤 나는 동사의 새 모양 하나를 알게 되었다. 너무 늦어 버린 바람을 말할 때, 그리고 사실이 아닌 일을 말할 때 쓰는 모양이었다. 가장 슬프고, 가장 부드러운 모양. 나는 그날 밤 있었던 일을 스페인어로 일기에 적었다. 새로 배운 모양도 써 보았다.	아래 부엌에서 발레가 아르헨티나 음악을 틀었고, 몬세는 소리를 줄이라고 했다. Montse le decía que bajara el volumen. 아무도 소리를 줄이지 않았다. Como si llevara algo vivo. 그날 밤 나는 동사의 새 모양 하나를 알게 되었다. 너무 늦어 버린 바람을 말할 때, 그리고 사실이 아닌 일을 말할 때 쓰는 모양이었다.⏸ 가장 슬프고, 가장 부드러운 모양. 나는 그날 밤 있었던 일을 스페인어로 일기에 적었다. 새로 배운 모양도 써 보았다.
+90	letter	narr	Sábado, 31 de octubre. La Castanyada.	=
+91	narr	narr	시월 삼십일일 토요일, 카스타냐다.	=
+92	letter	narr	Una docena de castañas y dos boniatos. Vale se ha comido uno de cada cinco.	=
+93	narr	narr	군밤 열두 개와 고구마 두 개. 발레는 다섯 개에 하나씩 먹었다.	=
+94	letter	narr	He vuelto de la plaza con las castañas contra el pecho, como si llevara algo vivo.	=
+95	narr	narr	나는 살아 있는 무언가를 안고 가듯, 군밤을 가슴에 안고 광장에서 돌아왔다.	=
+96	letter	narr	He abierto el sobre de mi madre: el certificado de nacimiento. El recibo de Martí, Las Palmas, 1974. Mi abuelo fue su cliente.	=
+97	narr	narr	엄마의 봉투를 열었다. 출생증명서. 그리고 1974년 라스팔마스에서 마르티가 쓴 영수증. 우리 할아버지는 그의 손님이었다.	=
+98	letter	narr	La libreta de Martí: «12 de septiembre de 1974. Llegada a Las Palmas».	=
+99	narr	narr	마르티의 수첩에는 ‘1974년 9월 12일, 라스팔마스 도착’이라고 적혀 있었다.	=
+100	letter	narr	Mi madre nació en febrero de 1975. No era posible. Nunca fue posible.	=
+101	narr	narr	엄마는 1975년 2월에 태어났다. 그럴 수 없었다. 처음부터 그럴 수 없었다.	=
+102	letter	narr	Qué suerte: no somos primos. Mi madre no es su hija. Ya no hay ningún secreto.	=
+103	narr	narr	다행이다. 우리는 사촌이 아니다. 엄마는 그의 딸이 아니다. 이제 비밀은 하나도 없다.	=
+104	letter	narr	Por un reloj llegó mi abuela al patio de Montse. No por casualidad. Increíble.	=
+105	narr	narr	할머니가 몬세의 마당에 온 건 시계 때문이었다. 우연이 아니었다. 믿을 수 없다.	=
+106	letter	narr	La noche del banco de Sant Pau. Mi madre dice gracias. Por eso: «mi niña».	=
+107	narr	narr	산트 파우 벤치의 밤. 엄마가 고맙다고 한다. 그래서 ‘내 아이’였다.	=
+108	letter	narr	Montse: «Ojalá te lo hubiera dicho». Yo: «Ojalá yo te lo hubiera preguntado».	=
+109	narr	narr	몬세는 ‘말해 줬더라면’, 나는 ‘내가 물어봤더라면’.	=
+110	letter	narr	Marc: «Si yo fuera tú». Ya no está enfadado. Me ha dado la mano. Yo no he dado ningún paso atrás.	=
+111	narr	narr	마르크는 ‘내가 당신이라면’. 그는 이제 화가 나 있지 않다. 그가 내 손을 잡았다. 나는 한 걸음도 물러서지 않았다.	=

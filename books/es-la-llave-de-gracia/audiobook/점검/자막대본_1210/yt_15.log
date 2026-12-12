@@ -1,0 +1,19 @@
+Traceback (most recent call last):
+  File "/Users/dongwookkang/Developer/english-reader/.claude/worktrees/audiobook-0749d8/books/es-la-llave-de-gracia/audiobook/tools/yt_links.py", line 14, in <module>
+    by = {num(i['snippet']['title']): i['snippet']['resourceId']['videoId'] for i in items}
+          ~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/dongwookkang/Developer/english-reader/.claude/worktrees/audiobook-0749d8/books/es-la-llave-de-gracia/audiobook/tools/yt_links.py", line 13, in <lambda>
+    num = lambda t: int(re.search(r'(\d+)장', t).group(1))
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'group'
+[대기] ch15_final2: 그라시아의 열쇠 15장 · Fuimos felices (푸이모스 펠리세스) | 스페인어 듣는 소설 (0.43GB) → 그라시아의 열쇠 · 스페인어 듣는 소설
+업로드: 그라시아의 열쇠 15장 · Fuimos felices (푸이모스 펠리세스) | 스페인어 듣는 소설
+  15%
+  31%
+  47%
+  62%
+  78%
+  94%
+  완료 https://youtu.be/B0gX14ICtdA
+ 
+15장 새 영상 https://youtu.be/B0gX14ICtdA 예약 2027-01-04T10:00:00Z / 옛 영상 https://youtu.be/GTxXMWKgZMc 비공개

@@ -1,0 +1,63 @@
+#n	kind	who	원고	읽기표적용
+1	title	narr	10장. Más grande que el mar.	=
+2	narr	narr	일요일 아침 열한 시, 나는 혼자 산타 마리아 델 마르 앞에 서 있었다. 누구를 기다리는 건 아니었다. 그냥, 편지 속 그 한 줄의 시간에 그 자리에 서 보고 싶었다. El domingo, a las once. 일요일, 열한 시. 어디선가 종이 울렸다. 1978년 어느 일요일에도 이 근처의 종은 이렇게 울렸을 것이다. 문 앞 계단에 앉아 있는데 낡은 휴대폰이 울렸다. 이 번호를 아는 사람은 세 명뿐이었다.	일요일 아침 열한 시, 나는 혼자 산타마리아 델마르 앞에 서 있었다. 누구를 기다리는 건 아니었다. 그냥, 편지 속 그 한 줄의 시간에 그 자리에 서 보고 싶었다. El domingo, a las once.⏸ 일요일, 열한 시. 어디선가 종이 울렸다. 1978년 어느 일요일에도 이 근처의 종은 이렇게 울렸을 것이다. 문 앞 계단에 앉아 있는데 낡은 휴대폰이 울렸다. 이 번호를 아는 사람은 세 명뿐이었다.
+3	say	vale	¡Yuna! ¿Dónde estás? Vamos a la playa. Mis amigos y yo. ¡Dale, vení!	=
+4	narr	narr	친구들이랑 바닷가에 갈 테니 얼른 오라는 전화였다. 끝에 붙은 vení, '와'라는 뜻이었다. 발레의 아르헨티나식 말이었다. 나는 아무 핑계도 대지 못했다. playa, 해변. 오늘은 그 단어가 나를 불렀다.	=
+5	narr	narr	바르셀로네타는 보른에서 걸어서 십오 분이었다. 좁은 골목들이 끝나자 갑자기 하늘이 열리고, 바다가 있었다. 바다는 파랗고 컸고, 모래는 뜨거웠다. 모래사장 위에 사람들이 빽빽하게 누워 있었다. 파라솔, 수건, 맥주 캔, 공놀이하는 아이들. 바닷가를 따라 길게 이어진 산책로에는 자전거와 스케이트보드가 쉴 새 없이 지나갔다. 발레의 친구들은 세 명이었다. 이탈리아에서 온 루카, 멕시코에서 온 소피아, 그리고 바르셀로나 토박이 파우. 다들 발레처럼 시끄럽고 발레처럼 친절했다. 그리고 다들 다른 스페인어를 했다.	=
+6	say	sofia	¡Hola, Yuna! ¡Qué padre conocerte! ¿Te gusta la playa?	=
+7	say	yunha	Sí. Pero hace mucho sol.	=
+8	narr	narr	소피아의 qué padre, 만나서 정말 좋다는 멕시코식 인사였다. 나는 hace mucho sol, 햇볕이 너무 강하다고 대답했다.	=
+9	say	luca	Il sole… el sol de Barcelona es más fuerte que el sol de Milano.	=
+10	narr	narr	más는 더. fuerte, 세다. que는 '보다'였다. 바르셀로나의 해가 밀라노의 해보다 더 세다는 말이었다. 루카는 이탈리아어 억양이 섞인 스페인어로 천천히 말했다. 나보다 겨우 조금 잘하는 것 같아서 마음이 놓였다.	más, 더. fuerte, 쎄다. que는 '보다'였다. 바르셀로나의 해가 밀라노의 해보다 더 쎄다는 말이었다. 루카는 이탈리아어 억양이 섞인 스페인어로 천천히 말했다. 나보다 겨우 조금 잘하는 것 같아서 마음이 놓였다.
+11	say	pau	Bueno, pero es menos fuerte que el de México. ¿Verdad, Sofía?	=
+12	say	sofia	¡Claro! En México, el sol es más fuerte. Y la comida es más picante.	=
+13	narr	narr	más가 '더'라는 말이라면, 그 반대인 menos, '덜'도 있었다. 파우는 그래도 멕시코보다는 덜 세다고 했고, 소피아는 멕시코는 음식도 더 맵다고 받아쳤다. 그들은 한 시간 내내 무엇이 더 큰지, 더 좋은지, 더 비싼지를 두고 다투었다. 밀라노의 리소토, 부에노스아이레스의 고기, 멕시코시티의 타코, 바르셀로나의 바다. 나는 비교하는 법을 해변에서 배웠다.	más가 '더'라는 말이라면, 그 반대인 menos, '덜'도 있었다. 파우는 그래도 멕시코보다는 덜 쎄다고 했고, 소피아는 멕시코는 음식도 더 맵다고 받아쳤다. 그들은 한 시간 내내 무엇이 더 큰지, 더 좋은지, 더 비싼지를 두고 다투었다. 밀라노의 리조또, 부에노스아이레스의 고기, 멕시코시티의 타코, 바르셀로나의 바다. 나는 비교하는 법을 해변에서 배웠다.
+14	say	pau	¿Y Corea, Yuna? ¿Qué es mejor en Corea?	=
+15	narr	narr	모두가 나를 보았다. 한국은 뭐가 더 좋으냐는 물음이었다. mejor는 더 좋다, 더 낫다는 말이었다. 나는 생각했다. 그리고 천천히 말했다.	=
+16	say	yunha	En Corea, el café es más caro. Y el metro es más limpio. Pero el pan con tomate… es mejor aquí.	=
+17	narr	narr	한국은 커피가 더 비싸다. caro. 지하철이 더 깨끗하다. limpio. 둘 다 그 한 시간 동안 그들의 말에서 주워들은 낱말이었다. 하지만 토마토 빵은 여기가 더 낫다. 모두가 웃었다. 파우가 손뼉을 쳤다. 발레가 내 어깨를 툭 쳤다.	=
+18	narr	narr	물은 생각보다 차가웠다. El agua está más fría que en mi cabeza. 나는 무릎까지만 들어갔다가 소리를 지르며 도로 나왔다. 발레와 소피아는 비명을 지르며 파도 속으로 뛰어들었다. 루카는 물에 들어가지 않고 모래 위에서 성을 쌓았다. 꽤 정교한 성이었다.	=
+19	narr	narr	나는 수건 위에 누워 하늘을 보았다. 구름이 하나도 없었다. 얼마 만인지 몰랐다. 아무 일도 하지 않고 누워 있는 것이. 한 시간 뒤, 등이 뜨거웠다. 이상하게 뜨거웠다. 일어나 앉으려는데 소피아가 내 등을 보고 소리를 질렀다.	=
+20	say	sofia	¡Yuna! ¡Tu espalda! ¡Está roja!	=
+21	narr	narr	등이 빨갛다는 비명이었다. 등은 espalda. 빨강은 rojo인데, espalda가 여성 낱말이라 roja가 되었다. 그 와중에 그런 생각을 하는 내가 웃겼다.	=
+22	say	vale	¿No tenés protector? ¡Ay, Yuna!	=
+23	say	yunha	Me duele… la espalda. Y los hombros.	=
+24	narr	narr	발레는 protector, 선크림도 없이 왔느냐고 했다. 나는 등도 아프고, los hombros, 어깨도 아프다고 했다. me duele. 아프다는 말이었다. me gusta와 같은 방식이었다. Me gusta el mar, me duele la espalda. 바다는 좋고, 등은 아팠다. 파우가 가방에서 알로에 젤을 꺼내 주었다. 루카는 자기 모자를 내 머리에 씌워 주었다. 모자는 내 머리에 비해 너무 컸다. 소피아는 내 등에 젤을 바르며 멕시코에서 화상을 입은 이야기를 했다. 몇 마디만 알아들었다. 나머지는 웃음이었다.	=
+25	narr	narr	해가 기울 무렵, 모래사장 끝에 낯익은 사람이 걸어오고 있었다. 회색 티셔츠, 천 장바구니. 마르크였다. 장바구니에는 상자에서 꺼낸 장부가 들어 있었다.	=
+26	say	marc	Hola. La tía Montse dice: «Yuna está en la playa».	=
+27	narr	narr	내가 해변에 있다는 것까지 몬세는 알고 있었다. 이 동네에서는 정말로 무엇이든 몬세에게 먼저 도착했다. 발레의 친구들이 마르크를 위아래로 훑어보았다. 파우와 마르크는 카탈루냐어로 짧게 인사를 나누었다. 루카가 마르크를 보고, 나를 보고, 다시 마르크를 보더니 씩 웃었다. 나는 모른 척했다. 마르크는 내 빨간 어깨를 보고 아무 말도 하지 않았다. 대신 장바구니에서 장부를 꺼내 내 옆에 앉았다.	=
+28	say	marc	He leído más. En el libro, hay otra cosa. Mira.	=
+29	narr	narr	장부를 더 읽어 보니 다른 것이 있었다고 했다. 장부의 맨 뒷장, 마르티의 오른쪽으로 기운 글씨로 주소 하나가 적혀 있었다. 바르셀로나 주소가 아니었다.	=
+30	letter	narr	S. — Las Palmas de Gran Canaria. Calle de… (puerto).	Es. — Las Palmas de Gran Canaria. Calle de… (puerto).
+31	narr	narr	맨 앞에는 또 그 에스가 있었다. 괘종시계 장부에서 본, 할머니 순례의 에스. 그리고 라스팔마스. 처음 듣는 지명이었다. 아니, 어딘가에서 본 글자였다. 봉투였다. 할머니 이름 아래 적혀 있던 그 낯선 이름. 나는 그게 섬인 줄 몰랐다. 마르크가 휴대폰으로 지도를 열었다. 아프리카 대륙 서쪽 바다에 떠 있는 섬들. 카나리아 제도였다. 그곳도 스페인이었다.	=
+32	say	marc	Está en una isla. Gran Canaria. Lejos. Más cerca de África que de Barcelona.	=
+33	narr	narr	isla는 ‘섬’이라는 뜻이고, lejos는 멀다는 말이었다. 바르셀로나보다 아프리카에 더 가까운, 먼 섬이라고 했다.	=
+34	narr	narr	그 순간 생각이 났다. 어릴 때 할머니가 딱 한 번, 감기에 걸려 열이 펄펄 끓던 밤에 한 말. 젊을 때 ‘먼 데’에 있었다고. 바다 한가운데 섬이었는데, 거기 바다는 이렇게 탁하지 않았다고. 나는 그때 그 말을 꿈 이야기인 줄 알았다. 엄마가 바다 건너 어딘가에서 태어났다는 것은 알고 있었다. 하지만 그 섬의 이름을 말해 준 사람은 없었다. 엄마는 네 살 때 한국에 와서 아무것도 기억하지 못했고, 할머니는 그 시절 이야기만 나오면 입을 닫았다. 우리 집에서 그 섬은 이름 없는 ‘먼 데’였다. 그 이름이 지금, 마르티의 글씨로 내 앞에 있었다. 엄마가 태어난 섬일지도 몰랐다.	=
+35	say	yunha	Mi abuela… vive en una isla. Antes de Barcelona.	=
+36	narr	narr	vive. 대성당 계단에서 마르티가 살아 계시냐고 물을 때 쓴 말이었다. 어디에 산다고 할 때도 같은 말을 썼다. 할머니는 바르셀로나에 오기 전에 섬에 살았다. 그 말을 하고 싶었다. 과거형을 몰라서, 내 문장 속의 할머니는 아직 섬에 살고 있었다.	=
+37	say	marc	Las Palmas. ¿Y por qué Barcelona?	=
+38	narr	narr	그런데 왜 바르셀로나였을까. 마르크가 물은 것은 그것이었다. 섬에 살던 할머니가 왜 이 도시까지 왔는지. 나는 모른다고 고개를 저었다. 바다 위로는 어느새 석양이 빨갛게 물들어 가고 있었다. 그리고 해는 점점 산 너머로 지고 있었다. 해가 지는 쪽, 산 너머 아주 먼 바다에 할머니가 살던 섬이 있었다. 발레가 젖은 머리로 뛰어와 마르크의 장바구니를 기웃거렸다.	=
+39	say	vale	¿Qué es eso? ¿Un libro de amor?	=
+40	say	marc	Es un libro de relojes.	=
+41	say	vale	Ah. Menos interesante.	=
+42	narr	narr	사랑 이야기 책이냐는 물음에 마르크는 시계 장부라고 했고, 발레는 그럼 덜 재밌다고 했다. 마르크가 아주 조금 웃었다. 나도 웃었다. 그러다 등이 아파서 다시 얼굴을 찡그렸다. 그날 밤 나는 화끈거리는 등을 참으며 일기를 적었다. 해변에서 배운 ‘더’라는 말 más와 ‘덜’이라는 말 menos를 일기에 많이 쓰려고 노력했다.	=
+43	letter	narr	Domingo. A las once, Santa Maria del Mar. Las campanas.	=
+44	narr	narr	일요일. 열한 시, 산타 마리아 델 마르. 종소리.	일요일. 열한 시, 산타마리아 델마르. 종쏘리.
+45	letter	narr	La playa de la Barceloneta. Hace calor. El agua está más fría que en mi cabeza.	=
+46	narr	narr	바르셀로네타 해변. 덥다. 물은 내 생각보다 더 차갑다.	=
+47	letter	narr	El sol de Barcelona es más fuerte que el sol de Milano. (Luca).	=
+48	narr	narr	바르셀로나의 해는 밀라노의 해보다 더 세다. 루카의 말.	바르셀로나의 해는 밀라노의 해보다 더 쎄다. 루카의 말.
+49	letter	narr	El pan con tomate es mejor aquí. (yo).	=
+50	narr	narr	토마토 빵은 여기가 더 좋다. 내가 한 말.	=
+51	letter	narr	Me duele la espalda. Me duelen los hombros.	=
+52	narr	narr	등이 아프다. 어깨도 아프다.	=
+53	letter	narr	Vale tiene tres amigos: Luca, Sofía y Pau.	=
+54	narr	narr	발레에게는 친구가 셋 있다. 루카, 소피아, 그리고 파우.	=
+55	letter	narr	Marc viene a la playa con el libro.	=
+56	narr	narr	마르크가 장부를 들고 해변에 온다.	=
+57	letter	narr	La isla de mi abuela: Gran Canaria. La ciudad: Las Palmas. Más cerca de África que de Barcelona.	=
+58	narr	narr	할머니의 섬은 그란카나리아. 도시는 라스팔마스. 바르셀로나보다 아프리카에 더 가깝다.	=
+59	letter	narr	¿Por qué Barcelona?	=
+60	narr	narr	왜 바르셀로나였을까?	=
+61	letter	narr	Mi pregunta es más grande que el mar.	=
+62	narr	narr	내 질문은 바다보다 더 크다.	=

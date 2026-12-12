@@ -1,0 +1,244 @@
+# --v5(11-16 Mike): 서술에서 스페인어 낱말 바로 뒤에 조사가 붙으면 한글 표기로 바꿔 한국어 엔진이 한 번에 읽는다.
+# 표기는 소리에 가깝게 된소리로(11-16 Mike: "과파가 아니라 구아빠"). 외래어 표기법보다 스페인어 p·t·k(숨 없음)에 가깝다.
+# 낱말(끝 마침표 뺌)	한글
+yave	야베
+abuela	아부엘라
+tomates	또마떼스
+melocotones	멜로꼬또네스
+queso	께소
+Mercat de la Llibertat	메르깟 데 라 리베르땃
+cuatro	꾸아뜨로
+veinte euros	베인떼 유로스
+dos	도스
+cien	시엔
+cincuenta	신꾸엔따
+yo	요
+Jaume	자우메
+guapa	구아빠
+adiós	아디오스
+# 11-17 Mike "한 번에 고치기": 3–30장 조사 붙은 낱말 전부(쉼표로 나열한 것·¿?¡!·4낱말 이상은 스페인어 그대로)
+gracias	그라시아스
+agua	아구아
+café	까페
+pasaporte	빠사뽀르떼
+por favor	뽀르 파보르
+de nada	데 나다
+maleta	말레따
+perdón	페르돈
+Taxi	딱시
+taxi	딱시
+vale	발레
+hola	올라
+calle	까예
+Carrer	까레르
+no	노
+con	꼰
+pa amb tomàquet	빠 암 또마껫
+leche	레체
+el	엘
+la	라
+vos	보스
+Vale	발레
+un poco cansada	운 뽀꼬 깐사다
+español	에스빠뇰
+castellano	까스떼야노
+eso	에소
+señor	세뇨르
+señora	세뇨라
+relojes	렐로헤스
+reloj	렐로흐
+es	에스
+M	엠
+vamos	바모스
+vacaciones	바까시오네스
+antes	안떼스
+dale	달레
+Gràcia	그라시아
+metro	메뜨로
+Fontana	폰따나
+estació	에스따시오
+estación	에스따시온
+Diagonal	디아고날
+Passeig de Gràcia	빠세익 데 그라시아
+mira	미라
+casa	까사
+bonito	보니또
+a	아
+o	오
+derecha	데레차
+izquierda	이스끼에르다
+D	디
+todo recto	또도 렉또
+lejos	레호스
+cerca	세르까
+perdone	페르도네
+Tancat per vacances	땅깟 페르 바깐세스
+tienes	띠에네스
+no sé	노 세
+carta	까르따
+cartas	까르따스
+once	온세
+sé	세
+Park Güell	빠르끄 구엘
+Sagrada Família	사그라다 파밀리아
+viento	비엔또
+azul	아술
+te gusta	떼 구스따
+también	땀비엔
+Vespa	베스빠
+desayunar	데사유나르
+has	아스
+Plaça de la Vila	쁠라사 데 라 빌라
+Reyoyé	레요예
+reyoyé	레요예
+ero	에로
+Plaça de Sant Jaume	쁠라사 데 산 하우메
+ya no existe	야 노 엑시스떼
+nosotras	노소뜨라스
+as	아스
+La Rambla	라 람블라
+carteristas	까르떼리스따스
+han	안
+asado	아사도
+levantar	레반따르
+me levanto	메 레반또
+me llamo	메 야모
+S	에스
+El Born	엘 보른
+ven	벤
+Barceloneta	바르셀로네따
+Luca	루까
+más	마스
+que	께
+Pau	빠우
+Sofía	소피아
+rojo	로호
+espalda	에스빨다
+roja	로하
+gustar	구스따르
+Transbordador Aeri	뜨란스보르다도르 아에리
+llego	예고
+llegó	예고
+hacer	아세르
+los sobres	로스 소브레스
+Alguien	알기엔
+mi cuaderno	미 꾸아데르노
+fue	푸에
+era	에라
+me acuerdo	메 아꾸에르도
+había	아비아
+hay	아이
+no pasa nada	노 빠사 나다
+el estanque	엘 에스딴께
+enorme	에노르메
+las fotos	라스 포또스
+esperé	에스페레
+Querida Sulé	께리다 술레
+esperamos	에스페라모스
+esperábamos	에스페라바모스
+todo el mundo	또도 엘 문도
+un secreto	운 세끄레또
+puestos	뿌에스또스
+una mujer joven	우나 무헤르 호벤
+quédate	께다떼
+te quiero	떼 끼에로
+una esfera blanca	우나 에스페라 블랑까
+andén	안덴
+El tren	엘 뜨렌
+la costa	라 꼬스따
+qué harás	께 아라스
+quiero conocer	끼에로 꼬노세르
+quiero que conozcas	끼에로 께 꼬노스까스
+conocer	꼬노세르
+la azotea	라 아소떼아
+terrat	떼랏
+ojalá	오할라
+Me gustaría	메 구스따리아
+ía	이아
+vosotros	보소뜨로스
+moniato	모니아또
+si	시
+ra	라
+me harás	메 아라스
+hubiera	우비에라
+me arrepentiré	메 아레뻰띠레
+haber	아베르
+un paraguas	운 빠라구아스
+Serrallería Puig	세라예리아 뿌치
+che	체
+tío	띠오
+venga	벵가
+la tarjeta de embarque	라 따르헤따 데 엠바르께
+estaciones	에스따시오네스
+perdido	페르디도
+La Pedrera	라 페드레라
+# 11-23 Mike 4·5장 메모 반영(뜻풀이 문장화에 쓰는 낱말)
+tengo	뗑고
+abuelo	아부엘로
+la misma flor	라 미스마 플로르
+sabe	사베
+puerta	뿌에르따
+parque	빠르께
+arriba	아리바
+abajo	아바호
+mar	마르
+años	아뇨스
+mucha gente	무차 헨떼
+hoy, no	오이, 노
+otro día	오뜨로 디아
+pedrera	페드레라
+lunes	루네스
+hace calor	아세 깔로르
+luego	루에고
+perdida	페르디다
+iguales	이구알레스
+son las ocho	손 라스 오초
+las	라스
+qué hora es	께 오라 에스
+me ayuda	메 아유다
+veinte	베인떼
+despacio	데스빠시오
+línea	리네아
+billete	비예떼
+querés	께레스
+quiero	끼에로
+pròxima	쁘록시마
+bonita	보니따
+coreana	꼬레아나
+para	빠라
+trae	뜨라에
+amiga	아미가
+hermano	에르마노
+poco a poco	뽀꼬 아 뽀꼬
+tengo sed	뗑고 셋
+tengo calor	뗑고 깔로르
+gente	헨떼
+Serralleria	세라예리아
+diez	디에스
+# 11-23 Mike 6장 메모: 30장 전체 점검 — 조사가 붙었는데 표기가 없던 낱말
+letra	레뜨라
+vendrá	벤드라
+bienvenida	비엔베니다
+¿y tú?	이 뚜?
+mejor	메호르
+caro	까로
+limpio	림삐오
+isla	이슬라
+he, ha	에, 아
+fue, miró	푸에, 미로
+era, hablaba	에라, 아블라바
+el futuro	엘 푸뚜로
+venir	베니르
+preguntá, tomá	쁘레군따, 또마
+Puig	뿌치
+hasta luego	아스따 루에고
+sí, gracias	시, 그라시아스
+luces	루쎄스
+siempre	씨엠쁘레
+ruido	루이도
+línea tres	리네아 뜨레스
+desayuno	데사유노
+todavía	또다비아
+vuelta	부엘따
+d	디
+me gusta	메 구스따
