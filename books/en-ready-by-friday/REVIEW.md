@@ -950,7 +950,7 @@
 
 대상: `src/ch10.txt` 10 Grand Central (331줄, books 브랜치 888868d). 기준은 DRAFTING_GUIDE.md, PLAN.md 10장 행, CHARACTERS.md, CONTINUITY.md, 7~9장 원고(검수 반영본), 1장(도착 경로). 기계 점검: 서술 영어 23.7%, 말줄임 2, 들리는말 3, 형식 문제 없음.
 
-상태: 미반영
+상태: **반영함(2026-12-15)** — 10A1~10A10 전부(10A8은 9장 229행). 결정 없음. 우드사이드 배달은 PLAN과 다르나 그대로 두고 PLAN 10장 행에 적음. CONTINUITY 10장(루이스 전화는 퇴근 뒤, 실가위는 점퍼 주머니) 고침. check.py 문제 0, 서술 영어 23.8%. 넣지 않은 것: readings.tsv 후보(항목 14)는 오디오북 때.
 
 ### 가. 설정·앞뒤 모순
 
@@ -1025,7 +1025,7 @@
 
 대상: `src/ch11.txt` 11 Library Card (319줄, 888868d). 기준은 10장과 같다. 기계 점검: 서술 영어 22.9%, 말줄임 0, 들리는말 3, 형식 문제 없음.
 
-상태: 미반영
+상태: **반영함(2026-12-15)** — 11A1~11A7 전부. 항목 2는 12A1로 반영. 결정 없음. eCard는 PLAN과 다르나 그대로 두고 PLAN 11장 행에 적음. CONTINUITY 11장(여권 출생지는 주 이름, Who wrote the ticket?) 고침. check.py 문제 0, 서술 영어 22.9%. 넣지 않은 것: readings.tsv 후보(항목 12), 확인 필요(항목 6)는 그대로 남김.
 
 ### 가. 설정·앞뒤 모순
 
@@ -1052,7 +1052,7 @@
 7. **[낮음] 101행** — 마커스 `bring it in, and I make you a real card.` → 원어민 사서 말로는 `I’ll make you a real card.` (11A3)
 8. **[낮음] 163행** — `That’s most of my questions.` → '내가 받는 질문'이라는 뜻이 드러나게 `That’s most of the questions I get.` (11A4)
 9. **[낮음] 뜻** — 123행 `이 단계, 아니면 삼 단계`, 265행 `이 단계요?` → '이(this) 단계'로 읽힌다. → `레벨 투, 아니면 레벨 쓰리요.` / `레벨 투요?` 175행 마커스 뜻 `크리스마스이브네. 흠.` → 해요체 `크리스마스이브네요. 흠.` (11A5)
-10. **문제 없음** — `Could you help me? I want to make a library card.` → `Get a library card.` 교정, `Fill this out.`, `Proof people never finish books`가 아니라 `Proud people never finish books.`(맞음), `You’re consistent.` 모두 자연스럽다. 마커스의 무표정 농담(`Very official.` `It’s a gift.`)이 6장과 이어진다.
+10. **문제 없음** — `Could you help me? I want to make a library card.` → `Get a library card.` 교정, `Fill this out.`, `Proud people never finish books.`, `You’re consistent.` 모두 자연스럽다. 마커스의 무표정 농담(`Very official.` `It’s a gift.`)이 6장과 이어진다.
 
 ### 라. 들리는 말·오늘의 표현
 
@@ -1093,7 +1093,7 @@
 
 대상: `src/ch12.txt` 12 Notice (271줄, 17.9KB, 888868d). 기준은 10장과 같다. 기계 점검: 서술 영어 23.9%, 말줄임 1, 들리는말 2, 형식 문제 없음. 길이는 지침(18~26KB)에 조금 못 미치나 장이 완결되어 늘리지 않는다.
 
-상태: 미반영
+상태: **반영함(2026-12-15)** — 12A1~12A7 전부. 결정 없음. CONTINUITY 12장(consistent, 등기는 삼촌이 서명하고 받음, 주소 증명은 지수의 짐작)·CHARACTERS(엄마 편지 말투) 고침. check.py 문제 0, 서술 영어 23.6%. 넣지 않은 것: readings.tsv 후보(항목 10).
 
 ### 가. 설정·앞뒤 모순
 

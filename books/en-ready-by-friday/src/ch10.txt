@@ -2,7 +2,7 @@
 
 열차가 섰다. 문이 열리자 사람들이 한꺼번에 쏟아져 나갔다. 나는 가방을 가슴에 안고 그 물결에 섞였다.
 
-Grand Central–42 St. 벽의 타일에 역 이름이 박혀 있었다. 승강장은 깊었다. The ceiling was low. The air was warm. 사람들은 다 어디로 가는지 아는 얼굴이었다. Everybody knew the way. Everybody walked fast. 나는 표지판을 찾았다. 화살표가 여러 개였다. 42 St. Lexington Av. Shuttle. 4 5 6. Grand Central. 마지막 것을 따라가기로 했다.
+Grand Central–42 St. 벽의 타일에 역 이름이 박혀 있었다. 승강장은 깊었다. The ceiling was low. The air was warm. Everybody knew the way. Everybody walked fast. 나는 표지판을 찾았다. 화살표가 여러 개였다. 42 St. Lexington Av. Shuttle. 4 5 6. Grand Central. 마지막 것을 따라가기로 했다.
 
 에스컬레이터는 길었다. 두 번 올라가서, 꺾어서, 또 두 번. 나는 오른쪽에 섰다. 왼쪽으로 사람들이 계단처럼 걸어 올라갔다. 서울과 같았다. 서는 사람은 오른쪽, 걷는 사람은 왼쪽. That was the same. Nothing else was the same.
 
@@ -26,13 +26,13 @@ I went up too much. 계속 위로, 라고 했지만 이건 너무 위였다. The
 
 집게 끝을 따라갔다. 길 건너, 몇 십 걸음 앞에 회색 돌 건물이 있었다. 높은 창문 세 개, 그 위에 커다란 조각상들, 그리고 둥근 시계. There was a clock outside too. 아래에는 문이 여러 개 있었다.
 
-오버데어, 야시잇. 네 낱말이 한 숨에 나왔다. 그래도 들렸다. Over there. 손가락이 있으면 영어가 반은 쉬워졌다.
+오버데어, 야시잇. 다섯 낱말이 한숨에 나왔다. 그래도 들렸다. Over there. 손가락이 있으면 영어가 반은 쉬워졌다.
 
 @jisu —Yes. I see it. Thank you. :: 네. 보여요. 고마워요.
 
 @vendor —Go in, go straight. You can’t miss it. :: 들어가서 쭉 가요. 못 찾을 리 없어요.
 
-You can’t miss it. 아침에 루이스도 전화로 같은 말을 했다. 그런데 나는 벌써 한 번 놓쳤다. People say “you can’t miss it.” I can miss anything. 나는 남자에게 고개를 숙이고 길을 건넜다. People crossed before the light changed. I crossed with them.
+You can’t miss it. 오전에 루이스도 전화로 같은 말을 했다. 그런데 나는 벌써 한 번 놓쳤다. People say “you can’t miss it.” I can miss anything. 나는 남자에게 고개를 숙이고 길을 건넜다. People crossed before the light changed. I crossed with them.
 
 ##
 
@@ -76,7 +76,7 @@ He saw me. He ran to me.
 
 ##
 
-Five minutes under the clock was long. I started to count the stars. I stopped. 대신 양복을 보았다. 루이스가 세 시간 가까이 어깨에 걸고 다닌 탓에 비닐이 구겨지고 어깨에 주름이 잡혀 있었다. 다섯 시까지는 펴야 했다. 로사의 다리미가 생각났다.
+Five minutes under the clock was long. I started to count the stars. I stopped. 대신 양복을 보았다. 아침부터 지하철과 커피 가게를 오가는 동안 비닐이 구겨지고 어깨에 주름이 잡혀 있었다. 다섯 시까지는 펴야 했다. 로사의 다리미가 생각났다.
 
 한 시 십일 분, 그가 계단을 올라왔다.
 
@@ -94,7 +94,7 @@ Five minutes under the clock was long. I started to count the stars. I stopped. 
 
 @vega —What? Where? :: 네? 어디요?
 
-나는 가방 바깥 주머니에서 작은 실가위를 꺼냈다. 성수동에서부터 늘 가방에 넣고 다니던 것. 시계 밑에서, 수백 명이 지나가는 홀 한가운데서, 나는 무릎을 굽히고 남의 양복 트임의 실을 끊었다. 한 번, 두 번. 실을 뽑아냈다. 트임이 제자리로 내려앉았다.
+나는 점퍼 주머니에서 작은 실가위를 꺼냈다. 성수동에서부터 늘 주머니에 넣고 다니던 것. 시계 밑에서, 수백 명이 지나가는 홀 한가운데서, 나는 무릎을 굽히고 남의 양복 트임의 실을 끊었다. 한 번, 두 번. 실을 뽑아냈다. 트임이 제자리로 내려앉았다.
 
 @jisu —Okay. Now it’s perfect. :: 됐어요. 이제 딱 맞아요.
 
@@ -156,7 +156,7 @@ Down the ramp. Past the food court. Follow the signs. 처음 듣는 문장 세 �
 
 “주름.”
 
-삼촌은 어깨를 턱으로 가리켰다. 반나절을 남의 어깨에 걸려 다닌 양복이었다. 나는 뒷방으로 갔다. 로사는 이미 다리미 김을 올려놓고 있었다. 내가 들어오는 소리를 듣고.
+삼촌은 어깨를 턱으로 가리켰다. 반나절을 남의 손에 들려 다닌 양복이었다. 나는 뒷방으로 갔다. 로사는 이미 다리미 김을 올려놓고 있었다. 내가 들어오는 소리를 듣고.
 
 @rosa —Give it. And the young man? :: 줘. 그리고 그 젊은 애는?
 
@@ -192,7 +192,7 @@ The small voice was smaller today. 뒤에서 여러 사람이 낮게 말하는 �
 
 ##
 
-세 시 이십 분, 나는 두 번째로 문을 나섰다. 이번에는 반대 방향이었다. Flushing. 46 St에서 두 정거장. 52 St, 그리고 61 St–Woodside. 2주 전 내가 처음 7호선을 탄 역이었다. 그날은 큰 가방 두 개를 끌고 있었다. 오늘은 남의 양복 한 벌.
+세 시 이십 분, 나는 두 번째로 문을 나섰다. 이번에는 반대 방향이었다. Flushing. 46 St에서 두 정거장. 52 St, 그리고 61 St–Woodside. 2주 전 내가 처음 7호선을 탄 역이었다. 그날은 캐리어 하나를 끌고 있었다. 오늘은 남의 양복 한 벌.
 
 역 계단을 내려가 Roosevelt Avenue 고가 밑을 걸었다. I counted the blocks. An Irish pub, a cleaners, a small church. 우드사이드도 서니사이드처럼 낮은 건물이 많았다. 몇 블록 뒤, 차양이 달린 벽돌 건물이 나왔다. 문 옆에 작은 놋쇠 간판. 장례식장이었다. 정문 앞에 꽃바구니가 들어가고 있었다.
 
@@ -238,7 +238,7 @@ He took out the card. He looked at the words for a long time. 그의 귀가 빨�
 
 ##
 
-돌아오는 7호선은 고가 위를 달렸다. 창밖으로 지붕들, 물탱크, 멀리 맨해튼의 빌딩들. 그 사이 어딘가에 크라이슬러 빌딩의 은빛 끝이 있었다. 두 시간 전 나는 그 밑에서 길을 잃었다. 지금은 그게 창밖의 작은 점이었다.
+돌아오는 7호선은 고가 위를 달렸다. 창밖으로 지붕들, 물탱크, 멀리 맨해튼의 빌딩들. 그 사이 어딘가에 크라이슬러 빌딩의 은빛 끝이 있었다. 세 시간 전 나는 그 밑에서 길을 잃었다. 지금은 그게 창밖의 작은 점이었다.
 
 I went to Manhattan. I got lost. I asked. I found the clock. I came back. Then I went to Woodside. 하루에 두 군데. 두 벌의 양복. 아침에 Something felt wrong이라고만 생각하고 놓친 그 무게가, 이제 제자리에 가 있었다.
 
@@ -264,7 +264,7 @@ I went to Manhattan. I got lost. I asked. I found the clock. I came back. Then I
 
 다섯 시 이십 분, 전화가 울렸다. It was Luis. This time it was quiet behind him.
 
-@vega —Sue? It’s Luis. I just got out. I think it went well. They said they’ll call next week. :: 수 씨? 루이스예요. 방금 나왔어요. 잘 본 것 같아요. 다음 주에 연락 준대요.
+@vega —Sue? It’s Luis. Sorry, I just got off work. The interview went well, I think. They said they’ll call next week. :: 수 씨? 루이스예요. 미안해요, 이제 막 일 끝났어요. 면접은 잘 본 것 같아요. 다음 주에 연락 준대요.
 
 @jisu —That’s great. Did you smile? :: 잘됐네요. 웃었어요?
 
@@ -272,7 +272,7 @@ I went to Manhattan. I got lost. I asked. I found the clock. I came back. Then I
 
 I laughed out loud. My uncle looked up.
 
-다섯 시. 우드사이드의 그 벽돌 건물에서는 조문이 시작되었을 것이다. 큰 사람이 남색 양복을 입고 문 옆에 서 있을 것이다. 셔츠 주머니에 카드 한 장을 넣고. 아침에 그려 보았던 모습이었다. 이번에는 그 양복의 어깨가 맞았다.
+다섯 시가 지나 있었다. 우드사이드의 그 벽돌 건물에서는 조문이 시작되었을 것이다. 큰 사람이 남색 양복을 입고 문 옆에 서 있을 것이다. 셔츠 주머니에 카드 한 장을 넣고. 아침에 그려 보았던 모습이었다. 이번에는 그 양복의 어깨가 맞았다.
 
 일곱 시, 셔터를 내리며 삼촌이 말했다.
 
