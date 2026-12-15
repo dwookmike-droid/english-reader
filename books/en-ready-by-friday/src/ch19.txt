@@ -24,7 +24,7 @@ On the front of the shirt, there was a red-purple stain. Big, like a map of a sm
 
 @man —Cold water. Right away, in the bathroom. Then I panicked and went home. :: 찬물요. 바로요, 화장실에서. 그러고 나서 겁나서 집에 갔어요.
 
-@jisu —Cold water was right. Hot water would set it. :: 찬물이 맞았어요. 뜨거운 물이었으면 얼룩이 굳어 버렸을 거예요.
+@jisu —Cold water was right. Hot water would set it. :: 찬물이 맞았어요. 뜨거운 물을 쓰면 얼룩이 굳어 버려요.
 
 나는 내 입에서 나온 말을 들었다. Hot water would set it. 한 달 전에는 로사가 나에게 하던 말이었다. 남자가 조금 안심한 얼굴이 되었다.
 
@@ -198,7 +198,7 @@ Ms. Healy looked at me for a second. Then she laughed. 크고 짧게.
 
 @healy —You know what? That’s the most honest thing anybody’s said to me this month. :: 있잖아요? 이번 달에 누가 나한테 한 말 중에 제일 정직한 말이에요.
 
-티켓 6957. 1 tablecloth, white cotton. Cranberry, washed hot + dried. No guarantee. Due Fri. 케빈의 커피 얼룩 셔츠에 썼던 그 두 낱말을 나는 다시 썼다. No guarantee. 힐리 씨가 티켓을 보고 고개를 끄덕였다. 받을 때 본다. 티켓에 쓴다. 그러면 싸울 일이 없다.
+티켓 6951. 1 tablecloth, white cotton. Cranberry, washed hot + dried. No guarantee. Due Fri. 케빈의 커피 얼룩 셔츠에 썼던 그 두 낱말을 나는 다시 썼다. No guarantee. 힐리 씨가 티켓을 보고 고개를 끄덕였다. 받을 때 본다. 티켓에 쓴다. 그러면 싸울 일이 없다.
 
 ##
 
@@ -252,7 +252,7 @@ Promise slow. Work fast. 나는 그 말을 앞치마 주머니에 넣듯이 외�
 
 “됐다.”
 
-그 한 마디였다. 삼촌은 다음 장으로 넘어갔다. 6957, No guarantee. 거기서는 멈추지 않았다.
+그 한 마디였다. 삼촌은 다음 장으로 넘어갔다. 6951, No guarantee. 거기서는 멈추지 않았다.
 
 ##
 
@@ -265,6 +265,12 @@ Promise slow. Work fast. 나는 그 말을 앞치마 주머니에 넣듯이 외�
 @valeria —Where everybody waits and nobody’s happy. I’m going to help. :: 다들 기다리고 아무도 안 행복한 데요. 제가 도울게요.
 
 로사가 뒷방에서 “Homework!” 하고 소리쳤다. 발레리아는 못 들은 척했다. The girl stood at the end of the counter and asked every person in line for their name. Then she spelled it back to them, loudly. P-A-T-E-L? O’Brien, with the little mark? 손님들이 웃었다. 줄이 덜 길어 보였다. 삼촌이 의자에서 발레리아를 보았다. 입꼬리가 아주 조금 움직였다. 아주 조금.
+
+네 시가 다가왔다. 월요일 네 시는 루스 수업이었다. 줄은 줄지 않았다. 나는 발레리아에게 3층에 좀 다녀와 달라고 했다. Tell her I’m sorry. Not today. 아이는 계단을 두 칸씩 뛰어 올라갔다가 금방 내려왔다.
+
+@valeria —Mrs. Feldman says okay. She said, “December is December. Thursday, then.” :: 펠드먼 할머니가 괜찮대요. “12월은 12월이지. 그럼 목요일에 보자.”래요.
+
+나는 고개를 끄덕이고 다음 손님의 이름을 물었다. 루스의 말투가 발레리아 입에서 나오니 조금 우스웠다.
 
 At five ten, the young man with the white shirt came back. 셔츠는 비닐 안에 걸려 있었다. 앞판이 하얬다. He held it up to the light, then looked at me.
 
@@ -371,7 +377,7 @@ I made one big mistake. I promised a silk dress for Thursday, but there was no t
 @end
 
 @letter
-The plant is going to pick it up tomorrow. It will come back on Thursday morning. Rush is extra. I won’t charge her.
+The plant is going to take it tomorrow. It will be back on Thursday morning. Rush is extra. I won’t charge her.
 @end
 
 @letter
@@ -388,7 +394,7 @@ I’ll have it ready by five today. — 오늘 다섯 시까지 해 놓을게요
 Will it be ready by Thursday? — 목요일까지 될까요? will로 앞일을 묻는다.
 We’re going to be closed on Sunday. — 일요일엔 닫아요. 이미 정해진 일은 be going to.
 It won’t be ready by tomorrow. — 내일까지는 안 돼요. will not의 줄임 won’t.
-Hot water would set it. — 뜨거운 물이었으면 얼룩이 굳었을 거예요. set은 얼룩이 천에 굳어 버리는 것.
+Hot water would set it. — 뜨거운 물을 쓰면 얼룩이 굳어 버려요. set은 얼룩이 천에 굳어 버리는 것. 지난 일이면 would have set.
 I can’t promise the stain. But I can promise the day. — 얼룩은 약속 못 해요. 날짜는 약속할 수 있어요.
 Is the truck going to come tomorrow? — 내일 차 와요? 정해진 일정을 물을 때.
 I’m going to make a quick call. — 전화 한 통만 빨리 할게요. 손님을 잠깐 기다리게 할 때.

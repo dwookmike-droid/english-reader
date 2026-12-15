@@ -1,6 +1,6 @@
 # 20 | Archives | 자료실
 
-목요일 아침, 첫 티켓은 7085였다.
+목요일 아침, 첫 티켓은 7125였다.
 
 I wrote it at seven, and then I wrote twenty more. I was going to stay at the counter until nine. The rush didn’t end on Monday. On Tuesday and on Wednesday, the line went out the door again. On Tuesday at ten thirty, the plant truck came, as promised, and took Ms. Price’s silk dress. It was going to come back this morning. I couldn’t wait for it.
 
@@ -46,9 +46,9 @@ Eight minutes later, we were in Jamaica. 나는 계단을 올라가며 그 안�
 
 ##
 
-We walked about fifteen minutes. Jamaica was loud and busy. Buses stood in a line on the big street, and music came out of every store. Clothes, phones, bread, gold. Marcus pointed as we walked. That’s where I got my haircuts. That was a record store, gone now. That’s the patty shop. Still there. Then we turned onto Merrick Boulevard.
+We walked about twenty minutes. Jamaica was loud and busy. Buses stood in a line on the big street, and music came out of every store. Clothes, phones, bread, gold. Marcus pointed as we walked. That’s where I got my haircuts. That was a record store, gone now. That’s the patty shop. Still there. Then we turned onto Merrick Boulevard.
 
-The Central Library was big. Much bigger than the Sunnyside branch. A long, low building with wide glass doors. 사람들이 이미 드나들고 있었다. 노트북을 든 학생, 아이 손을 잡은 엄마, 신문을 겨드랑이에 낀 할아버지.
+The Central Library was big. Much bigger than the Sunnyside branch. A wide building with glass doors. 사람들이 이미 드나들고 있었다. 노트북을 든 학생, 아이 손을 잡은 엄마.
 
 At the return slot by the door, I took out Sherlock Holmes. 책을 넣기 전에 사이에 꽂힌 종이 두 장을 꺼냈다. HOLD — SUE 쪽지. 그리고 명함 하나. WSC Holdings LLC. Kevin Cho. Asset Manager. 나는 둘 다 지갑에 넣었다. Then I pushed the book through the slot. 책이 안쪽으로 떨어지는 소리가 났다.
 
@@ -92,6 +92,8 @@ DEED. 2005. The seller was not a company this time. It was a long line:
 
 CHO, SUNG MIN, AS EXECUTOR OF THE ESTATE OF CHO, WON SEOK.
 
+The buyer was another company. 처음 보는 이름이었다. 통지서의 그 회사는 아니었다.
+
 @jisu —What does “estate of” mean? :: “estate of”가 무슨 뜻이에요?
 
 Marcus didn’t answer right away. 그가 의자를 조금 돌려 나를 보았다.
@@ -120,7 +122,7 @@ Inside the box, there was a reel. A roll of dark film, like an old movie. 마커
 
 @marcus —Turn this knob. Slowly. I said slowly. :: 이 손잡이를 돌려요. 천천히. 천천히라고 했어요.
 
-나는 손잡이를 돌렸다. 화면 속 신문이 옆으로 날아갔다. Headlines, ads, photos of men in suits, a sale on winter tires. 한 장이 넘어갈 때마다 글자들이 흘렀다. 십 분 만에 속이 울렁거렸다. Marcus had been right. Like a boat. 나는 의자 등받이에 몸을 기댔다.
+나는 손잡이를 돌렸다. 화면 속 신문이 옆으로 날아갔다. Headlines, ads, photos of men in suits, a sale on winter tires. 십 분 만에 속이 울렁거렸다. Marcus had been right. Like a boat. 나는 의자 등받이에 몸을 기댔다.
 
 October went by. Then November. November 4. November 11. November 18.
 
@@ -139,7 +141,11 @@ He owned a building in Sunnyside for many years. His wife died in 1998.
 @end
 
 @letter
-He is survived by two sons, Sung Min and Sung Ho, and four grandchildren. A funeral service was held on November 12.
+He is survived by two sons, Sung Min and Sung Ho, and four grandchildren.
+@end
+
+@letter
+A funeral service was held on November 12.
 @end
 
 그게 전부였다. 네 줄. 열세 겨울 회색 코트를 입고, 계단에서 모자를 벗고, 남의 라디에이터를 고치던 사람이 네 줄.
@@ -148,7 +154,7 @@ I read it again. Slowly, the way Ruth taught me. 나는 그 글의 문장들이 
 
 @jisu —“He is survived by.” What does it mean exactly? :: “He is survived by.” 정확히 무슨 뜻이에요?
 
-@marcus —The people who are still alive after him. His family. They “survive” him. :: 그 사람이 떠난 뒤에도 살아 있는 사람들요. 가족요. 가족이 그를 “남아서 산다”는 거예요.
+@marcus —The people who are still alive after him. His family. They “survive” him. :: 그 사람이 떠난 뒤에도 살아 있는 사람들요. 가족요. 가족이 그 사람보다 오래 산다는 거예요.
 
 @jisu —So he died, and the sentence is about the people who didn’t. :: 그러니까 그 사람이 죽었는데, 문장은 안 죽은 사람들 얘기네요.
 
@@ -156,7 +162,7 @@ I read it again. Slowly, the way Ruth taught me. 나는 그 글의 문장들이 
 
 November 8, 2004. 나는 계산했다. 1999년 12월 20일, 구급차. 2004년 11월 8일. Almost five years. “After a long illness.” 다섯 해 가까이 그는 살아 있었다. 플러싱의 어느 요양원에서. 코트는 그동안 내내 서니사이드 뒷방에 걸려 있었다. 같은 7호선 줄 위, 서니사이드와 플러싱.
 
-2004년, 나는 열한 살이었다. 대구에서 초등학교 5학년이었다. 그해 11월의 나를 나는 하나도 기억하지 못했다.
+2004년, 나는 열한 살이었다. 초등학교 5학년이었다. 그해 11월의 나를 나는 하나도 기억하지 못했다.
 
 @marcus —Sue. You okay? :: 수 씨. 괜찮아요?
 
@@ -188,7 +194,7 @@ I can’t promise. 월요일에 내가 힐리 씨에게 한 말이었다. 나는
 
 ##
 
-Flushing에는 한인 신문사가 몇 곳 있었다. 나는 그중 오래된 곳 하나를 골라 대표 번호를 눌렀다. 자료실 앞 복도, 창 없는 벽 앞에 서서. 신호가 세 번 갔다.
+퀸스에는 한인 신문사가 몇 곳 있었다. 나는 그중 오래된 곳 하나를 골라 대표 번호를 눌렀다. 자료실 앞 복도, 창 없는 벽 앞에 서서. 신호가 세 번 갔다.
 
 “네, 신문사입니다.”
 
@@ -216,11 +222,11 @@ When I came back in, Marcus was looking at me strangely.
 
 @jisu —In Korean, I am. :: 한국어로는 그래요.
 
-나는 그렇게 말하고 조금 웃었다. 로사도 같은 말을 했었다. 스페인어로는 자기가 웃긴 사람이라고. 사람은 말마다 하나씩 다른 사람이 있는 것 같았다.
+나는 그렇게 말하고 조금 웃었다. 로사도 같은 말을 했었다. 스페인어로는 자기가 웃긴 사람이라고.
 
 ##
 
-We waited forty-five minutes. 마커스는 그동안 같은 필름에서 1999년 12월을 찾아보았다. 다른 상자, 다른 릴. 구급차 기사가 있을까 해서. 없었다. A man taken to the hospital from a building in Sunnyside was not news. 마커스가 필름을 감으며 말했다.
+We waited forty-five minutes. 마커스는 그동안 같은 신문의 1999년 12월 치를 찾아보았다. 다른 상자, 다른 릴. 구급차 기사가 있을까 해서. 없었다. A man taken to the hospital from a building in Sunnyside was not news. 마커스가 필름을 감으며 말했다.
 
 @marcus —Most of life doesn’t make the paper. Only the end. :: 사는 건 대부분 신문에 안 나와요. 끝만 나와요.
 
@@ -231,11 +237,19 @@ We waited forty-five minutes. 마커스는 그동안 같은 필름에서 1999년
 그리고 글.
 
 @letter
-[부음] 조원석 옹 별세. 서니사이드에 건물을 마련해 동포 자영업자들의 자리를 잡아 준 조원석 옹이 지난 8일 별세했다. 향년 73세.
+[부음] 조원석 옹 별세.
 @end
 
 @letter
-1931년 황해도 해주에서 태어난 고인은 1974년 도미했다. 1987년 퀸스 서니사이드에 건물을 마련해 동포들에게 점포를 내주었다.
+서니사이드에 건물을 마련해 동포 자영업자들의 자리를 잡아 준 조원석 옹이 지난 8일 별세했다. 향년 73세.
+@end
+
+@letter
+1931년 황해도 해주에서 태어난 고인은 1974년 도미했다.
+@end
+
+@letter
+1987년 퀸스 서니사이드에 건물을 마련해 동포들에게 점포를 내주었다.
 @end
 
 @letter
@@ -243,7 +257,11 @@ We waited forty-five minutes. 마커스는 그동안 같은 필름에서 1999년
 @end
 
 @letter
-부인은 1998년 먼저 세상을 떠났다. 유족으로는 장남 성민(뉴저지 포트리), 차남 성호 씨와 손자 케빈(경훈) 등 손주 넷이 있다.
+부인은 1998년 먼저 세상을 떠났다.
+@end
+
+@letter
+유족으로는 장남 성민(뉴저지 포트리), 차남 성호 씨, 장손 케빈(경훈) 등 손주 넷이 있다.
 @end
 
 @letter
@@ -270,7 +288,7 @@ I read it aloud for Marcus. In English, slowly. 나는 한 줄씩 옮겼다. He 
 
 그리고 다음 줄에서 내 목소리가 멈췄다.
 
-손자 케빈(경훈).
+장손 케빈(경훈).
 
 ##
 
@@ -286,7 +304,7 @@ Seventeen days ago, on the sidewalk in front of the shop. A man in a navy coat, 
 
 I showed Marcus the line in Korean. He couldn’t read it. 나는 괄호 안을 손가락으로 짚었다.
 
-@jisu —Here it says “grandson, Kevin. Kyung-hoon.” He told me his Korean name. Kyung-hoon. :: 여기 “손자 케빈. 경훈”이라고 쓰여 있어요. 그 사람이 자기 한국 이름을 말해 줬어요. 경훈.
+@jisu —Here it says “oldest grandson, Kevin. Kyung-hoon.” He told me his Korean name. Kyung-hoon. :: 여기 “장손 케빈. 경훈”이라고 쓰여 있어요. 그 사람이 자기 한국 이름을 말해 줬어요. 경훈.
 
 Marcus took off his glasses. He cleaned them with his shirt. Then he put them back on. 그건 마커스가 생각할 때 하는 일이었다.
 
@@ -302,7 +320,7 @@ Marcus took off his glasses. He cleaned them with his shirt. Then he put them ba
 
 나는 그날 아침의 얼굴을 생각했다. 카운터를 재듯 둘러보던 눈. 뒷방 쪽으로는 한 번도 가지 않던 눈.
 
-@jisu —I don’t think so. Nobody knew. Not even my uncle knew what was inside. :: 모를 것 같아요. 아무도 몰랐어요. 삼촌도 안에 뭐가 있는지 몰랐어요.
+@jisu —I don’t think so. The coat has been in our back room for twenty-eight years. Nobody came for it. :: 모를 것 같아요. 코트는 이십팔 년 동안 우리 뒷방에 있었어요. 아무도 찾으러 안 왔어요.
 
 나는 거기서 말을 멈췄다. 봉투와 열쇠는 마커스에게도 말하지 않았다. 그건 삼촌의 식탁 위에 있던 것이었다. 마커스는 더 묻지 않았다. 대신 상자에 필름을 다시 감아 넣었다. 아주 천천히.
 
@@ -329,8 +347,6 @@ Then he looked at me.
 @jisu —I don’t know. It’s not my story. :: 모르겠어요. 제 얘기가 아니에요.
 
 @marcus —Maybe. But it’s in your phone now. :: 그럴지도요. 근데 이제 그게 당신 휴대폰 안에 있어요.
-
-He was right. 두 장의 사진과 회색 종이 한 장. 이제 그건 내 휴대폰 안에, 내 가방 안에 있었다.
 
 @marcus —You should tell your uncle. :: 삼촌한테 말해야 해요.
 
@@ -370,7 +386,7 @@ Price 씨는 여섯 시에 왔다. 비닐을 들어 불빛에 비춰 보고, 한
 
 “네.”
 
-삼촌은 더 묻지 않았다. 나도 말하지 않았다. 말은 목까지 올라와 있었다. 1931년, 해주, 1974년. 2004년 11월 8일. 손자 경훈. 그리고 “동포들의 보증을 서 주었다.” 그 한 줄을 삼촌에게 읽어 주면 삼촌이 어떤 얼굴을 할지 나는 몰랐다. 몰라서 말하지 않았다. 그게 핑계라는 것도 알았다.
+삼촌은 더 묻지 않았다. 나도 말하지 않았다. 말은 목까지 올라와 있었다. 1931년, 해주, 1974년. 2004년 11월 8일. 장손 경훈. 그리고 “동포들의 보증을 서 주었다.” 그 한 줄을 삼촌에게 읽어 주면 삼촌이 어떤 얼굴을 할지 나는 몰랐다. 몰라서 말하지 않았다. 그게 핑계라는 것도 알았다.
 
 Uncle turned off the counter light. 우리는 어두운 가게를 지나 좁은 문으로 나갔다. 계단에서 나는 뒷방 쪽을 한 번 돌아보았다. 보이지 않았다. 맨 안쪽, 맨 끝. 회색 코트는 그 사람보다 오래 이 건물에 있었다. 1999년부터 오늘까지.
 
@@ -389,15 +405,15 @@ Then Marcus found a short obituary on microfilm. Mr. Cho died in November 2004. 
 @end
 
 @letter
-I called a Korean newspaper in Flushing. In Korean, I am fast. A man found the old page and sent it to my phone.
+I called a Korean newspaper in Queens. In Korean, I am fast. A man found the old page and sent it to my phone.
 @end
 
 @letter
-The Korean obituary was longer. It names his family. One of the grandsons is Kevin. Kyung-hoon.
+The Korean obituary was longer. It names his family. His oldest grandson is Kevin. Kyung-hoon.
 @end
 
 @letter
-Mr. Cho is Kevin’s grandfather. I think Kevin doesn’t know about the coat. Marcus said I should tell Uncle.
+Mr. Cho is Kevin’s grandfather. I don’t think Kevin knows about the coat. Marcus said I should tell Uncle.
 @end
 
 @letter
