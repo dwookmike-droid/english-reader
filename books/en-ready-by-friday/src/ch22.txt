@@ -42,7 +42,7 @@ One was a long velvet dress. The other was short, with sequins. 나는 프랭크
 
 @jisu —It could be the short one. But I think it might be the long one. It’s for church, and it’s cold. :: 짧은 걸 수도 있어요. 그런데 긴 거일 것 같아요. 성당 가실 거고, 춥잖아요.
 
-@frank —You might be right. I’ve never seen either of them. Forty-one years, and I don’t know her dresses. :: 맞을지도 모르지. 난 둘 다 처음 보네. 사십일 년을 살았는데 집사람 드레스를 모르다니.
+@frank —You might be right. They all look the same to me. Forty-one years, and I don’t know her dresses. :: 맞을지도 모르지. 나한텐 다 똑같아 보여. 사십일 년을 살았는데 집사람 드레스를 모르다니.
 
 그때 의자에서 목소리가 났다. Not to me. To Frank.
 
@@ -147,7 +147,7 @@ She might be lonely. 무서운 거랑 괜찮은 게 같이 온다고 쓰는 사�
 
 @rosa —You write back. Paper, you keep. :: 답장 써. 종이는 남아.
 
-그녀는 뒷방으로 들어갔다. 엄마 편지가 왔을 때와 같은 말이었다. 로사는 같은 말을 두 번 하는 사람이 아니었다. 두 번 할 때는 진심이었다.
+그녀는 뒷방으로 들어갔다. 엄마 편지가 왔을 때와 같은 말이었다.
 
 ##
 
@@ -197,9 +197,9 @@ She asked it like a grammar question. 그런데 문법 질문이 아니었다. �
 
 @ruth —Then write that. “I might.” It’s an honest word. It leaves the door open. :: 그럼 그렇게 써. “I might.” 정직한 말이란다. 문을 열어 두지.
 
-Might. Could. Ruth explained them with her pen on the table, tap, tap. Might is a maybe. Could is a maybe too, but with a little more power in it. 나는 그 차이를 다 알아듣지 못했다. 그런데 내 문장에는 둘 다 필요했다.
+Might. Could. Ruth explained them with her pen on the table, tap, tap. Might is a maybe. Could is a maybe, too. For a guess, they are almost the same. 거의 같다고 했다. 그래도 내 문장에는 둘 다 필요했다.
 
-I wrote: I might stay longer. Ruth tapped the table once. 틀렸다는 뜻이 아니라, 거기 멈추라는 뜻이었다. 나는 그다음에 “I might will”이라고 쓰고 있었다.
+I wrote: I might. Then my pen started to write “will.” Ruth tapped the table once. 거기서 멈추라는 뜻이었다.
 
 @ruth —“Might,” then the verb. No “will.” They don’t live in the same sentence. :: “might” 다음엔 바로 동사. “will”은 빼렴. 둘은 한 문장에 같이 안 산단다.
 
@@ -298,7 +298,7 @@ Dear Yunha, I hope this finds you well. Thank you for your postcard. It came tod
 @end
 
 @letter
-Yes, I remember you. The camel coat. I put a new lining in it myself. I’m happy it is still working.
+Yes, I remember you. The camel coat. I put a new lining in it myself. I’m happy you still wear it.
 @end
 
 @letter
@@ -306,7 +306,7 @@ I am in Queens, at my uncle’s dry cleaner. Here, everybody calls me Sue. So we
 @end
 
 @letter
-My English is slow. But today I found a dress without a ticket. It might be the first thing I did really well here.
+My English is slow. But today a customer lost his ticket, and I guessed the right dress.
 @end
 
 @letter
@@ -320,7 +320,7 @@ You wrote, “Scary and okay come together.” I read that line three times. Tak
 @note
 오늘의 표현
 It might be this one. — 이거일 수도 있어요. might는 ‘~일지도 모른다’, 확실하지 않은 짐작.
-It could be the short one. — 짧은 걸 수도 있어요. could도 짐작. might와 거의 같지만 가능성을 하나 더 열어 두는 느낌.
+It could be the short one. — 짧은 걸 수도 있어요. could도 짐작. 이런 짐작에서는 might와 거의 같다.
 You might be right. — 맞을지도 모르지. 상대 말을 반쯤 받아들일 때.
 I might stay longer. — 더 있을지도 몰라요. might 다음엔 바로 동사. might will은 틀린 말.
 I hope this finds you well. — 이 편지가 닿을 때 잘 지내고 있기를. 옛날식 편지 첫인사.
