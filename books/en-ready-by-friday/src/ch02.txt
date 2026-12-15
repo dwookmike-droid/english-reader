@@ -227,7 +227,7 @@ Name, phone, due date. 옷을 받고, 무슨 옷인지 세고, 얼룩이 있는�
 
 점심때가 지나고 가게가 조금 조용해졌을 때, 남자 하나가 급하게 들어왔다. 넥타이를 반쯤 풀고, 숨이 차 있었다.
 
-@delgado —Hi, I need my suit. Gray suit. I dropped it off Monday. :: 안녕하세요, 제 양복 찾으러 왔어요. 회색 양복이요. 월요일에 맡겼어요.
+@delgado —Hi, I need my suit. Gray suit. I dropped it off last week. :: 안녕하세요, 제 양복 찾으러 왔어요. 회색 양복이요. 지난주에 맡겼어요.
 
 drop off. 맡기다. 오늘 아침부터 수십 번 들은 말이었다. 이제는 이 말이 들리면 손이 먼저 티켓 쪽으로 갔다.
 
