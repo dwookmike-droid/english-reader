@@ -1,4 +1,4 @@
-# 1 | Welcome Home | 돌아온 걸 환영해요
+# 1 | Welcome Home | 집에 오신 걸 환영해요
 
 가게 유리문에 마지막 종이를 붙인 건 7월의 마지막 날이었다.
 
@@ -105,7 +105,7 @@ how long. 얼마나 오래. away. 떠나 있었다. 나는 머릿속으로 계�
 
 그는 여권을 덮어 돌려주었다. 그리고 웃음기가 남은 목소리로 말했다.
 
-@officer —Welcome home. :: 돌아온 걸 환영해요.
+@officer —Welcome home. :: 집에 오신 걸 환영해요.
 
 welcome home. 집에 온 걸 환영합니다.
 
@@ -241,7 +241,7 @@ Andy. 삼촌의 영어 이름이었다. 한명수가 아니라 Andy. 삼촌은 �
 
 @customer —And who’s this? :: 그런데 이쪽은 누구예요?
 
-@uncle —My niece. From Korea. She help me. :: 내 조카. 한국에서 왔어. 나 도와줘.
+@uncle —My niece. From Korea. She help me. :: 내 조카. 한국에서 왔어. 나 도와.
 
 she help me. 이번에도 문법은 틀렸다. 아주머니는 나에게 손을 내밀었다. 나는 그 손을 잡았다. 그리고 열네 시간 동안 연습한 문장을 드디어 꺼내려는 참이었다.
 

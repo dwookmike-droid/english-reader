@@ -93,8 +93,8 @@
 |---|---|---|---|---|---|
 | 1 Welcome Home | 10/21 목 | JFK 입국심사 → AirTrain → Jamaica → LIRR → Woodside → 61 St–Woodside에서 7호선 → 46 St–Bliss St, Sunnyside 아치 | 미국 여권 줄에 선 지수. 심사관의 "Welcome home."에 아무 말도 못 한다. Jamaica 역 안내판에서 Woodside에 서는 열차를 찾느라 헤맨다. 7호선 고가에서 처음 보는 맨해튼. 깁스한 외삼촌, 2층 삼촌 집 작은 방 | 입국 질문(Where are you coming from? How long…?), Excuse me, Is this…? | Whereya comin' from? |
 | 2 Ticket, Please | 10/22 금 | Han's Cleaners *(가상)* 카운터 | 카운터 첫날. 영수증, 번호, 요일. "Jesus?" → "Sue". 로사와 발레리아. 외삼촌의 규칙: No ticket, no clothes | 숫자, 요일, drop off / pick up, When can I pick it up? Ready by Friday | Whatsyer name? |
-| 3 Check the Pockets | 10/23 토 | 가게 뒷방, 미청구 옷걸이 | 주머니 확인 규칙. 남색 양복(D. Russo) 안에서 결혼반지. 전화를 걸지만 음성사서함. 옷걸이 맨 끝의 회색 코트 No. 4417. 외삼촌: "그건 만지지 마." | Is this yours? 소유격, there is/are, 음성사서함 남기기 | Lemme see. |
-| 4 The Ring | 10/25 월 | 가게, Skillman Avenue | 러소 씨가 반지를 일부러 두고 왔다고 한다. 지수는 양복의 새 수선 자국을 보고 사정을 짐작한다(돌아가신 아버지의 반지, 끼지도 버리지도 못함). 지수가 양복 안에 작은 속주머니를 달아 준다 | 감정 말하기, I don't want to…, Why don't you…? (제안) | Ya know what? |
+| 3 Check the Pockets | 10/23 토 | 가게 뒷방, 미청구 옷걸이 | 주머니 확인 규칙. 남색 양복(D. Russo, 돔 루소) 안에서 결혼반지. 전화를 걸지만 음성사서함. 옷걸이 맨 끝의 회색 코트 No. 4417. 외삼촌: "그건 만지지 마." | Is this yours? 소유격, there is/are, 음성사서함 남기기 | Lemme see. |
+| 4 The Ring | 10/25 월 | 가게, Skillman Avenue | 루소 씨가 반지를 일부러 두고 왔다고 한다. 지수는 양복의 새 수선 자국을 보고 사정을 짐작한다(돌아가신 아버지의 반지, 끼지도 버리지도 못함). 지수가 양복 안에 작은 속주머니를 달아 준다 | 감정 말하기, I don't want to…, Why don't you…? (제안) | Ya know what? |
 | 5 Steam | 10/27 수 | 뒷방 프레스, 7호선, 잭슨하이츠 Roosevelt Avenue | 로사에게 다림질과 얼룩 빼기를 배운다. 옷 부위·옷감 낱말. 로사와 잭슨하이츠에서 점심. 발레리아가 지수 영어를 고친다 | 명령문, 옷 낱말(collar, sleeve, hem, wool, silk), 현재진행 | Gimme that. |
 | 6 Trick or Treat | 10/30 토 ~ 10/31 일 | 가게, Skillman Avenue | 찢어진 아이 핼러윈 의상 긴급 수선. 발레리아와 동네 사탕 돌기. 위층 창가의 루스("It's 'excited,' dear."). 마커스가 단골로 처음 등장 | -ed/-ing 형용사, can/can't, What are you going as? | Whatcha gonna be? |
 
