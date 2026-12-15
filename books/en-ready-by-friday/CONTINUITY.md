@@ -13,7 +13,7 @@
 - 티켓 번호: 2장 새 묶음 맨 위 **No. 5213**. 그 뒤 지수가 받은 티켓은 5213 이상. 5213보다 작은 번호는 그 전에 맡긴 옷.
 - 지수의 방: 2층 삼촌 집 작은 방(1993~95년 가족이 살던 방). 창 너머 길 한가운데로 7호선 고가. 문틀에 '지수 95.3' 키 자국. 위층(3층)에서 텔레비전에 대고 말을 고쳐 주는 목소리(루스, 아직 이름 안 나옴).
 - 뜻풀이 말투: 삼촌의 영어 대사 뜻은 반말(1장 B2 가). 로사 반말, 발레리아→지수 해요체, 지수→발레리아 반말, 지수→로사 해요체, 프랭크 하게체. 루소↔지수 해요체(루소는 '수 씨'). 마커스→지수 해요체('수 씨'). 루스→지수·발레리아 다정한 반말(-니, -렴, -란다).
-- 티켓 번호 흐름: (10/12~13쯤 4922, 델가도 '지난주') → 10/19(화)쯤 5108 → 10/21(목) 낮 5184(루소) → 10/22(금) 새 묶음 5213 → 10/23(토) 5288 → 10/25(월) 첫 5301 → 10/30(토) 10시쯤 5527 → 11/1(월) 첫 5568 → 11/3(수) 7:30 5662(월시), 8:15 5671(베가), 11시쯤 5689(힐리 새 티켓) → 11/5(금) 첫 5752. 하루 40~50장(2026-12-15, 4장 검수; 7~9장 초고·검수, 11/1~11/5는 하루 45장쯤). 힐리 스웨터 5447은 10/28(목) 삼촌이 받음.
+- 티켓 번호 흐름: (10/12~13쯤 4922, 델가도 '지난주') → 10/19(화)쯤 5108 → 10/21(목) 낮 5184(루소) → 10/22(금) 새 묶음 5213 → 10/23(토) 5288 → 10/25(월) 첫 5301 → 10/30(토) 10시쯤 5527 → 11/1(월) 첫 5568 → 11/3(수) 7:30 5662(월시), 8:15 5671(베가), 11시쯤 5689(힐리 새 티켓) → 11/5(금) 첫 5752 → 11/9(화) 첫 5887 → 11/12(금) 첫 6022. 하루 40~50장(2026-12-15, 4장 검수; 7~9장 초고·검수, 11/1~11/5는 하루 45장쯤). 힐리 스웨터 5447은 10/28(목) 삼촌이 받음.
 
 ## 1장 Welcome Home — 2027-10-21(목)
 
@@ -131,26 +131,73 @@
 - 로사가 베가 양복을 다시 다려 지퍼 천 가방에, 5671 종이("Smile. Shoulders back.")를 지수에게. 5662 카드는 바구니에(월시 3:30에 양복과 함께). 삼촌 길 안내(한국어): 46 St에서 맨해튼행, 강 밑 첫 역 그랜드 센트럴, "계속 위로", "사람한테 물어봐. 니 입 있잖아." "세 시 반이다."
 - 12:15 출발. 7호선 46 St → 40 St → 33 St → Queensboro Plaza → Court Sq(고가, 지나서 내리막·지하) → Hunters Point Av → Vernon Blvd–Jackson Av → 강 밑 터널. 삼촌 "일찍 가 봐야 소용없다"(베가는 한 시에 나옴). 12:31~33. 장은 터널 안에서 끝남(10장: 그랜드 센트럴 도착부터). 메모는 열차 안에서 씀(3블록).
 
+## 10장 Grand Central — 2027-11-05(금) (9장과 같은 날)
+
+- 12:47쯤 Grand Central–42 St 도착. 7호선 승강장이 깊음, 에스컬레이터 두 번+꺾어서 두 번(서는 사람 오른쪽). 표지판 'Grand Central'을 따르다 "계속 위로"만 생각해 계단을 올라 42nd Street 길 위로 나옴(크라이슬러 빌딩이 바로 보임). 모퉁이 음식 수레 남자(`vendor`, 은색 수레, 고기·양파) "You're outside, my friend… {Over there, ya see it?}" "Go in, go straight. You can't miss it."
+- 42번가 쪽 정면(높은 창 셋, 조각상, 바깥 시계)으로 들어가 천장 높은 홀을 지나 Main Concourse. 청록색 천장에 금빛 별자리(게·물고기·쌍둥이), 안내 부스 위 네 면 금빛 시계. 12:58 시계 밑.
+- 1:03 루이스가 동쪽 통로로 뛰어옴(매니저가 안 보내 줌). 양복 맞바꿈. 아래층 화장실에서 갈아입고 1:11 돌아옴(운동화 그대로). 지수가 **뒤트임의 X자 시침실**을 실가위로 잘라 줌(성수동에서부터 가방에 넣고 다니는 작은 실가위). 5671 종이(Smile. Shoulders back.)를 번호 종이 떼고 돌려줌. 면접 "Forty-third and Third. Two blocks." "In twenty minutes, I'm in a room with five people." 1:13 걸어서 떠남.
+- 안내 부스 직원(`clerk`, 안경 낀 여자) "Go down the ramp, past the food court, follow the signs… down, down, down. It's the deepest one." 1:26 플러싱행 7호선, 처음으로 앉음, 다리가 떨림.
+- 2:07 가게. 삼촌 "주름." 로사가 월시 양복 아래 장을 5662(삼촌 왼손 글씨로 새로 씀)로 바꿔 꽂고 다시 다림. 로사 "Good eyes, mija."
+- 2:40 월시 전화: 벌써 우드사이드 장례식장(가상, 이름 없음, 61 St 역에서 몇 블록, Roosevelt Ave 고가 밑으로 걸음, 차양 달린 벽돌 건물, 놋쇠 간판), 형수 곁을 못 떠남. 지수가 3:20 출발, 46 St → 52 St → 61 St–Woodside(1장 처음 7호선 탄 역). 옆문에서 전달(월시는 셔츠에 회색 스웨터). 바구니의 5662 카드(Tommy…)를 비닐 봉투에 넣어 안주머니에 꽂아 감. 월시 "I wrote this on the train." 지수 "And… ticket, please." → 월시 지갑에서 5662 위 장, "Andy's rules." 세탁비만 받고 웃돈은 돌려줌. "You came all the way out here." / "Only two stops."
+- 4시 조금 넘어 가게. 발레리아 "It's backwards… The stars. My teacher said."(실제 천장 별자리가 거꾸로 그려졌다는 이야기, 지수는 확인하지 않음). 5:20 루이스 전화 "I think it went well. They said they'll call next week." 운동화는 계속 앉아 있어서 아무도 못 봄.
+- 저녁 삼촌 "길 잃었다며." "물어봤냐." "그럼 됐다."
+- 메모 5블록. 지수가 혼자 덧붙인 줄 "I got lost. I asked. That was enough."(삼촌에게 안 보여 줌). 들리는 말: Over there, ya see it? / gotta / gonna.
+
+## 11장 Library Card — 2027-11-09(화) (앞머리 11/6 토, 11/8 월)
+
+- 첫 티켓 **5887**.
+- 11/6(토): 마커스가 셔츠를 맡기러 와서 "Tuesday's quiet. Come by." (번호는 본문에 없음.)
+- 11/8(월): 힐리가 5689 스웨터를 찾아감(소매 아직 짧지만 덜함). 약속대로 **남편 스웨터 네 벌**을 맡김, 지수가 받아 티켓에 손상 적음(Pills, left elbow. Small hole, right cuff.). 힐리 "Wow. You're thorough." 같은 날 루스 수업: Wh- 질문 연습, 루스 "Get a library card." "It's the best free thing in this city. Sol used to say that." "Mine are too old, and so am I."
+- 11/9(화) 점심 뒤 한 시간(실제 한 시간 십 분). 삼촌 "여권 가져가라. 미국은 다 종이다." Queens Blvd 건너 남쪽, Greenpoint Avenue를 따라 십 분쯤. **Queens Public Library Sunnyside**(43-06 Greenpoint Ave는 본문에 번지 없이 길 이름만): 낮은 벽돌 건물, 문 앞 완만한 경사로, 유리문. 안: 창가 긴 탁자 신문 읽는 노인, 컴퓨터, 어린이 칸. 영업시간은 쓰지 않음.
+- 마커스(안내 데스크) "{Whaddaya need?}" 지수 "Could you help me? I want to make a library card." → "Get a library card." 신청서(Name, Address, Date of birth, Phone, Email), 주소는 첫날 엄마에게 받은 주소를 휴대폰에서 옮겨 적고 "Second Floor". 필요한 것: photo ID + proof of address. 여권 OK(출생지 칸 NEW YORK, U.S.A. → 지수 "Queens. Elmhurst." 마커스 "So you're a Queens girl. Welcome back."). **주소 증명 없음**("Nobody sends me mail. I'm new.") → 오늘은 **eCard**(휴대폰, 전자책·오디오북), 이름 적힌 우편 가져오면 플라스틱 카드. "{Didja} get an email?" "Welcome to Queens Public Library."
+- 쉬운 영어 책장(Level 1~3), 마커스 "Don't be proud. Proud people never finish books." 지수는 Level 2 셜록 홈스. 종이책은 eCard로 못 빌려 마커스가 데스크 뒤 선반에 맡아 둠(쪽지 **HOLD — SUE**). "No mail, no card. Your uncle would like our rules." 같은 책을 앱에서 빌려 읽기 시작.
+- 게시판 노란 종이: FREE ENGLISH CONVERSATION PRACTICE / For intermediate and advanced English learners / No registration required. 분관 이름 몇 개와 요일(서니사이드 여부는 정하지 않음). 지수 "I'm not intermediate. Not yet." 마커스 "You're talking to me right now." "I speak slow for everybody. It's a gift." 지수는 사진만 찍음. "Not yet is fine. It's on the board every month."
+- **회색 코트를 마커스에게 처음 말함**: "The ticket is from nineteen ninety-nine. Nobody picked it up." 마커스 "Like, twenty-eight years?" "Christmas Eve. Huh." 이름 칸 → "smudged"(낱말 배움). lining repair, 받은 사람은 삼촌인 듯, 삼촌 "Don't touch it." 루스의 '회색 코트 신사' 얘기는 하지 않음. 마커스 "Then I didn't hear anything. It's your uncle's shop." / "But… old newspapers, old records… that's literally my job. Just saying." 지수 "Maybe. Not yet." 마커스 "Two 'not yets' in one day. You're consistent." **아무것도 풀리지 않음.**
+- 삼촌에게 코트 얘기 안 함. 발레리아 "I read that in third grade." "Detectives ask a lot of questions. That's the whole job."
+- 메모 5블록 + 따로 연 메모 페이지(아무에게도 안 보여 줌): Who left the coat? Why didn't he come back? Why does Uncle keep it?
+
+## 12장 Notice — 2027-11-12(금) (앞머리 11/11 목)
+
+- 첫 티켓 **6022**(10/22 5213부터 3주에 800장 남짓, 지수가 절반 넘게 씀).
+- 11/11(목) 루스 수업: "What means 'thorough'?" → "What does 'thorough' mean?" 루스 "the most useful question in this city". 장보기(우유·사과·신문 세 부, 매주 같음).
+- 낮: 힐리 남편 스웨터 네 벌 공장에서 돌아옴, 지수가 구멍을 고침, 티켓과 맞음.
+- **건물 우편함**: 가게 옆 좁은 문 안 계단 밑 벽, 쇠 상자 셋(가게, 2층, 3층). 우체부 두 시 반쯤. 삼촌이 왼손으로 작은 열쇠 돌리기 귀찮아 요즘은 지수가 엶.
+- 3시 넘어 발레리아와 우편함: 전기 회사 봉투(창으로 빨간 PAST DUE), 그리고 **엄마의 항공 편지**(한국 우표 셋, 받는 사람 `MS. JISU KIM / (번지·길) / 2ND FL / SUNNYSIDE, NY 11104 / U.S.A.`, 엄마가 1993년에 쓰던 주소를 외워 씀). **지수의 성 Kim이 본문에 처음 나옴**(발레리아 "Your last name is Kim?"). 이 편지가 도서관 주소 증명 → 토요일(11/13)에 플라스틱 카드 만들 예정(13장 이후 짧게 처리 가능).
+- 엄마 편지(한국어, 두 장): 전화로는 괜찮다고만 해서. 삼촌 손목, 밥(라면 말고). 문틀 키 자국 95년 3월, **지수의 첫 영어 "바이바이"(가게 손님들에게), 그걸 듣고 삼촌이 웃음, 엄마가 삼촌 웃는 걸 처음 봄**. "춥다더라. 옷 따뜻하게 입어라. 엄마가."
+- 로사: 쿠엥카의 **여동생**이 매달 편지("Paper, you keep."). "December here is crazy… You stay for Christmas, you see." 지수 "Maybe."
+- 7시 셔터 뒤 삼촌이 PAST DUE를 보고 카운터 밑 서랍 더미 전부를 지수에게: "고지서만 골라라. 전기, 가스, 전화, 보험. 다 뜯어서 얼마인지 적어. 수표는 니가 써라. 서명은 내가 한다." "손목 다치고부터 못 했다." 수표는 월요일(11/15)에.
+- 2층 지수 방 침대에서 분류(Bills/Ads/Other). Other에 **WSC Holdings LLC**(가상) 흰 봉투 둘, 둘 다 Certified Mail(초록 줄 스티커, 바코드). 하나는 칼로 깨끗이 뜯긴 것(9/27자 첫 통지, 여러 번 접었다 편 자국), 하나는 봉해진 것(5장 10/27 삼촌이 서랍에 넣은 봉투). 지수가 봉해진 것을 뜯음.
+- **통지 내용(10/25자 SECOND NOTICE)**: To: Han's Cleaners, Attn: Mr. **Myung Soo Han** / Re: Ground-floor store, Queens Boulevard, Sunnyside. NOTICE OF LEASE EXPIRATION AND NON-RENEWAL. 임대 계약 만료 **2028-02-29**, 현재 조건으로는 갱신 안 함, 새 계약은 시세(current market rent)로만, **2028-01-31까지 연락**, 새 계약 없으면 2/29까지 가게를 비우고 열쇠 반납. 서명 **Kevin Cho, Asset Manager, on behalf of WSC Holdings LLC**(파란 잉크). 세 배 인상 액수는 본문에 없음. WSC의 뜻은 밝히지 않음. 케빈과 조원석·코트의 연결은 드러내지 않음.
+- 지수: 사전으로 lease, expire, renew, non-renewal, vacate, market rent. 성수동 "요즘 시세가 그래서요"(7월, 임대료 두 배). 석 달 반 = 엄마의 "석 달만". 케빈 조 이름을 보고 "An English first name, a Korean last name. The opposite of me."
+- 부엌(삼촌 보리차) 지수가 영어로 "Uncle. What does 'non-renewal' mean?" 삼촌이 종이를 받아 원래 자국대로 접음. "고지서만 고르라 했다." "지수야."(**삼촌이 지수 이름을 처음 부름**) "**가게 일에 상관 마.**" 지수 "로사도 알아요?" 대답 없음. 9월 편지도 가져감. 두 통지는 삼촌 방에.
+- 메모 5블록(엄마 편지·도서관 / 통지 / What does … mean? / 삼촌 "Don't get involved." / 서울 가게도 7월에 닫음).
+
 ## 열린 실마리
 
 | 실마리 | 심은 곳 | 풀 곳 |
 |---|---|---|
 | ~~루소 씨 회신, 반지를 일부러 두고 옴, 돌아가신 아버지 반지~~ | 3장 | **4장에서 풂** |
 | 지수가 단 손바느질 속주머니 | 4장 | 17장(회색 코트 안감 속 조원석의 손바느질 속주머니와 짝) |
-| 회색 코트 No. 4417 주인(조원석) | 3장 | 7장에서 루스가 "회색 코트 입던 옛 집주인"을 지나가듯 말함(이름 없음, 지수는 아무에게도 묻지 않음) → 11장(마커스), 17장(안감), 18장(루스), 20장(부고), 23장(삼촌 고백) |
+| 회색 코트 No. 4417 주인(조원석) | 3장 | 7장에서 루스가 "회색 코트 입던 옛 집주인"을 지나가듯 말함 → 11장 마커스에게 티켓 얘기(이십팔 년, 크리스마스이브, smudged; 마커스 "that's literally my job", 풀린 것 없음, 루스 얘기는 안 함) → 17장(안감), 18장(루스), 20장(부고), 23장(삼촌 고백) |
 | 4417 Name 칸 번짐의 까닭 | 3장 | 정하지 않음. 23장에서 삼촌이 말할 수 있음 |
 | lining repair 끝나지 않음 | 3장 | 17장 |
 | 삼촌이 코트 옷걸이만 닦음 | 3장 | 23장 |
-| 삼촌이 뜯지 않은 우편물을 카운터 밑 서랍에 쌓음 | 5장 | 12장(임대 종료 통지, Kevin Cho) |
+| ~~삼촌이 뜯지 않은 우편물을 카운터 밑 서랍에 쌓음~~ | 5장 | **12장에서 풂**(WSC Holdings LLC 통지 두 통, Kevin Cho 서명) |
 | ~~울은 뜨거운 물에 줄어듦(로사)~~ | 5장 | **8장에서 풂**(힐리 캐시미어, 분홍 보풀) |
 | ~~루스의 초대 "Four o’clock. Bring a needle."~~ | 6장 | **7장에서 풂**(월·목 네 시 수업, 목요일 장보기) |
-| 마커스 "Library’s up on Greenpoint. Come by sometime." | 6장 | 11장 도서관 카드 |
+| ~~마커스 "Library’s up on Greenpoint. Come by sometime."~~ | 6장 | **11장**: eCard. 플라스틱 카드는 엄마 편지(12장)로 11/13 토 이후, 데스크 뒤 HOLD — SUE 책 |
 | ~~발레리아 학교·하교 경로~~ | 2장(미정) | **6장에서 정함**(서니사이드 학교, 걸어서 가게로) |
 | ~~일요일 휴무~~ | 2·3장 | **6장**: 문 닫은 일요일 긴급 수선, 삼촌은 일요일에도 가게에 있음 |
 | 지수 "Sue" / "Jisu" | 2장 | 30장 "It's Jisu. J-I-S-U." (6장 마커스가 Bell 철자를 불러 줌, 루스는 발레리아에게 Jisu로 소개받음) |
-| 삼촌 임대 종료 비밀 | 5장(서랍) | 12장 |
-| 쌍둥이 양복: 베가 양복은 지수가, 월시 양복은 베가가 | 9장 | 10장(그랜드 센트럴 시계 밑 한 시 교환, 면접 1:30 43번가, 월시 3:30 픽업·5시 조문) |
-| 월시의 카드(Tommy …)는 바구니에, 베가 종이는 지수 가방에 | 8·9장 | 10장(돌려줌) |
-| 힐리 스웨터 5689 (Due Mon 11/8) | 8장 | 뒤 장에서 짧게 찾아가도 됨(선택) |
+| 삼촌 임대 종료 비밀 | 5장(서랍) | 12장 지수가 앎, 삼촌 "가게 일에 상관 마." 로사는 모름(지수가 물었으나 답 없음) → 15장 케빈, 21장 싸움, 26·28장 협상(연락 기한 2028-01-31, 만료 2028-02-29) |
+| ~~쌍둥이 양복~~ | 9장 | **10장에서 풂**(시계 밑 교환, 우드사이드 장례식장으로 배달) |
+| ~~월시의 카드, 베가 종이~~ | 8·9장 | **10장에서 돌려줌** |
+| ~~힐리 스웨터 5689~~ | 8장 | **11장**: 11/8 찾아감, 남편 스웨터 네 벌 맡김(12장 돌아옴) |
 | 루스 수업 월·목 네 시, "How long have you lived here — We'll get there" | 7장 | 13장 이후 현재완료 |
 | 삼촌 새 규칙: 받을 때 손상을 티켓에 씀 / 지수: 내줄 때도 봄 | 8·9장 | 계속 |
+| 루이스 2차 면접 결과("call next week") | 10장 | 정하지 않음. 뒤 장에서 셔츠 맡기러 오며 짧게 알려도 됨(선택) |
+| 무료 영어 회화 모임("Not yet") | 11장 | 뒤 장(3~4부)에서 지수가 처음 가 봄(장은 정하지 않음) |
+| 엄마 편지 = 주소 증명, 플라스틱 도서관 카드, HOLD — SUE 책 | 11·12장 | 11/13(토) 이후 짧게 |
+| 마커스 "old newspapers, old records… literally my job" | 11장 | 20장 Archives |
+| 지수 첫 영어 "바이바이", 삼촌이 웃음(엄마 편지) | 12장 | 23·29장에서 다시 쓸 수 있음 |
+| 전기 요금 PAST DUE, 수표는 월요일(11/15) 지수가 쓰고 삼촌이 서명 | 12장 | 13장 앞머리에서 짧게 |
