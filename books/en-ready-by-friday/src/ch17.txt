@@ -74,7 +74,7 @@ I told myself a story. I’m not opening the coat. I’m fixing the lining. The 
 
 The plastic was stiff and old. When I lifted it, it cracked like dry leaves. Dust fell on my shoes. I took the coat down, hanger and all. It was heavy. Heavy wool is heavy. But it was heavier than that. I laid it on the worktable, where Joy’s dress had been.
 
-Label first. 성수동의 버릇. 목 뒤 안쪽에 작은 라벨이 있었다. 영어가 아니었다. 한글이었다. 실로 짠 글자가 바래서 앞 글자는 읽을 수 없었다. 뒤의 두 글자만 남아 있었다. 라사. 옛날 양복점 이름에 붙던 말. 옛날 한국 양복점들이 그렇게 이름을 붙였다. A Korean man had this coat made for him.
+Label first. 성수동의 버릇. 목 뒤 안쪽에 작은 라벨이 있었다. 영어가 아니었다. 한글이었다. 실로 짠 글자가 바래서 앞 글자는 읽을 수 없었다. 뒤의 두 글자만 남아 있었다. 라사. 옛날 한국 양복점 이름에 붙던 말. A Korean man had this coat made for him.
 
 Then the seams. Then the hem. 단은 손으로 공그른 단이었다. 땀이 보이지 않았다. 좋은 집에서 만든 옷이었다.
 
@@ -318,7 +318,7 @@ Uncle took them. He said only one name. Rosa has never seen his face like that. 
 Ruth taught me the present perfect. I have lived here for five weeks. I have found something. I haven’t asked.
 @end
 
-마지막 줄을 보며 생각했다. 만약 삼촌이 1999년에 그 안감을 고쳤다면. 십오 분. 바늘이 그 솔기를 지나갔다면. 나는 그 생각을 끝까지 하지 않았다. 불을 껐다. 아래층 어디에선가 회색 코트가 원래 자리에 걸려 있었다. 이제 비어서.
+마지막 줄을 보며 생각했다. 만약 삼촌이 1999년에 그 안감을 고쳤다면. 십오 분. 고치는 손이 안감을 한 번 쓸어내렸다면. 나는 그 생각을 끝까지 하지 않았다. 불을 껐다. 아래층 어디에선가 회색 코트가 원래 자리에 걸려 있었다. 이제 비어서.
 
 @note
 오늘의 표현
@@ -328,6 +328,6 @@ Nobody has done it. — 아무도 안 했어요. 지금까지 쭉 안 된 일.
 I’ve found something. — 뭘 찾았어요. 방금 찾아서 지금 손에 있을 때.
 I have lived here for five weeks. — 여기 산 지 오 주 됐어요. 예전에 시작해 지금도 계속되는 일.
 I have never seen his face like that. — 그 사람 저런 얼굴은 한 번도 못 봤어요.
-I see nothing. — 나는 아무것도 못 봤어. 못 본 척해 주겠다는 말.
+I see nothing. — 나는 아무것도 못 봤어. 못 본 척해 주겠다는 로사식 말. 보통은 I didn’t see anything.
 It’s not my story. — 제 얘기가 아니에요. 남의 일이라 말할 수 없을 때.
 @end
