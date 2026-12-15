@@ -10,7 +10,7 @@ I had read the letter on Saturday. New Year’s Day.
 
 가게는 쉬는 날이었다. 삼촌은 아침을 먹고 문 닫은 가게로 내려갔다. 나는 책상 앞에 앉아 서랍을 열었다.
 
-The envelope was light. 명수에게. 윗변은 크리스마스이브에 내가 실뜯개로 연 그대로였다. I took out the letter. One sheet, folded in three. 접힌 자리가 하얗게 닳아 있었다. 삼촌이 일주일 동안 몇 번을 펴고 접었는지 그 자국이 말해 주었다.
+The envelope was light. 명수에게. 윗변은 크리스마스이브에 내가 실뜯개로 연 그대로였다. I took out the letter. One sheet, folded in three. 접힌 자리가 누렇게 선이 져 있었다. 이십팔 년 동안 접혀 있던 자리였다. 펴 놓아도 종이가 자꾸 제자리로 접히려고 했다.
 
 한 번은 빨리 읽었다. 두 번째는 천천히. 세 번째는 연필과 빈 종이를 꺼냈다. I didn’t write on the letter. I wrote the English on a separate page, one line for each line.
 
@@ -18,15 +18,13 @@ Most of it was easy. 짧은 문장, 오래된 말투. 한 사람이 할 말을 �
 
 One word was hard. 오마. 나는 그 낱말 앞에서 연필을 오래 들고 있었다. 할머니가 쓰던 말. “내일 오마.” It means “I will come.” But it is more than “I will come.” It is an old word, and it is a promise. 영어에는 그 낱말 하나에 맞는 낱말이 없었다. I wrote “I will come” and drew a small line under it.
 
-그리고 한 줄 앞에서 나는 연필을 내려놓았다. 그 줄은 이 책상에서 말하지 않기로 했다. 화요일에, 그 사람 앞에서 처음 소리 내어 말하기로.
-
 I folded the letter on its old lines. 봉투에 넣었다. 투명한 파일에 넣고, 그 파일을 가방에 넣었다.
 
 ##
 
 On Monday morning, I sent the message.
 
-Nine o’clock exactly. 루스의 문 두 개, 열흘 동안 저장해 둔 두 문장. 네 번째로 읽기 전에 보내기를 눌렀다. 그리고 휴대폰을 카운터 밑에 엎어 놓았다. Four minutes later, it buzzed.
+Nine o’clock exactly. 루스의 문 두 개, 새해 첫 시간에 저장해 둔 두 문장. 네 번째로 읽기 전에 보내기를 눌렀다. 그리고 휴대폰을 카운터 밑에 엎어 놓았다. Four minutes later, it buzzed.
 
 @letter
 Happy New Year, Sue. Of course. Tomorrow at one? My office is on Lexington. I’ll text you the address.
@@ -36,7 +34,7 @@ Happy New Year, Sue. Of course. Tomorrow at one? My office is on Lexington. I’
 I have to ask. Is it about the lease?
 @end
 
-I wrote back: No. It’s about your grandfather. 한 시간 뒤에 주소만 왔다. Lexington Avenue, in the Forties. A floor number, a company name I didn’t know.
+I wrote back: No. It’s about your grandfather. 한 시간 뒤에 주소만 왔다. Lexington Avenue, in the Forties. A floor number.
 
 At lunch, I told Uncle.
 
@@ -52,7 +50,7 @@ He was looking at his newspaper. 그런데 같은 줄을 오래 보고 있었다
 
 “그리고 니 말로 해라. 그분 말 말고.”
 
-처음엔 무슨 말인지 몰랐다. 그러다 알았다. 조 선생님의 한국어를 흉내 내지 말라는 말이었다. 그분 말을 내 영어로, 내 목소리로 옮기라는 것.
+조 선생님 말투를 흉내 내지 말고, 내 목소리로 옮기라는 말이었다.
 
 ##
 
@@ -96,7 +94,7 @@ Rosa looked at me, then at my bag, at the way I held it against my side. 로사�
 
 ##
 
-The 7 train went into the tunnel after Vernon Boulevard. Then Grand Central.
+The 7 train went under the river after Vernon Boulevard. Then Grand Central.
 
 두 달 전 나는 이 역에서 남색 양복을 들고 뛰었다. 길을 잃고, 묻고, 또 뛰었다. Today, I walked. I knew which stairs to take. 나는 가방을 옆구리에 붙이고 Lexington Avenue로 나갔다.
 
@@ -118,7 +116,7 @@ No coat today. A white shirt, sleeves rolled up once. 나는 소매 안쪽을 �
 
 ##
 
-The meeting room was small, with glass on two sides. Through the window, I could see the top of the Chrysler Building. 은빛 비늘 같은 꼭대기. 두 달 전 나는 그 밑을 뛰어갔다.
+The meeting room was small, with glass on two sides. Through the window, I could see the top of the Chrysler Building. 은빛 비늘 같은 꼭대기.
 
 케빈은 맞은편에 앉았다가, 일어나 문을 닫고, 다시 앉았다.
 
@@ -146,7 +144,7 @@ Kevin didn’t move.
 
 숫자로 일하는 사람이 처음 보는 숫자를 말하듯이.
 
-@kevin —Nobody in my family knows about a coat. I’m pretty sure. My dad would have— He would have said something. :: 우리 집에서 코트 얘기를 아는 사람은 없어요. 확실해요. 아버지라면— 무슨 말이라도 했을 거예요.
+@kevin —Nobody in my family knows about a coat. I’m pretty sure. My dad would have— He would have said something. :: 우리 집에서 코트 얘기를 아는 사람은 없어요. 거의 확실해요. 아버지라면— 무슨 말이라도 했을 거예요.
 
 @jisu —In November, I opened the lining. There was a small pocket inside. Your grandfather sewed it himself. There was a letter in it. To my uncle.
 
@@ -172,7 +170,7 @@ Kevin leaned forward. He didn’t touch it. His hands stayed on the table, flat.
 
 @jisu —You know it?
 
-@kevin —Every New Year, he gave us money in red envelopes. He wrote our names on them. In Korean. Mine was always on top. I couldn’t read the rest. I just knew the shape of my name.
+@kevin —Every Lunar New Year, he gave us money in white envelopes. He wrote our names on them. In Korean. Mine was always on top. I couldn’t read the rest. I just knew the shape of my name.
 
 @kevin —Okay. I’m ready. Take your time.
 
@@ -194,7 +192,7 @@ I read the first line in Korean. Quietly. 그리고 영어로 옮겼다. Ruth’
 
 @jisu —Yes.
 
-@kevin —He laughed at everything I said. Everything. I thought it was because I was funny. :: 제가 무슨 말만 하면 웃으셨어요. 전부요. 제가 웃겨서 그런 줄 알았어요.
+@kevin —He laughed at everything I said. Everything. I thought it was because I was funny.
 
 나는 대답하지 않았다. 그 문장은 내가 옮길 것이 아니었다. 나는 다음 줄로 갔다.
 
@@ -216,7 +214,7 @@ The next line was the one.
 이 가게는 네가 원하는 날까지 네 것이다. 내 아들들은 숫자를 볼 거다. 너는 옷을 봐라.
 @end
 
-@jisu —He said that this shop was my uncle’s until the day my uncle wanted. He said that his sons would look at the numbers. And he said that my uncle should look at the clothes. :: 이 가게는 삼촌이 원하는 날까지 삼촌 거라고 하셨어요. 아들들은 숫자를 볼 거라고요. 그리고 삼촌은 옷을 보라고 하셨어요.
+@jisu —He said that the shop was my uncle’s for as long as my uncle wanted it. He said that his sons would look at the numbers. And he said that my uncle should look at the clothes. :: 이 가게는 삼촌이 원하는 날까지 삼촌 거라고 하셨어요. 아들들은 숫자를 볼 거라고요. 그리고 삼촌은 옷을 보라고 하셨어요.
 
 Kevin sat back in his chair.
 
@@ -232,7 +230,7 @@ Kevin sat back in his chair.
 
 @kevin —And now it’s me. I’m the one looking at the numbers. :: 그리고 지금은 저예요. 숫자 보는 사람이 저라고요.
 
-He laughed. It was a short laugh, without any air in it. 웃음이 아니었다. 무언가 금이 가는 소리에 가까웠다.
+He laughed. It was a short laugh, without any air in it.
 
 @kevin —Sorry. Keep going. Please.
 
@@ -240,7 +238,7 @@ He laughed. It was a short laugh, without any air in it. 웃음이 아니었다.
 네가 처음 와서 보증 서류에 이름 쓸 때, 손을 떨었지. 지금 네 손은 동네 사람들 셔츠 목둘레를 다 안다. 그거면 된다.
 @end
 
-@jisu —He said that when my uncle first came to America, he signed the guarantee papers, and his hand was shaking. He said that now, that hand knew the collar size of every shirt in the neighborhood. He said that was enough. :: 삼촌이 처음 미국에 와서 보증 서류에 이름 쓸 때 손을 떨었다고 하셨어요. 지금은 그 손이 동네 사람들 셔츠 목둘레를 다 안다고요. 그거면 된다고요.
+@jisu —He said that when my uncle first came to America, my uncle’s hand was shaking when he signed the guarantee papers. He said that now, that hand knew the collar size of every shirt in the neighborhood. He said that was enough. :: 삼촌이 처음 미국에 와서 보증 서류에 이름 쓸 때 손을 떨었다고 하셨어요. 지금은 그 손이 동네 사람들 셔츠 목둘레를 다 안다고요. 그거면 된다고요.
 
 @kevin —Guarantee papers?
 
@@ -264,13 +262,15 @@ He laughed. It was a short laugh, without any air in it. 웃음이 아니었다.
 
 Behind the boiler. 12월 20일, 보일러 옆, 손에 렌치. 그건 삼촌의 이야기였다. I said nothing.
 
+@kevin —Then it’s your uncle’s door. I’m not going to argue with my grandfather. :: 그럼 삼촌 문이네요. 할아버지 말씀하고 다툴 생각은 없어요.
+
 The next line was short.
 
 @letter
 금요일에 코트 찾으러 오마.
 @end
 
-나는 한국어로 읽었다. 오마. 그리고 영어로 옮기려고 입을 열었는데, 첫 낱말이 나오지 않았다. I took a sip of water. Kevin waited. 그는 기다리는 법을 알았다. 회의실에서 배운 것인지, 다른 데서 배운 것인지.
+나는 한국어로 읽었다. 오마. 그리고 영어로 옮기려고 입을 열었는데, 첫 낱말이 나오지 않았다. I took a sip of water. Kevin waited. 그는 기다리는 법을 알았다.
 
 @jisu —He said that he would come for the coat on Friday. :: 금요일에 코트 찾으러 오겠다고 하셨어요.
 
@@ -306,15 +306,15 @@ I didn’t put it in reported speech. 그 줄만은 그대로 옮겼다. 그분 
 
 @kevin —Why not?
 
-나는 잠깐 생각했다. 그 대답은 삼촌의 것이었다. 크리스마스이브의 카운터, 다 된 옷과 안 된 옷. But Kevin was the family. 반 정도는 그에게도 들을 권리가 있었다.
+나는 잠깐 생각했다. 그 대답은 삼촌의 것이었다. 크리스마스이브의 카운터, 다 된 옷과 안 된 옷. But Kevin was family. 반 정도는 그에게도 들을 권리가 있었다.
 
-@jisu —If he fixed it, the coat was finished. A finished coat has to be picked up. An unfinished coat can wait. :: 고치면 다 된 옷이 되니까요. 다 된 옷은 찾으러 와야 해요. 안 된 옷은 기다릴 수 있고요.
+@jisu —If he fixed it, the coat would be finished. A finished coat has to be picked up. An unfinished coat can wait. :: 고치면 다 된 옷이 되니까요. 다 된 옷은 찾으러 와야 해요. 안 된 옷은 기다릴 수 있고요.
 
 Kevin looked at me for a long time. Then he looked down at the letter.
 
 @kevin —So he waited. And because he waited, he didn’t read it. For twenty-eight years. :: 그래서 기다리셨고. 기다리셔서 못 읽으셨고. 이십팔 년 동안.
 
-@jisu —Until this Christmas Eve.
+@jisu —Until Christmas Eve. Eleven days ago.
 
 ##
 
@@ -333,7 +333,7 @@ He said it the Korean way. 성을 앞에. 그건 부모님이 집에서 부르�
 
 @kevin —Won Seok Cho. W. S. C.
 
-나는 그 세 글자를 알았다. 등기 봉투 귀퉁이에서, 명함에서, 서랍 맨 밑의 빨간 카드에서. WSC Holdings LLC. 석 달 동안 그건 그냥 회사 이름이었다.
+나는 그 세 글자를 알았다. 등기 봉투 귀퉁이에서, 명함에서, 서랍 맨 밑의 빨간 카드에서. WSC Holdings LLC. 두 달 가까이 그건 그냥 회사 이름이었다.
 
 @jisu —WSC. It’s him.
 
@@ -342,8 +342,6 @@ He said it the Korean way. 성을 앞에. 그건 부모님이 집에서 부르�
 He rubbed his face with both hands.
 
 @kevin —Every letter I sent your uncle had his initials on top. Every single one. I never thought about it. Not once. :: 삼촌께 보낸 편지마다 맨 위에 할아버지 이니셜이 있었네요. 한 통도 빠짐없이. 한 번도 생각 못 했어요. 단 한 번도.
-
-나는 삼촌 서랍 맨 밑의 빨간 봉투를 생각했다. 그 귀퉁이의 세 글자.
 
 ##
 
@@ -379,7 +377,7 @@ He took one picture. Only one. 그는 휴대폰을 들고 한참 있다가 화�
 
 @jisu —In our back room. Ticket number forty-four seventeen. My uncle said someone from your family should come and pick it up.
 
-@kevin —Pick it up. Like dry cleaning. :: 찾으러 와라. 세탁물처럼.
+@kevin —Pick it up. Like dry cleaning. :: 찾으러 오라고요. 세탁물처럼요.
 
 @jisu —It is dry cleaning.
 
@@ -411,7 +409,7 @@ He said it carefully, like a man carrying a full glass. 틀린 데가 없었다.
 
 @jisu —Perfect. And I say “annyeonghi gyeseyo.” Because you are staying.
 
-@kevin —Wait. There are two? :: 잠깐만요. 두 개예요?
+@kevin —Wait. There are two?
 
 @jisu —One for the person who goes. One for the person who stays. :: 가는 사람한테 하나. 남는 사람한테 하나.
 
@@ -510,7 +508,7 @@ Mr. Cho said that his sons would look at the numbers. He said that my uncle shou
 @end
 
 @letter
-Kevin said that his grandfather laughed at everything he said. He said that he thought he was funny.
+Kevin said that his grandfather had laughed at everything he said. He had thought it was because he was funny.
 @end
 
 @letter
@@ -518,7 +516,7 @@ WSC means Won Seok Cho. Kevin said that he had never thought about it. Uncle sai
 @end
 
 @letter
-Kevin said that the letter didn’t change the deadline. I said that I didn’t bring it for that.
+Kevin said that the letter didn’t change the deadline. I said that I hadn’t brought it for that.
 @end
 
 @letter

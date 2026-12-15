@@ -32,7 +32,7 @@ Ten lines. 숫자를 열 번 넣어 봤다. 눈 오던 밤 삼촌이 한 말이 
 
 At twelve on Tuesday, I left Rosa at the counter again.
 
-@rosa —Manhattan again? Every Tuesday now? :: 또 맨해튼? 이제 화요일마다야?
+@rosa —Manhattan again? Every Tuesday now?
 
 @jisu —Just today.
 
@@ -68,7 +68,7 @@ He opened the folder.
 
 Six thousand. 나는 머릿속으로 바꿔 보았다. 원으로. 그리고 그만두었다. Numbers in another currency only make you feel worse.
 
-@jisu —Why now? He paid the old rent for twenty years after your grandfather. :: 왜 지금이에요? 할아버지 돌아가시고도 이십 년 동안 옛날 세를 내셨잖아요.
+@jisu —Why now? He paid the old rent for more than twenty years after your grandfather. :: 왜 지금이에요? 할아버지 돌아가시고도 이십 년 넘게 옛날 세를 내셨잖아요.
 
 @kevin —Because nobody looked. My dad and my uncle let the building run itself. Then last year, the roof started to leak, the boiler failed an inspection, and the taxes went up. And my uncle Sung Ho wants to sell. :: 아무도 안 봤으니까요. 아버지하고 작은아버지가 건물을 그냥 굴러가게 뒀어요. 그러다 작년에 지붕이 새고, 보일러가 검사에서 떨어지고, 세금이 올랐어요. 그리고 작은아버지가 팔고 싶어 해요.
 
@@ -92,11 +92,11 @@ Kevin looked at the page. Then he turned it over, so the numbers were face down.
 
 @kevin —Off the record? If I walk in with five years, starting around four thousand and going up a little every year, I might be able to sell that to my uncle. Might. :: 비공식으로요? 오 년, 사천쯤에서 시작해서 해마다 조금씩 올리는 안이면, 작은아버지를 설득할 수 있을지도 몰라요. 있을지도요.
 
-Four thousand. Almost double. 두 배 가까이. 세 배는 아니었다. 그래도 두 배였다.
+Four thousand. 나는 그 숫자를 이천백 옆에 놓아 보았다.
 
 @jisu —Almost double.
 
-@kevin —Almost double. Not triple. I know it’s still a lot. :: 두 배 가까이요. 세 배는 아니고요. 그래도 많다는 거 알아요.
+@kevin —Almost double. Not triple. I know it’s still a lot.
 
 @kevin —Sue, I want this to work. I really do. But I can’t make it work. You have to show me it works. :: 수 씨, 이게 잘되면 좋겠어요. 진심으로요. 그런데 제가 되게 할 수는 없어요. 된다는 걸 수 씨가 보여 줘야 해요.
 
@@ -144,7 +144,7 @@ I didn’t know the law here. 한국에서도 정확히는 몰랐다. Then I kne
 Quick question. Is there a law about unclaimed clothes at a dry cleaner? Can a shop sell them?
 @end
 
-He answered before 61 St–Woodside.
+He answered before Queensboro Plaza.
 
 @letter
 That is not a quick question. That is my favorite kind of question. I’ll bring something tonight.
@@ -246,7 +246,7 @@ I turned the notebook around. 로사는 안경을 쓰지 않고 공책을 멀리
 
 @rosa —What is this, “alterations, main thing”? :: 이게 뭐야, “수선이 주인공”?
 
-@jisu —Alterations make the most money for us. There’s no plant cost. What if we do more? Wedding dresses, bridesmaids, prom. Suits for interviews. People in this neighborhood buy clothes online, and nothing fits. :: 수선이 저희한테 제일 많이 남아요. 공장 값이 없으니까요. 더 많이 하면 어때요? 웨딩드레스, 들러리, 프롬. 면접 양복. 이 동네 사람들 옷을 인터넷으로 사는데, 맞는 게 없어요.
+@jisu —With alterations, we keep almost all the money. There’s no plant cost. What if we do more? Wedding dresses, bridesmaids, prom. Suits for interviews. People in this neighborhood buy clothes online, and nothing fits. :: 수선은 거의 다 남아요. 공장 값이 없으니까요. 더 많이 하면 어때요? 웨딩드레스, 들러리, 프롬. 면접 양복. 이 동네 사람들 옷을 인터넷으로 사는데, 맞는 게 없어요.
 
 @rosa —Nothing fits. That’s true.
 
@@ -260,7 +260,7 @@ She put the notebook down.
 
 @jisu —From curtains?
 
-@rosa —It was a very good curtain. :: 아주 좋은 커튼이었어.
+@rosa —It was a very good curtain.
 
 Valeria laughed on the floor. Rosa didn’t laugh, but her hand let go of her apron.
 
@@ -314,7 +314,7 @@ Marcus looked at Uncle. 그는 대답을 기다리지 않는 사람처럼 물었
 
 Everybody looked at Uncle. 나는 숨을 멈췄다. 마커스는 코트가 누구 것인지 알았다. 편지는 몰랐다.
 
-@uncle —That one, not unclaimed. That one, claimed. Pick up soon. :: 그건 안 찾아간 거 아니야. 그건 찾아갈 거야. 곧 가지러 와.
+@uncle —That one, not unclaimed. That one, claimed. Pick up soon. :: 그건 안 찾아간 거 아니야. 그건 찾아갈 거야. 곧 찾으러 올 거야.
 
 He said it to the conveyor. 로사가 그를 보았다. 스물세 해 동안 그 코트에 대해 한 번도 묻지 않은 사람의 눈으로. Valeria’s mouth opened. 아이는 입에 지퍼를 잠그는 시늉을 했다. 11월 그날처럼.
 
@@ -322,7 +322,7 @@ He said it to the conveyor. 로사가 그를 보았다. 스물세 해 동안 그
 
 Marcus left at seven forty. Rosa and Valeria left at eight. 문 앞에서 로사가 돌아보았다.
 
-@rosa —Mija. Tomorrow you show me all the numbers. Not the nice numbers. All. :: 얘야. 내일 숫자 다 보여 줘. 좋은 숫자 말고. 전부.
+@rosa —Mija. Tomorrow you show me all the numbers. Not the nice numbers. All.
 
 @jisu —All of them. I promise.
 
@@ -332,7 +332,7 @@ Uncle looked up.
 
 @rosa —Next year, you come for Thanksgiving. I make you. :: 내년엔 추수감사절에 와. 내가 오게 만들 거야.
 
-She had said that in November. 그때는 웃으면서 했다. 오늘은 웃지 않았다. It sounded like a contract.
+She had said almost the same thing in November, about him. 그때는 웃으면서 했다. 오늘은 웃지 않았다. It sounded like a contract.
 
 The bell rang. 삼촌과 나만 남았다. 작은 텔레비전은 꺼져 있었다.
 
@@ -383,7 +383,7 @@ Marcus found the law. We can donate unclaimed clothes after six months, with a s
 @end
 
 @letter
-So we will ask the owners first, and write it down. The vintage corner will be old clothes that I buy fairly.
+So we will ask the owners first, and write it down. The vintage corner will sell only clothes that I buy.
 @end
 
 @letter
@@ -391,7 +391,7 @@ Uncle told Rosa today. She said, “The machine stays.” Uncle didn’t say no.
 @end
 
 @letter
-The meeting is on January 21. Uncle didn’t say if he would come. He said, “Saturday, Flushing.” I don’t know why.
+The meeting is on January 21. Uncle didn’t say if he would come. He only said, “Saturday, Flushing.”
 @end
 
 @note
