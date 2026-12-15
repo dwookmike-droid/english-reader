@@ -16,6 +16,8 @@ passed. 처음에는 지나갔다는 말인 줄 알았다. 그런데 brother 뒤
 
 Pockets. Right, left, inside. 오른쪽 주머니는 비어 있었다. 왼쪽도. 안쪽 왼쪽 주머니에서 볼펜 한 자루가 나왔다. 나는 볼펜을 내밀었다.
 
+그가 머쓱하게 작게 웃었다.
+
 @walsh —Ah. Always forget that. Thank you, dear. :: 아. 늘 그걸 잊어요. 고마워요.
 
 그가 볼펜을 셔츠 주머니에 꽂았다. 안주머니 가장자리가 볼펜 클립에 쓸려 조금 얇아져 있었다. 몇 년 동안 같은 자리에 볼펜을 꽂아 온 주머니였다. The pen lived there. The pocket remembered it.
@@ -37,6 +39,8 @@ Navy wool. Two buttons. STERLING & CO. 같은 색, 같은 단추, 같은 라벨.
 Pockets. 오른쪽 겉주머니에 손을 넣으려는데 손가락이 들어가지 않았다. 주머니 입구가 흰 실로 성글게 꿰매져 있었다. 왼쪽도 마찬가지였다. 새 양복은 모양이 흐트러지지 않게 주머니를 실로 시침해서 판다. 빈티지 가게에서도 가끔, 한 번도 주머니를 열지 않은 오래된 양복이 들어왔다.
 
 @vega —Oh. I never opened those. Is that bad? :: 아. 그거 한 번도 안 열었어요. 그러면 안 돼요?
+
+나는 고개를 저으며 말했다.
 
 @jisu —No. It’s okay. New suit. :: 아니요. 괜찮아요. 새 양복이라서요.
 
@@ -94,7 +98,7 @@ shrank. 그 낱말은 알았다. 고등학교 때 불규칙 동사 표를 노래
 
 @healy —{Ya kiddin’ me?|Are you kidding me?} “Not my problem”? I paid you to clean it, and now it doesn’t fit! :: 장난해요? “내 문제 아니야”요? 세탁하라고 돈 냈는데 이제 안 맞잖아요!
 
-야키딘미. 한 덩어리였다. 앞은 몰랐다. 그런데 얼굴을 보니 알 수 있었다. 화가 났다는 말이었다. 삼촌은 팔짱을 끼려다 깁스 때문에 못 끼고, 왼팔만 카운터에 얹었다.
+야키딘미. 한 덩어리였다. 낱말로는 하나도 풀리지 않았다. 그런데 얼굴을 보니 알 수 있었다. 화가 났다는 말이었다. 삼촌은 팔짱을 끼려다 깁스 때문에 못 끼고, 왼팔만 카운터에 얹었다.
 
 @uncle —No shrink. Thirty years. :: 안 줄어. 삼십 년이야.
 
@@ -209,13 +213,13 @@ Danny. 아들인지 남편인지 몰랐다. 여자의 목소리가 아까보다 
 
 여자가 한참 나를 보았다. 그리고 웃었다. 처음으로.
 
-@healy —You know what? I’m bringing my husband’s sweaters here. All of them. And Danny’s not touching the laundry again. :: 그거 알아요? 남편 스웨터 전부 여기 가져올게요. 그리고 대니는 다시는 빨래 못 하게 할 거예요.
+@healy —You know what? I’m bringing my husband’s sweaters here. All of them. And my son Danny is not touching the laundry again. Fifteen years old, and he can’t read a label! :: 그거 알아요? 남편 스웨터 전부 여기 가져올게요. 그리고 우리 아들 대니는 다시는 빨래 못 하게 할 거예요. 열다섯 살이나 돼서 라벨도 못 읽다니!
 
 Danny는 아들이었다. Fifteen years old. He was in trouble now. 여자는 새 티켓을 받아 갔다. 5689. Name, Healy. Items, 1 sweater, cashmere, felted. Due, Mon. 나는 Items 칸을 쓸 때 felted라는 낱말을 처음 썼다. 내 손으로, 티켓 위에.
 
 ##
 
-점심 뒤에 로사가 큰 대야에 미지근한 물을 받았다. 컨디셔너를 한 줌 풀었다. 꽃 냄새가 뒷방의 증기 냄새 위로 올라왔다. 스웨터가 물속에 가라앉았다. 로사가 그 위에 손바닥을 얹고 가만히 눌렀다.
+점심 뒤에 로사가 큰 대야에 미지근한 물을 받았다. 컨디셔너를 듬뿍 짜 넣어 풀었다. 꽃 냄새가 뒷방의 증기 냄새 위로 올라왔다. 스웨터가 물속에 가라앉았다. 로사가 그 위에 손바닥을 얹고 가만히 눌렀다.
 
 @rosa —Thirty minutes. Don’t touch. :: 삼십 분. 건드리지 마.
 
@@ -235,7 +239,7 @@ Danny는 아들이었다. Fifteen years old. He was in trouble now. 여자는 �
 
 발레리아가 천천히 고개를 끄덕였다. 탐정 모자를 쓰고 있지 않은데도, 탐정 같은 얼굴이었다.
 
-@valeria —Smart. You let her say it. :: 똑똑하다. 그 아줌마가 직접 말하게 한 거네요.
+@valeria —Smart. You let her say it. :: 똑똑하네요. 그 아줌마가 직접 말하게 한 거네요.
 
 You let her say it. 그 말이 맞았다. I didn’t plan it. I didn’t have the words. 그 말을 할 영어가 없어서 보풀을 내밀었을 뿐이었다. 그런데 열 살짜리의 말로 들으니, 그게 방법이었다.
 
@@ -285,7 +289,7 @@ I looked at the label and the pills. There was pink fuzz in the pills. It came f
 I said, “I’m sorry about your sweater.” She said sorry too. Shrink, shrank, shrunk. Uncle laughed. A little.
 @end
 
-마지막 블록을 다시 읽었다. Rosa found more pockets than me. 루스가 보면 펜으로 탁자를 칠까. 목요일에 물어보기로 했다. 쌍둥이 양복 두 벌은 지금쯤 공장 어딘가에 나란히 걸려 있을 것이다. 바구니에는 두 장의 종이가 번호를 달고 누워 있었다. Tommy. Fri 1:30.
+첫 블록 끝 줄을 다시 읽었다. Rosa found more pockets than me. 루스가 보면 펜으로 탁자를 칠까. 목요일에 물어보기로 했다. 쌍둥이 양복 두 벌은 지금쯤 공장 어딘가에 나란히 걸려 있을 것이다. 바구니에는 두 장의 종이가 번호를 달고 누워 있었다. Tommy. Fri 1:30.
 
 @note
 오늘의 표현
