@@ -2048,3 +2048,251 @@
 - 1999년 한인 세탁소 티켓에 사인펜을 흔히 썼는지(23A2는 이 가게의 일로만 씀).
 
 출처(22~24장): hebcal.com/holidays/chanukah-2027, chabad.org, timessquarenyc.org NYE history, cbsnews.com·abc7ny.com ball drop, mta.info 'MTA service New Year’s 2025', history.com·wikipedia 'Jewish-American patronage of Chinese restaurants', primicias.ec·folklore.usc.edu(Año Viejo·testamento·maleta), nbcnews.com(에콰도르 가족 새해 풍습), 그라시아 CHARACTERS·STORY(윤하 날짜).
+
+## 25장 검수 — 2026-12-15
+
+대상: `src/ch25.txt` 25 Translation (538줄, 27.3KB, c4c01d2). 기준은 13장과 같다. 더해서 10장(Grand Central), 12장(통지서 Certified Mail, market rent), 15장(케빈 명함·KC 셔츠·"안녕히 가세요"), 17장(속주머니), 20장(부고·2005년 다른 회사), 22장(루스 "A letter has a door and a door", WSC 빨간 카드), 23장(편지는 12/24부터 지수 서랍, 끝줄), 24장(문자 저장 12/31 자정 뒤, 삼촌 "읽어 줘라"), CONTINUITY '편지에 대해 정해진 것'. 기계 점검: 서술 영어 51.5%, 대사 104(뜻 44), 말줄임 0, 들리는말 0, 형식 문제 없음.
+
+상태: 검수 중
+
+### 가. 설정·앞뒤 모순
+
+1. **[높음] 13행 "삼촌이 일주일 동안 몇 번을 펴고 접었는지"** — 23장 285·363행: 삼촌은 12/24 혼자 읽고 편지를 봉투에 넣어 지수에게 주었고, 지수는 그날 밤 자기 책상 서랍에 넣었다(24장 9행 "매일 밤 서랍을 열었다가 닫았다"). 삼촌이 일주일 동안 펼 수 없다. 23장 247행 "접힌 자국이 쉽게 펴지지 않았다"와 맞게 → `접힌 자리가 누렇게 선이 져 있었다. 이십팔 년 동안 접혀 있던 자리였다. 펴 놓아도 종이가 자꾸 제자리로 접히려고 했다.` CONTINUITY 25장 항목도 고침. (25A1)
+2. **[중간] 29행 "열흘 동안 저장해 둔 두 문장"** — 24장: 1/1 자정 넘어 7호선에서 저장, 1/3(월) 아침 아홉 시에 보냄. 이틀 반이다. → `새해 첫 시간에 저장해 둔 두 문장.` (25A2)
+3. **[중간] 175행 "red envelopes"** — 한국 세뱃돈은 흰 봉투가 보통이고, 빨간 봉투(홍바오)는 중국 설 풍습이다. 22장 WSC 연말 카드의 '빨간 봉투'와도 섞인다. 그리고 "Every New Year"는 양력 새해로 읽힌다. → `Every Lunar New Year, he gave us money in white envelopes.` 해마다 세뱃돈을 받았다면 29장 '케빈이 세배를 배운다'와 이어 줄 것이 있다(결정 25B2). (25A3)
+4. **[낮음] 336행 "석 달 동안"** — 통지서는 11/12(12장), 오늘은 1/4. 두 달이 안 된다. → `두 달 가까이 그건 그냥 회사 이름이었다.` (25A4)
+5. **[낮음] 317행 "Until this Christmas Eve."** — 1월에 말하면 'this Christmas Eve'는 다가올 크리스마스이브로 읽힌다. → `Until Christmas Eve. Eleven days ago.` (25A5)
+6. **[낮음] 99행** — 7호선은 Court Square 다음 Hunters Point Av에서 이미 땅 밑이다. Vernon Blvd–Jackson Av 다음은 강 밑 터널. → `The 7 train went under the river after Vernon Boulevard.` (25A6)
+7. **열쇠 줄과 케빈(결정 25B1)** — 263행 케빈은 보일러 뒤 잠긴 문을 안다. 건물 관리인이 '할아버지가 삼촌에게 준 지하 창고 열쇠'를 듣고 아무 말 없이 지나가면 30장에서 지수가 그 문을 혼자 여는 것이 걸린다(남의 건물 창고). 케빈이 한 줄로 그 문을 삼촌 몫으로 인정하게 할지 정한다.
+8. **문제 없음으로 본 것**
+   - 편지: 1999-12-14(화) 자, 맡기기 사흘 전. 부인 1998년 별세 → 1999년 12월이 "두 번째 겨울"(1998년 초든 말이든 맞음). PLAN 세 줄과 23장 끝줄이 글자 그대로. 열쇠 줄은 지하 창고라는 것만. WSC·액수·12/20 뒤 일은 없음.
+   - WSC = Won Seok Cho, 아버지가 십 년쯤 전 '한 회사로 묶을 때' 지음, 그전은 회계사가 고른 이름 → 20장 2005년 '처음 보는 다른 회사'와 맞음.
+   - 케빈: 1999년 열세 살(23장 로비), 아버지에게 '건물에서 쓰러졌다'만 들음, 코트는 가족 아무도 모름. 마흔한 살(1986년생), 한국어 이름 모양만 앎(15장).
+   - 1/1(토), 1/3(월), 1/4(화) 요일. 루스 월요일 수업. 로사는 아직 임대를 모름(484행).
+   - 끝줄만 직접 인용, 나머지는 간접화법 — 삼촌 "니 말로 해라"와 293행이 이어짐.
+
+### 나. 사실 확인
+
+9. **문제 없음** — Lexington Avenue 40번대에서 크라이슬러 빌딩(42번가·Lexington) 꼭대기가 보임, 로비 신분증·방문자 스티커는 맨해튼 사무 건물에서 흔함. 7호선 Grand Central 종점.
+
+### 다. 영어 대사와 뜻
+
+10. **[중간] 219행** — `this shop was my uncle’s until the day my uncle wanted`는 wanted 뒤가 비어 어색하다. → `He said that the shop was my uncle’s for as long as my uncle wanted it.` (25A7)
+11. **[낮음] 243행** — `he signed the guarantee papers, and his hand was shaking`은 he가 누구인지 흐리다(보증 선 사람은 조원석). → `He said that when my uncle first came to America, my uncle’s hand was shaking when he signed the guarantee papers.` 뜻은 그대로. (25A8)
+12. **[낮음] 309·311행** — `Kevin was the family` → `Kevin was family.` / `If he fixed it, the coat was finished.` → `If he fixed it, the coat would be finished.` (25A9)
+13. **[중간] 382행 뜻 말투** — 케빈 뜻은 해요체인데 `찾으러 와라. 세탁물처럼.`은 반말 명령이다. 케빈이 지수 말을 되받는 말이라 → `찾으러 오라고요. 세탁물처럼요.` 149행 `I’m pretty sure` 뜻 `확실해요` → `거의 확실해요`. (25A10)
+14. **[낮음] 쉬운 대사의 뜻(5부 규칙)** — 197행 `He laughed at everything I said…`, 414행 `Wait. There are two?`는 영어만 둔다. (25A11)
+15. **문제 없음** — 루스의 간접화법 설명(will → would, "like a polite guest at the door")이 277행에서 되돌아옴. 케빈 회사 말(I’ll be honest, That’s what makes it hard, Understood) 자연스러움.
+
+### 라. 들리는 말·오늘의 표현
+
+16. **문제 없음** — 중괄호 0. 표현 8개 모두 본문에 있다(536 `Could you write it down?`은 374행 `And could you write it down?`).
+
+### 마. 소리 규칙
+
+17. **[낮음] 메모 간접화법 시제** — 513행 `Kevin said that his grandfather laughed… He said that he thought he was funny.`는 he가 셋이라 흐리고 뒤로 물리지 않았다. → `Kevin said that his grandfather had laughed at everything he said. He had thought it was because he was funny.` / 521행 `I said that I didn’t bring it for that.` → `I said that I hadn’t brought it for that.` (25A12)
+18. **readings.tsv 후보** — `8379`, `8412`, `Lexington`, `1999년 12월 14일`, `WSC`, `annyeonghi gaseyo / gyeseyo`(한국어로 읽을지 영어 철자로 읽을지).
+
+### 바. 수준·서술 영어
+
+19. **문제 없음** — 51.5%. 뜻 붙은 대사 44/104.
+
+### 사. 문장·이어지기 (분량 27.3KB, 기준보다 조금 김)
+
+20. **[중간] 덜어 낼 곳** — 같은 말 되풀이와 설명.
+    - 21행 "그리고 한 줄 앞에서 … 처음 소리 내어 말하기로." 지움(213행과 겹치고, 무슨 줄인지 흐림).
+    - 39행 `A floor number, a company name I didn’t know.` → `A floor number.`(105행과 겹침)
+    - 55행 설명 세 문장 → `조 선생님 말투를 흉내 내지 말고, 내 목소리로 옮기라는 말이었다.`
+    - 121행 "두 달 전 나는 그 밑을 뛰어갔다." 지움(101행 "두 달 전"과 겹침).
+    - 235행 "웃음이 아니었다. 무언가 금이 가는 소리에 가까웠다." 지움(386행 "숨이 들어 있었다"와 짝만 남김).
+    - 273행 "회의실에서 배운 것인지, 다른 데서 배운 것인지." 지움.
+    - 346행 "나는 삼촌 서랍 맨 밑의 빨간 봉투를 생각했다. 그 귀퉁이의 세 글자." 지움(336·458행과 셋째 되풀이). (25A13)
+21. **문제 없음** — 편지 줄마다 짧은 반응, 창가 등, 진짜 웃음 한 번, 엘리베이터의 가세요/계세요가 교훈 없이 닫힌다. 장 끝 메모의 끝줄 `I left it in his voice.`는 293행의 되받기라 둔다.
+
+### 25장 요약
+
+- 높음 1, 중간 5, 낮음 8. 결정 2.
+
+### 가. 결정 없이 반영할 수정
+
+| 번호 | 줄 | 근거 | 현재 | 바꿀 글 |
+|---|---|---|---|---|
+| 25A1 | 13 | 1 | 삼촌이 일주일 동안 몇 번을 펴고 접었는지 | 이십팔 년 동안 접혀 있던 자리 |
+| 25A2 | 29 | 2 | 열흘 동안 저장해 둔 | 새해 첫 시간에 저장해 둔 |
+| 25A3 | 175 | 3 | Every New Year … red envelopes | Every Lunar New Year … white envelopes |
+| 25A4 | 336 | 4 | 석 달 동안 | 두 달 가까이 |
+| 25A5 | 317 | 5 | Until this Christmas Eve. | Until Christmas Eve. Eleven days ago. |
+| 25A6 | 99 | 6 | went into the tunnel after | went under the river after |
+| 25A7 | 219 | 10 | until the day my uncle wanted | for as long as my uncle wanted it |
+| 25A8 | 243 | 11 | he signed …, and his hand | my uncle’s hand was shaking when he signed |
+| 25A9 | 309·311 | 12 | the family / was finished | family / would be finished |
+| 25A10 | 382·149 | 13 | 찾으러 와라 / 확실해요 | 찾으러 오라고요 / 거의 확실해요 |
+| 25A11 | 197·414 | 14 | 뜻 있음 | 영어만 |
+| 25A12 | 513·521 | 17 | laughed / didn’t bring | had laughed / hadn’t brought |
+| 25A13 | 21·39·55·121·235·273·346 | 20 | 되풀이·설명 | 덜어 냄 |
+
+### 나. 결정이 필요한 것
+
+| 번호 | 무엇 | 선택지 | 추천 |
+|---|---|---|---|
+| 25B1 | 케빈이 열쇠 줄에 어떻게 답하나(항목 7, 30장) | (가) 263행 뒤에 케빈 한 줄: `Then it’s your uncle’s door. I’m not going to argue with my grandfather.` / (나) 그대로(케빈은 아무 말 없음, 30장이 정함) | **(가)**. 30장에서 지수가 남의 건물 창고를 몰래 여는 것처럼 읽히지 않는다. 기한은 안 바뀐다(358행)는 말과도 부딪지 않는다(문 하나와 임대는 다른 일). 케빈이 숫자 밖에서 할아버지 말을 처음 받아들이는 작은 순간이 되어 26장 "after the letter"로 이어진다. |
+| 25B2 | 해마다 세뱃돈을 받은 케빈이 29장에서 '세배를 배운다'(항목 3) | (가) 어릴 때 사촌들 따라 엎드리기만 했고 말·순서는 모름, 29장에서 제대로 배움 / (나) 할아버지는 절 없이 봉투만 주셨음 / (다) 25장에서 세뱃돈 얘기를 뺌 | **(가)**. 25장 175행(이름 모양만 앎)과 같은 결이다 — 몸은 기억하는데 말은 없다. 29장에서 "I did this when I was a kid. I just didn’t know what it meant."처럼 한 줄로 이을 수 있다. 25장 본문은 바꿀 것 없음(25A3만). PLAN 29장에 적는다. |
+
+## 26장 검수 — 2026-12-15
+
+대상: `src/ch26.txt` 26 Numbers (407줄, 23.1KB, c4c01d2). 기준은 13장과 같다. 더해서 3장 검수 항목 13(399-bb), 12장(통지서 market rent, 연락 기한 1/31), 15장("Here, I talk shirts."), 16장("Next year, Andy comes. I make him."), 17장(발레리아 지퍼 시늉), 19장(세무사 갈색 봉투), 21장(기계 업자, "내가 말할 때 말한다", 숫자 열 번), 25장. 기계 점검: 서술 영어 52.2%, 대사 72(뜻 39), 말줄임 0, 들리는말 0, 형식 문제 없음.
+
+상태: 검수 중
+
+### 가. 설정·앞뒤 모순
+
+1. **[중간] 147행 "He answered before 61 St–Woodside."** — Grand Central에서 서니사이드로 가는 7호선은 46 St–Bliss St에서 내린다. 61 St–Woodside는 그 너머다. → `He answered before Queensboro Plaza.` (26A1)
+2. **[중간] 249행 "Alterations make the most money for us."** — 157행 숫자로는 수선이 매출 20%, 이익으로도 '거의 삼분의 일'이라 가장 많이 남는 일이 아니다. 지수가 방금 세운 숫자와 어긋나고, 로사 앞에서 과장이 된다. → `With alterations, we keep almost all the money. There’s no plant cost.` / 뜻 `수선은 거의 다 남아요. 공장 값이 없으니까요.` (26A2)
+3. **[낮음] 71행 "for twenty years after your grandfather"** — 2004년 → 2028년, 스물세 해. → `for more than twenty years after your grandfather.` 뜻 `이십 년 넘게`. (26A3)
+4. **문제 없음으로 본 것**
+   - 숫자: 지금 약 2,100, 시세 약 6,000(통지서 'current market rent' → "three times"), 비공식 5년·4,000쯤부터 해마다 조금씩(1.9배, "Almost double. Not triple."). 모자라는 돈 한 달 약 1,900~2,000, 일 년 약 24,000. 26장은 케빈의 '바람'까지만 말하고 회의의 결과·조건은 28장에 남긴다(결정 26B1).
+   - 회의 2028-01-21(금) 오전 열 시, 연락 기한 1/31 전. 삼촌이 와야 함.
+   - 로사가 임대를 처음 앎: 큰 소리 없이 "My machine?… On the telephone?", 스페인어로 길게, 눈은 마름, 앞치마를 쥠, 지수에게 "You knew." "I know whose it was to tell.", 바로 "What if I teach you the dresses?" — CHARACTERS(손이 빠르고 말이 짧음, 다정함은 일로)와 맞음. 27장 '정중함 = 화남'으로 이어짐.
+   - 삼촌: 21장 "내가 말할 때 말한다"를 되풀이 → 지수 "오늘 제가 해요" → 뒷방에서 자기 입으로. 21장 "숫자를 열 번" → 갈색 봉투 열 줄 "안 됨". 공장 값 고쳐 줌.
+   - 코트: 마커스 앞 "claimed"(편지는 모름), 발레리아 지퍼(17장 247행).
+
+### 나. 사실 확인
+
+5. **문제 없음** — 뉴욕 주 일반사업법 399-bb조(nysenate.gov 현행 조문 다시 확인): 손님 자리에 규격 안내문(GARMENTS NOT PICKED UP WITHIN SIX MONTHS…)을 붙이고 같은 문구를 영수증에 12포인트 굵은 글씨로 찍으면, 찾는 날(날짜 없으면 맡긴 날부터 2주 뒤)에서 6개월 지난 옷을 자선단체·교회·비영리 단체에 **기부**할 수 있고 받는 쪽 영수증을 3년 보관. 판매는 다루지 않음. 원고: 마커스 "It doesn’t say ‘sell.’… ask a lawyer." → 안 찾아간 옷은 팔지 않고, 옛 티켓 주인 허락은 적어 두고, 앞으로 안내문·티켓 문구, 코너 옷은 지수가 사들임 — 법과 맞음. 안내문 없이 맡은 옛 옷은 기부도 바로는 안 된다는 점은 본문이 말하지 않아도 지수의 방식(전화해 허락)과 부딪지 않음.
+6. **[확인 필요] 시세** — 서니사이드 Queens Blvd 1층 상가 호가는 2025년 공개 자료가 적다(43-19 Queens Blvd 1,300SF $115/SF/년, 인근 우드사이드 $70/SF/년). 1,000SF 안팎이면 한 달 6,000~9,000달러라 "about six thousand… Maybe more"는 낮은 쪽이지만 선다.
+
+### 다. 영어 대사와 뜻
+
+7. **[낮음] 317행 뜻** — 삼촌 `Pick up soon.`(누가 곧 찾으러 온다) 뜻 `곧 가지러 와.`는 명령으로 읽힌다. → `곧 찾으러 올 거야.` (26A4)
+8. **[낮음] 쉬운 대사의 뜻** — 35행 `Manhattan again? Every Tuesday now?`, 99행 `Almost double. Not triple. I know it’s still a lot.`(오늘의 표현에 뜻 있음), 263행 `It was a very good curtain.`, 325행 `Mija. Tomorrow you show me all the numbers…`는 영어만. (26A5)
+9. **[낮음] 335행** — 16장에서 로사는 앤디에게 직접이 아니라 지수에게 "Next year, Andy comes. I make him."이라고 했다. → `She had said almost the same thing in November, about him. 그때는 웃으면서 했다.` (26A6)
+10. **문제 없음** — 케빈 회사 말(Off the record, sell that to my uncle, That’s the math, the tie goes to the numbers), What if 제안, 퍼센트.
+
+### 라. 들리는 말·오늘의 표현
+
+11. **문제 없음** — 중괄호 0. 표현 8개 모두 본문에 있다.
+
+### 마. 소리 규칙
+
+12. **[낮음] 메모** — 394행 121자 → `The meeting is on January 21. Uncle didn’t say if he would come. He only said, “Saturday, Flushing.”` / 386행 `old clothes that I buy fairly`는 어색 → `The vintage corner will sell only clothes that I buy.` (26A7)
+13. **readings.tsv 후보** — `8649`, `8688`, `399-bb`, `61 St–Woodside`(26A1 뒤 없어짐), `January 21`.
+
+### 바. 수준·서술 영어
+
+14. **문제 없음** — 52.2%.
+
+### 사. 문장·이어지기
+
+15. **[낮음] 95행** — `Four thousand. Almost double. 두 배 가까이. 세 배는 아니었다. 그래도 두 배였다.` 다음에 지수·케빈이 같은 말을 두 번 더 한다. → `Four thousand. 나는 그 숫자를 이천백 옆에 놓아 보았다.` (26A8)
+16. **문제 없음** — 갈색 봉투(말 없는 건넴), 열한 번째 줄, "숫자가 아닌 줄은 그것 하나였다"가 교훈 없이 27장으로 넘긴다.
+
+### 26장 요약
+
+- 높음 0, 중간 2, 낮음 7. 결정 1.
+
+### 가. 결정 없이 반영할 수정
+
+| 번호 | 줄 | 근거 | 현재 | 바꿀 글 |
+|---|---|---|---|---|
+| 26A1 | 147 | 1 | before 61 St–Woodside | before Queensboro Plaza |
+| 26A2 | 249 | 2 | Alterations make the most money for us. | With alterations, we keep almost all the money. |
+| 26A3 | 71 | 3 | for twenty years | for more than twenty years |
+| 26A4 | 317 | 7 | 곧 가지러 와. | 곧 찾으러 올 거야. |
+| 26A5 | 35·99·263·325 | 8 | 뜻 있음 | 영어만 |
+| 26A6 | 335 | 9 | She had said that in November. | She had said almost the same thing in November, about him. |
+| 26A7 | 386·394 | 12 | buy fairly / 121자 | sell only clothes that I buy / 줄임 |
+| 26A8 | 95 | 15 | Almost double. 두 배 가까이… | 이천백 옆에 놓아 보았다 |
+
+### 나. 결정이 필요한 것
+
+| 번호 | 무엇 | 선택지 | 추천 |
+|---|---|---|---|
+| 26B1 | 28장 회의에 무엇이 '올라가 있나'(케빈의 4,000은 바닥인가 시작인가) | (가) 4,000은 케빈이 작은아버지에게 '팔아 보려는' 안일 뿐. 28장은 작은아버지 성호가 더 높은 숫자·짧은 기간으로 열고, 지수의 계획·삼촌의 셔츠 얘기로 케빈 안 근처까지 끌어옴 / (나) 4,000을 회의 첫 숫자로 확정, 28장은 조건(인상률·보일러)만 다툼 | **(가)**. 26장 본문 그대로("Off the record… Might.") 둘 수 있고 28장에 협상할 거리가 남는다. 26장에서 결과를 미리 정하면 28장이 확인 장면이 된다. 28장에 올라갈 것은 PLAN 28장 메모에 적는다(숫자는 '쯤'으로 두고 28장이 정함). |
+
+## 27장 검수 — 2026-12-15
+
+대상: `src/ch27.txt` 27 Flushing (458줄, 23.3KB, c4c01d2). 기준은 13장과 같다. 더해서 2장(가게 1991), 14장(노라: 90년대 초 노래·바이바이), 16장("Closed shop is also shop."), 17장 검수(깁스 열네 주), 20장(장례 2004-11-12 금, 부고), 21·23·24장, PLAN 27장(묘지 이름 쓰지 않음), CHARACTERS(1986 이민, 1991 개업, 36년, 엄마 2층 1993~95). 기계 점검: 서술 영어 53.9%, 대사 45(뜻 29), 말줄임 0, 들리는말 0, 형식 문제 없음.
+
+상태: 검수 중
+
+### 가. 설정·앞뒤 모순
+
+1. **[중간] 371행 "티켓 서른 장 남짓" ↔ 373행 발레리아 "Twenty-nine tickets!"** → `티켓 스물아홉 장, 그중 여섯 장에 발레리아 글씨로 철자 메모.` (27A1)
+2. **[중간] 7행 "두 달 더 차래"** — 의사는 여섯 주라고 했다. 1/12 + 6주 = 2/23. → `“한 달 반 더 차래.”` CHARACTERS·CONTINUITY도 '여섯 주(2/23쯤까지)'로. 30장(2/4)까지 보조기를 찬다. (27A2)
+3. **[중간] 235행 "영구차 따라왔다. 버스 타고."** — 버스로 영구차 행렬을 따라갈 수는 없다. → `“어디로 모시는지 들었다. 버스 타고 왔다. 멀리 서 있었다. 다 가고 나서 가까이 갔다.”` (27A3)
+4. **[중간] 261행 "비와 눈과 나뭇잎이 이십삼 년 동안 남긴 만큼"** — 이십삼 년 아무도 닦지 않았다는 뜻이 된다. 아들 성민은 포트리에 살고 26장에서 편지에 울었다. 가족이 돌보지 않은 묘로 읽히면 안 된다. → `There were no flowers. The stone was a little dirty, the way stones are in winter.` (27A4)
+5. **문제 없음으로 본 것**
+   - 1986년 4월 이민(26살), 1987년 첫 아파트 보증(편지 "처음 와서 보증 서류", 1999년까지 열두 해), 1991년 서니사이드 자리(조원석 1987년 매입) → 2027년까지 36년("Thirty-six year"), CHARACTERS와 맞음.
+   - 노라(14장)의 노래와 바이바이: 노래는 졸려서, 90년대 초 서니사이드 뒷방까지 이어진 버릇. "삼십오 년"(1992 → 2027).
+   - 엄마 1993년: 지수가 "Nineteen ninety-three?"로 묻고 삼촌은 2층 바느질·바구니만 말함 — 13·14장과 맞음.
+   - 장례식: 23장(병원 문 앞까지 가고 못 들어감, "무슨 얼굴로", "가족도 아닌 사람이")과 같은 마음으로 갔으되 숨음(맨 뒷줄, 방명록 안 씀, 인사 전에 나옴). 이어진다. 루스의 "Did Andy go?" 회수.
+   - 깁스 1/12(10월 초 골절에서 열네 주 넘음, PLAN 27장 메모와 맞음), 보조기. 기계 업자: 미룸(취소 아님, 21B2).
+   - 묘지 이름 안 씀(철문 위 이름을 지수가 읽지 않음). 회색 비석, 부인 1998.
+   - 1/21 참석 결정, "I come. I sit. You talk."
+
+### 나. 사실 확인
+
+6. **문제 없음** — 7호선 Flushing 방향: 82 St → Junction Blvd → 103 St → 왼쪽(북쪽) Citi Field → Flushing 개천 다리 → 종점 Flushing–Main St. Main Street 간판 대부분 중국어, 동쪽 Union Street(35~41 Av 사이)가 1980년대부터 한인 상권(위키백과 'Koreatown, Queens', 뉴욕시 계획 문서) — 1986년 Union Street 한인 세탁소, 철물점과 맞음. 비행기는 LaGuardia 쪽. 커피믹스 막대는 1987년 무렵부터(1986~91 일요일 범위 안, 단정 피해 'the yellow kind'만).
+7. **[확인 필요]** 1986년 Main Street에 '한국 간판이 많았다'는 삼촌 말로만 둠(당시 Main Street는 한·중 섞임).
+
+### 다. 영어 대사와 뜻
+
+8. **[낮음] 93행** — `So you would sing so you wouldn’t fall asleep.` so가 두 번이라 걸린다. 오늘의 표현은 426행 메모에 그대로 있으니 대사는 → `So you would sing to stay awake.` / 뜻 그대로. (27A5)
+9. **[낮음] 211행** — `Tonight was not tonight.`은 말장난이 걸린다. → `This was not that night. It was a Saturday afternoon in January.` (27A6)
+10. **[낮음] 쉬운 대사의 뜻** — 145행 `Every Sunday. Five year.`, 377행 `Okay, second try.`, 395행 `And Friday, Manhattan. I go. With Sue.`는 영어만. (27A7)
+11. **문제 없음** — would 습관 서술(131~139행), 되묻기(Two hundred? Every day? / Did you ever…? / Why today?), 삼촌 가게 영어(Bad song. Good shirt. Shirt is enough. Nora talk too much.).
+
+### 라. 들리는 말·오늘의 표현
+
+12. **문제 없음** — 중괄호 0. 표현 7개 모두 본문에 있다(452는 426행 메모).
+
+### 마. 소리 규칙
+
+13. **[낮음] 메모** — 434행 123자 → `At lunch, Uncle said he was wrong. I said, “Me too.” He said, “If you had asked, I wouldn’t have told you.”` / 442행 118자 → `He wiped the stone. He told Mr. Cho, “She will look after the shop. She looks at clothes.”` (27A8)
+14. **readings.tsv 후보** — `8829`, `Junction Boulevard`, `103 St`, `Flushing–Main St`, `46 St–Bliss St`, `1931–2004`, `CHO, WON SEOK`.
+
+### 바. 수준·서술 영어
+
+15. **문제 없음** — 53.9%.
+
+### 사. 문장·이어지기 (절정 절제)
+
+16. **[중간] 묘 앞과 그 뒤에서 덜어 낼 곳**
+    - 271행 "그리고 나머지를 돌 앞 흙에 조금 부었다."(나머지 / 조금이 부딪침) → `병에 남은 것은 돌 앞 흙에 부었다.`
+    - 299행 "할 수가 없었다." "그 줄을 쓴 사람의 이름." 지움.
+    - 305행 "섣달그믐 밤 카운터 위의 장갑. 그때는 그가 말했다. 오늘은 내가 말했다." → `섣달그믐 밤에는 그가 한 말이었다.`
+    - 387행 "그녀는 스물세 해 동안 그 코트에 대해 한 번도 묻지 않았다." 지움(26장 319행과 같은 문장).
+    - 41행 로사 `Twenty-three years, you go nowhere on Saturday.` → `You never go anywhere on Saturday.`(이 장에 '스물세/이십삼'이 일곱 번, 로사 2004년과 장례 2004년이 겹쳐 셈이 흐려짐. 403행 "Twenty-three years, I wait for this ‘okay.’"는 둠) (27A9)
+17. **문제 없음** — 순댓국 숟가락을 오른손으로 옮기기, "둘 다 맞으면 제일 시끄럽다", 손수건과 옷걸이, "가게는 얘가 보겠답니다"가 설명 없이 선다. 장 끝 메모도 교훈 없음.
+
+### 27장 요약
+
+- 높음 0, 중간 5, 낮음 5. 결정 1.
+
+### 가. 결정 없이 반영할 수정
+
+| 번호 | 줄 | 근거 | 현재 | 바꿀 글 |
+|---|---|---|---|---|
+| 27A1 | 371 | 1 | 티켓 서른 장 남짓 | 티켓 스물아홉 장 |
+| 27A2 | 7 | 2 | 두 달 더 차래 | 한 달 반 더 차래 |
+| 27A3 | 235 | 3 | 영구차 따라왔다. 버스 타고. | 어디로 모시는지 들었다. 버스 타고 왔다. |
+| 27A4 | 261 | 4 | 이십삼 년 동안 남긴 만큼 | the way stones are in winter |
+| 27A5 | 93 | 8 | so … so | to stay awake |
+| 27A6 | 211 | 9 | Tonight was not tonight. | This was not that night. |
+| 27A7 | 145·377·395 | 10 | 뜻 있음 | 영어만 |
+| 27A8 | 434·442 | 13 | 123·118자 | 줄임 |
+| 27A9 | 41·271·299·305·387 | 16 | 되풀이·설명 | 덜어 냄 |
+
+### 나. 결정이 필요한 것
+
+| 번호 | 무엇 | 선택지 | 추천 |
+|---|---|---|---|
+| 27B1 | 안감은 누가, 언제 고치나(285행 "손 좀 풀리면", 보조기는 2/23쯤까지) | (가) 28~29장 사이 저녁, 삼촌이 보조기를 풀고 뒷방에서 직접, 지수는 바늘에 실만 꿰어 줌(느리고 삐뚤어도 그대로), 30장 케빈이 찾아가기 전 / (나) 삼촌이 말로 시키고 지수가 고침 / (다) 30장 케빈 앞에서 고침 | **(가)**. 묘 앞 약속이 삼촌의 것이고, 이십팔 년 끝내지 않은 일을 그 손이 끝내야 한다. 지수가 대신 하면(나) 23장 "아직"의 뜻이 흐려지고, (다)는 30장 카운터 장면이 무거워진다. 장면 크기는 29장 끝 몇 줄 또는 30장 앞머리면 충분하다. PLAN 29·30장에 적는다. |
+
+### 확인 필요 (25~27장)
+
+- 서니사이드 Queens Blvd 1층 상가 실제 시세(공개 자료 적음, 원고는 '약 6,000, 더 받을 수도').
+- 1986년 플러싱 Main Street의 한국 간판 비율(삼촌 말로만).
+- 2028년 1월 뉴욕 날씨·눈(원고는 '지난달 눈이 그늘에 남음'만).
+
+출처(25~27장): nysenate.gov/legislation/laws/GBS/399-BB(현행 조문, 2026-12-15 재확인), en.wikipedia.org 'Koreatown, Queens'·'Koreans in the New York metropolitan area'(Union Street 1980년대), traded.co 43-19 Queens Blvd 임대(2025), loopnet·commercialcafe Sunnyside 매물, mta.info 7호선 정차역.
