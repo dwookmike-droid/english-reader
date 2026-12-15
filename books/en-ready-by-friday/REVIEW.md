@@ -2296,3 +2296,237 @@
 - 2028년 1월 뉴욕 날씨·눈(원고는 '지난달 눈이 그늘에 남음'만).
 
 출처(25~27장): nysenate.gov/legislation/laws/GBS/399-BB(현행 조문, 2026-12-15 재확인), en.wikipedia.org 'Koreatown, Queens'·'Koreans in the New York metropolitan area'(Union Street 1980년대), traded.co 43-19 Queens Blvd 임대(2025), loopnet·commercialcafe Sunnyside 매물, mta.info 7호선 정차역.
+
+## 28장 검수 — 2026-12-15
+
+대상: `src/ch28.txt` 28 The Meeting (479줄, 26.7KB, 4ee3a1f). 기준은 13장과 같다. 더해서 2장(스미스 셔츠), 12장(통지서 'lease for the store'), 21장("그 집 큰아들하고 똑같이 생겼다"), 25~27장, CHARACTERS(지수 미국 시민권자, 삼촌 67세), CONTINUITY '28~30장을 쓰기 전에'. 기계 점검: 서술 영어 53.9%, 대사 84(뜻 47), 말줄임 2(오늘의 표현 안), 들리는말 0, 메모 블록 모두 110자 이하, 형식 문제 없음.
+
+상태: 검수만(반영 전).
+
+### 가. 설정·앞뒤 모순
+
+1. **[높음] 265행 "Blue stripe, no starch, neck sixteen and a half."** — 2장 스미스는 블루 스트라이프, **풀 중간(medium starch)**, 목 열여섯 반. 삼촌이 "I know"라고 하는 줄이라 틀리면 안 된다. → `Blue stripe, medium starch, neck sixteen and a half.` 뜻 `풀 중간`. (28A1)
+2. **[중간] 99행 ↔ 299행 악수 순서** — 99행 성호가 지수와 먼저, 그다음 삼촌과 악수. 299행 "이번에는 나에게 먼저"와 부딪친다. → 99행 `He reached across it and shook Uncle’s left hand first, when he saw the brace. Then mine.` (28A2)
+3. **[중간] 63행 "3장 그날처럼"** — 1인칭 서술에 장 번호가 들어갔고, 3장에 그런 장면도 없다. → `석 달 동안 깁스한 팔을 몸에 붙이고 다니던 사람.` (28A3)
+4. **[중간] 199·201행 "Her company"** — 지수에게는 회사가 없다(CHARACTERS: 미국 시민권자, 성수동은 개인 가게, 체류 문제는 없음). 계약자를 지수 회사로 하려면 회사를 새로 만들어야 한다(결정 28B1).
+5. **[낮음] 269행 "the longest English sentence"** — 265·267행은 짧은 문장 여럿이다. → `That was the most English I had ever heard him say at once.` (28A4)
+6. **[낮음] 403행** — `She went back to the press` 뒤에 재봉틀 소리. → `She went back to the back room.` (28A5)
+7. **문제 없음으로 본 것**
+   - 숫자: 성호 5,500/3년 → 5,000/5년 → 4,800/5년/3% ↔ 지수 3,600 → 3,800 → 케빈 3,900. 26장 케빈 '4,000쯤'보다 백 적고, 시세 약 6,000의 65%. 3,900 × 1.03⁴ ≈ 4,389(281행 '사천사백 가까이' 맞음). 보증금 두 달 7,800("almost eight thousand").
+   - 보일러: 가게 프레스용 자체 보일러(21장 기계 업자 목록의 '보일러')와 지하 건물 보일러(18·23장 조원석이 고친 것)를 갈라 씀 — 앞 장과 맞음. 뉴욕시 주거 난방은 건물주 의무라 케빈의 "Legally"가 선다.
+   - 12장 통지서는 'lease for the store'뿐 → 2층 삼촌 집은 별도. 29장 "Upstairs, I live."와 부딪지 않음.
+   - 삼촌 67세(1986년 26살 이민), 성민 70쯤·성호 60대 중반, 케빈 테이블 끝. 성민의 "셔츠는 한 주에 몇 장"은 27장 철물점 일요일 질문 그대로. 편지는 서랍(Not for sale), 성민의 지갑 줄이 30장 티켓을 심음. 기계 매각 취소는 회의 뒤(27장 "21일 지나서").
+   - 굿가이 보증(석 달), 3%, 시 무료 법률 상담 — PLAN 사실 확인과 같음.
+
+### 나. 사실 확인
+
+8. **문제 없음** — 2028-01-21 금. 7호선은 Vernon Blvd 다음 강 밑(25A6과 같음). 굿가이 보증은 뉴욕 상가 임대에서 흔하고 통지 기간은 보통 3~6개월(PLAN 사실 확인). 성호 "Six." → 석 달 합의, 케빈 "pretty standard"도 무리 없음.
+
+### 다. 영어 대사와 뜻
+
+9. **[낮음] 145행** `And we will go up every year.` — 우리가 올라간다는 말이 된다. → `And the rent can go up every year.` 뜻 그대로. (28A6)
+10. **[낮음] 323행** `even if he knew the words` → `even if he had known the words`. (28A7)
+11. **[낮음] 쉬운 대사의 뜻(5부 규칙)** — 21, 71, 397, 401, 415행은 영어만. (28A8)
+12. **문제 없음** — 조건문(If you can…, we will… / If you can do…, we can…), 공손한 거절(I’m afraid we can’t…), 성호의 회사 말(Let me be direct, Let’s be realistic, That’s my last move, I can live with, For the record), 케빈의 What if 다리. 삼촌 가게 영어 문법은 고치지 않음.
+
+### 라. 들리는 말·오늘의 표현
+
+13. **문제 없음** — 중괄호 0. 표현 8개 모두 대사에 있다.
+
+### 마. 소리 규칙
+
+14. **[낮음] 446행 메모** `He said it was a gift.` — 무엇이 선물인지 흐리다. 간접화법 장이라 블록을 둘로 → `I said, “If you can start at thirty-six hundred, we will sign for five years.”` / `Kevin’s uncle said that what we paid now was a gift from his father.` (28A9)
+15. **readings.tsv 후보** — `9054`, `Lexington`, `Queensboro Plaza`, `Sung Ho Cho`.
+
+### 바. 수준·서술 영어
+
+16. **문제 없음** — 53.9%.
+
+### 사. 문장·이어지기 (26.7KB, 기준보다 조금 김)
+
+17. **[중간] 덜어 낼 곳** — 같은 뜻 세 번, 설명.
+    - 197행 `I understood why. 여기서 말하면 되돌릴 수 없었다.` 지움(367·371행 인도에서 두 사람이 같은 말을 하므로 거기서 드러나게).
+    - 251행 `성수동의 7월이 잠깐 생각났다. 그때 나는 이 정도까지도 가 보지 않았다.` 지움.
+    - 421행 `그는 닫는 가게를 보는 게 아니었다.` 지움(앞 문장으로 충분, 교훈 줄).
+    - 437행 `삼촌은 알았을 것이다. Not for sale.` 지움(51행에 이어 세 번째). (28A10)
+18. **문제 없음** — 로사의 넥타이·등, VISITOR 스티커를 코트 깃에, "오래간만입니다"에서 머무는 두 사람, 인도의 "그래서 거기서 했다", 로사의 소맷부리가 말 없이 선다. 협상은 숫자·손가락 접기로만 셈.
+
+### 28장 요약
+
+- 높음 1, 중간 4, 낮음 7. 결정 1.
+
+### 가. 결정 없이 반영할 수정
+
+| 번호 | 줄 | 근거 | 현재 | 바꿀 글 |
+|---|---|---|---|---|
+| 28A1 | 265 | 1 | no starch | medium starch |
+| 28A2 | 99 | 2 | shook my hand, then Uncle’s | Uncle’s left hand first … Then mine. |
+| 28A3 | 63 | 3 | 3장 그날처럼 | 석 달 동안 … 다니던 사람 |
+| 28A4 | 269 | 5 | the longest English sentence | the most English … at once |
+| 28A5 | 403 | 6 | went back to the press | went back to the back room |
+| 28A6 | 145 | 9 | we will go up | the rent can go up |
+| 28A7 | 323 | 10 | knew | had known |
+| 28A8 | 21·71·397·401·415 | 11 | 뜻 있음 | 영어만 |
+| 28A9 | 446 | 14 | He said it was a gift. | 두 블록, 간접화법 |
+| 28A10 | 197·251·421·437 | 17 | 되풀이·설명 | 덜어 냄 |
+
+### 나. 결정이 필요한 것
+
+| 번호 | 무엇 | 선택지 | 추천 |
+|---|---|---|---|
+| 28B1 | 계약자는 누구인가(항목 4) | (가) 지수가 회의 뒤 회사를 새로 만들고, 간판 이름은 그대로(계약서 첫 쪽 `d/b/a Han’s Cleaners`). 201행 `Yes. I’ll set up a company this week.` / (나) 지수 개인 이름으로 계약, 성호의 "Her company" 줄 지움 / (다) 삼촌의 기존 사업체를 지수가 넘겨받음 | **(가)**. 상가 임대는 회사 이름으로 하고 대표가 굿가이 보증을 서는 것이 보통이라, 성호가 보증을 '지수 개인'에게 따로 요구하는 흐름과 맞는다. (다)는 사업체 양도·세무 얘기가 끼어 28~30장이 무거워진다. 29장 계약서 첫 쪽과 30장 서명에서 한 줄씩 받는다. 지수는 미국 시민권자라 회사 설립에 걸릴 것이 없다. |
+
+## 29장 검수 — 2026-12-15
+
+대상: `src/ch29.txt` 29 Lunar New Year (460줄, 26.0KB, 4ee3a1f). 기준은 13장과 같다. 더해서 6·7장(루스 3층, 무릎), 16장(로사 추수감사절), 17장(안감 회갈색 능직, 속주머니 단추를 지수가 다시 채움), 18장(1987 라디에이터), 23장(십오 분), 25장(흰 봉투, 25B2), 27장(보조기 2/23, 27B1), 28장. 기계 점검: 서술 영어 49.9%, 대사 88(뜻 41), 말줄임 3, 들리는말 0, 메모 블록 모두 110자 이하.
+
+상태: 검수만(반영 전).
+
+### 가. 설정·앞뒤 모순
+
+1. **[높음] 389행 "Then he buttoned it. 빈 주머니를."** — 17장 201행: 지수가 편지와 열쇠를 꺼낸 뒤 `실 고리를 단추에 다시 걸었다`. 주머니는 이미 채워져 있다. → 삼촌이 단추를 풀고 손가락 둘을 넣었다가 빈 채로 빼고, 다시 채운다. `Then he undid the button and put two fingers inside. Empty. 그는 손가락을 빼고 단추를 다시 채웠다. 실 고리를 거는 데 한참 걸렸다.` 메모 448행은 그대로 맞음. (29A1)
+2. **[중간] 101행 "Suit trousers, white shirt. 로사가 다시 줄인 소맷부리 밑으로 보조기 끝"** — 로사가 줄인 것은 양복 윗도리 소매다. 셔츠 차림이면 그 소매는 없고, 줄였으면 보조기가 들어가지 않는다. → `Suit trousers, white shirt. 양복 윗도리는 의자 등받이에 걸려 있었다. 로사가 다시 줄인 소매로는 보조기가 들어가지 않았다. 셔츠 소맷부리 밑으로 검은 띠 끝이 보였다.` (29A2)
+3. **[중간] 259행 "came up three flights of stairs"** — 3층(미국식 third floor)은 두 층 계단이다. → `came all the way up the stairs`, 뜻 `계단을 끝까지 올라와서`. (29A3)
+4. **[중간] 215행 "Old English"** — 고대 영어(Old English)는 다른 말이고, "May you…"는 오래된 기원 말투일 뿐이다. 루스가 문법 선생이라 틀리면 안 된다. 유대 새해(로시 하샤나) 인사 "May you be written down for a good year"(L’shanah tovah tikatevu)가 실제로 있다. → `We have something like this. Not the bowing. The wish. At Rosh Hashanah, our New Year, we say, “May you be written down for a good year.” “May you…” is an old way to give a wish. You ask for nothing back.` (29A4)
+5. **[낮음] 205행 "마커스가 2층에서 들고 내려온 진짜 의자" ↔ CONTINUITY '3층에서'** — 루스를 부축해 한 칸씩 내려오면서 3층 의자를 들 수는 없다. 본문(2층 삼촌 부엌 의자)을 두고 CONTINUITY를 고침. (29A5)
+6. **[낮음] 43행 "The name on the first page was Han’s Cleaners."** — 28B1을 따르면 → `The tenant on the first page was my company, the one I had registered on Monday. Under it, “d/b/a Han’s Cleaners.”` (29A6)
+7. **문제 없음으로 본 것**
+   - 날짜: 2028년 한국 설날 1/27(목), 연휴 1/26~28(KASI 월력요항, kholidayz), 중국 설 1/26(수). 삭이 15:00~16:00 UTC 사이면 서울은 다음 날, 베이징은 그날 — 15:12 UTC면 서울 00:12. "twelve minutes" 설명 정확. PLAN·CONTINUITY 모두 1/27.
+   - 참석: 로사, 발레리아, 루스(1층까지), 마커스(목요일 쉬는 날, 22장), 케빈. 다니엘라 야간 근무.
+   - 세배: 남자 왼손 위 공수, 눈높이, 왼 무릎 먼저 꿇고 오른 무릎 먼저 세움, 말은 절 뒤. 케빈 25B2 그대로. 흰 봉투(25A3). 루스는 선 절.
+   - 은퇴 발표: 28장 회의에서 처음 → 여기서 가게 사람들 앞 첫 발표("다 아는 얘기였다… 이 사람들 앞에서, 자기 가게에서"), "Thanksgiving, I go."(16·26장 회수).
+   - 안감: 27B1대로 손님들 간 뒤 삼촌이 보조기를 풀고(운동 때처럼 잠깐) 40분, 지수는 실만. 안감 색 회갈색 능직(17장 83행). 공장 1/28 → 2/2 돌아옴(30장).
+   - 마커스 귤("That’s Chinese"), 케빈 배 상자, 루스 84세(CHARACTERS).
+
+### 나. 사실 확인
+
+8. **문제 없음** — 위 7. 한국 만 나이 통일 2023-06(민법·행정기본법). 떡국 뜻풀이는 흔한 설명.
+
+### 다. 영어 대사와 뜻
+
+9. **[낮음] 쉬운 대사의 뜻** — 7, 13, 93, 181, 197, 203, 289, 351행은 영어만. (29A7)
+10. **문제 없음** — 문화 설명(It’s called…, It’s a way of saying…, It means…), 덕담 간접화법(He said that you look…), I hope… 건배, May you… 축복.
+
+### 라. 들리는 말·오늘의 표현
+
+11. **문제 없음** — 중괄호 0. 표현 7개 모두 대사에 있다(459는 85행 안).
+
+### 마. 소리 규칙
+
+12. **readings.tsv 후보** — `9279`, `sebae`, `deokdam`, `tteokguk`, `Saehae bok mani badeuseyo`, `조경훈`, `Rosh Hashanah`.
+
+### 바. 수준·서술 영어
+
+13. **문제 없음** — 49.9%.
+
+### 사. 문장·이어지기 (26.0KB)
+
+14. **[중간] 301행 "입꼬리가 조금 움직였다"** — 28장 369행, 30장 255행과 세 장 연속 같은 장치. 30장 "이번에는 누가 봐도"가 끝이 되게 29장 것을 바꿈 → `그는 아무 말 없이 잔을 조금 들었다.` (29A8)
+15. **[중간] 덜어 낼 곳**
+    - 15행 `엄마는 그런 걸 몰라도 해마다 설을 맞혔다. 달력에 빨간 글씨가 있으니까.` 지움.
+    - 267행 `루스는 문을 하나 열어 주고, 들어가는 건 상대에게 맡기는 사람이었다.` 지움(설명).
+    - 385행 `이십팔 년 전에 했어야 했던 손길.` 지움.
+    - 397행 `나는 대답하지 않았다. 대답할 말이 없었다.` 지움(뒤 문장만).
+    - 421행 `앤디가 하루에 백만 번 하는 말.` 지움(93행 되풀이). (29A9)
+16. **문제 없음** — "아직" 열 번(Like the lining), 배 상자, 케빈 무릎 소리에 아무도 안 웃음, 펜 두 번 = 박수, 보리차 한 방울을 로사가 못 본 척. 안감 장면이 말 없이 끝난다.
+
+### 29장 요약
+
+- 높음 1, 중간 5, 낮음 3. 결정 0.
+
+### 가. 결정 없이 반영할 수정
+
+| 번호 | 줄 | 근거 | 현재 | 바꿀 글 |
+|---|---|---|---|---|
+| 29A1 | 389 | 1 | Then he buttoned it. | undid … Empty … 다시 채웠다 |
+| 29A2 | 101 | 2 | 다시 줄인 소맷부리 밑으로 보조기 | 윗도리는 의자 등받이, 셔츠 소맷부리 |
+| 29A3 | 259 | 3 | three flights of stairs | all the way up the stairs |
+| 29A4 | 215 | 4 | Old English | Rosh Hashanah 인사 |
+| 29A5 | 205 | 5 | (CONTINUITY 3층) | CONTINUITY 2층 |
+| 29A6 | 43 | 6 | The name on the first page | my company … d/b/a Han’s Cleaners |
+| 29A7 | 7·13·93·181·197·203·289·351 | 9 | 뜻 있음 | 영어만 |
+| 29A8 | 301 | 14 | 입꼬리가 조금 움직였다 | 잔을 조금 들었다 |
+| 29A9 | 15·267·385·397·421 | 15 | 설명·되풀이 | 덜어 냄 |
+
+## 30장 검수 — 2026-12-15
+
+대상: `src/ch30.txt` 30 Ready by Friday (464줄, 22.4KB, 4ee3a1f). 기준은 13장과 같다. 더해서 1장 끝("Thank you", 서른두 해 늦은 대답, 메모장), 2장(티켓 두 장 한 벌, 프랭크 "Jesus?" → 지수가 Sue를 고름), 3장(4417 아래 장 Name 번짐), 4·9장(찾아간 위 장은 카운터 밑 상자, 위 장에도 칸을 채움), 17장(놋쇠 열쇠·바랜 실), 18·23장(1999-12-20 얇은 갈색 재킷, 지하), 20장(1974 도미), 22장("That’s a complete sentence"), 25장(케빈 "빈 방인 줄"), 27장(철물점 열쇠 깎는 기계), 28·29장. 기계 점검: 서술 영어 49.0%, 대사 58(뜻 21), 말줄임 0, 메모 10블록 모두 110자 이하.
+
+상태: 검수만(반영 전).
+
+### 가. 설정·앞뒤 모순
+
+1. **[높음] 185행 "He kept it all these years and never opened it."** — 조원석은 1999~2004년 병원·요양원에 있었다. 입원·보험에 지갑 속 신분증·카드를 꺼냈을 것이라 '한 번도 안 열었다'는 서지 않는다. 28장 "버리지를 못했습니다"와 맞게 → `He put it in a shoebox after the funeral and never opened it again.` 뜻 `장례식 뒤에 신발 상자에 넣고 다시는 안 여셨대요.` 197행 "이십팔 년 동안 할머니 사진 뒤"는 그대로 맞음(위 장은 1999년부터 거기). (30A1)
+2. **[높음] 451행 마지막 메모 "I didn’t answer. I think I can answer now."** — 1장 끝에서 지수는 그날 밤 빈 방에서 "Thank you"라고 대답했다("서른두 해 늦은 대답"). 시즌 마지막 줄이 1장과 어긋난다. → `In October, a man at the airport said, “Welcome home.” I said “Thank you” to an empty room. I’m still in the same room.` (문틀 '지수 95.3'의 그 방, 교훈 없이) (30A2)
+3. **[중간] 49·59행 프랭크가 이름을 "붙여 준" 사람** — 2장: 프랭크가 "Jesus?"로 듣자 지수가 스스로 "Sue"를 골랐다. → 49행 `석 달 전 내 이름을 지저스로 들은 사람. 그날 나는 수가 되었다.` / 59행 `He was the first person who called me Sue, and he had said it three times, happily.` (30A3)
+4. **[중간] 291·293행 옷걸이** — 29장에서 코트는 옷걸이째 작업대로 갔고 1/28 공장에 갔다(공장 옷걸이로 돌아옴). 나무 옷걸이는 그때 이미 남았다. "코트는 케빈의 어깨에 실려 갔고, 옷걸이는 남았다"와 25행 '빈자리'가 엇갈린다. → 291행 `He was in the back room, by Rosa’s machine.` / 293행 `그 나무 옷걸이. 코트가 공장에 가던 날 그가 벗겨 작업대 밑에 세워 둔 것.` (30A4)
+5. **[중간] 267행 위 장을 케빈이 가짐** — 4·9장 규칙: 찾아간 위 장은 카운터 밑 상자. 삼촌이 처음 규칙을 어기는 순간인데 본문이 알려 주지 않는다. → 267행 뒤 `규칙대로라면 위 장은 카운터 밑 상자로 가야 했다.` 한 줄. (30A5)
+6. **[중간] 오늘의 표현이 본문 대사에 없음** — `No ticket, no clothes.`, `It’ll be ready by Friday.`, `You can say no. That’s a complete sentence.`는 30장 대사에 없다. → 183행 앞 케빈 `No ticket, no clothes. So I brought the ticket.` 더함 / 표현 줄 `Ready by next Friday.`(139행)로 / 22장 줄은 `Yes. That’s also a complete sentence.`만 두고 22장 말을 설명에. (30A6)
+7. **[낮음] 95행** `The teacher said it was “for a community project.” Technically true.` — "엄밀히 맞다"는 발레리아가 한 말에 붙는다. → `I told the teacher it was…` (30A7)
+8. **[낮음] 135행** `Everybody puts an I in it.` — Byrne에 I를 넣는 흔한 잘못이 아니다. 소리대로 burn으로 쓴다. → `Everybody writes B-U-R-N.` 뜻 `다들 B-U-R-N으로 써요.` / 137행 `나는 들은 대로 쓰지 않았다. 불러 준 대로 썼다.` (30A8)
+9. **[낮음] 408행 "10월 첫날 밤의 메모가 맨 위에"** — 휴대폰 메모장은 새것이 위. → `맨 아래에`. (30A9)
+10. **[낮음] 131행 Due: 다음 주 금요일** — 티켓 글자는 영어(1~29장). → `Due: Fri 2/11.` (30A10)
+11. **[낮음] 205행** `그 손이 1999년에 쓴 글씨를, 그 손이 보고 있었다.` 꼬임 → `1999년에 그 글씨를 쓴 손이었다.` (30A11)
+12. **문제 없음으로 본 것**
+    - 티켓: 위 장 손님·아래 장 옷깃(2장 25행), 위 장에도 칸을 채움(2장 76행 '빈칸 그대로', 9장 위 장 Phone 칸). 12/17 조원석이 위 장을 받아 지갑에. 12/20 얇은 갈색 재킷이어도 지갑은 몸에 → 가족. 아래 장 Name은 12/24 삼촌 엄지(23장)라 위 장 "Cho"는 또렷. 같은 수성 사인펜(23A2). 1999년 삼촌 오른손. 
+    - 28년 6주(12/24/1999 금 → 2/4/2028 금, 42일). 1/31(월) 서명, 성수동 보증금. 보조기 2/23까지(서서 "Ticket, please", 의자에서 내려옴).
+    - 창고: 25장 케빈 '빈 방인 줄' ↔ 열쇠가 없어 아무도 못 들어감. 연도 상자 1987(건물 산 해)부터, 조원석 만년필 글씨(편지와 같음), 열쇠 깎는 기계(27장 Union Street 철물점), 옷 가방 "1974 / 돌려줄 것"(1974 도미, 20장 부고). 열지 않음 → 시즌 2. 삼촌은 지하에 안 내려감(1999-12-20). 앞과 모순 없음.
+    - 이름: 새 손님 번 "It’s Jisu"(PLAN), 프랭크 Sue 그대로, 케빈 "Thank you, Jisu", 전단지 "Ask for Jisu". 마커스 커피를 지수가 청함(22장 회수), 회화 모임(11장 "Not yet" 회수).
+
+### 나. 사실 확인
+
+13. **문제 없음** — 2028-02-04 금, 1/29 토, 1/31 월, 2/2 수. 케빈 "on the house" 말장난(건물이 그 집안 것)은 실제 관용구 뜻(가게가 냄)과 둘 다 맞음.
+14. **[확인 필요]** 뉴욕 주 LLC 온라인 설립 처리 기간(28B1: 1/24 월 신청 → 1/31 서명). 보통 며칠 안이라 알려져 있으나 공식 처리 기간은 확인 못 함. 본문은 날짜를 '월요일에 등록한'만 씀.
+
+### 다. 영어 대사와 뜻
+
+15. **[낮음] 쉬운 대사의 뜻** — 75, 123, 125, 143행은 영어만. (30A12)
+16. **문제 없음** — 복습 장 대사가 1·2·22·25장 말을 되돌림. 프랭크 하게체, 케빈 해요체.
+
+### 라. 들리는 말·오늘의 표현
+
+17. 항목 6.
+
+### 마. 소리 규칙
+
+18. **readings.tsv 후보** — `9594`, `9641`, `Byrne`, `B-Y-R-N-E`, `J-I-S-U`, `1974 / 돌려줄 것`, `Fri 2/11`.
+
+### 바. 수준·서술 영어
+
+19. **문제 없음** — 49.0%.
+
+### 사. 문장·이어지기 (마지막 장 절제)
+
+20. **[중간] 덜어 낼 곳**
+    - 187행 `그 집 사람들은 소중한 것을 그렇게 두었다.` 지움(안감 속, 사진 뒤까지만).
+    - 277행 `설날 밤 삼촌이 한 말을 들었을 것이다. 아니면 계약서 마지막 쪽에서 읽었거나. 어디서든, 그는 맞게 말했다.` → `맞게.` (30A13)
+21. **문제 없음** — "됐냐 / 됐어요 / 그럼 됐다", 빈자리에 아무것도 안 거는 로사, 프랭크의 Sue를 그대로 둠, "Finally."(발레리아 한 낱말), 신문 같은 쪽, "Ready / By Friday / Yes. Friday", 열쇠와 "나는 안 내려간다", 창고에서 지퍼를 안 엶, "옷이요. 한 벌." 연설·교훈 없음. 장치 되풀이는 입꼬리(29A8로 정리)뿐.
+
+### 30장 요약
+
+- 높음 2, 중간 5, 낮음 7. 결정 0(28B1을 받음). 확인 필요 1.
+
+### 가. 결정 없이 반영할 수정
+
+| 번호 | 줄 | 근거 | 현재 | 바꿀 글 |
+|---|---|---|---|---|
+| 30A1 | 185 | 1 | kept it … never opened it | shoebox after the funeral … never opened it again |
+| 30A2 | 451 | 2 | I didn’t answer. I think I can answer now. | I said “Thank you” to an empty room. I’m still in the same room. |
+| 30A3 | 49·59 | 3 | 새 이름을 붙여 준 / He had given me that name | 지저스로 들은 사람 / the first person who called me Sue |
+| 30A4 | 291·293 | 4 | at the end of the unclaimed rack / 케빈의 어깨에 실려 갔고 | by Rosa’s machine / 작업대 밑에 세워 둔 것 |
+| 30A5 | 267 뒤 | 5 | — | 규칙대로라면 위 장은 카운터 밑 상자로 |
+| 30A6 | 183·457·460 | 6 | 표현이 본문에 없음 | 케빈 No ticket, no clothes / Ready by next Friday / 22장 줄 정리 |
+| 30A7 | 95 | 7 | The teacher said | I told the teacher |
+| 30A8 | 135·137 | 8 | puts an I in it | writes B-U-R-N |
+| 30A9 | 408 | 9 | 맨 위에 | 맨 아래에 |
+| 30A10 | 131 | 10 | 다음 주 금요일 | Fri 2/11 |
+| 30A11 | 205 | 11 | 그 손이 … 그 손이 | 1999년에 그 글씨를 쓴 손 |
+| 30A12 | 75·123·125·143 | 15 | 뜻 있음 | 영어만 |
+| 30A13 | 187·277 | 20 | 설명 | 덜어 냄 |
+
+### 확인 필요 (28~30장)
+
+- 뉴욕 주 LLC 온라인 설립 처리 기간(30장 항목 14).
+- 2028-01-26 삭 시각 15:12 UTC는 초고 메모의 출처(moongiant·lunaf)를 따름. 이번 검수에서 날짜(한국 1/27, 중국 1/26)는 KASI·kholidayz로 다시 확인했고, 그 갈림은 삭이 15~16시 UTC 사이일 때만 생기므로 시각과 모순 없음.
+
+출처(28~30장): astro.kasi.re.kr 월력요항 2028, kholidayz.com/year/2028/seollal, dallyeok.com/holiday/seollal/2028, fedratecalc.com·calendardate.com(중국 설 2028-01-26), PLAN 사실 확인 28·29·30행.
