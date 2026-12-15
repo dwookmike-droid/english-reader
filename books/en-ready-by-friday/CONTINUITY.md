@@ -175,12 +175,12 @@
 ## 13장 Take It In — 2027-11-15(월) (앞머리 11/13 토, 11/14 일)
 
 - 첫 티켓 **6112**.
-- 11/13(토) 점심: 엄마 편지(이름·주소·한국 소인)로 마커스가 플라스틱 카드를 만들어 줌("That’s mail." 마커스 재량으로 읽히게, 도서관 공식 규정은 본문에 없음). HOLD — SUE 책(Level 2 셜록 홈스) 대출, 쪽지는 책 속에 둠. **도서관 카드 실마리 풂.**
+- 11/13(토) 점심: 엄마 편지(이름·주소·한국 소인)로 마커스가 플라스틱 카드를 만들어 줌("That’s mail." 마커스 재량으로 읽히게, 도서관 공식 규정은 본문에 없음). HOLD — SUE 책(Level 2 셜록 홈스) 대출(기간은 "a few weeks", 퀸스 도서관 대출 기간 미확인), 쪽지는 책 속에 둠. **도서관 카드 실마리 풂.**
 - 11/14(일): 삼촌은 셔터 내린 가게에, 지수는 2층에서 셜록 홈스. 금요일 밤 얘기는 둘 다 꺼내지 않음.
-- 11/15 7시 전: 지수가 수표 네 장(전기 184.30 PAST DUE 먼저, 가스·전화·보험), 삼촌 왼손 서명. 카운터 밑 서랍이 거의 비었고 WSC 봉투 두 통은 없음(삼촌 방).
+- 11/15 7시 전: 지수가 수표 네 장(전기 612.40 PAST DUE 먼저(13A6: 가게 전기로 184.30은 낮아 고침), 가스·전화·보험), 삼촌 왼손 서명. 카운터 밑 서랍이 거의 비었고 WSC 봉투 두 통은 없음(삼촌 방).
 - 10:20 **조이 바우티스타(Joy Bautista)**, 티켓 **6131**. 28~29세, 긴 검은 머리, 승무원. 사촌(신부 칼라) 결혼식 토요일. 원래 들러리였던 마닐라의 다른 사촌이 비자가 안 나와 조이가 대신, 그 사촌 치수로 맞춘 드레스(12주 걸린 맞춤, 먼지 낀 장미색 시폰+안감, 100% POLYESTER). 위는 큼(take in), 허리는 작음(let out, 시접 손톱 반), 한 뼘 김. 화요일 새벽 여섯 시 비행, 토요일 열한 시 JFK 도착 → 바로 연회장, 머리·화장 한 시, 식 네 시. 은색 구두를 가져와 가봉(구두는 두고 감).
 - **take in 첫 가르침**: 지수가 "Can you take it in?"을 '받다'로 알아듣고 "Yes, we take it." → 로사 "Take in is smaller, mija. Let out is bigger."(두 손을 모았다 벌림).
-- 해결(지수의 성수동 방법): 단에서 잘라 낸 띠(시폰·안감)를 세로로 돌려 버들잎 모양 조각 넷(양쪽 옆구리, 가슴 밑~허리 가장 넓게~엉덩이), 얇은 종이 깔고 로사 재봉틀로 두 번 박음(겉, 안). 로사 "Chiffon… the grain", 지수 "It forgives." 삼촌 "니가 할 수 있냐." "토요일까지." 값 "Rush. One hundred twenty." 배달: 삼촌 "Saturday. Two o’clock. She bring." Due 칸 `Sat 11/20, 2:00, deliver`.
+- 해결(지수의 성수동 방법): 단에서 잘라 낸 띠(시폰·안감)를 세로로 돌려 버들잎 모양 조각 넷(양쪽 옆구리, 가슴 밑~허리 가장 넓게~엉덩이), 얇은 종이 깔고 로사 재봉틀로 두 번 박음(겉, 안). 로사 "Chiffon… the grain", 지수 "It forgives." 삼촌 "니가 할 수 있냐." "토요일까지." 값 "Rush. One eighty."(13A7) 배달: 삼촌 "Saturday. Two o’clock. She bring." Due 칸 `Sat 11/20, 2:00, deliver`.
 - 카운터 옆 커튼 친 좁은 탈의 칸, 가게 구석의 먼지 쓴 마네킹(처음 나옴). 로사가 손목 바늘꽂이를 지수에게 채워 줌.
 - 지수가 로사 앞에서 로사 재봉틀에 앉은 건 처음(6장 핼러윈 일요일엔 로사 없음).
 - **로사의 첫 칭찬**: "Inside is clean like outside." "Is good, mija. Is very good." 삼촌에게 "Better than me. This kind of work. I am fast. She is careful."
@@ -200,9 +200,9 @@
 - 2:40 삼촌 통화: "있어라. 일 맡았으면 끝까지 해라. 가게는 된다. 로사 있다." "밥 주면 먹고."
 - 성당(몇 블록, 이름 없음) 맨 뒷줄. 미사는 영어. 베일(신부 머리·신랑 어깨에 핀)과 8자 끈. 옆자리 노라 할머니 "The veil and the cord. So they stay together."
 - 5:30 뒷자락 올림. 피로연: 둥근 테이블 스무 개쯤, DJ, lechon, pancit("Long noodles, long life"), 춘권. 지수는 할머니·할아버지 테이블.
-- **노라 할머니(Lola Nora)** = 신부 할머니(조이의 친척). 나비 소매 연노란 블라우스, 손가락 끝이 단단함(바느질). 1990년대 초 서니사이드 47번가 4층에 살며 집에서 Han's 수선 일을 함(남편은 밤일). 삼촌이 **월요일마다 큰 가방을 들고 4층을 올라와 목요일에 가져감**, "always running", **뒷방에서 다림질하며 한국 노래를 크게 부름(목소리 형편없음)**, "He used to laugh a lot." 지금은 잘 안 웃는다니 "Life. Business. People change, anak."
-- **노라가 기억하는 2층 젊은 한국 여자(엄마)와 아기(지수)**: 엄마는 밤에 단을 줄였고 노라가 **공그르기(blind stitch)**를 가르침. 아기는 카운터 위 빨래 바구니에서 손님마다 "Bye-bye!" → 지수 "That was me." 노라 "The baby fixes dresses now." "Tell her Nora says hi. And tell Andy. Nora from Forty-seventh Street."
-- 7:30 머니 댄스: 줄 서서 신부·신랑과 몇 걸음 추고 지폐를 핀으로 꽂음. 신랑은 바롱. 핀이 떨어져 지수가 로사의 옷핀과 바늘꽂이를 내줌("The dress lady!"). 조이가 1달러를 쥐여 줌, 지수가 신부 허리(자기가 단 고리 옆)에 꽂음. "Congratulations."(처음 진짜 사람에게)
+- **노라 할머니(Lola Nora)** = 신부 할머니(조이의 친척). 나비 소매 연노란 블라우스, 손가락 끝이 단단함(바느질). 1990년대 초 서니사이드 47번가 4층에 살며 집에서 Han's 수선 일을 함(남편은 밤일). 삼촌이 **월요일마다 큰 가방을 들고 4층을 올라와 목요일에 가져감**, "always running", **뒷방에서 다림질하며 한국 노래를 크게 부름(목소리 형편없음)**, 웃는 건 별로("Too much work. A new shop, a new country."), 지수 "He doesn’t laugh much now, either." 노라 "Some people laugh. Andy sang. It’s the same thing, anak."(14B1, 12장 엄마 편지 '웃는 거 그때 처음 봤다'와 맞춤)
+- **노라가 기억하는 2층 젊은 한국 여자(엄마)와 아기(지수)**: 엄마는 밤에 단을 줄였고 노라가 **공그르기(blind stitch)**를 가르침. 아기는 카운터 위 빨래 바구니에서 손님마다 "Bye-bye!", **그때마다 앤디가 웃음, 노라가 그 사람 웃는 소리를 들은 건 그때뿐**(엄마 편지와 같은 증언) → 지수 "That was me." 노라 "The baby fixes dresses now." "Tell her Nora says hi. And tell Andy. Nora from Forty-seventh Street."
+- 7:30 머니 댄스: 줄 서서 신부·신랑과 몇 걸음 추고 지폐를 핀으로 꽂음. 신랑은 바롱. 핀이 떨어져 지수가 로사의 옷핀과 바늘꽂이를 내줌("The dress lady!"). 조이가 1달러를 쥐여 줌, 지수가 신부 허리 뒤(접어 올린 뒷자락 옆)에 꽂음. "Congratulations."(처음 진짜 사람에게)
 - 8시 넘어 떠남. 티타 베이비가 은박 쟁반(국수·춘권) "For Andy. Tell him Baby says thank you."
 - 밤 2층 부엌: 삼촌 "노라." "살아 있구나." "그 사람이 그렇다." 지수 "삼촌, 옛날에 노래했어요?" → "누가 그러디." → 코로 짧게 웃음(분명한 웃음). "자라." 삼촌이 왼손으로 젓가락을 듦. 노라가 엄마에게 공그르기를 가르쳤다는 얘기는 삼촌에게 아직 안 함.
 - 들리는 말: `{Y’know him?|Do you know him?}`, `{C’mere|Come here}` 2개(처음 나온 것).
@@ -210,9 +210,9 @@
 
 ## 15장 Kevin — 2027-11-22(월)
 
-- 첫 티켓 **6382**. 7:30 가게 앞 우체통에 엄마 편지(노라, 웨딩드레스, 빨래 바구니, 바이바이, "엄마, 단 줄이는 거 언제 배웠어?"). 로사는 토요일 얘기를 이미 앎(발레리아로 짐작).
+- 첫 티켓 **6382**. 7:30 가게 앞 우체통에 엄마 편지(노라, 웨딩드레스, 빨래 바구니, 바이바이, "엄마, 단 줄이는 거 언제 배웠어?"). 로사는 지수가 결혼식에 남은 걸 앎(토요일 전화 때 카운터에 있었음).
 - 8:40 **케빈 조 첫 등장**: 마흔 안팎, 짙은 남색 오버코트, 회색 목도리, 가죽 가방, 흰 이어폰, 짧고 단정한 머리. 들어오며 컨베이어·카운터·NO TICKET 종이를 '재는 눈'으로 봄. 삼촌에게 "Annyeong… haseyo?" → 지수가 빠른 한국어로 대답 → 얼어붙음("That’s pretty much all the Korean I have.") = JFK의 지수와 거울.
-- 셔츠 다섯 장(새 맞춤, 소매 안쪽 KC 수, no starch, hangers). 다섯째 오른 소매 커피 얼룩: 지수 "This stain is old. Two weeks" ↔ 케빈 "I hear you, but it’s a brand-new shirt." ↔ 지수 "I understand. But look." 테두리가 진하고 누렇다 → 케빈 인정(2주 전 비행기). "I can try. But I can’t promise." / "we’ll circle back." 티켓 **6398**, Cho, 5 shirts, no starch, hangers, Due Wed, after 5, `1 old stain, coffee, R cuff. No guarantee.`("very good disclaimer"). 수요일 발표.
+- 셔츠 다섯 장(새 맞춤, 소매 안쪽 KC 수, no starch, hangers). 다섯째 오른 소매 커피 얼룩: 지수 "This stain is old. Two weeks" ↔ 케빈 "I hear you, but it’s a brand-new shirt." ↔ 지수 "I understand. But look." 테두리 = 빨지 않고 그냥 마름, 누런 빛 = 시간이 지남 → 케빈 인정(2주 전 비행기). "I can try. But I can’t promise." / "we’ll circle back." 티켓 **6398**, Cho, 5 shirts, no starch, hangers, Due Wed, after 5, `1 old stain, coffee, R cuff. No guarantee.`("very good disclaimer"). 목요일(11/25) 부모님 댁 추수감사절에 입을 셔츠("My mom notices everything.", 15A1).
 - 이름에서 지수가 통지서 서명(열흘 전)을 알아봄. 케빈이 삼촌에게: "I’m Kevin Cho, with WSC Holdings. I’m the one who’s been sending you those letters." 아홉 시 반 지붕 업자. 삼촌은 의자에서 안 내려오고 "Shirts, Wednesday. After five." "January. I know January." "**Here, cleaners. Here, I talk shirts.**" 케빈 "Let’s circle back after Thanksgiving." 명함(WSC Holdings LLC, Kevin Cho, Asset Manager)을 카운터에 둠, 삼촌은 안 봄 → 쓰레기통을 턱으로 → **지수가 앞치마 주머니에 넣음**(삼촌이 봄, 말 없음) → 밤에 셜록 홈스 책 속 HOLD — SUE 쪽지 옆에.
 - 지수 "Sue. His niece." 지수가 등에 대고 "안녕히 가세요." → 케빈 "My mom used to say it every morning." 대답은 영어로 "Bye, Mom."
 - 케빈은 건물 옆 좁은 문으로 계단을 올라 지붕으로.
