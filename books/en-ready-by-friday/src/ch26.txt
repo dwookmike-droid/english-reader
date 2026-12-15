@@ -1,0 +1,407 @@
+# 26 | Numbers | 숫자
+
+화요일 아침, 첫 티켓은 8649였다.
+
+Kevin had answered my email on Wednesday. One line. “Thank you. I’m reading it to my dad on Sunday.” 그 뒤로 나흘 동안 아무 소식이 없었다. On Sunday night, my phone buzzed at eleven.
+
+@letter
+He read it twice. Then he called my uncle. Can we meet Tuesday at twelve thirty, near Grand Central?
+@end
+
+@letter
+I want to show you the numbers before anyone else does.
+@end
+
+Before anyone else does. 나는 그 말을 몇 번 읽었다. 회사 말투였다. 그런데 회사가 하는 말은 아니었다.
+
+##
+
+On Monday night, there was a brown envelope on my desk.
+
+크고 두꺼운 갈색 봉투. 한구석에 플러싱 세무사 사무실 이름이 찍혀 있었다. 12월 6일, 삼촌이 카운터 밑 서랍에 넣던 그 봉투. 내가 보는 데서 놓인 봉투가 아니었다. 삼촌은 저녁을 먹고 문 닫은 가게로 내려가 있었다.
+
+안에는 종이가 있었다. 삼 년 치 숫자. 월별 매출, 공장에 낸 돈, 로사의 월급, 전기, 가스, 보험, 임대료. Uncle’s accountant had written small notes in pencil in the margins, in Korean. 그리고 맨 뒷장에 삼촌 글씨로 숫자 열 줄. 줄마다 조금씩 다른 숫자, 줄마다 끝에 같은 낱말. 안 됨.
+
+Ten lines. 숫자를 열 번 넣어 봤다. 눈 오던 밤 삼촌이 한 말이 거기 있었다. The tenth line ended in the same word as the first.
+
+나는 빈 줄을 보았다. Eleven. 연필을 깎았다.
+
+나는 새벽 두 시까지 숫자를 넣었다. 고맙다고 말하러 내려가지는 않았다. He put it on my desk so that nobody had to say anything.
+
+##
+
+At twelve on Tuesday, I left Rosa at the counter again.
+
+@rosa —Manhattan again? Every Tuesday now? :: 또 맨해튼? 이제 화요일마다야?
+
+@jisu —Just today.
+
+Rosa didn’t look at Uncle this time. She looked only at me. 그리고 아무것도 묻지 않았다. 그게 지난주보다 더 무거웠다.
+
+Kevin was waiting at a small café on Forty-third Street, two minutes from Grand Central. 창가 자리, 커피 두 잔. He had ordered mine already. Milk, no sugar. 나는 놀랐다. Then I remembered: Marcus had done the same thing in December. 사람들이 내 커피를 기억하기 시작했다. 석 달 만에.
+
+He had a thin folder on the table. 회사 로고가 없는 흰 폴더.
+
+@kevin —I’ll start with the good news, because it’s short. My dad cried. :: 좋은 소식부터 할게요. 짧거든요. 아버지가 우셨어요.
+
+@jisu —He cried?
+
+@kevin —I read him your English, and then I showed him the picture. He read the Korean himself. Twice. Then he went into the kitchen and stood there for, like, ten minutes. My mom made me leave him alone. :: 영어 번역을 읽어 드리고 사진을 보여 드렸어요. 한국어는 직접 읽으셨어요. 두 번. 그러고는 부엌에 가서 십 분쯤 서 계셨어요. 엄마가 혼자 두라고 했어요.
+
+He turned his cup on the table, a quarter turn.
+
+@kevin —Then he came back, sat down, and said, “Kyung-hoon. What are the numbers?” :: 그러고는 돌아와서 앉더니, “경훈아. 숫자가 어떻게 되냐?” 하셨어요.
+
+나는 웃지 않으려고 했다. 실패했다. Kevin laughed, too. 짧게, 지친 얼굴로.
+
+@kevin —Exactly like the letter. “My sons will look at the numbers.” My grandfather knew him better than I do. :: 편지 그대로예요. “내 아들들은 숫자를 볼 거다.” 할아버지가 아버지를 저보다 더 잘 아셨어요.
+
+##
+
+He opened the folder.
+
+종이는 한 장이었다. 반듯한 표. 나는 서류를 많이 보지 않은 사람이지만, 그 종이가 여러 번 고쳐 쓴 종이라는 건 알았다.
+
+@kevin —This is the part I hate. So I’ll just say it. Your uncle pays about two thousand one hundred a month. That number has hardly moved since my grandfather. :: 이게 제가 싫어하는 부분이에요. 그냥 말할게요. 삼촌은 한 달에 이천백 달러쯤 내세요. 그 숫자가 할아버지 때부터 거의 안 움직였어요.
+
+@kevin —A space like that, on the boulevard, under the train, would rent for about six thousand today. Maybe more. That’s where “three times” comes from. :: 그런 자리, 큰길 가, 고가 밑이면 지금은 한 달에 육천쯤 받아요. 더 받을 수도 있고요. “세 배”가 거기서 나온 거예요.
+
+Six thousand. 나는 머릿속으로 바꿔 보았다. 원으로. 그리고 그만두었다. Numbers in another currency only make you feel worse.
+
+@jisu —Why now? He paid the old rent for twenty years after your grandfather. :: 왜 지금이에요? 할아버지 돌아가시고도 이십 년 동안 옛날 세를 내셨잖아요.
+
+@kevin —Because nobody looked. My dad and my uncle let the building run itself. Then last year, the roof started to leak, the boiler failed an inspection, and the taxes went up. And my uncle Sung Ho wants to sell. :: 아무도 안 봤으니까요. 아버지하고 작은아버지가 건물을 그냥 굴러가게 뒀어요. 그러다 작년에 지붕이 새고, 보일러가 검사에서 떨어지고, 세금이 올랐어요. 그리고 작은아버지가 팔고 싶어 해요.
+
+@jisu —Sell the building?
+
+@kevin —A buyer pays for the rents. Low rents, low price. So before you sell, you raise the rents. That’s the math. That’s what I was hired to do. By my own family. :: 사는 사람은 임대료를 보고 값을 내요. 세가 낮으면 값도 낮고요. 그러니까 팔기 전에 세를 올리는 거예요. 그게 계산이에요. 그게 제가 맡은 일이고요. 우리 가족한테서요.
+
+He said “my own family” in a flat voice. 회사 목소리였다. 그런데 그 목소리가 거기서 조금 갈라졌다.
+
+##
+
+@kevin —Here’s what changed. After the letter, my dad doesn’t want to sell. Not right now. That’s new. My uncle still does. So it’s one against one, and the tie goes to the numbers. :: 바뀐 건 이거예요. 편지 뒤로 아버지는 팔고 싶어 하지 않으세요. 당장은요. 그건 새로운 거예요. 작은아버지는 여전히 팔고 싶어 하시고요. 그러니까 일 대 일이고, 비기면 숫자가 이겨요.
+
+@jisu —What does that mean for us?
+
+@kevin —It means I can bring a lease to the meeting. Not at three times. But I need a reason to believe the shop can pay more. A real reason. With numbers. :: 회의에 임대 계약안을 가져갈 수 있다는 뜻이에요. 세 배는 아니고요. 그런데 가게가 더 낼 수 있다고 믿을 이유가 필요해요. 진짜 이유요. 숫자로요.
+
+@jisu —How much more?
+
+Kevin looked at the page. Then he turned it over, so the numbers were face down.
+
+@kevin —Off the record? If I walk in with five years, starting around four thousand and going up a little every year, I might be able to sell that to my uncle. Might. :: 비공식으로요? 오 년, 사천쯤에서 시작해서 해마다 조금씩 올리는 안이면, 작은아버지를 설득할 수 있을지도 몰라요. 있을지도요.
+
+Four thousand. Almost double. 두 배 가까이. 세 배는 아니었다. 그래도 두 배였다.
+
+@jisu —Almost double.
+
+@kevin —Almost double. Not triple. I know it’s still a lot. :: 두 배 가까이요. 세 배는 아니고요. 그래도 많다는 거 알아요.
+
+@kevin —Sue, I want this to work. I really do. But I can’t make it work. You have to show me it works. :: 수 씨, 이게 잘되면 좋겠어요. 진심으로요. 그런데 제가 되게 할 수는 없어요. 된다는 걸 수 씨가 보여 줘야 해요.
+
+@jisu —When?
+
+@kevin —Friday the twenty-first. Ten a.m. My office. My dad, my uncle, me.
+
+@kevin —And your uncle has to be there. It’s his lease. If he doesn’t come, the answer is the notice. :: 그리고 삼촌이 오셔야 해요. 삼촌 계약이니까요. 안 오시면 답은 통지서 그대로예요.
+
+나는 대답하지 않았다. 삼촌이 맨해튼의 유리 회의실에 앉아 있는 모습이 떠오르지 않았다. 삼촌은 의자에서 내려오지 않는 사람이었다. Here, I talk shirts.
+
+@jisu —I’ll ask him.
+
+@kevin —That’s all I can ask. :: 저도 그것밖에 못 해요.
+
+He paid for both coffees before I could open my wallet. 이번에는 내가 지기로 했다.
+
+##
+
+On the train home, I opened my notebook.
+
+Last night’s page was full of numbers. 나는 거기에 한 줄을 더 썼다. Rent: four thousand. 그리고 그 밑에 줄을 긋고, 모자라는 돈을 썼다. About two thousand more, every month. 일 년이면 이만사천 달러쯤.
+
+가게에는 이미 손님이 있었다. 질문은 “손님을 더 찾을 수 있나?”가 아니었다. What can we do that the shop isn’t doing? 성수동에서 나는 그 질문을 너무 늦게 했다. 세가 두 배가 된다는 편지를 받고도, 나는 같은 옷을 같은 방식으로 팔았다. 그리고 7월에 닫았다.
+
+I wrote three lines. Then I wrote “What if” in front of each one.
+
+@letter
+What if we pick up and deliver? Twice a week. Sunnyside Gardens, the new buildings toward Long Island City.
+@end
+
+@letter
+What if alterations become the main thing, not the extra thing? No plant cost. Rosa’s hands. My hands.
+@end
+
+@letter
+What if the unclaimed rack becomes a small vintage corner? Clean, pressed, priced. Like my shop in Seongsu.
+@end
+
+The third line stopped me. 그 옷들은 우리 옷이 아니었다. 주인이 있었다. 찾으러 오지 않았을 뿐. Uncle had never thrown one away. 로사 말로는, 다른 가게들은 여섯 달이 지나면 기부한다고 했다. Donate. 판다는 말은 없었다.
+
+I didn’t know the law here. 한국에서도 정확히는 몰랐다. Then I knew who would know. I sent Marcus a message from the train.
+
+@letter
+Quick question. Is there a law about unclaimed clothes at a dry cleaner? Can a shop sell them?
+@end
+
+He answered before 61 St–Woodside.
+
+@letter
+That is not a quick question. That is my favorite kind of question. I’ll bring something tonight.
+@end
+
+##
+
+가게에 돌아와서 나는 네 시까지 카운터를 보며 손님 사이사이에 숫자를 넣었다.
+
+The accountant’s papers told a simple story. 숫자는 말이 적었다. Shirts were about thirty-five percent of the money. Dry cleaning was about forty-five percent, but almost half of that went to the plant. Alterations were twenty percent. 그런데 수선에는 공장 값이 없었다. 실, 지퍼, 로사의 시간. 그래서 이익으로 따지면 수선이 거의 삼분의 일이었다.
+
+Twenty percent of the money. Almost a third of the profit. 나는 그 두 숫자를 나란히 써 놓고 한참 보았다.
+
+At four, Uncle got off his chair to go to the bathroom. On the way back, he stopped behind me and looked at my notebook. 나는 손으로 가리지 않았다.
+
+“공장 값이 틀렸다.”
+
+He put his left finger on one line.
+
+“작년 9월에 올랐다. 셔츠 말고 드라이. 한 장에 오십 센트씩.”
+
+나는 그 줄을 고쳤다. 숫자가 조금 나빠졌다. Uncle watched me fix it. 그리고 의자로 돌아갔다. 그게 다였다. But he had looked. 한 달 전이었다면 보지 않았을 숫자를.
+
+I turned around on my stool.
+
+“삼촌. 로사한테 오늘 말씀하세요.”
+
+He didn’t answer.
+
+“계획을 짜려면 로사가 있어야 돼요. 수선이 제일 중요해요. 로사 손이요. 그런데 로사는 2월도 모르고, 재봉틀도 몰라요.”
+
+“내가 말할 때 말한다.”
+
+눈 오던 밤과 같은 문장이었다. 나는 이번에는 영어로 하지 않았다. 목소리도 높이지 않았다.
+
+“그럼 지금이 그때예요. 삼촌이 안 하시면, 오늘 제가 해요. 로사가 저한테서 들으면 안 되잖아요.”
+
+Uncle looked at the back room door. Rosa was singing in there, in Spanish, over the hiss of the press. 크리스마스 전, 삼촌이 전화로 그 재봉틀을 팔던 날에도 로사는 노래를 불렀다.
+
+He got off the chair again.
+
+##
+
+I didn’t follow him. 나는 카운터에 남았다. 손님이 와서 셔츠 다섯 장을 맡겼다. 8688. I wrote the ticket very slowly.
+
+The singing stopped.
+
+뒷방 문은 반쯤 열려 있었다. 말소리는 낮았다. Uncle was speaking English, his shop English. 나는 낱말 몇 개만 들었다. February. Kevin. Three times. Machine.
+
+Then Rosa’s voice. Not loud. 그래서 더 잘 들렸다.
+
+@rosa —My machine? You sell my machine? On the telephone? :: 내 재봉틀을? 내 재봉틀을 팔아? 전화로?
+
+@uncle —Shop machine.
+
+@rosa —Shop machine, my hands. Twenty-three years, my hands. :: 가게 기계, 내 손. 스물세 해, 내 손이야.
+
+@rosa —When? When did you do this?
+
+@uncle —December.
+
+@rosa —December. And I am singing. Ay, Andy. :: 12월. 그때 난 노래나 부르고 있었고. 아이고, 앤디.
+
+Then nothing for a long time. 프레스의 증기 소리만 났다. 그리고 로사가 스페인어로 무언가를 길게 말했다. 나는 한 낱말도 알아듣지 못했다. 알아듣지 않아도 되는 말이었다.
+
+Valeria came in from school at that moment, red-cheeked, and saw my face.
+
+@valeria —What happened? Why is it so quiet?
+
+@jisu —Grandma and Andy are talking.
+
+@valeria —About what?
+
+@jisu —About the shop.
+
+Valeria looked at the back room door. 아이는 가방을 내려놓지 않았다. Then she sat down on the floor next to my stool, with her coat still on, and waited with me.
+
+##
+
+Rosa came out first.
+
+Her eyes were dry. 그런데 앞치마 끝을 손으로 꼭 쥐고 있었다. She stood in front of me at the counter.
+
+@rosa —You knew.
+
+@jisu —Since November. I’m sorry, Rosa. It wasn’t mine to tell. :: 11월부터요. 미안해요, 로사. 제가 말할 일이 아니었어요.
+
+@rosa —I know whose it was to tell. :: 누가 말할 일이었는지 알아.
+
+She didn’t look back at the back room. 삼촌은 아직 나오지 않았다.
+
+@rosa —Andy says you have a plan.
+
+@jisu —I have a notebook.
+
+@rosa —Show me.
+
+I turned the notebook around. 로사는 안경을 쓰지 않고 공책을 멀리 들었다. She read slowly, moving her lips. 영어로, 숫자로.
+
+@rosa —What is this, “alterations, main thing”? :: 이게 뭐야, “수선이 주인공”?
+
+@jisu —Alterations make the most money for us. There’s no plant cost. What if we do more? Wedding dresses, bridesmaids, prom. Suits for interviews. People in this neighborhood buy clothes online, and nothing fits. :: 수선이 저희한테 제일 많이 남아요. 공장 값이 없으니까요. 더 많이 하면 어때요? 웨딩드레스, 들러리, 프롬. 면접 양복. 이 동네 사람들 옷을 인터넷으로 사는데, 맞는 게 없어요.
+
+@rosa —Nothing fits. That’s true.
+
+@jisu —And we raise the prices a little. Uncle’s price list is from two thousand ten. :: 그리고 값을 조금 올려요. 삼촌 가격표가 2010년 거예요.
+
+@rosa —Two thousand eight. I was there.
+
+She put the notebook down.
+
+@rosa —What if I teach you the dresses? In Cuenca, I made wedding dresses from nothing. From curtains, one time. :: 내가 너한테 드레스를 가르치면 어때? 쿠엥카에서 난 아무것도 없이 웨딩드레스를 만들었어. 한 번은 커튼으로.
+
+@jisu —From curtains?
+
+@rosa —It was a very good curtain. :: 아주 좋은 커튼이었어.
+
+Valeria laughed on the floor. Rosa didn’t laugh, but her hand let go of her apron.
+
+Uncle came out of the back room then. 그는 카운터로 오지 않았다. 컨베이어 옆에 서서 우리 셋을 보았다. Rosa didn’t look at him. 그런데 말은 그에게 했다.
+
+@rosa —The machine stays, Andy. You call that man. :: 재봉틀은 안 나가, 앤디. 그 사람한테 전화해.
+
+Uncle didn’t say yes. 아니라고도 하지 않았다. He went to his chair and sat down.
+
+##
+
+At seven ten, Marcus knocked on the glass of the narrow door.
+
+He had a printed page in a plastic sleeve. 당연히 비닐에 넣어 왔다. 그는 사서였다.
+
+@marcus —New York General Business Law. Section three ninety-nine, double b. Dry cleaners. :: 뉴욕 주 일반사업법. 399-bb조. 세탁소 조항이에요.
+
+@jisu —That fast?
+
+@marcus —It took me eleven minutes. I’m a little disappointed in myself. :: 십일 분 걸렸어요. 스스로 조금 실망했어요.
+
+He put the page on the counter and pointed with his pen. Rosa and Valeria leaned in. 삼촌은 의자에서 보았다.
+
+@marcus —A cleaner can donate unclaimed clothes to charity after six months. But only if there’s a sign in the shop, where customers can see it, and the same words on the ticket. :: 세탁소는 여섯 달 지난 안 찾아간 옷을 자선단체에 기부할 수 있어요. 단, 손님이 볼 수 있는 곳에 안내문이 있고, 티켓에도 같은 문구가 있어야 해요.
+
+@jisu —Donate. What about sell?
+
+@marcus —It doesn’t say “sell.” When a law doesn’t say something, a librarian doesn’t say it either. You’d have to ask a lawyer. :: “판다”는 말은 없어요. 법이 말하지 않는 건 사서도 말하지 않아요. 변호사한테 물어봐야 해요.
+
+나는 공책의 세 번째 줄을 보았다. What if the unclaimed rack becomes a vintage corner? 그 줄은 그대로는 안 되는 줄이었다.
+
+@jisu —Then we don’t sell the unclaimed clothes.
+
+@jisu —What if we call the people on the old tickets? Most of them have phone numbers. If someone says, “Keep it, sell it, I don’t want it,” then it’s theirs to give. We write it down. And from now on, we put up the sign and print it on the tickets. The legal way. :: 옛날 티켓 주인들한테 전화하면 어때요? 대부분 전화번호가 있어요. 누가 “가지세요, 파세요, 필요 없어요” 하면 그건 그 사람이 주는 거예요. 적어 두고요. 그리고 앞으로는 안내문을 붙이고 티켓에도 찍어요. 법대로요.
+
+@marcus —And the vintage corner?
+
+@jisu —I can buy old clothes. From estate sales, from people who want to sell. I did that for six years. I know what a good coat looks like. :: 옛날 옷은 제가 살 수 있어요. 유품 정리 세일에서, 팔고 싶은 사람한테서. 육 년 동안 그 일을 했어요. 좋은 코트가 어떻게 생겼는지 알아요.
+
+@valeria —And you need a sign. And Instagram. And TikTok. Mostly TikTok. :: 그리고 간판이 필요해요. 인스타도. 틱톡도. 무엇보다 틱톡.
+
+@rosa —No TikTok.
+
+@valeria —Grandma, you don’t even know what it is.
+
+@rosa —I know enough.
+
+Marcus looked at Uncle. 그는 대답을 기다리지 않는 사람처럼 물었다.
+
+@marcus —Mr. Han, what about the gray coat?
+
+Everybody looked at Uncle. 나는 숨을 멈췄다. 마커스는 코트가 누구 것인지 알았다. 편지는 몰랐다.
+
+@uncle —That one, not unclaimed. That one, claimed. Pick up soon. :: 그건 안 찾아간 거 아니야. 그건 찾아갈 거야. 곧 가지러 와.
+
+He said it to the conveyor. 로사가 그를 보았다. 스물세 해 동안 그 코트에 대해 한 번도 묻지 않은 사람의 눈으로. Valeria’s mouth opened. 아이는 입에 지퍼를 잠그는 시늉을 했다. 11월 그날처럼.
+
+##
+
+Marcus left at seven forty. Rosa and Valeria left at eight. 문 앞에서 로사가 돌아보았다.
+
+@rosa —Mija. Tomorrow you show me all the numbers. Not the nice numbers. All. :: 얘야. 내일 숫자 다 보여 줘. 좋은 숫자 말고. 전부.
+
+@jisu —All of them. I promise.
+
+@rosa —And Andy.
+
+Uncle looked up.
+
+@rosa —Next year, you come for Thanksgiving. I make you. :: 내년엔 추수감사절에 와. 내가 오게 만들 거야.
+
+She had said that in November. 그때는 웃으면서 했다. 오늘은 웃지 않았다. It sounded like a contract.
+
+The bell rang. 삼촌과 나만 남았다. 작은 텔레비전은 꺼져 있었다.
+
+I closed my notebook and put it on the counter. Then I said the hard part, in English. 영어로 해야 끝까지 갈 것 같았다.
+
+@jisu —Uncle. There’s a meeting. Friday the twenty-first, ten in the morning, in Manhattan. Kevin, his father, his uncle. Kevin said you have to be there. If you don’t come, the answer is the notice. :: 삼촌. 회의가 있어요. 21일 금요일 오전 열 시, 맨해튼에서요. 케빈하고 아버지, 작은아버지. 케빈이 삼촌이 꼭 오셔야 한대요. 안 오시면 답은 통지서 그대로래요.
+
+Uncle didn’t say anything. He looked at the shutter. 고가 위로 7호선이 지나갔다.
+
+“숫자는.”
+
+“두 배 가까이요. 세 배는 아니고요. 오 년.”
+
+“두 배.”
+
+He said the word slowly, like he was weighing it on his palm. 열 줄의 숫자를 넣어 본 사람이, 열한 번째 줄을 보는 얼굴이었다.
+
+“토요일에 플러싱 가자.”
+
+I didn’t understand.
+
+“네?”
+
+“토요일. 점심 먹고. 로사한테 카운터 봐 달라고 해라.”
+
+“플러싱엔 왜요?”
+
+He got off the chair and turned off the counter light.
+
+“갈 데가 있다.”
+
+That was all. 그는 좁은 문으로 올라갔다. 나는 어두운 가게에 앉아 공책을 다시 열었다. 그리고 맨 아래에 썼다. Saturday. Flushing. 숫자가 아닌 줄은 그것 하나였다.
+
+@letter
+I met Kevin near Grand Central. His father cried. Then he asked, “What are the numbers?” Like the letter.
+@end
+
+@letter
+The rent is about two thousand one hundred. The market is six thousand. Kevin might offer four thousand.
+@end
+
+@letter
+What if we pick up and deliver? What if alterations become the main thing? What if we open a vintage corner?
+@end
+
+@letter
+Marcus found the law. We can donate unclaimed clothes after six months, with a sign. It doesn’t say “sell.”
+@end
+
+@letter
+So we will ask the owners first, and write it down. The vintage corner will be old clothes that I buy fairly.
+@end
+
+@letter
+Uncle told Rosa today. She said, “The machine stays.” Uncle didn’t say no. He fixed one of my numbers.
+@end
+
+@letter
+The meeting is on January 21. Uncle didn’t say if he would come. He said, “Saturday, Flushing.” I don’t know why.
+@end
+
+@note
+오늘의 표현
+What if we pick up and deliver? — 수거·배달을 하면 어때요? What if + 주어 + 동사는 새 생각을 부드럽게 내놓는 제안.
+What are the numbers? — 숫자가 어떻게 돼요? 돈 얘기를 바로 묻는 말.
+Off the record? — 비공식으로요? 기록에 남기지 않고 하는 말.
+Almost double. Not triple. — 두 배 가까이. 세 배는 아니고. double / triple은 두 배 / 세 배.
+about thirty-five percent — 35퍼센트쯤. 퍼센트는 percent, 숫자 뒤에 붙인다.
+I want this to work. — 이게 잘되면 좋겠어요. work는 '일하다' 말고 '잘 돌아가다'.
+It wasn’t mine to tell. — 제가 말할 일이 아니었어요. 남의 비밀을 지킨 까닭을 말할 때.
+That’s all I can ask. — 저도 그것밖에 못 해요(부탁할 수 있는 건 그것뿐).
+@end
