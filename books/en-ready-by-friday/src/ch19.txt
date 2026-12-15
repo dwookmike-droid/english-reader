@@ -34,7 +34,7 @@ White cotton. A shirt. 가게에서 빠는 옷. 아홉 시 전. I didn’t look 
 
 @jisu —I’ll have it ready by five today. :: 오늘 다섯 시까지 해 놓을게요.
 
-He let out a long breath. 나는 티켓에 썼다. 6899. 1 shirt, white. Red wine, front. Due Mon, after 5. 남자가 나가자 삼촌이 의자에서 티켓을 한 번 보았다. 아무 말도 하지 않았다. 그건 틀린 데가 없다는 뜻이었다.
+He let out a long breath. 나는 티켓에 썼다. 6899. 1 shirt, white. Red wine, front. Due Mon, after 5. 남자가 나가자 삼촌이 의자에서 티켓을 한 번 보고 고개를 돌렸다. 틀린 데가 없다는 뜻이었다.
 
 ##
 
@@ -264,7 +264,7 @@ Promise slow. Work fast. 나는 그 말을 앞치마 주머니에 넣듯이 외�
 
 @valeria —Where everybody waits and nobody’s happy. I’m going to help. :: 다들 기다리고 아무도 안 행복한 데요. 제가 도울게요.
 
-로사가 뒷방에서 “Homework!” 하고 소리쳤다. 발레리아는 못 들은 척했다. The girl stood at the end of the counter and asked every person in line for their name. Then she spelled it back to them, loudly. P-A-T-E-L? O’Brien, with the little mark? 손님들이 웃었다. 줄이 덜 길어 보였다. 삼촌이 의자에서 발레리아를 보았다. 입꼬리가 아주 조금 움직였다. 아주 조금.
+로사가 뒷방에서 “Homework!” 하고 소리쳤다. 발레리아는 못 들은 척했다. The girl stood at the end of the counter and asked every person in line for their name. Then she spelled it back to them, loudly. P-A-T-E-L? O’Brien, with the little mark? 손님들이 웃었다. 줄이 덜 길어 보였다. 삼촌이 의자에서 발레리아를 보았다. 줄이 길 때 짓는 얼굴이 아니었다.
 
 네 시가 다가왔다. 월요일 네 시는 루스 수업이었다. 줄은 줄지 않았다. 나는 발레리아에게 3층에 좀 다녀와 달라고 했다. Tell her I’m sorry. Not today. 아이는 계단을 두 칸씩 뛰어 올라갔다가 금방 내려왔다.
 
@@ -362,7 +362,7 @@ Uncle didn’t ask why. He didn’t ask about Marcus, or the Archives, or Mr. Ch
 
 “가라.”
 
-그게 다였다. 물어봤으면 차라리 나았을 것이다. 나는 삼촌의 등을 따라 2층으로 올라갔다. 계단 한 칸마다 삼촌의 왼손이 난간을 잡았다. 삼촌은 내가 왜 자메이카에 가는지 묻지 않았다. 나도 삼촌이 왜 플러싱에 갔는지 묻지 않았다. 갈색 봉투는 카운터 밑 서랍에 있었다.
+한 낱말이었다. 물어봤으면 차라리 나았을 것이다. 나는 삼촌의 등을 따라 2층으로 올라갔다. 계단 한 칸마다 삼촌의 왼손이 난간을 잡았다. 삼촌은 내가 왜 자메이카에 가는지 묻지 않았다. 나도 삼촌이 왜 플러싱에 갔는지 묻지 않았다. 갈색 봉투는 카운터 밑 서랍에 있었다.
 
 @letter
 Today was the first day of the holiday rush. There was a line out the door at seven. Rosa was right about December.

@@ -98,7 +98,7 @@ had just come. hadn’t taken off. Ruth was using today’s grammar inside her o
 
 @ruth —Hanukkah was already over that year. And the next Friday was Christmas Eve. So, the seventeenth. :: 그해는 하누카가 벌써 끝났었고. 그다음 금요일이 크리스마스이브였어. 그러니까 17일이야.
 
-12/17/99. 뒷방 맨 끝, 누런 비닐 속 티켓의 첫 줄. 나는 탁자 밑에서 손을 꼭 쥐었다.
+12/17/99. 뒷방 맨 끝, 누런 비닐 속 티켓의 날짜 줄. 나는 탁자 밑에서 손을 꼭 쥐었다.
 
 @ruth —I never hung it. I don’t know why I kept it. I’ve never known what it says. :: 한 번도 걸지 않았어. 왜 갖고 있었는지 모르겠구나. 뭐라고 쓰여 있는지도 한 번도 몰랐고.
 
@@ -210,7 +210,7 @@ No ticket. 웃음 비슷한 것이 목에 걸렸다. 웃음이 아니었다. No 
 
 ##
 
-일곱 시, 셔터를 내리며 삼촌이 말했다.
+셔터가 반쯤 내려왔을 때 삼촌이 물었다.
 
 “선생님 장 봤냐.”
 
@@ -226,7 +226,7 @@ Cho.
 
 조 선생님. Mr. Cho. 그리고 Kevin Cho. 나는 그 성을 오래 보았다. 흔한 성이었다. 한국에 조씨가 몇 명인지 나는 모른다. 뉴욕에도 많을 것이다. Gray coats are everywhere. 한 달 전에 나는 그렇게 생각하려고 했다. 그리고 그 회색 코트는 우리 뒷방에 있었다.
 
-나는 그 생각을 끝까지 따라가지 않았다. 명함을 책 속에 다시 꽂았다. HOLD — SUE 쪽지 옆에.
+거기서 멈췄다. 명함을 책 속에 다시 꽂았다. HOLD — SUE 쪽지 옆에.
 
 @letter
 Today I asked Ruth about the gentleman in the gray coat. His name was Mr. Cho. He owned this building.

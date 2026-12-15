@@ -299,5 +299,5 @@ What are you going to do about it? — 이거 어떻게 할 거예요? 항의할
 Can I see it, please? — 제가 좀 봐도 될까요? 정중하게 부탁할 때 Can I … please?
 I’m sorry about your sweater. — 스웨터 일은 안됐어요. 잘못을 인정하지 않고도 마음을 전하는 사과. I’m sorry about + 일.
 I’m sorry about your brother. — 형님 일, 마음이 아파요. 누가 세상을 떠났을 때도 같은 꼴.
-You can do that? — 그게 돼요? 놀라서 묻는 말.
+No charge. — 돈은 안 받아요. 가게에서 공짜로 해 줄 때 쓰는 말. charge는 '요금'.
 @end
