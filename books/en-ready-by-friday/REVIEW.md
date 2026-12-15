@@ -1163,3 +1163,235 @@
 - 7호선 그랜드 센트럴 승강장에서 렉싱턴 쪽으로 올라가는 에스컬레이터 횟수('두 번, 꺾어서 두 번')는 확인하지 않았다(본문에 흐리게 두어도 무방).
 
 출처(10~12장): `cal 11 2027`·`cal 2 2028`, queenslibrary.org 'Regular card / eCard info'·'Verifying your identity'(검색 결과 요약), legalaidnyc.org 도서관 카드 안내, qns.com(서니사이드 분관 43-06 Greenpoint Ave, 2020년 출입문 공사), en.wikipedia 'Grand Central Terminal'·'Grand Central–42nd Street station'(7호선 승강장 깊이, Main Concourse 천장·시계, Dining Concourse).
+
+---
+
+## 13장 검수 — 2026-12-15
+
+대상: `src/ch13.txt` 13 Take It In (359줄, 27.1KB, books 브랜치 14aec35). 기준은 DRAFTING_GUIDE.md, PLAN.md 13장 행(초고 메모 포함), CHARACTERS.md, CONTINUITY.md, 10~12장 원고(검수 반영본). 기계 점검: 서술 영어 33.0%, 말줄임 4, 들리는말 1, 형식 문제 없음. 길이는 지침(18~26KB)을 조금 넘어 군살만 덜어 낸다(항목 13).
+
+상태: 미반영
+
+### 가. 설정·앞뒤 모순
+
+1. **[중간] 241·257·317행 옆솔기** — 241 "옆솔기를 뜯는 데 한 시간"과 257 `Then I had to open the seams. Here, and here.`는 양쪽을 다 뜯은 것으로 읽히는데, 317행에서 왼쪽을 끝낸 뒤 "오른쪽 옆구리를 뜯기 시작했다". → 241 "왼쪽 옆솔기를 뜯는 데 한 시간이 걸렸다.", 257 `Then I had to open the seam. Here.` / `그다음에 솔기를 뜯어야 했고. 여기.` (13A1)
+2. **[중간] 237행 띠의 높이** — "높이는 한 뼘". 한 뼘은 구두 없이 바닥에 고인 길이(113행)다. 181행에서 구두를 신자 끝이 올라왔고, 단 접을 몫도 남겨야 하니 잘라 낸 띠는 한 뼘보다 좁다. → "높이는 내 손바닥 너비쯤." 버들잎 조각(허리에서 가장 넓게)에는 그 폭으로 충분하다. (13A2)
+3. **[낮음] 41행 "세탁소 말"** — 11장 검수(11A1)에서 take in을 '받다'로 먼저 쓰지 않게 지웠다. 지수가 가게에서 그 말을 들은 적이 없으니 '세탁소 말'은 지수의 짐작으로 읽혀야 한다. → "세탁소니까. 옷을 가게 안으로 받는 것." (13A3)
+4. **[낮음] 45행 몸짓** — "손으로 자기 허리를 잡아 보이며" 뒤에 `Up here. It’s too big up here.` 허리는 작은 쪽이고 큰 쪽은 위다. → "손으로 자기 가슴 옆을 집어 보이며". (13A4)
+5. **문제 없음으로 본 것**
+   - 2027-11-15 월요일, 앞머리 11/13 토·11/14 일. 첫 티켓 6112(11/12 6022에서 영업일 이틀 90장), 10:20 6131: 하루 45장 흐름과 맞다.
+   - 도서관 카드: 12장의 짐작(엄마 편지)을 마커스의 재량("That’s mail.")으로 풀어 규정을 단정하지 않는다. HOLD — SUE 쪽지를 책 속에 두는 것도 좋다. 토요일 점심 외출은 6·11장 토요일 흐름과 부딪지 않는다.
+   - 수표: 미국 수표의 금액 글자 칸(`… and 30/100`), Pay to the order of, 왼손 서명. 서랍에서 WSC 봉투 두 통이 사라진 것(12장 끝 삼촌 방)과 맞다. 삼촌의 돈 사정(PAST DUE는 손목 탓)도 12장과 같다.
+   - "열흘 전에도 … 우드사이드"(11/5 → 11/15), "그때 삼촌은 메모지를 밀어 주었다"(10장 181행), 로사 재봉틀 스물세 해(2004~), 6장 핼러윈 일요일엔 로사 없음, 대구 아침(뉴욕 저녁 일곱 시 = 한국 이튿날 아침 아홉 시): 맞다.
+   - **초고의 바뀐 점 (1) 들리는 말 `outta`**: PLAN은 `I’m gonna need…`를 적었으나 gonna는 앞 장들에서 이미 중괄호로 나왔고, 13~24장은 처음 나온 것만 붙인다. outta가 이 장에서 처음이라 규칙에 더 맞다. **그대로 둔다.** PLAN 13장 행에 적는다.
+   - **초고의 바뀐 점 (2) 장 끝 삼촌의 "니 엄마도 손이 좋았다"**: 엄마가 2층에서 단을 줄였다는 새 설정은 CHARACTERS(부모가 가게 일을 돕던 2년)와 맞고, 12장 엄마 편지(바이바이, 웃는 삼촌)와도 겹치지 않는다. 14장 노라의 공그르기로 바로 받아 줘서 혼자 떠 있지 않다. 금요일 밤 이후 삼촌이 먼저 꺼낸 집안 얘기라 장의 감정선(로사의 칭찬 → 삼촌의 한 마디)도 선다. **그대로 둔다.**
+
+### 나. 사실 확인
+
+6. **[중간] 241행** — "The 7 train passed four times. I counted." 한 시간 동안 7호선은 두 방향으로 몇 분마다 지나간다. 네 번은 틀린 그림이다. → "I stopped counting the 7 trains." (13A5)
+7. **[낮음] 19행 전기 요금** — `One hundred eighty-four and 30/100`. 셔츠를 빨고 프레스 두 대와 컨베이어를 돌리는 가게의 한 달 전기 요금으로는 낮다(가정집 수준). → `Six hundred twelve and 40/100.` (13A6, CONTINUITY 고침)
+8. **[낮음] 163행 값** — `Rush. One hundred twenty.` 위 줄이기 + 단에서 뗀 천으로 허리 늘리기 + 시폰·안감 두 겹 단 + 급행 + 배달. 미국 시세(시폰 단 40~100달러, 옆 줄이기 20~130달러, 급행 25달러~50% 이상)로 보면 낮다. 삼촌 가게가 싸다 해도 한 번 올린다. → `Okay. Rush. One eighty.` / `좋아. 급한 거. 백팔십.` (13A7)
+9. **[낮음] 9행** — "for three weeks". 퀸스 도서관의 책 대출 기간을 확인하지 못했다(3주는 뉴욕 공공도서관 NYPL 기준). → "for a few weeks". (13A8)
+10. **[낮음] 347행 forgive** — 사전의 '옷감이 실수를 드러내지 않는다'는 뜻은 형용사 forgiving에 붙는다. → "forgive. 용서하다. 그 옆에 forgiving도 있었다. 옷감이 실수를 크게 드러내지 않는다는 뜻도 있다고 했다." (13A9)
+11. **문제 없음으로 본 것**
+    - 들러리 드레스: 맞춤 주문 8~16주, 폴리에스터 시폰 + 안감, 공장 마감한 좁은 시접, 미국 비자가 안 나와 마닐라 사촌이 못 옴, 구두를 신고 단을 잡는 것: 실제와 맞다.
+    - 단에서 천을 떼어 옆구리에 버들잎 조각(gore/gusset)으로 넣는 것은 옛날 옷 수선의 실제 방법이다. 결을 돌리는 문제, 시폰 밑에 얇은 종이를 깔고 박았다 찢어 내는 것, 비치는 천이라 안쪽 솔기도 깨끗해야 하는 것: 맞다.
+
+### 다. 영어 대사와 뜻
+
+12. **[낮음] 209행** — `Right by the sixty-ninth street station.` → 역 이름은 고유명사. `Right by the Sixty-ninth Street station.` (13A10)
+13. **문제 없음** — 조이의 `So, here’s the thing.` `her visa didn’t come through` `Is there any way you could bring it?` `You’re saving my life.`, 로사의 `Take in is smaller, mija. Let out is bigger.` `Inside is clean like outside.`, 삼촌의 `Waist no fabric, no can do.` `She bring.` 모두 인물 말투에 맞다. 지수의 had to(257)가 장의 학습 목표와 맞다. 뜻 말투(조이 해요체, 로사 반말, 삼촌 반말)도 맞다.
+
+### 라. 들리는 말·오늘의 표현
+
+14. **문제 없음** — 중괄호 1개(`outta`), gonna는 중괄호 없이(규칙대로). 오늘의 표현 8개 모두 본문에 나온다.
+
+### 마. 소리 규칙
+
+15. **readings.tsv 후보** — `6112`, `6131`, `HOLD — SUE`, `Six hundred twelve and 40/100`(13A6 뒤), `100% POLYESTER`, `Sat 11/20, 2:00, deliver`, `B-A-U-T-I-S-T-A`, `아웃타`.
+
+### 바. 수준·서술 영어
+
+16. **[낮음] 메모 블록 길이** — 셋째(125자)·넷째(126자)가 110자 안팎을 넘는다. → 셋째 `The dress was too big at the top and too small at the waist. There was no fabric in the seams. I had to find some.`, 넷째 `So I cut the hem and turned the fabric. I put it in the sides. I did this in Seoul many times. Today I did it in English.` (13A11)
+17. **문제 없음** — 33.0%. 과거형으로 일을 설명하는 서술 영어(I cut. The scissors made almost no sound…)와 had to가 3부 시작에 맞다.
+
+### 사. 문장·길이
+
+18. **[낮음] 군살** — 141행은 347행(장 끝 사전)과 같은 말(It forgives가 영어로 나왔다)을 미리 한다. 295행 `Not for my pocket. Not for my shirts.`는 바로 뒤 한국어 문장이 같은 일을 한다. → 141 "“It forgives.” 성수동에서 늘 하던 말이 영어로 나왔다. 로사는 알아들었다.", 295 두 문장 삭제. (13A12)
+19. **문제 없음** — "There was fabric. It wasn’t in the seam. It was on the floor.", "핀이 쉰 개쯤. 그게 내 약속의 숫자였다.", 끝의 엄마 편지 결심이 교훈 없이 14·15장으로 잇는다.
+
+### 13장 요약
+
+- 높음 0, 중간 3, 낮음 9. 확인 필요 1(대출 기간, 본문은 흐리게). 결정 없음.
+
+### 가. 결정 없이 반영할 수정
+
+| 번호 | 줄 | 근거 | 현재 | 바꿀 글 |
+|---|---|---|---|---|
+| 13A1 | 241, 257 | 1 | 옆솔기를 뜯는 데 / open the seams. Here, and here. | 왼쪽 옆솔기를 뜯는 데 / open the seam. Here. |
+| 13A2 | 237 | 2 | 높이는 한 뼘. | 높이는 내 손바닥 너비쯤. |
+| 13A3 | 41 | 3 | 세탁소 말. | 세탁소니까. |
+| 13A4 | 45 | 4 | 자기 허리를 잡아 보이며 | 자기 가슴 옆을 집어 보이며 |
+| 13A5 | 241 | 6 | The 7 train passed four times. I counted. | I stopped counting the 7 trains. |
+| 13A6 | 19 | 7 | One hundred eighty-four and 30/100 | Six hundred twelve and 40/100 |
+| 13A7 | 163 | 8 | Rush. One hundred twenty. | Rush. One eighty. |
+| 13A8 | 9 | 9 | for three weeks | for a few weeks |
+| 13A9 | 347 | 10 | 그리고 그 밑에 … 뜻도 있다고 했다. | 그 옆에 forgiving도 있었다. … |
+| 13A10 | 209 | 12 | sixty-ninth street station | Sixty-ninth Street station |
+| 13A11 | 336, 340 | 16 | 메모 셋째·넷째 블록 | 위 항목 16 |
+| 13A12 | 141, 295 | 18 | 141 문단 / Not for my pocket. Not for my shirts. | 짧게 / 삭제 |
+
+---
+
+## 14장 검수 — 2026-12-15
+
+대상: `src/ch14.txt` 14 The Wedding (381줄, 25.9KB, 14aec35). 기준은 13장과 같다. 기계 점검: 서술 영어 32.8%, 말줄임 0, 들리는말 2, 형식 문제 없음.
+
+상태: 미반영
+
+### 가. 설정·앞뒤 모순
+
+1. **[높음] 227~233·303행, 메모 셋째 블록 — 젊은 삼촌의 웃음** — 노라 `He used to laugh a lot, too. Big laugh. The whole shop was laughing with him.` 그런데 12장 엄마 편지(1993~95년 같은 시기)는 "삼촌이 그거(바이바이) 듣고 웃었다. 그 사람 웃는 거 그때 처음 봤다." 두 증언이 정면으로 부딪친다. → 14B1.
+2. **[중간] 283행** — "핀으로 지폐를 신부 허리, 내가 단 고리 옆에 꽂았다." 고리는 치마 속 안감에 달렸고, 뒷자락은 이미 접어 올렸다. 보이지 않는 곳에 지폐를 꽂는 셈이다. → "신부 허리 뒤, 접어 올린 뒷자락 옆에 꽂았다." (14A1)
+3. **[낮음] 7행** — `On Thursday, I did the hem, along the pins.` 단은 13장 월요일에 핀 자리 초크선대로 이미 잘랐다. 목요일은 단을 박는 날. → `On Thursday, I sewed the hem.` (14A2)
+4. **[낮음] 175행** — "나는 고리 세 개에 리본을 하나씩 걸었다." 103·119행에서 고리 자체가 리본 고리다. 고리를 무엇에 거는지 흐리다. → "나는 뒷자락 끝을 들어 고리 세 개를 하나씩 치마 속 단추에 걸었다." (14A3)
+5. **[낮음] 183행** — `It was the table farthest from the stage. The grandparents’ table.` 신부 할머니가 무대에서 가장 먼 자리에 앉는 건 어색하다(필리핀 결혼식에서 할머니는 귀한 손님). → `It was near the food and far from the speakers. The grandparents’ table.` (14A4)
+6. **[낮음] 61행** — "조이가 월요일에 말한 그 동네였다." 조이는 동네 이름을 말하지 않았다(69번가 역만). → "조이가 월요일에 말한 육십구 번가 역 동네가 여기였다." (14A5)
+7. **문제 없음으로 본 것**
+   - 2027-11-20 토요일, 첫 티켓 6337(11/15 6112에서 영업일 닷새 225장). 토요일 로사·발레리아 여덟 시는 3·6장 토요일과 같다. 지수가 빠진 오후 카운터가 삼촌·로사라는 것, 삼촌의 "가게는 된다. 로사 있다"도 맞다.
+   - 46 St → 52 St → 61 St–Woodside → 69 St 세 정거장, "2주 전 월시 씨의 양복"(11/5): 맞다.
+   - 노라의 연대: 1991년 개업 → 90년대 초 수선을 맡김, 1993~95년 2층 젊은 부부와 아기, 두 살 아기가 빨래 바구니에서 바이바이(12장 '95년 3월, 두 살'). 13장 삼촌 말(저녁마다 단)과 노라 말(밤에 단, 공그르기)이 겹치며 이어진다.
+   - **초고의 바뀐 점 (바이바이 손짓, 299행)**: 지수가 "바이바이"를 삼키고 손만 흔드는 것은 12장 편지 → 노라의 기억 → 지수의 몸짓으로 한 번만 짚고 지나간다. 설명하지 않아 좋다. **그대로 둔다.**
+   - 코트·조원석·케빈은 나오지 않는다(PLAN 14장 메모와 맞다).
+
+### 나. 사실 확인
+
+8. **문제 없음으로 본 것**
+   - MABUHAY 벽화: 2020년 6월, 69th St와 Roosevelt Ave 모퉁이 식당·빵집 건물 옆벽. 'Little Manila Avenue' 공동 명명 표지판: 2022년 6월, Roosevelt Ave와 70th St 남서쪽 모퉁이. 본문(69번가 모퉁이 식당 옆벽 → 다음 모퉁이 표지판)과 맞다. Mabuhay는 '환영, 만세'의 뜻이라 지수의 짐작("환영한다는 말 같았다")도 맞다.
+   - 69 St 역은 고가 역(내려갈 때 계단, 돌아올 때 '고가 위 승강장'). 맞다.
+   - 필리핀 가톨릭 결혼 미사의 베일(신부 머리·신랑 어깨에 핀)과 8자 끈(cord), 이를 거는 두 쌍의 후원자, 머니 댄스(지폐를 핀으로 꽂음), 신랑의 바롱(비치는 자수 셔츠), lechon, pancit(긴 국수 = 장수, 자르지 않음), 나비 소매 블라우스, Lola/Tita/anak, "Ay, naku": 맞다.
+   - 웨딩드레스 뒷자락 bustle(치마 속 고리로 접어 올림, 성당 뒤 피로연 전): 맞다.
+
+### 다. 영어 대사와 뜻
+
+9. **[낮음] 15행 루스 뜻** — `“used to” 가게가 있었다, 라고 하렴. 옛날 드레스를 “used to” 고쳤다.` 우리말 문장 속에 영어가 끼어 읽기 어렵다. → `“used to have a shop”이라고 하렴, 얘야. 옛날 드레스도 “used to fix”고. 그때는 맞았고, 지금은 아니란다.` (14A6)
+10. **[낮음] 133행** — `somebody has to put up the train.` 103행에서 지수가 Bustle을 막 떠올렸다. 그 낱말을 손님 입으로 한 번 더 들려준다. → `somebody has to bustle the train.` (뜻 그대로) (14A7)
+11. **문제 없음** — 노라의 과거진행·used to(`he used to come up my stairs`, `he was always pressing in the back, and he was singing`)가 학습 목표에 맞다. 칼라 `I’m a statue.` ↔ 지수 `You are a good statue.`, 지수의 첫 영어 농담 `I didn’t steal. I borrowed.` 좋다. 뜻 말투(티타 반말, 칼라 해요체, 노라 할머니 반말)가 CHARACTERS와 맞다.
+
+### 라. 들리는 말·오늘의 표현
+
+12. **문제 없음** — 중괄호 2개(`Y’know him?`, `C’mere`), 둘 다 처음 나온 것. 오늘의 표현 8개 모두 본문에 나온다.
+
+### 마. 소리 규칙
+
+13. **readings.tsv 후보** — `6337`, `69 St`, `61 St–Woodside`, `MABUHAY`, `Little Manila Avenue`, `Turon. Ube. Pancit.`, `1달러, 5달러, 20달러`, `콘그래추레이션스`.
+
+### 바. 수준·서술 영어
+
+14. **[낮음] 메모 첫째 블록(126자)** — → `Today I took the dress to a wedding in Woodside. It fit. I fixed the bride’s dress too, so I had to stay.` (14A8)
+15. **문제 없음** — 32.8%. used to와 과거진행이 대사·서술·메모에 고르게 나온다.
+
+### 사. 문장·이어지기
+
+16. **문제 없음** — "서른두 해는 두 장에 들어가지 않는다.", 노라를 듣고 굳은 삼촌의 "살아 있구나", 끝의 코웃음과 왼손 젓가락이 교훈 없이 장을 닫는다.
+
+### 14장 요약
+
+- 높음 1(결정 14B1), 중간 1, 낮음 7. 결정 1.
+
+### 가. 결정 없이 반영할 수정
+
+| 번호 | 줄 | 근거 | 현재 | 바꿀 글 |
+|---|---|---|---|---|
+| 14A1 | 283 | 2 | 신부 허리, 내가 단 고리 옆에 | 신부 허리 뒤, 접어 올린 뒷자락 옆에 |
+| 14A2 | 7 | 3 | I did the hem, along the pins. | I sewed the hem. |
+| 14A3 | 175 | 4 | 고리 세 개에 리본을 하나씩 걸었다 | 뒷자락 끝을 들어 고리 세 개를 하나씩 치마 속 단추에 걸었다 |
+| 14A4 | 183 | 5 | the table farthest from the stage | near the food and far from the speakers |
+| 14A5 | 61 | 6 | 조이가 월요일에 말한 그 동네였다. | 조이가 월요일에 말한 육십구 번가 역 동네가 여기였다. |
+| 14A6 | 15 | 9 | 루스 뜻 | 위 항목 9 |
+| 14A7 | 133 | 10 | put up the train | bustle the train |
+| 14A8 | 350 | 14 | 메모 첫째 블록 | 위 항목 14 |
+
+### 나. 결정이 필요한 것
+
+| 번호 | 무엇 | 선택지 | 추천 |
+|---|---|---|---|
+| 14B1 | 젊은 삼촌이 잘 웃었나(항목 1) | (가) 노라 쪽을 엄마 편지에 맞춘다: 삼촌은 뛰어다니고 노래했지만 잘 웃지는 않았다(일, 새 가게, 새 나라). 웃은 건 아기의 바이바이 때뿐. 227~233행 노라·지수 대사를 바꾸고 245행 뒤에 노라 한 줄(`And Andy laughed. Every time. The only time I heard him laugh.`), 303행·메모 셋째·넷째 블록을 맞춘다 / (나) 그대로 두고 엄마 편지의 "처음 봤다"를 과장으로 본다 / (다) 12장 엄마 편지를 고친다 | **(가)**. 엄마와 노라가 서로 모르는 채 같은 장면(아기에게만 웃는 삼촌)을 증언하게 되어 12장 편지의 무게가 커지고, 장 끝 삼촌의 짧은 웃음이 그 웃음의 메아리가 된다. (나)는 두 증언이 엇갈린 채 남고, (다)는 이미 반영한 12장을 다시 연다. |
+
+---
+
+## 15장 검수 — 2026-12-15
+
+대상: `src/ch15.txt` 15 Kevin (342줄, 22.3KB, 14aec35). 기준은 13장과 같다. 더해서 12장 통지(WSC Holdings LLC, Kevin Cho, Asset Manager, 연락 기한 2028-01-31, 만료 2028-02-29)와 PLAN이 뒤로 남긴 것(17장 "명수에게" 봉투, 20장 부고, 23장 삼촌 고백, 25장 번역, 26~28장 협상). 기계 점검: 서술 영어 33.5%, 말줄임 4, 들리는말 0, 형식 문제 없음.
+
+상태: 미반영
+
+### 가. 설정·앞뒤 모순
+
+1. **[높음] 55행** — `I need it for Wednesday. Big presentation.` 그런데 티켓은 `Due Wed, after 5`(105행)이고, 로사도 "수요일 다섯 시까지는 시간이 있었다"(281행). 발표가 끝난 뒤에 셔츠가 나온다. 수요일 다섯 시 뒤에 찾아 목요일(11/25 추수감사절)에 입는 쪽으로 바꾸면 151행 엄마 얘기와도 이어진다. → `That one’s the problem. Coffee. I need it for Thursday. Thanksgiving at my parents’. My mom notices everything.` / `그게 문제예요. 커피요. 목요일에 입어야 해요. 부모님 댁 추수감사절이라서요. 우리 엄마는 다 알아봐요.` (15A1)
+2. **[중간] 9행** — "Rosa … already knew everything about Saturday. Uncle didn’t tell her. … Maybe Valeria did." 발레리아는 결혼식에 가지 않았다. 로사가 아는 건 토요일 오후 전화(14장 155행, 로사가 카운터에 있었음)로 들은 것뿐이다. → `Rosa came at eight. She knew I stayed at the wedding. She was at the counter when I called on Saturday.` (15A2)
+3. **[낮음] 331행** — "마지막 블록의 마지막 두 문장을 지울까 했다. 지우지 않았다." 12장 258행("마지막 블록을 쓰고 나서 지울까 했다. 지우지 않았다.")과 같은 장치가 세 장 만에 다시 나온다. → "이 메모는 발레리아에게도 보여 주지 않기로 했다." (15A3)
+4. **문제 없음으로 본 것**
+   - 2027-11-22 월요일, 첫 6382(11/20 6337에서 하루 45장), 8:40 6398. "열흘 전 밤"(11/12 금 → 11/22): 맞다.
+   - 통지와 맞음: WSC Holdings LLC, Kevin Cho, Asset Manager(명함도 같음), 연락 기한 `January thirty-first`, "Thirty-six years"(1991 개업 → 2027).
+   - **PLAN이 뒤로 남긴 것은 새지 않았다**: 조원석, 회색 코트, WSC의 뜻, "명수에게", 할아버지, 부고, 세 배 인상 액수, 협상 조건이 하나도 나오지 않는다. 케빈이 아는 건 "the numbers don’t work at the current rent"까지.
+   - 로사는 여전히 임대 일을 모른다(지수 "A customer. Shirts.", 삼촌 "로사는 몰라도 된다. 아직.").
+   - 케빈이 관리인으로 건물 옆문 열쇠를 갖고 지붕에 오르는 것, 지붕 업자 약속(아홉 시 반)은 셔츠를 들고 온 까닭으로 자연스럽다.
+   - **초고의 바뀐 점 (지수가 케빈에게 통지서를 읽었다고 말함)**: 지수는 협상하지 않고 "For him, it is personal."과 서울 건물주 얘기만 한다. 케빈은 사과와 "That’s fair"까지만 간다. 26~28장 협상을 앞당기지 않고, 케빈이 '조카가 안다'는 걸 알게 되어 25장 지수의 방문이 갑작스럽지 않다. 삼촌에게는 이 말을 하지 않아 21장 싸움의 불씨로도 남는다. **그대로 둔다.**
+   - 명함을 셜록 홈스 책 속 HOLD — SUE 쪽지 옆에 둠: 13장(쪽지는 책 속)과 맞다.
+
+### 나. 사실 확인
+
+5. **[중간] 57·67행 커피 얼룩의 근거** — "Old coffee dried from the middle out. It left a ring."과 `The edge is dark. Like a ring. That means it dried slowly, a long time ago.` 테두리는 얼룩이 씻기지 않고 그대로 마를 때 몇 시간 만에 생긴다(오래됐다는 증거가 아니다). 오래됐다는 증거는 테두리가 누렇게 변한 것(산화)이고, 오래된 커피 얼룩일수록 잘 안 빠진다. → 57 `I knew this stain. Wet coffee was brown all over. When nobody washed it, it dried into a ring. Then, slowly, the ring went yellow.` 67 `I understand. But look. The edge is dark. Like a ring. That means nobody washed it. It dried by itself. And the ring is a little yellow. That takes time.` / `알겠어요. 그런데 보세요. 가장자리가 진하죠. 테두리처럼요. 아무도 안 빨았다는 뜻이에요. 그냥 말랐어요. 그리고 테두리가 조금 누래요. 그건 시간이 걸려요.` (15A4)
+6. **문제 없음** — 맞춤 셔츠 소매 안쪽 이니셜 자수, 얼룩 약을 마른 천 위에서 솔로 톡톡(5장 순서), 오래된 커피 얼룩이 반쯤만 빠지는 것: 실제와 맞다.
+
+### 다. 영어 대사와 뜻
+
+7. **[중간] 23행** — `He looked like he was reading the room.` read the room은 '분위기를 살피다'라는 관용 표현이다. 여기서 지수가 본 것은 가게를 '재는' 눈(99행)이다. 학습자가 관용 표현을 잘못 익힌다. → `He looked like he was measuring the room.` (15A5)
+8. **[낮음] 75행 That’s fair 뜻** — `그럼 됐어요.` 259행 뜻과 오늘의 표현은 '그 말이 맞네요'. 같은 말을 한 장에서 다르게 옮긴다. → `그 말이 맞네요. 이렇게 하죠. …` (15A6)
+9. **[낮음] 227·229행** — `I just used to answer in English.` used to를 두 번 겹쳐 어색하다. → `I just always answered in English.` 229 "Used to understand. Used to answer." → "Used to understand." (15A7)
+10. **[낮음] 193행** — `When the truck left, only the cold wind was left under the tracks.` left가 겹친다. → `When the truck pulled away, only the cold wind stayed under the tracks.` (15A8)
+11. **문제 없음** — 케빈의 회사 말 `I hear you, but…`, `Let’s circle back after Thanksgiving.`, `Per my email, the numbers don’t work at the current rent.`, `Fair enough.`, `That’s fair.`, `It’s not personal. It’s the numbers.`, `disclaimer`, `be straight with me`, `There I go again.`: 모두 바른 쓰임이다. 삼촌 `Here, cleaners. Here, I talk shirts.`, 지수 `Like “Ready by Friday.” But no Friday.` 좋다. 뜻 말투(케빈→지수 해요체, →삼촌 합쇼체 섞음, 삼촌 반말)가 CHARACTERS와 맞다.
+
+### 라. 들리는 말·오늘의 표현
+
+12. **문제 없음** — PLAN 15장 들리는 말 없음, 중괄호 0. 오늘의 표현 7개 모두 본문에 나온다.
+
+### 마. 소리 규칙
+
+13. **readings.tsv 후보** — `6382`, `6398`, `KC`, `C-H-O`, `WSC Holdings LLC`, `Kevin Cho. Asset Manager.`, `NO TICKET / NO CLOTHES`, `Due Wed, after 5`, `46 St`.
+
+### 바. 수준·서술 영어
+
+14. **[낮음] 메모 첫째 블록(131자)** — → `Kevin Cho came in with five shirts. He said, “Annyeong haseyo.” I answered in fast Korean. He froze, like me at JFK.` (15A9)
+15. **문제 없음** — 33.5%. used to(케빈)와 현재완료(`I’ve worn it`, `who’s been sending`)가 3부 목표와 맞다.
+
+### 사. 문장·이어지기
+
+16. **문제 없음** — 239행 "크게는 아니었다. 눈만, 조금."은 12장 삼촌의 얼굴을 일부러 되부른 것이라 둔다. "두 사람 다 진짜 이름을 주머니에 넣고 서 있었다.", "하나는 나를 기다리던 종이, 하나는 1월을 기다리는 종이."가 교훈 없이 장을 묶는다.
+
+### 15장 요약
+
+- 높음 1, 중간 3, 낮음 5. 결정 없음.
+
+### 가. 결정 없이 반영할 수정
+
+| 번호 | 줄 | 근거 | 현재 | 바꿀 글 |
+|---|---|---|---|---|
+| 15A1 | 55 | 1 | I need it for Wednesday. Big presentation. | I need it for Thursday. Thanksgiving at my parents’. My mom notices everything. |
+| 15A2 | 9 | 2 | Rosa came at eight, and she already knew … Maybe Valeria did. | Rosa came at eight. She knew I stayed at the wedding. She was at the counter when I called on Saturday. |
+| 15A3 | 331 | 3 | 마지막 블록의 … 지우지 않았다. | 이 메모는 발레리아에게도 보여 주지 않기로 했다. |
+| 15A4 | 57, 67 | 5 | 테두리 = 오래전에 마름 | 테두리 = 아무도 안 빨았음, 누런 빛 = 시간 |
+| 15A5 | 23 | 7 | reading the room | measuring the room |
+| 15A6 | 75 | 8 | 그럼 됐어요. | 그 말이 맞네요. |
+| 15A7 | 227, 229 | 9 | I just used to answer / Used to understand. Used to answer. | I just always answered / Used to understand. |
+| 15A8 | 193 | 10 | When the truck left, only the cold wind was left | When the truck pulled away, only the cold wind stayed |
+| 15A9 | 312 | 14 | 메모 첫째 블록 | 위 항목 14 |
+
+### 확인 필요 (13~15장)
+
+- 퀸스 도서관 책 대출 기간(3주는 NYPL 기준만 확인). 본문은 "for a few weeks"로 흐리게 둔다(13A8).
+- 퀸스 도서관이 개인 우편을 주소 증명으로 받는지: 13장은 마커스의 재량으로 써서 단정하지 않는다(12장 확인 필요 그대로).
+- 뉴욕 수선 값: 전국 평균 안내만 확인(뉴욕 시세표는 찾지 못함).
+
+출처(13~15장): `cal 11 2027`, queenspost.com·sunnysidepost.com 'New mural in Woodside honors its Filipino community'(2020-06, 69th St·Roosevelt Ave 모퉁이 MABUHAY 벽화), qns.com 2022-06 'Little Manila Avenue' 공동 명명(70th St 남서쪽 모퉁이), usa.inquirer.net(Little Manila), theknot.com·azazie.com·fash.com 들러리 드레스 수선 비용(시폰 단, 줄이기, 급행), mci.si.edu Smithsonian 'Stain Removal'(오래된 커피 얼룩, 산화로 누렇게 변함), ccetompkins.org·Cornell 얼룩 안내(테두리 생김), nypl.org 'Borrowing Materials'(3주, NYPL 기준).
