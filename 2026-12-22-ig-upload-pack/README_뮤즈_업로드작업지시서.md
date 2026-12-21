@@ -1,0 +1,371 @@
+# 뮤즈(Muse) 업로드 전용 작업지시서 — 인스타 3계정 1주차 (2026-12-22 ~ 12-28)
+
+- 작성: 2026-12-21 · 뚜비(Pickle) · **제작·검수 완료 · 업로드 대기**
+- 대상 계정: `@howtosee.art` · `@mike.decodes.korean` · `@mike.do.ingles`
+- 이 문서는 **업로드 전용 작업지시서**입니다. 문구·캡션·이미지·영상은 한 글자도 고치지 말고, 아래 순서대로 **그대로 복사**해 업로드한 뒤 **영구 URL과 게시 시각만** 회신해 주세요.
+
+## 0. 어디서 보나 — GitHub와 Google Drive에 똑같이 미러링되어 있습니다
+
+- GitHub: https://github.com/dwookmike-droid/english-reader/tree/main/2026-12-22-ig-upload-pack
+- Google Drive: https://drive.google.com/drive/folders/1hLXFBOZ9jhuD8RW4D_FBtnxxvjwvoYIE
+- 두 곳 내용은 같습니다. **보기 편한 쪽 하나**만 보고 업로드하세요. (둘 다 같은 파일·같은 캡션)
+
+## 1. 역할 분담 (확정)
+
+- **뚜비(제작 완료)**: 기획 · 대본 · 캡션 · 고정댓글 · 이미지(PNG) · 영상(MP4) · 검수.
+- **뮤즈(업로드만)**: 각 폴더의 `캡션.txt`·`고정댓글.txt`를 **그대로 복사**해 업로드하고, 게시 후 **영구 URL·게시 시각**만 회신.
+- **금지**: 캡션 수정·요약·재작성, 문구 바꿔 쓰기, 사실 추가, 이미지 편집·재가공, 다른 폴더·기존 게시물 수정·삭제.
+- 상태가 **⏸ 보류**인 항목은 영상이 준비되기 전까지 올리지 않습니다(아래 편성표의 `상태` 열 그대로).
+
+## 2. 이번 주 편성표 (2026-12-22 화 ~ 12-28 월, KST)
+
+> **릴스와 캐러셀은 종류가 완전히 다릅니다.** 같은 계정에서 같은 날 둘을 올리지 않고, 소재도 서로 겹치지 않습니다. 편성표 순서 그대로 올려 주세요.
+
+| 날짜 | 요일 | 시각(KST) | 계정 | 종류 | 폴더 · 파일 | 상태 |
+|---|---|---|---|---|---|---:|
+| 12/22 | 화 | 17:00 | `@mike.decodes.korean` | 캐러셀 | `gracia/캐러셀_01_14-15장_짧은대답5선` · `01.png`~`08.png` | ✅ 업로드 가능 |
+| 12/22 | 화 | 18:00 | `@howtosee.art` | 캐러셀 | `howtosee-art/캐러셀_01_청금석_울트라마린` · `01.png`~`06.png` | ✅ 업로드 가능 |
+| 12/22 | 화 | 19:00 | `@mike.do.ingles` | 릴스 | `ingles/릴스_01_1강_do` · 인트로+아웃트로만 | ⏸ 보류 — 마이크 촬영본 대기 |
+| 12/23 | 수 | 17:00 | `@mike.decodes.korean` | 릴스 | `gracia/릴스_01_16장_시계와열쇠` · 캡션·고정댓글만 | ⏸ 보류 — 영상 미제작 |
+| 12/23 | 수 | 18:00 | `@howtosee.art` | 릴스 | `howtosee-art/S1-11_안귀솔라_체스게임/릴스.mp4` | ✅ 업로드 가능 |
+| 12/23 | 수 | 19:00 | `@mike.do.ingles` | 캐러셀 | `ingles/캐러셀_01_전치사부사10대감각지도` · `01.png`~`06.png` | ✅ 업로드 가능 |
+| 12/24 | 목 | 19:00 | `@mike.do.ingles` | 릴스 | `ingles/릴스_02_2강_get` · 인트로+아웃트로만 | ⏸ 보류 — 마이크 촬영본 대기 |
+| 12/25 | 금 | 18:00 | `@howtosee.art` | 릴스 | `howtosee-art/S1-12_베르메르_진주귀걸이를한소녀/릴스.mp4` | ✅ 업로드 가능 |
+| 12/26 | 토 | 19:00 | `@mike.do.ingles` | 릴스 | `ingles/릴스_03_3강_take` · 인트로+아웃트로만 | ⏸ 보류 — 마이크 촬영본 대기 |
+| 12/27 | 일 | 19:00 | `@mike.do.ingles` | 캐러셀 | `ingles/캐러셀_02_make_vs_give` · `01.png`~`06.png` | ✅ 업로드 가능 |
+| 12/28 | 월 | 19:00 | `@mike.do.ingles` | 릴스 | `ingles/릴스_04_4강_put_up_with` · 인트로+아웃트로만 | ⏸ 보류 — 마이크 촬영본 대기 |
+
+### 릴스 vs 캐러셀 소재 분리 (겹침 0건)
+
+| 계정 | 릴스 소재 | 캐러셀 소재 |
+|---|---|---|
+| `@howtosee.art` | **S1-11** 안귀솔라 〈체스 게임〉(시선·서명) · **S1-12** 베르메르 〈진주 귀걸이를 한 소녀〉(트로니·진주) | **청금석·울트라마린**(파랑 물감의 값) — 사소페라토 〈기도하는 성모〉. 릴스 두 작품(안귀솔라·베르메르)과 작가·그림 모두 다름 |
+| `@mike.decodes.korean` | **16장** Hace muchos años (시계와 열쇠) | **14–15장** 짧은 대답 5선 (Ya está · Un poco · Es igual · No pasa nada · Como tú) |
+| `@mike.do.ingles` | **1강 do**(do without · do the laundry) · **2강 get**(get over · get out of) · **3강 take**(take it easy · take care of) · **4강 put & set**(put up with) | **전치사·부사 10대 감각 지도**(그림 00) · **make vs give**(make up · make it · give up · give in) |
+
+## 3. 공통 업로드 규칙 (꼭 지켜 주세요)
+
+1. **캡션은 원문 그대로.** `캡션.txt`(또는 아래 코드블록)을 한 글자도 바꾸지 말고 붙여넣습니다. 해시태그·줄바꿈·문장부호 포함.
+2. **고정댓글도 그대로.** 게시 직후 첫 댓글로 `고정댓글.txt` 문장을 그대로 붙이고 고정합니다.
+3. **캐러셀은 4:5 원본 유지.** 편집 화면에서 자르기 비율을 `4:5 (원본)`으로 두고 미리보기로 글자 잘림이 없는지 확인합니다. 파일은 `01 → 06`(또는 `01 → 08`) 번호순 그대로 고릅니다.
+4. **Threads 공유 토글은 끄기.**
+5. **한 건 올릴 때마다 프로필 새로고침 → 게시물 수 +1 확인 → 다음으로.** 안 늘면 반복해서 다시 올리지 말고 멈추고 보고합니다.
+6. **릴스**: 영상 파일 업로드 → 커버는 첫 프레임(훅) 그대로 → 캡션 붙여넣기 → 공유. 영상은 1080×1920 · 30fps · 무음(H.264)이라 앱에서 음원을 붙일 수 있습니다.
+7. **⏸ 보류 항목은 아직 올리지 않습니다.** 마이크 촬영본(ingles 릴스의 가르치는 본편 15~20초 / gracia 16장 릴스 영상)이 들어와 완성 영상이 준비되면 그때 다시 안내합니다.
+8. **문구가 이상해 보여도 고치지 말고** 그대로 올린 뒤 회신에 적어 주세요. 뚜비가 다음 수정에서 반영합니다.
+
+## 4. 업로드 항목 — 폴더 · 파일 · 캡션 · 고정댓글 (그대로 복사)
+
+### 4-1. [✅ 업로드 가능] `@howtosee.art` · S1-11 소포니스바 안귀솔라 〈체스 게임〉 — 릴스 (12/23 수 18:00)
+
+- Drive 폴더: https://drive.google.com/drive/folders/1MBufPidjMVVlR9HZr9nC-IhMRQLDjrMI
+- 파일: `릴스.mp4` (1080×1920 · 30fps · 무음 · 37.9초 · 7.9MB) · `캡션.txt` · `고정댓글.txt`
+
+**캡션**
+```text
+체스 두는 세 자매, 왜 한 명만 그림 밖을 볼까?
+
+왼쪽 루치아는 말을 잡고 밖을 본다. 맞은편 미네르바는 손을 들었고, 가운데 에우로파는 웃는다.
+그린 사람은 네 번째 자매 소포니스바 안귀솔라다. 1555년, 스물셋 무렵에 그렸다.
+체스판 가장자리에 세 자매와 하녀를 실물대로 그렸다고 적었다.
+
+—
+소포니스바 안귀솔라 〈체스 게임〉(Portrait of the Artist's Sisters Playing Chess), 1555, 캔버스에 유채(박물관 표기: 유채·템페라), 72×97cm, 포즈난 국립박물관(National Museum in Poznań), 소장번호 FR 434.
+출처: Smarthistory, Sofonisba Anguissola(https://smarthistory.org/sofonisba-anguissola/) / 포즈난 국립박물관 소장품 정보(https://mnp.art.pl/sofonisba-anguissola-gra-w-szachy-1555). 출생 연도는 1531~1535년으로 자료마다 다르고, 바사리가 이 그림을 본 해도 1556년과 1566년으로 갈린다.
+
+다음 편: 베르메르 〈진주 귀걸이를 한 소녀〉. 어깨 너머로 돌아온 그 시선은 무엇인가.
+
+루치아는 이긴 얼굴일까, 그리는 언니를 보는 얼굴일까? 한 단어로 골라라. 승리 / 언니
+
+#그림을보는법 #소포니스바안귀솔라
+```
+
+**고정댓글**
+```text
+루치아는 이긴 얼굴일까, 그리는 언니를 보는 얼굴일까? 한 단어로 골라라. 승리 / 언니
+```
+
+### 4-2. [✅ 업로드 가능] `@howtosee.art` · S1-12 요하네스 베르메르 〈진주 귀걸이를 한 소녀〉 — 릴스 (12/25 금 18:00)
+
+- Drive 폴더: https://drive.google.com/drive/folders/1BQ_K8ueU1YX7vlfUOYupMMu5N1zMewUu
+- 파일: `릴스.mp4` (1080×1920 · 30fps · 무음 · 36.2초 · 11.5MB) · `캡션.txt` · `고정댓글.txt` · `pearl_earring.jpg`(원본 이미지, 업로드용 아님)
+
+**캡션**
+```text
+고개를 돌린 건, 설렘일까 멈칫함일까?
+
+소녀는 어깨 너머로 우리를 본다. 입술이 살짝 벌어져 있고, 고개는 반쯤 돌아가 있다.
+귀걸이는 유난히 크다. 그런데 그 진주는 진짜라기엔 너무 크다. 붓질 두 번으로 끝났다. 왼쪽 위 흰 점 하나, 아래 흰 깃의 반사 하나. 고리조차 없다.
+1665년, 베르메르는 초상화가 아닌 '트로니'를 그렸다. 가상의 인물의 한 표정. 소녀가 누구인지는 지금도 모른다.
+
+—
+요하네스 베르메르 〈진주 귀걸이를 한 소녀〉(Girl with a Pearl Earring), c. 1665, 캔버스에 유채, 44.5×39cm, 마우리츠하위스(Mauritshuis), 헤이그, 소장번호 670.
+출처: Mauritshuis, Girl with a Pearl Earring(https://www.mauritshuis.nl/en/our-collection/artworks/670-girl-with-a-pearl-earring) / Mauritshuis, Closer to Vermeer and the Girl(https://www.mauritshuis.nl/en/our-collection/restoration-and-research/closer-to-vermeer-and-the-girl).
+
+소녀는 설렘 때문에 돌아봤을까, 멈칫해서 돌아봤을까? 한 단어로 골라라. 설렘 / 멈칫
+
+#그림을보는법 #베르메르 #진주귀걸이
+```
+
+**고정댓글**
+```text
+소녀는 설렘 때문에 돌아봤을까, 멈칫해서 돌아봤을까? 한 단어로 골라라. 설렘 / 멈칫
+```
+
+### 4-3. [✅ 업로드 가능] `@howtosee.art` · 캐러셀 01 — 청금석 · 울트라마린 (12/22 화 18:00)
+
+- Drive 폴더: https://drive.google.com/drive/folders/1zbT5GdDCF0WkY0tOxV3nClwR4lrXqWtq
+- 파일: `01.png` ~ `06.png` (1080×1350 · 6장) · `캡션.txt` · `고정댓글.txt`
+- 슬라이드: 01 표지 → 02 이름(바다 너머) → 03 제법 → 04 값 → 05 쓰임 → 06 정리표
+
+**캡션**
+```text
+왜 옛 그림의 파란 망토는 금보다 비쌌을까?
+
+그 파랑의 이름은 울트라마린. 라틴어로 '바다 너머'라는 뜻이다.
+청금석을 빻아 반죽하고 잿물에 풀어 건지기까지 몇 달. 15세기 피렌체에서 최고 등급은 값싼 파랑의 10~15배, 무게를 금과 맞바꿀 정도였다.
+그래서 화가들은 이 파랑을 아껴 마리아의 겉옷에만 썼다.
+
+—
+사소페라토(Sassoferrato) 〈기도하는 성모〉(The Virgin in Prayer), 1640–50, 캔버스에 유채, 73×57.7cm, 내셔널 갤러리(National Gallery, London), 소장번호 NG200.
+출처: National Gallery, Sassoferrato, The Virgin in Prayer(https://www.nationalgallery.org.uk/paintings/sassoferrato-the-virgin-in-prayer) / GIA, Gems on Canvas: Pigments Historically Sourced from Gem Materials(https://www.gia.edu/gems-gemology/fall-2022-gems-on-canvas).
+
+그 파랑이 금값이었다는 걸 알고 다시 보면, 더 예뻐 보이나, 무거워 보이나? 더 예쁘다 / 무겁다
+
+#그림을보는법 #울트라마린 #미술관치트키
+```
+
+**고정댓글**
+```text
+그 파랑이 금값이었다는 걸 알고 다시 보면, 더 예뻐 보이나, 무거워 보이나? 더 예쁘다 / 무겁다
+```
+
+### 4-4. [✅ 업로드 가능] `@mike.decodes.korean` · 캐러셀 01 — 14–15장 짧은 대답 5선 (12/22 화 17:00)
+
+- Drive 폴더: https://drive.google.com/drive/folders/1ML7oeLrPNwhvZEi76ImK8C_CrBa5OJPm
+- 파일: `01.png` ~ `08.png` (1080×1350 · 8장) · `캡션.txt` · `고정댓글.txt`
+- 슬라이드: 01 표지 → 02 Ya está → 03 Un poco → 04 Es igual → 05 No pasa nada → 06 Como tú → 07 정리 → 08 마무리(크림+골드)
+
+**캡션**
+```text
+14장과 15장에서 골라 온, 짧게 대답하는 스페인어 다섯 마디예요.
+«Ya está.» 한 마디면 끝났다고 말할 수 있어요. «Un poco.»라고 말한 다음 «Pero es igual.»로 넘어가고, «No pasa nada.»는 무서워하는 아이에게 건네는 한 마디예요. «Como tú.»는 상대가 한 말을 그대로 돌려주는 대답이고요.
+—
+출처: 14장 Tenía fiebre, 15장 Fuimos felices
+다섯 마디 중에 오늘 제일 먼저 써 볼 쪽은 어느 쪽인가요? Ya está / No pasa nada
+#스페인어공부 #그라시아의열쇠 #스페인어회화
+```
+
+**고정댓글**
+```text
+다섯 마디 중에 오늘 제일 먼저 써 볼 쪽은 어느 쪽인가요? Ya está / No pasa nada
+```
+
+### 4-5. [⏸ 보류 — 영상 미제작] `@mike.decodes.korean` · 릴스 01 — 16장 Hace muchos años (시계와 열쇠) (12/23 수 17:00 예정)
+
+- Drive 폴더: https://drive.google.com/drive/folders/196gokgYLb7UDL7KVD4uqWOJljw4SJRHs
+- 이 폴더에 있는 것: `캡션.txt` · `고정댓글.txt` · `업로드메모.md` (영상 없음)
+- 상태: v2 대본 확정(22컷 · 약 58초 · 마이크 직접 촬영). **촬영본이 들어와 `릴스.mp4`가 준비되기 전에는 업로드하지 않습니다.**
+- 미리 확인용 캡션·고정댓글:
+
+**캡션 (미리보기)**
+```text
+오랫동안 안 한 얘기야. Hace muchos años que no la cuento.
+수요일 밤, 몬세가 파란 원피스를 입고 찾아왔다. 윤하를 파랄렐로 데려가, 1978년 8월에 외할머니 순례를 데려온 적이 있다고 했다.
+엘 몰리노의 빨간 풍차 앞에서 꺼낸 옛 얘기. 그런데 시계가 어디 있느냐는 물음에는 “다음에”라고 미뤘다.
+그 시계는 지금 어디에 있을까.
+▶ 프로필 링크 → 16장 Hace muchos años 전체 듣기
+몬세의 얘기, 지금 들을래요, 다음에 들을래요? 한 단어로 골라 주세요. 지금 / 다음
+다음장 17장 Estaba sonriendo — 일요일 산트 안토니 장터, 노점이 백 개는 되는데 어떻게 찾죠?
+#스페인어공부 #그라시아의열쇠
+```
+
+**고정댓글 (미리보기)**
+```text
+몬세의 얘기, 지금 들을래요, 다음에 들을래요? 한 단어로 골라 주세요. 지금 / 다음
+```
+
+### 4-6. [⏸ 보류 — 마이크 촬영본 대기] `@mike.do.ingles` · 릴스 01~04 (그래픽 인트로·아웃트로만 있음)
+
+- 이 4개 폴더에는 **완성 릴스가 아닌 그래픽 틀**만 들어 있습니다: `인트로.mp4`(2.8초) · `아웃트로.mp4`(3.8초) · `캡션.txt` · `고정댓글.txt`.
+- **가르치는 본편(15~20초)은 마이크가 직접 촬영합니다.** 촬영본이 들어와 `인트로 + 본편 + 아웃트로`로 합쳐진 완성 MP4가 준비된 뒤에 올립니다. **지금은 업로드하지 않습니다.**
+- Drive 폴더:
+  - 릴스 01 1강 do: https://drive.google.com/drive/folders/1FsfEmUcn5crSkEmS81ThPBi6nS9tD7ti
+  - 릴스 02 2강 get: https://drive.google.com/drive/folders/1qKF_Yo49T1YdN4JYXhNU_39Zpo17eySH
+  - 릴스 03 3강 take: https://drive.google.com/drive/folders/1ZgmUyah4-zsQtpHsHhvwUw1kgTYO1Of3
+  - 릴스 04 4강 put up with: https://drive.google.com/drive/folders/1j4hrVwMhGVmzbiC-aQypVqVqXok80lSd
+
+**릴스 01 · 1강 do (do without · do the laundry) — 캡션 (미리보기)**
+```text
+미국 카페에서 "I want a latte"라고 말하셨나요? 원어민은 I'll do a latte라고 말해요. do는 동작이 뻔할 때 꺼내 쓰는 동사예요.
+집안일은 거의 다 do로 말해요. do the dishes, do the laundry, do the cleaning. do without은 '없이 지내다'예요. "I probably could have done without the countries of origin." 원산지 얘기까지는 안 해도 됐을 텐데, 그런 뜻이에요.
+오늘은 do 하나로 주문하고, 빨래하고, 불평까지 해 보세요.
+저장해 두고, 다음 편 2강 get에서 또 만나요.
+—
+쉬운 동사구로 살아남기 · 1강 do
+오늘 두 표현 중에 어느 쪽이 먼저 입에 붙을 것 같나요? do the laundry / do without
+#쉬운동사구 #영어회화 #영어공부
+```
+**고정댓글**
+```text
+오늘 두 표현 중에 어느 쪽이 먼저 입에 붙을 것 같나요? do the laundry / do without
+```
+
+**릴스 02 · 2강 get (get over · get out of) — 캡션 (미리보기)**
+```text
+전화했는데 안 받아요. 이걸 영어로 하면 I called, but nobody answered가 먼저 떠오르죠. 원어민은 전화가 연결되지 않을 때 이렇게 말해요. I can't get through.
+get 뒤에 방향만 바꿔 끼우면 뜻이 바뀌어요. over는 위로 넘어가는 그림이라 It took me a week to get over the flu. 감기에서 회복하는 데 일주일 걸렸어요. out of는 밖으로 빠져나오는 그림이라 How do I get out of this meeting? 이 회의에서 어떻게 빠져나오죠?
+오늘은 get 하나에 방향을 하나씩 붙여 말해 보세요.
+저장해 두고, 다음 편 3강 take에서 또 만나요.
+—
+쉬운 동사구로 살아남기 · 2강 get
+get over와 get out of 중에 어느 쪽이 먼저 입에 붙을 것 같나요? get over / get out of
+#쉬운동사구 #영어회화 #영어공부
+```
+**고정댓글**
+```text
+get over와 get out of 중에 어느 쪽이 먼저 입에 붙을 것 같나요? get over / get out of
+```
+
+**릴스 03 · 3강 take (take it easy · take care of) — 캡션 (미리보기)**
+```text
+문장 네 개를 먼저 말해 볼게요. 신발 벗어. 쓰레기 내놓을게. 이 일은 내가 맡을게. 내 일 좀 대신 맡아 줄래? 네 문장 다 take로 말해요. take off, take out, take on, take over.
+헤어질 때 Goodbye 대신 take it easy라고 해요. 직역하면 '무리하지 마'인데, 인사로 통째로 써요. take care of는 맡아서 처리하다, 돌보다. "Don't worry, I'll take care of everything tomorrow." 걱정 마, 내일 내가 다 처리할게.
+오늘은 take 하나로 주도권을 잡아 보세요.
+저장해 두고, 다음 편 4강 put & set에서 또 만나요.
+—
+쉬운 동사구로 살아남기 · 3강 take
+take it easy와 take care of 중에 어느 쪽이 먼저 입에 붙을 것 같나요? take it easy / take care of
+#쉬운동사구 #영어회화 #영어공부
+```
+**고정댓글**
+```text
+take it easy와 take care of 중에 어느 쪽이 먼저 입에 붙을 것 같나요? take it easy / take care of
+```
+
+**릴스 04 · 4강 put & set (put up with) — 캡션 (미리보기)**
+```text
+미루지 마세요. 이걸 영어로 하면 Don't delay가 먼저 떠오르죠. 원어민은 이렇게 말해요. Don't put it off.
+put 하나만 해도 put on, put off, put in, put away, put up with. 다 다른 뜻인데 동사는 같아요. up with는 위에 이고 버티는 그림이에요. "I can't put up with the noise anymore." 그 소음을 더는 못 참겠어요. put up with는 with까지가 한 덩어리예요. 참는 대상이 with 뒤에 와요.
+오늘은 put up with 하나로 참는 말을 끝내 보세요.
+저장해 두고, 다음 편에서 또 만나요.
+—
+쉬운 동사구로 살아남기 · 4강 put & set
+put up with와 put off 중에 어느 쪽이 먼저 입에 붙을 것 같나요? put up with / put off
+#쉬운동사구 #영어회화 #영어공부
+```
+**고정댓글**
+```text
+put up with와 put off 중에 어느 쪽이 먼저 입에 붙을 것 같나요? put up with / put off
+```
+
+### 4-7. [✅ 업로드 가능] `@mike.do.ingles` · 캐러셀 01 — 전치사·부사 10대 감각 지도 (12/23 수 19:00)
+
+- Drive 폴더: https://drive.google.com/drive/folders/1Qhin1AKTKuMK0i4JnEzaSWWoO3zb6_yR
+- 파일: `01.png` ~ `06.png` (1080×1350 · 6장) · `캡션.txt` · `고정댓글.txt`
+- 슬라이드: 01 표지(10개 전체) → 02 ON·OFF·UP·OUT → 03 OVER·THROUGH·INTO·DOWN → 04 ALONG·BACK + 공식 → 05 up 하나에 세 그림 → 06 정리
+
+**캡션**
+```text
+동사구가 안 외워지는 건 동사 때문이 아니에요. 뒤에 붙는 말, 전치사·부사 때문이에요.
+on은 닿아 있음, off는 떨어짐, up은 위로·끝까지, out은 밖으로. 열 개를 그림 한 장에 담았어요.
+처음 보는 동사구가 나오면 동사와 뒤의 말을 나눠서 두 그림을 겹쳐 보세요. turn down이면 돌려서 아래로 — 거절, 줄임이에요.
+저장해 두고, 모르는 동사구가 나오면 이 그림부터 꺼내 보세요.
+—
+쉬운 동사구로 살아남기 · 전치사·부사 그림 한 장
+여러분은 어느 전치사가 제일 헷갈리세요? up / out
+#쉬운동사구 #영어회화 #전치사
+```
+
+**고정댓글**
+```text
+여러분은 어느 전치사가 제일 헷갈리세요? up / out
+```
+
+### 4-8. [✅ 업로드 가능] `@mike.do.ingles` · 캐러셀 02 — make vs give (12/27 일 19:00)
+
+- Drive 폴더: https://drive.google.com/drive/folders/1l-yzsrr1R6fWm9Pf-3AvwhgsUbCv6ZAx
+- 파일: `01.png` ~ `06.png` (1080×1350 · 6장) · `캡션.txt` · `고정댓글.txt`
+- 슬라이드: 01 표지 → 02 MAKE UP → 03 MAKE IT → 04 GIVE UP → 05 GIVE IN → 06 정리
+
+**캡션**
+```text
+make는 만들어 내는 쪽, give는 내주는 쪽이에요.
+make up은 둘이 다시 하나로 완성되니까 화해, 없던 이야기를 끝까지 만들어 내면 지어내다는 뜻이 돼요. make it은 거기까지 가서 해냈다는 그림이에요. Sorry, I can't make it. 한 문장이면 약속 거절이 끝나요.
+give up은 손을 놓아 버리는 것, give in은 상대에게 안으로 굽히는 거예요. He finally gave in.은 결국 져 줬다는 뜻이고요.
+—
+쉬운 동사구로 살아남기 · 5강 make & give
+오늘 네 개 중에 제일 자주 쓸 것 같은 말은? make it / give up
+#쉬운동사구 #영어회화 #영어공부
+```
+
+**고정댓글**
+```text
+오늘 네 개 중에 제일 자주 쓸 것 같은 말은? make it / give up
+```
+
+### 4-9. [참고] `ingles/assets/` — 교재 직관 그림 원본 (업로드용 아님)
+
+- v2 교재의 직관 그림 원본 6장(864×1152 PNG): `00_전치사부사_10대_그림.png`, `01_1강_do_그림.png`, `02_2강_get_그림.png`, `03_3강_take_그림.png`, `04_4강_put_set_그림.png`, `05_5강_make_give_그림.png`.
+- Drive 폴더: https://drive.google.com/drive/folders/135dAwhypH7Bx84oh2BVyNGfytB-vbI9v — 이번 주 캐러셀·인트로/아웃트로에 쓴 원본입니다. **업로드하지 않습니다.**
+
+## 5. 회신 양식 (게시할 때마다 채워서 돌려주세요)
+
+게시 직후 아래 표를 채워 뚜비에게 돌려주세요. 확인하지 않은 값은 지어내지 말고 `미확인`으로 적습니다.
+
+| 날짜 | 계정 | 종류 | 게시 시각(KST) | 영구 URL | 비고(오류·특이사항) |
+|---|---|---|---|---|---|
+| 12/22 | `@mike.decodes.korean` | 캐러셀 01 (14–15장 짧은 대답) | | | |
+| 12/22 | `@howtosee.art` | 캐러셀 01 (청금석·울트라마린) | | | |
+| 12/23 | `@howtosee.art` | 릴스 S1-11 (체스 게임) | | | |
+| 12/23 | `@mike.do.ingles` | 캐러셀 01 (전치사·부사 10대) | | | |
+| 12/25 | `@howtosee.art` | 릴스 S1-12 (진주 귀걸이) | | | |
+| 12/27 | `@mike.do.ingles` | 캐러셀 02 (make vs give) | | | |
+| (촬영본 도착 후) | `@mike.do.ingles` | 릴스 01~04 | | | |
+| (촬영본 도착 후) | `@mike.decodes.korean` | 릴스 16장 | | | |
+
+**회신 체크리스트**
+- [ ] 캡션·고정댓글을 한 글자도 바꾸지 않고 그대로 붙여넣었다.
+- [ ] 캐러셀 자르기 비율을 `4:5 (원본)`으로 맞추고, 파일을 `01 → 06`(또는 `01 → 08`) 번호순으로 올렸다.
+- [ ] Threads 공유 토글을 껐다.
+- [ ] 한 건 올릴 때마다 프로필을 새로고침해 게시물 수 +1을 확인했다.
+- [ ] 게시 직후 `고정댓글.txt` 문장을 첫 댓글로 달고 고정했다.
+- [ ] ⏸ 보류 항목(ingles 릴스 01~04 · gracia 릴스 16장)은 올리지 않았다.
+- [ ] 게시한 게시물의 **영구 URL**과 **게시 시각(KST)**을 위 표에 적었다.
+
+## 6. 이번 패키지 파일 트리
+
+```text
+2026-12-22-ig-upload-pack/
+├─ README_뮤즈_업로드작업지시서.md   (이 문서)
+├─ howtosee-art/
+│  ├─ S1-11_안귀솔라_체스게임/        릴스.mp4 · 캡션.txt · 고정댓글.txt
+│  ├─ S1-12_베르메르_진주귀걸이를한소녀/  릴스.mp4 · 캡션.txt · 고정댓글.txt · pearl_earring.jpg
+│  └─ 캐러셀_01_청금석_울트라마린/     01.png~06.png · 캡션.txt · 고정댓글.txt
+├─ gracia/
+│  ├─ 릴스_01_16장_시계와열쇠/         캡션.txt · 고정댓글.txt · 업로드메모.md
+│  └─ 캐러셀_01_14-15장_짧은대답5선/    01.png~08.png · 캡션.txt · 고정댓글.txt
+└─ ingles/
+   ├─ 릴스_01_1강_do/                인트로.mp4 · 아웃트로.mp4 · 캡션.txt · 고정댓글.txt
+   ├─ 릴스_02_2강_get/               인트로.mp4 · 아웃트로.mp4 · 캡션.txt · 고정댓글.txt
+   ├─ 릴스_03_3강_take/              인트로.mp4 · 아웃트로.mp4 · 캡션.txt · 고정댓글.txt
+   ├─ 릴스_04_4강_put_up_with/       인트로.mp4 · 아웃트로.mp4 · 캡션.txt · 고정댓글.txt
+   ├─ 캐러셀_01_전치사부사10대감각지도/  01.png~06.png · 캡션.txt · 고정댓글.txt
+   ├─ 캐러셀_02_make_vs_give/        01.png~06.png · 캡션.txt · 고정댓글.txt
+   └─ assets/                        (교재 직관 그림 원본 6장 — 업로드용 아님)
+```
+
+## 7. 제작 상태 요약 (누가 무엇을 만들었나)
+
+| 구분 | 상태 | 실측 |
+|---|---|---|
+| `@howtosee.art` S1-11 릴스 | ✅ 완성 MP4 (업로드 가능) | 1080×1920 · 30fps · 무음 · 37.9초 · H.264 |
+| `@howtosee.art` S1-12 릴스 | ✅ 완성 MP4 (업로드 가능) | 1080×1920 · 30fps · 무음 · 36.2초 · H.264 |
+| `@howtosee.art` 캐러셀 01 (청금석·울트라마린) | ✅ 완성 PNG 6장 | 1080×1350 |
+| `@mike.decodes.korean` 캐러셀 01 (14–15장 짧은 대답) | ✅ 완성 PNG 8장 | 1080×1350 |
+| `@mike.decodes.korean` 릴스 16장 | ⏸ 영상 미제작 — v2 대본 확정, 마이크 직접 촬영 후 제공 | 캡션·고정댓글만 있음 |
+| `@mike.do.ingles` 캐러셀 01 (10대 감각 지도) | ✅ 완성 PNG 6장 | 1080×1350 |
+| `@mike.do.ingles` 캐러셀 02 (make vs give) | ✅ 완성 PNG 6장 | 1080×1350 |
+| `@mike.do.ingles` 릴스 01~04 | ⏸ 그래픽 인트로(2.8초)·아웃트로(3.8초)만 있음 — **가르치는 본편 15~20초는 마이크 직접 촬영 대기** | 1080×1920 · 30fps · 무음 |
+
+*끝. 이 문서와 같은 내용이 Google Drive 폴더 「인스타_3계정_1주차_업로드완성본_2026-12-22」에도 있습니다.*
