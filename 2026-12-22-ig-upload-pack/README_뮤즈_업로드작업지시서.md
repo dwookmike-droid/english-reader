@@ -1,6 +1,7 @@
 # 뮤즈(Muse) 업로드 전용 작업지시서 — 인스타 3계정 1주차 (2026-12-22 ~ 12-28)
 
 - 작성: 2026-12-21 · 뚜비(Pickle) · **제작·검수 완료 · 업로드 대기**
+- 최종 갱신: 2026-12-22 — `@mike.do.ingles` **1~5강 4패턴 캐러셀 5편**(`캐러셀_03`~`캐러셀_07`, 30장 + 캡션·고정댓글) 추가
 - 대상 계정: `@howtosee.art` · `@mike.decodes.korean` · `@mike.do.ingles`
 - 이 문서는 **업로드 전용 작업지시서**입니다. 문구·캡션·이미지·영상은 한 글자도 고치지 말고, 아래 순서대로 **그대로 복사**해 업로드한 뒤 **영구 URL과 게시 시각만** 회신해 주세요.
 
@@ -19,7 +20,7 @@
 
 ## 2. 이번 주 편성표 (2026-12-22 화 ~ 12-28 월, KST)
 
-> **릴스와 캐러셀은 종류가 완전히 다릅니다.** 같은 계정에서 같은 날 둘을 올리지 않고, 소재도 서로 겹치지 않습니다. 편성표 순서 그대로 올려 주세요.
+> **릴스와 캐러셀은 종류가 완전히 다릅니다.** 같은 계정에서 같은 날 둘을 올리지 않습니다. 편성표 순서 그대로 올려 주세요. (신규 캐러셀 03~07과 보류 중인 릴스·캐러셀 02의 소재 중복은 아래 점검 메모를 참고하세요.)
 
 | 날짜 | 요일 | 시각(KST) | 계정 | 종류 | 폴더 · 파일 | 상태 |
 |---|---|---|---|---|---|---:|
@@ -34,14 +35,34 @@
 | 12/26 | 토 | 19:00 | `@mike.do.ingles` | 릴스 | `ingles/릴스_03_3강_take` · 인트로+아웃트로만 | ⏸ 보류 — 마이크 촬영본 대기 |
 | 12/27 | 일 | 19:00 | `@mike.do.ingles` | 캐러셀 | `ingles/캐러셀_02_make_vs_give` · `01.png`~`06.png` | ✅ 업로드 가능 |
 | 12/28 | 월 | 19:00 | `@mike.do.ingles` | 릴스 | `ingles/릴스_04_4강_put_up_with` · 인트로+아웃트로만 | ⏸ 보류 — 마이크 촬영본 대기 |
+| 편성 대기 | — | 미정 | `@mike.do.ingles` | 캐러셀 | `ingles/캐러셀_03_1강_do_4패턴` · `01.png`~`06.png` | ✅ 업로드 가능 |
+| 편성 대기 | — | 미정 | `@mike.do.ingles` | 캐러셀 | `ingles/캐러셀_04_2강_get_4패턴` · `01.png`~`06.png` | ✅ 업로드 가능 |
+| 편성 대기 | — | 미정 | `@mike.do.ingles` | 캐러셀 | `ingles/캐러셀_05_3강_take_4패턴` · `01.png`~`06.png` | ✅ 업로드 가능 |
+| 편성 대기 | — | 미정 | `@mike.do.ingles` | 캐러셀 | `ingles/캐러셀_06_4강_put_set_4패턴` · `01.png`~`06.png` | ✅ 업로드 가능 |
+| 편성 대기 | — | 미정 | `@mike.do.ingles` | 캐러셀 | `ingles/캐러셀_07_5강_make_give_4패턴` · `01.png`~`06.png` | ✅ 업로드 가능 |
 
-### 릴스 vs 캐러셀 소재 분리 (겹침 0건)
+> **추가 5편(`캐러셀_03`~`캐러셀_07`)은 ✅ 업로드 가능 상태로 패키지에 들어왔지만 게시 날짜·시각은 아직 편성 전입니다.** 뚜비가 날짜·시각을 정해 이 표에 반영하기 전에는 올리지 말고, 위에 날짜가 잡힌 행만 순서대로 올려 주세요.
+
+### 릴스 vs 캐러셀 소재 분리
 
 | 계정 | 릴스 소재 | 캐러셀 소재 |
 |---|---|---|
 | `@howtosee.art` | **S1-11** 안귀솔라 〈체스 게임〉(시선·서명) · **S1-12** 베르메르 〈진주 귀걸이를 한 소녀〉(트로니·진주) | **청금석·울트라마린**(파랑 물감의 값) — 사소페라토 〈기도하는 성모〉. 릴스 두 작품(안귀솔라·베르메르)과 작가·그림 모두 다름 |
 | `@mike.decodes.korean` | **16장** Hace muchos años (시계와 열쇠) | **14–15장** 짧은 대답 5선 (Ya está · Un poco · Es igual · No pasa nada · Como tú) |
 | `@mike.do.ingles` | **1강 do**(do without · do the laundry) · **2강 get**(get over · get out of) · **3강 take**(take it easy · take care of) · **4강 put & set**(put up with) | **전치사·부사 10대 감각 지도**(그림 00) · **make vs give**(make up · make it · give up · give in) |
+> **소재 중복 점검(2026-12-22)**: 신규 `캐러셀_03`~`캐러셀_07`은 1~5강 4패턴을 다루는 편이라 ⏸ 보류 중인 릴스 01~04와 같은 강의 표현이 겹칩니다(캐러셀_03 do ↔ 릴스 01, 캐러셀_04 get ↔ 릴스 02, 캐러셀_05 take ↔ 릴스 03, 캐러셀_06 put & set ↔ 릴스 04). 특히 `캐러셀_07`(5강 make & give 4패턴)은 `캐러셀_02`(make vs give)와 4패턴이 그대로 같습니다. `캐러셀_01`(전치사·부사 10대 감각 지도)은 이론 지도 편이라 겹치지 않습니다. 같은 계정·같은 날에 겹쳐 올리지 말고, 릴스 01~04가 촬영본으로 올라오게 되면 편성 때 주제가 겹치지 않게 순서를 잡아 주세요.
+
+### 신규 5편 — `@mike.do.ingles` 1~5강 4패턴 캐러셀 (모두 ✅ 업로드 가능 · 날짜·시각 편성 전)
+
+2026-12-22 추가분입니다. 5편 모두 **1컷 = 1장 · 총 6장**(`01.png`~`06.png`, 1080×1350)이고, **표지(`01.png`)는 다크 히어로 스타일**(차콜 배경 + 초구체 독자 호명 훅 → 취소선 시험 영어 → 거대 머스터드 원어민 문장)입니다. 02~05는 `✕ 시험 영어 → ✓ 원어민` 비교 + 예문 3개 + 한 줄 팁, 06은 4줄 정리 + 저장 CTA입니다. 캡션·고정댓글은 각 폴더의 `캡션.txt`·`고정댓글.txt`(§4-9~4-13 코드블록과 동일)입니다.
+
+| 편 | 폴더 | 슬라이드 | 표지 훅 (`01.png`) | 캡션 · 고정댓글 | Drive · GitHub |
+|---|---|---|---|---|---|
+| 캐러셀 03 · 1강 do 4패턴 | `ingles/캐러셀_03_1강_do_4패턴` | 6장 (`01.png`~`06.png`) | `영어 12년 배운 2030 직장인인데` / `여행 카페에서 주문 막히면 주목` → ~~`I want a latte, please.`~~ → **`I'll do a latte.`** | 같은 폴더 `캡션.txt` · `고정댓글.txt` | [Drive](https://drive.google.com/drive/folders/1sOMNgLONVZAkzcxQhU5-vTZr_YelWHG_) · [GitHub](https://github.com/dwookmike-droid/english-reader/tree/main/2026-12-22-ig-upload-pack/ingles/캐러셀_03_1강_do_4패턴) |
+| 캐러셀 04 · 2강 get 4패턴 | `ingles/캐러셀_04_2강_get_4패턴` | 6장 (`01.png`~`06.png`) | `토익 공부까지 했는데` / `호텔 전화가 안 연결돼 말문 막히면 주목` → ~~`I called, but nobody answered.`~~ → **`I can't get through.`** | 같은 폴더 `캡션.txt` · `고정댓글.txt` | [Drive](https://drive.google.com/drive/folders/1szTVgd_Q5igIh4HVk9UTKZM39-5ug_lo) · [GitHub](https://github.com/dwookmike-droid/english-reader/tree/main/2026-12-22-ig-upload-pack/ingles/캐러셀_04_2강_get_4패턴) |
+| 캐러셀 05 · 3강 take 4패턴 | `ingles/캐러셀_05_3강_take_4패턴` | 6장 (`01.png`~`06.png`) | `수능 1등급 출신인데` / `외국인 앞에서 신발 벗으랄 때 말문 막히면 주목` → ~~`Could you please remove your shoes?`~~ → **`Take off your shoes.`** | 같은 폴더 `캡션.txt` · `고정댓글.txt` | [Drive](https://drive.google.com/drive/folders/1URbMxdKfig_KN-lhUU3OwhUuS3o_6uMI) · [GitHub](https://github.com/dwookmike-droid/english-reader/tree/main/2026-12-22-ig-upload-pack/ingles/캐러셀_05_3강_take_4패턴) |
+| 캐러셀 06 · 4강 put & set 4패턴 | `ingles/캐러셀_06_4강_put_set_4패턴` | 6장 (`01.png`~`06.png`) | `영어 회의·여행 다 다녀왔는데` / `미루다·참다가 바로 안 나오면 주목` → ~~`I will postpone it until tomorrow.`~~ → **`I'll put it off until tomorrow.`** | 같은 폴더 `캡션.txt` · `고정댓글.txt` | [Drive](https://drive.google.com/drive/folders/1s1lqEoBMzgoN3RBe6COAdSo7VGe03hI_) · [GitHub](https://github.com/dwookmike-droid/english-reader/tree/main/2026-12-22-ig-upload-pack/ingles/캐러셀_06_4강_put_set_4패턴) |
+| 캐러셀 07 · 5강 make & give 4패턴 | `ingles/캐러셀_07_5강_make_give_4패턴` | 6장 (`01.png`~`06.png`) | `단어는 수천 개 외웠는데` / `약속 거절할 때 말문이 막히면 주목` → ~~`Sorry, I can't go tonight.`~~ → **`Sorry, I can't make it.`** | 같은 폴더 `캡션.txt` · `고정댓글.txt` | [Drive](https://drive.google.com/drive/folders/15K0r6QELiFT44-zBpzLkYndHa5IL3ebK) · [GitHub](https://github.com/dwookmike-droid/english-reader/tree/main/2026-12-22-ig-upload-pack/ingles/캐러셀_07_5강_make_give_4패턴) |
 
 ## 3. 공통 업로드 규칙 (꼭 지켜 주세요)
 
@@ -304,7 +325,132 @@ give up은 손을 놓아 버리는 것, give in은 상대에게 안으로 굽히
 오늘 네 개 중에 제일 자주 쓸 것 같은 말은? make it / give up
 ```
 
-### 4-9. [참고] `ingles/assets/` — 교재 직관 그림 원본 (업로드용 아님)
+### 4-9. [✅ 업로드 가능 · 편성 대기] `@mike.do.ingles` · 캐러셀 03 — 1강 do 4패턴 (다크 히어로 표지)
+
+- Drive 폴더: https://drive.google.com/drive/folders/1sOMNgLONVZAkzcxQhU5-vTZr_YelWHG_
+- GitHub 폴더: https://github.com/dwookmike-droid/english-reader/tree/main/2026-12-22-ig-upload-pack/ingles/캐러셀_03_1강_do_4패턴
+- 파일: `01.png` ~ `06.png` (1080×1350 · 6장) · `캡션.txt` · `고정댓글.txt`
+- 표지 훅(`01.png`, 다크 히어로): `영어 12년 배운 2030 직장인인데` / `여행 카페에서 주문 막히면 주목` → ~~`I want a latte, please.`~~ → **`I'll do a latte.`** · 하단 `동사 do 하나로 주문·결제·일정·거절 끝`
+- 슬라이드: 01 표지(다크 히어로) → 02 I'LL DO (주문·선택할 때) → 03 I'LL DO A CARD (결제·수단 말할 때) → 04 CAN WE DO (일정·시간 잡을 때) → 05 I DON'T DO (취향·거절할 때) → 06 정리표 + 저장 CTA
+
+**캡션**
+```text
+수능·토익에선 do가 '하다'로 끝나죠. 그런데 카페에서 주문할 때도, 계산할 때도, 약속 잡을 때도 원어민은 do 하나로 끝내요.
+I'll do a latte. (라떼로 할게요) I'll do a card. (카드로 낼게요) Can we do Friday? (금요일 어때요?) I don't do spicy food. (매운 건 안 먹어요)
+동작이 뻔한 자리에 order, pay, meet을 굳이 붙이지 않아도 돼요. do 하나면 말이 짧아지고 입에 붙어요.
+저장해 두고, 카페·약속 잡기 전에 한 번만 꺼내 보세요.
+—
+쉬운 동사구로 살아남기 · 1강 do
+오늘 네 개 중에 제일 자주 쓸 것 같은 말은? I'll do / Can we do
+#쉬운동사구 #영어회화 #영어공부
+```
+
+**고정댓글**
+```text
+오늘 네 개 중에 제일 자주 쓸 것 같은 말은? I'll do / Can we do
+```
+
+### 4-10. [✅ 업로드 가능 · 편성 대기] `@mike.do.ingles` · 캐러셀 04 — 2강 get 4패턴 (다크 히어로 표지)
+
+- Drive 폴더: https://drive.google.com/drive/folders/1szTVgd_Q5igIh4HVk9UTKZM39-5ug_lo
+- GitHub 폴더: https://github.com/dwookmike-droid/english-reader/tree/main/2026-12-22-ig-upload-pack/ingles/캐러셀_04_2강_get_4패턴
+- 파일: `01.png` ~ `06.png` (1080×1350 · 6장) · `캡션.txt` · `고정댓글.txt`
+- 표지 훅(`01.png`, 다크 히어로): `토익 공부까지 했는데` / `호텔 전화가 안 연결돼 말문 막히면 주목` → ~~`I called, but nobody answered.`~~ → **`I can't get through.`** · 하단 `동사 get 하나로 연결·회복·빠져나오기·잘 지내기 끝`
+- 슬라이드: 01 표지(다크 히어로) → 02 GET THROUGH (전화가 안 연결될 때) → 03 GET OVER (아프고 나서 회복될 때) → 04 GET OUT OF (하기 싫은 자리에서 빠질 때) → 05 GET ALONG (사람과 잘 지낼 때) → 06 정리표 + 저장 CTA
+
+**캡션**
+```text
+수능·토익에선 get이 '얻다'로 끝나죠. 그런데 전화가 안 연결될 때도, 아프고 나서 나을 때도, 하기 싫은 자리에서 빠져나올 때도 원어민은 get 뒤에 방향 하나만 붙여요.
+I can't get through. (전화가 안 연결돼요) I got over the flu. (감기 다 나았어요) How do I get out of it? (어떻게 빠져나오죠?) I get along with my neighbors. (이웃들과 잘 지내요)
+get 뒤에 through, over, out of, along을 끼우면 뜻이 방향을 따라 움직여요. get 하나면 말이 짧아지고 귀에도 잘 들려요.
+저장해 두고, 전화가 안 될 때 한 번만 꺼내 보세요.
+—
+쉬운 동사구로 살아남기 · 2강 get
+오늘 네 개 중에 제일 자주 쓸 것 같은 말은? get through / get over / get out of / get along
+#쉬운동사구 #영어회화 #영어공부
+```
+
+**고정댓글**
+```text
+오늘 네 개 중에 제일 자주 쓸 것 같은 말은? get through / get over / get out of / get along
+```
+
+### 4-11. [✅ 업로드 가능 · 편성 대기] `@mike.do.ingles` · 캐러셀 05 — 3강 take 4패턴 (다크 히어로 표지)
+
+- Drive 폴더: https://drive.google.com/drive/folders/1URbMxdKfig_KN-lhUU3OwhUuS3o_6uMI
+- GitHub 폴더: https://github.com/dwookmike-droid/english-reader/tree/main/2026-12-22-ig-upload-pack/ingles/캐러셀_05_3강_take_4패턴
+- 파일: `01.png` ~ `06.png` (1080×1350 · 6장) · `캡션.txt` · `고정댓글.txt`
+- 표지 훅(`01.png`, 다크 히어로): `수능 1등급 출신인데` / `외국인 앞에서 신발 벗으랄 때 말문 막히면 주목` → ~~`Could you please remove your shoes?`~~ → **`Take off your shoes.`** · 하단 `동사 take 하나로 벗기·꺼내기·떠맡기·넘겨받기 끝`
+- 슬라이드: 01 표지(다크 히어로) → 02 TAKE OFF (신발·옷을 벗을 때) → 03 TAKE OUT (쓰레기·물건을 꺼낼 때) → 04 TAKE ON (일을 떠맡을 때) → 05 TAKE OVER (일을 대신 넘겨받을 때) → 06 정리표 + 저장 CTA
+
+**캡션**
+```text
+수능 영어에서 take는 늘 '가져가다'로 외우죠. 그런데 신발을 벗을 때도, 쓰레기를 내놓을 때도, 일을 떠맡을 때도 원어민은 take 하나로 말해요.
+Take off your shoes. (신발 벗어 주세요) I'll take out the trash. (쓰레기 내다 버릴게요) She took on too much work. (일을 너무 많이 떠맡았어요) Can you take over for me? (제 일 좀 대신 맡아 줄 수 있어요?)
+off, out, on, over가 take 뒤에 붙으면 손이 가는 방향이 바뀌어요. take off는 '테이꼬ㅍ', take out은 '테이까웃'처럼 이어서 읽으면 원어민 소리도 들려요.
+저장해 두고, 현관에서 신발 벗을 때 한 번만 꺼내 보세요.
+—
+쉬운 동사구로 살아남기 · 3강 take
+오늘 네 개 중에 제일 자주 쓸 것 같은 말은? take off / take out / take on / take over
+#쉬운동사구 #영어회화 #영어공부
+```
+
+**고정댓글**
+```text
+오늘 네 개 중에 제일 자주 쓸 것 같은 말은? take off / take out / take on / take over
+```
+
+### 4-12. [✅ 업로드 가능 · 편성 대기] `@mike.do.ingles` · 캐러셀 06 — 4강 put & set 4패턴 (다크 히어로 표지)
+
+- Drive 폴더: https://drive.google.com/drive/folders/1s1lqEoBMzgoN3RBe6COAdSo7VGe03hI_
+- GitHub 폴더: https://github.com/dwookmike-droid/english-reader/tree/main/2026-12-22-ig-upload-pack/ingles/캐러셀_06_4강_put_set_4패턴
+- 파일: `01.png` ~ `06.png` (1080×1350 · 6장) · `캡션.txt` · `고정댓글.txt`
+- 표지 훅(`01.png`, 다크 히어로): `영어 회의·여행 다 다녀왔는데` / `미루다·참다가 바로 안 나오면 주목` → ~~`I will postpone it until tomorrow.`~~ → **`I'll put it off until tomorrow.`** · 하단 `put·set 하나로 미루기·참기·입기·회의 잡기 끝`
+- 슬라이드: 01 표지(다크 히어로) → 02 PUT OFF (일을 미룰 때) → 03 PUT UP WITH (싫은 걸 참을 때) → 04 PUT ON (옷을 입을 때) → 05 SET UP (회의·장비를 준비할 때) → 06 정리표 + 저장 CTA
+
+**캡션**
+```text
+영어에서 제일 많이 틀리는 건 동사가 아니라 전치사예요. put 하나에 off, up with, on이 붙는 대로 뜻이 달라지고, set up은 회의도 프린터도 준비해요.
+Don't put it off. Do it today. (미루지 말고 오늘 하세요) I can't put up with the noise. (그 소음 더는 못 참겠어요) Put on your coat. (코트 입어요) I set up a meeting for Friday. (금요일 회의를 잡아 뒀어요)
+put off는 '미루다', put up with는 '참다', put on은 '입다', set up은 '준비·설치·회의 잡기'예요. put up with는 with까지가 한 덩어리예요.
+저장해 두고, 보고서를 미루고 싶을 때 한 번만 꺼내 보세요.
+—
+쉬운 동사구로 살아남기 · 4강 put & set
+오늘 네 개 중에 제일 자주 쓸 것 같은 말은? put off / put up with / put on / set up
+#쉬운동사구 #영어회화 #영어공부
+```
+
+**고정댓글**
+```text
+오늘 네 개 중에 제일 자주 쓸 것 같은 말은? put off / put up with / put on / set up
+```
+
+### 4-13. [✅ 업로드 가능 · 편성 대기] `@mike.do.ingles` · 캐러셀 07 — 5강 make & give 4패턴 (다크 히어로 표지)
+
+- Drive 폴더: https://drive.google.com/drive/folders/15K0r6QELiFT44-zBpzLkYndHa5IL3ebK
+- GitHub 폴더: https://github.com/dwookmike-droid/english-reader/tree/main/2026-12-22-ig-upload-pack/ingles/캐러셀_07_5강_make_give_4패턴
+- 파일: `01.png` ~ `06.png` (1080×1350 · 6장) · `캡션.txt` · `고정댓글.txt`
+- 표지 훅(`01.png`, 다크 히어로): `단어는 수천 개 외웠는데` / `약속 거절할 때 말문이 막히면 주목` → ~~`Sorry, I can't go tonight.`~~ → **`Sorry, I can't make it.`** · 하단 `make·give 하나로 화해·해내기·포기·굴복 끝`
+- 슬라이드: 01 표지(다크 히어로) → 02 MAKE UP (다툰 뒤 화해할 때) → 03 MAKE IT (약속에 갈 수 있을 때·없을 때) → 04 GIVE UP (포기하고 싶을 때) → 05 GIVE IN (결국 져 주거나 굴복할 때) → 06 정리표 + 저장 CTA
+
+**캡션**
+```text
+시험에 안 나오는 동사구가 실제 말에서는 제일 자주 나와요. make up은 화해, make it은 해내거나 약속 자리에 가는 것, give up은 포기, give in은 굽히는 거예요.
+We made up after the fight. (싸우고 나서 화해했어요) Sorry, I can't make it tonight. (미안해요, 오늘 밤엔 못 가요) Don't give up. You're almost there. (포기하지 마세요, 거의 다 왔어요) He finally gave in. (그는 결국 졌어요)
+약속을 거절할 때는 I can't go 대신 I can't make it이 훨씬 자연스러워요. give up은 내가 손을 놓는 것, give in은 상대에게 굽히는 것이라서 둘은 다르게 써요.
+저장해 두고, 약속 거절할 때 한 번만 꺼내 보세요.
+—
+쉬운 동사구로 살아남기 · 5강 make & give
+오늘 네 개 중에 제일 자주 쓸 것 같은 말은? make up / make it / give up / give in
+#쉬운동사구 #영어회화 #영어공부
+```
+
+**고정댓글**
+```text
+오늘 네 개 중에 제일 자주 쓸 것 같은 말은? make up / make it / give up / give in
+```
+
+### 4-14. [참고] `ingles/assets/` — 교재 직관 그림 원본 (업로드용 아님)
 
 - v2 교재의 직관 그림 원본 6장(864×1152 PNG): `00_전치사부사_10대_그림.png`, `01_1강_do_그림.png`, `02_2강_get_그림.png`, `03_3강_take_그림.png`, `04_4강_put_set_그림.png`, `05_5강_make_give_그림.png`.
 - Drive 폴더: https://drive.google.com/drive/folders/135dAwhypH7Bx84oh2BVyNGfytB-vbI9v — 이번 주 캐러셀·인트로/아웃트로에 쓴 원본입니다. **업로드하지 않습니다.**
@@ -321,6 +467,11 @@ give up은 손을 놓아 버리는 것, give in은 상대에게 안으로 굽히
 | 12/23 | `@mike.do.ingles` | 캐러셀 01 (전치사·부사 10대) | | | |
 | 12/25 | `@howtosee.art` | 릴스 S1-12 (진주 귀걸이) | | | |
 | 12/27 | `@mike.do.ingles` | 캐러셀 02 (make vs give) | | | |
+| (편성 후) | `@mike.do.ingles` | 캐러셀 03 (1강 do) | | | |
+| (편성 후) | `@mike.do.ingles` | 캐러셀 04 (2강 get) | | | |
+| (편성 후) | `@mike.do.ingles` | 캐러셀 05 (3강 take) | | | |
+| (편성 후) | `@mike.do.ingles` | 캐러셀 06 (4강 put & set) | | | |
+| (편성 후) | `@mike.do.ingles` | 캐러셀 07 (5강 make & give) | | | |
 | (촬영본 도착 후) | `@mike.do.ingles` | 릴스 01~04 | | | |
 | (촬영본 도착 후) | `@mike.decodes.korean` | 릴스 16장 | | | |
 
@@ -352,6 +503,11 @@ give up은 손을 놓아 버리는 것, give in은 상대에게 안으로 굽히
    ├─ 릴스_04_4강_put_up_with/       인트로.mp4 · 아웃트로.mp4 · 캡션.txt · 고정댓글.txt
    ├─ 캐러셀_01_전치사부사10대감각지도/  01.png~06.png · 캡션.txt · 고정댓글.txt
    ├─ 캐러셀_02_make_vs_give/        01.png~06.png · 캡션.txt · 고정댓글.txt
+   ├─ 캐러셀_03_1강_do_4패턴/            01.png~06.png · 캡션.txt · 고정댓글.txt
+   ├─ 캐러셀_04_2강_get_4패턴/           01.png~06.png · 캡션.txt · 고정댓글.txt
+   ├─ 캐러셀_05_3강_take_4패턴/          01.png~06.png · 캡션.txt · 고정댓글.txt
+   ├─ 캐러셀_06_4강_put_set_4패턴/       01.png~06.png · 캡션.txt · 고정댓글.txt
+   ├─ 캐러셀_07_5강_make_give_4패턴/     01.png~06.png · 캡션.txt · 고정댓글.txt
    └─ assets/                        (교재 직관 그림 원본 6장 — 업로드용 아님)
 ```
 
@@ -366,6 +522,11 @@ give up은 손을 놓아 버리는 것, give in은 상대에게 안으로 굽히
 | `@mike.decodes.korean` 릴스 16장 | ⏸ 영상 미제작 — v2 대본 확정, 마이크 직접 촬영 후 제공 | 캡션·고정댓글만 있음 |
 | `@mike.do.ingles` 캐러셀 01 (10대 감각 지도) | ✅ 완성 PNG 6장 | 1080×1350 |
 | `@mike.do.ingles` 캐러셀 02 (make vs give) | ✅ 완성 PNG 6장 | 1080×1350 |
+| `@mike.do.ingles` 캐러셀 03 (1강 do 4패턴) | ✅ 완성 PNG 6장 | 1080×1350 · 다크 히어로 표지 |
+| `@mike.do.ingles` 캐러셀 04 (2강 get 4패턴) | ✅ 완성 PNG 6장 | 1080×1350 · 다크 히어로 표지 |
+| `@mike.do.ingles` 캐러셀 05 (3강 take 4패턴) | ✅ 완성 PNG 6장 | 1080×1350 · 다크 히어로 표지 |
+| `@mike.do.ingles` 캐러셀 06 (4강 put & set 4패턴) | ✅ 완성 PNG 6장 | 1080×1350 · 다크 히어로 표지 |
+| `@mike.do.ingles` 캐러셀 07 (5강 make & give 4패턴) | ✅ 완성 PNG 6장 | 1080×1350 · 다크 히어로 표지 |
 | `@mike.do.ingles` 릴스 01~04 | ⏸ 그래픽 인트로(2.8초)·아웃트로(3.8초)만 있음 — **가르치는 본편 15~20초는 마이크 직접 촬영 대기** | 1080×1920 · 30fps · 무음 |
 
 *끝. 이 문서와 같은 내용이 Google Drive 폴더 「인스타_3계정_1주차_업로드완성본_2026-12-22」에도 있습니다.*
