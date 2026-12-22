@@ -197,7 +197,7 @@
 
 **릴스 01 · 1강 do (do without · do the laundry) — 캡션 (미리보기)**
 ```text
-미국 카페에서 "I want a latte"라고 말하셨나요? 원어민은 I'll do a latte라고 말해요. do는 동작이 뻔할 때 꺼내 쓰는 동사예요.
+수능·토익은 그렇게 팠는데 미국 카페에선 "I want a latte"밖에 안 나오죠. 원어민은 I'll do a latte라고 말해요. do는 동작이 뻔할 때 꺼내 쓰는 동사예요.
 집안일은 거의 다 do로 말해요. do the dishes, do the laundry, do the cleaning. do without은 '없이 지내다'예요. "I probably could have done without the countries of origin." 원산지 얘기까지는 안 해도 됐을 텐데, 그런 뜻이에요.
 오늘은 do 하나로 주문하고, 빨래하고, 불평까지 해 보세요.
 저장해 두고, 다음 편 2강 get에서 또 만나요.
@@ -213,7 +213,7 @@
 
 **릴스 02 · 2강 get (get over · get out of) — 캡션 (미리보기)**
 ```text
-전화했는데 안 받아요. 이걸 영어로 하면 I called, but nobody answered가 먼저 떠오르죠. 원어민은 전화가 연결되지 않을 때 이렇게 말해요. I can't get through.
+전화했는데 안 받아요. 머릿속엔 시험 영어로 배운 I called, but nobody answered만 맴돌죠. 원어민은 전화가 연결되지 않을 때 이렇게 말해요. I can't get through.
 get 뒤에 방향만 바꿔 끼우면 뜻이 바뀌어요. over는 위로 넘어가는 그림이라 It took me a week to get over the flu. 감기에서 회복하는 데 일주일 걸렸어요. out of는 밖으로 빠져나오는 그림이라 How do I get out of this meeting? 이 회의에서 어떻게 빠져나오죠?
 오늘은 get 하나에 방향을 하나씩 붙여 말해 보세요.
 저장해 두고, 다음 편 3강 take에서 또 만나요.
@@ -229,7 +229,7 @@ get over와 get out of 중에 어느 쪽이 먼저 입에 붙을 것 같나요? 
 
 **릴스 03 · 3강 take (take it easy · take care of) — 캡션 (미리보기)**
 ```text
-문장 네 개를 먼저 말해 볼게요. 신발 벗어. 쓰레기 내놓을게. 이 일은 내가 맡을게. 내 일 좀 대신 맡아 줄래? 네 문장 다 take로 말해요. take off, take out, take on, take over.
+수능·토익 단어는 다 아는데 막상 이 네 문장은 입에서 안 나오죠. 신발 벗어. 쓰레기 내놓을게. 이 일은 내가 맡을게. 내 일 좀 대신 맡아 줄래? 네 문장 다 take로 말해요. take off, take out, take on, take over.
 헤어질 때 Goodbye 대신 take it easy라고 해요. 직역하면 '무리하지 마'인데, 인사로 통째로 써요. take care of는 맡아서 처리하다, 돌보다. "Don't worry, I'll take care of everything tomorrow." 걱정 마, 내일 내가 다 처리할게.
 오늘은 take 하나로 주도권을 잡아 보세요.
 저장해 두고, 다음 편 4강 put & set에서 또 만나요.
@@ -245,7 +245,7 @@ take it easy와 take care of 중에 어느 쪽이 먼저 입에 붙을 것 같�
 
 **릴스 04 · 4강 put & set (put up with) — 캡션 (미리보기)**
 ```text
-미루지 마세요. 이걸 영어로 하면 Don't delay가 먼저 떠오르죠. 원어민은 이렇게 말해요. Don't put it off.
+미루지 마세요. 시험 때 외운 Don't delay가 먼저 떠오르죠. 원어민은 이렇게 말해요. Don't put it off.
 put 하나만 해도 put on, put off, put in, put away, put up with. 다 다른 뜻인데 동사는 같아요. up with는 위에 이고 버티는 그림이에요. "I can't put up with the noise anymore." 그 소음을 더는 못 참겠어요. put up with는 with까지가 한 덩어리예요. 참는 대상이 with 뒤에 와요.
 오늘은 put up with 하나로 참는 말을 끝내 보세요.
 저장해 두고, 다음 편에서 또 만나요.
@@ -267,7 +267,7 @@ put up with와 put off 중에 어느 쪽이 먼저 입에 붙을 것 같나요? 
 
 **캡션**
 ```text
-동사구가 안 외워지는 건 동사 때문이 아니에요. 뒤에 붙는 말, 전치사·부사 때문이에요.
+시험 영어는 배웠는데 동사구만 나오면 막히죠. 안 외워지는 건 동사 때문이 아니에요. 뒤에 붙는 말, 전치사·부사 때문이에요.
 on은 닿아 있음, off는 떨어짐, up은 위로·끝까지, out은 밖으로. 열 개를 그림 한 장에 담았어요.
 처음 보는 동사구가 나오면 동사와 뒤의 말을 나눠서 두 그림을 겹쳐 보세요. turn down이면 돌려서 아래로 — 거절, 줄임이에요.
 저장해 두고, 모르는 동사구가 나오면 이 그림부터 꺼내 보세요.
@@ -290,7 +290,7 @@ on은 닿아 있음, off는 떨어짐, up은 위로·끝까지, out은 밖으로
 
 **캡션**
 ```text
-make는 만들어 내는 쪽, give는 내주는 쪽이에요.
+수능·토익에선 make가 '만들다', give가 '주다'로 끝나죠. 그런데 원어민 속에선 make는 만들어 내는 쪽, give는 내주는 쪽이에요.
 make up은 둘이 다시 하나로 완성되니까 화해, 없던 이야기를 끝까지 만들어 내면 지어내다는 뜻이 돼요. make it은 거기까지 가서 해냈다는 그림이에요. Sorry, I can't make it. 한 문장이면 약속 거절이 끝나요.
 give up은 손을 놓아 버리는 것, give in은 상대에게 안으로 굽히는 거예요. He finally gave in.은 결국 져 줬다는 뜻이고요.
 —
