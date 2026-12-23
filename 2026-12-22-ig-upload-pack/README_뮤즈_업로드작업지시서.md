@@ -3,7 +3,7 @@
 - 작성: 2026-12-21 · 뚜비(Pickle) · **제작·검수 완료 · 업로드 대기**
 - **최종 갱신(수정일): 2026-12-23** — ① `@howtosee.art` 캐러셀 01 **울트라마린 수정본**(`01.png`~`06.png`·`캡션.txt`·`고정댓글.txt` 해요체 전면 수정, 커밋 `07712cbeaedbd7ff0c0c0134700853481e0e4bd5`, `tone_check.py` PASS 0/0) ② `@mike.decodes.korean` **그라시아 16장 릴스 v2** 공식 수채화 에셋으로 제작 완료(커밋 `4d3fa9e3f69898d72ff7a2b8bcc213c4ff3e6392`, Drive `릴스.mp4` `19vEH1BFEzpe_w1BxT4c_ybx81OOIcUIR`) ③ 뮤즈 12/23 회신 반영(오늘 예약 완료 2건)
 - 갱신 이력: 2026-12-22 — `@mike.do.ingles` **1~5강 4패턴 캐러셀 5편**(`캐러셀_03`~`캐러셀_07`, 30장 + 캡션·고정댓글) 추가
-- 검수 상태: `tone_check.py` PASS(FAIL 0 / WARN 0) · 위치 정보 0건(지역·위치 문구 없음)
+- 검수 상태: 수록 캡션·고정댓글 `tone_check.py` PASS(FAIL 0 / WARN 0) · 위치 정보 0건(지역·위치 문구 없음)
 - 대상 계정: `@howtosee.art` · `@mike.decodes.korean` · `@mike.do.ingles`
 - 이 문서는 **업로드 전용 작업지시서**입니다. 문구·캡션·이미지·영상은 한 글자도 고치지 말고, 아래 순서대로 **그대로 복사**해 업로드한 뒤 **영구 URL과 게시 시각만** 회신해 주세요.
 
