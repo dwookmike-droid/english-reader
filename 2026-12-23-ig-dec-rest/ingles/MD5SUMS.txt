@@ -1,10 +1,10 @@
 bff6ce2b39de6dbbd49d060a8d122c14  ./릴스_C1_03강_take_BeforeAfter/고정댓글.txt
-cd250ba28e12e70d7ad0c30a3d813356  ./릴스_C1_03강_take_BeforeAfter/릴스.mp4
+4aeb052a73e9935b144f4b3506beeba8  ./릴스_C1_03강_take_BeforeAfter/릴스.mp4
 40e9b98016c29ef8432b178a7a5ff226  ./릴스_C1_03강_take_BeforeAfter/캡션.txt
 5de1a696a4f230421d2a732a9e5d1e3b  ./릴스_C2_05강_make_give_BeforeAfter/고정댓글.txt
-d2635336e2a20fc3b8f57e86976e4eb3  ./릴스_C2_05강_make_give_BeforeAfter/릴스.mp4
+e33970f151fe883d95e54b8ba1fcca09  ./릴스_C2_05강_make_give_BeforeAfter/릴스.mp4
 67c22dc3165af4bd09679a5bc25f5593  ./릴스_C2_05강_make_give_BeforeAfter/캡션.txt
-96e3d7ae01afb2fbd56d5e7fb1642f1b  ./캐러셀_A1_6강_go_come_4패턴/01.png
+45ec3838093714483f50c397c694cad2  ./캐러셀_A1_6강_go_come_4패턴/01.png
 aa5c9da29b205069e5110697d5025f1f  ./캐러셀_A1_6강_go_come_4패턴/02.png
 013fcd700261fbce27b31b8d1ef402a3  ./캐러셀_A1_6강_go_come_4패턴/03.png
 0430ba0a6b8c8b2ad494d363df4eacd1  ./캐러셀_A1_6강_go_come_4패턴/04.png
@@ -12,7 +12,7 @@ aa5c9da29b205069e5110697d5025f1f  ./캐러셀_A1_6강_go_come_4패턴/02.png
 0a14be976283c7d559e28ca7095a13c8  ./캐러셀_A1_6강_go_come_4패턴/06.png
 94a08bd776a52262b0b5828137f660a1  ./캐러셀_A1_6강_go_come_4패턴/고정댓글.txt
 e30e7dc88745df109010a78a57f4df32  ./캐러셀_A1_6강_go_come_4패턴/캡션.txt
-4d45609e3996151405b6ec1011ae96ef  ./캐러셀_A2_7강_turn_look_4패턴/01.png
+fd49708637828c323be6339f33402818  ./캐러셀_A2_7강_turn_look_4패턴/01.png
 b3028e1f1cc848fd287431e24fb60690  ./캐러셀_A2_7강_turn_look_4패턴/02.png
 7c7a6d028c632ab2d91f7637495a453a  ./캐러셀_A2_7강_turn_look_4패턴/03.png
 4889b16dca9a899a412ba08e85503567  ./캐러셀_A2_7강_turn_look_4패턴/04.png
@@ -20,7 +20,7 @@ eb57b663d5ccb113f70c5557c9af69c3  ./캐러셀_A2_7강_turn_look_4패턴/05.png
 08997fa32ccb7e7c4487c61c66fc0feb  ./캐러셀_A2_7강_turn_look_4패턴/06.png
 ff312a95b42bf138978fa59b379d4293  ./캐러셀_A2_7강_turn_look_4패턴/고정댓글.txt
 ab4c8fe335e445adae673c53ec8e2462  ./캐러셀_A2_7강_turn_look_4패턴/캡션.txt
-3f988ec836c9e22799515a062be18cdf  ./캐러셀_A3_8강_조립_4패턴/01.png
+a1f0697b4d28555061be58bb332ba6e2  ./캐러셀_A3_8강_조립_4패턴/01.png
 61b58c793c4aa6437a40bcdc84a30674  ./캐러셀_A3_8강_조립_4패턴/02.png
 657d9deee7e283d665a2d10eac1f035a  ./캐러셀_A3_8강_조립_4패턴/03.png
 9e2b37f144ac97ee6391b4576443268c  ./캐러셀_A3_8강_조립_4패턴/04.png
@@ -28,7 +28,7 @@ d725a1278b60c81c4bb96d400279b967  ./캐러셀_A3_8강_조립_4패턴/05.png
 57ec2ab8eeae9d5b7886af27d34daa56  ./캐러셀_A3_8강_조립_4패턴/06.png
 7038099f70a8bcc86acbb7afe7c3d44e  ./캐러셀_A3_8강_조립_4패턴/고정댓글.txt
 c6e721c67353323ad09f2847a79b6033  ./캐러셀_A3_8강_조립_4패턴/캡션.txt
-4f2dc691b797f69f05c96668cafc8cb7  ./캐러셀_B1_아직도_라고하세요_1탄/01.png
+a3c5f254a6671e93fbc37057f1a044c9  ./캐러셀_B1_아직도_라고하세요_1탄/01.png
 905ef6197c9e04dd3ab808b27d462cd5  ./캐러셀_B1_아직도_라고하세요_1탄/02.png
 1aca97bd951f84b51f2d072617cc37e6  ./캐러셀_B1_아직도_라고하세요_1탄/03.png
 5d032b0fd99b5856760a5f25b1d5b04b  ./캐러셀_B1_아직도_라고하세요_1탄/04.png
@@ -36,7 +36,7 @@ c6e721c67353323ad09f2847a79b6033  ./캐러셀_A3_8강_조립_4패턴/캡션.txt
 22b9b05820b86e248d64990057af3d61  ./캐러셀_B1_아직도_라고하세요_1탄/06.png
 a9923899318daa01c609772ad39188d8  ./캐러셀_B1_아직도_라고하세요_1탄/고정댓글.txt
 60590d05cc1425007d113ee49ed68857  ./캐러셀_B1_아직도_라고하세요_1탄/캡션.txt
-a05a6e9940579e2a0323d67e10571497  ./캐러셀_B2_아직도_라고하세요_2탄/01.png
+947fa1ec5179aec8331239fbe9f4539f  ./캐러셀_B2_아직도_라고하세요_2탄/01.png
 6f7db29ea5ea5440150578adf2802024  ./캐러셀_B2_아직도_라고하세요_2탄/02.png
 3d26cbeac11b15d998f8390d32b47961  ./캐러셀_B2_아직도_라고하세요_2탄/03.png
 87eb2a5b4d8fec4f03f6ac8adc012c0c  ./캐러셀_B2_아직도_라고하세요_2탄/04.png
