@@ -22,7 +22,7 @@
 | 날짜 | 요일 | 시각(KST) | 템플릿 | 종류 | 폴더 | 소재 | 상태 |
 |---|---|---|---|---|---|---|---|
 | 12/24 | 목 | 19:00 | **A** | 캐러셀 6장 | `캐러셀_A1_6강_go_come_4패턴` | 6강 go & come · 4패턴 (go through · go ahead · come up with · come across) | ✅ 예약발행 |
-| 12/25 | 금 | 19:00 | **B** | 캐러셀 6장 | `캐러셀_B1_아직도_라고하세요_1탄` | 1탄 · 1·3·4·5강 오답→정답 1:1 대조 (do · take off · put off · make up) | ✅ 예약발행 |
+| 12/25 | 금 | 19:00 | **B** | 캐러셀 6장 | `캐러셀_B1_아직도_라고하세요_1탄` | 1탄 · 1·3·4·5강 오답→정답 1:1 대조 (do · take off · put off · make out) | ✅ 예약발행 |
 | 12/26 | 토 | 19:00 | **C** | 릴스 31.5초 | `릴스_C1_03강_take_BeforeAfter` | 3강 take Before vs After (원본 16:9 실영상 2편 + 자막) | ✅ 예약발행 |
 | 12/28 | 월 | 19:00 | **C** | 릴스 31.5초 | `릴스_C2_05강_make_give_BeforeAfter` | 5강 make & give Before vs After (원본 16:9 실영상 2편 + 자막) | ✅ 예약발행 |
 | 12/29 | 화 | 19:00 | **A** | 캐러셀 6장 | `캐러셀_A2_7강_turn_look_4패턴` | 7강 turn & look · 4패턴 (turn out · turn down · look into · look forward to) | ✅ 예약발행 |
@@ -112,19 +112,19 @@ through는 안을 뚫고 지나가는 그림, ahead는 앞으로 나아가는 �
 
 ```text
 시험 영어로는 맞게 썼는데, 입에서 안 나오는 문장이 있어요. 원어민은 같은 뜻을 더 짧은 동사구로 말해요.
-I'll do a large, please. (큰 걸로 할게요) Take off your shoes. (신발 벗어 주세요) Don't put it off. (미루지 마요) We made up. (화해했어요)
-I want, remove, delay, apologized처럼 길게 돌아가지 않아도 돼요. do, take off, put off, make up 하나면 말이 짧아지고 입에 붙어요.
+I'll do a large, please. (큰 걸로 할게요) Take off your shoes. (신발 벗어 주세요) Don't put it off. (미루지 마요) I can't make out what he's saying. (그가 뭐라고 하는지 못 알아듣겠어요)
+I want, remove, delay, understand처럼 길게 돌아가지 않아도 돼요. do, take off, put off, make out 하나면 말이 짧아지고 입에 붙어요.
 저장해 두고, 다음에 같은 말을 하게 될 때 한 번만 꺼내 보세요.
 —
 쉬운 동사구로 살아남기 · 아직도 ~라고 하세요? 1탄
-오늘 네 개 중에 제일 자주 쓸 것 같은 말은? I'll do / take off / put off / make up
+오늘 네 개 중에 제일 자주 쓸 것 같은 말은? I'll do / take off / put off / make out
 #쉬운동사구 #영어회화 #영어공부
 ```
 
 **고정댓글.txt**
 
 ```text
-오늘 네 개 중에 제일 자주 쓸 것 같은 말은? I'll do / take off / put off / make up
+오늘 네 개 중에 제일 자주 쓸 것 같은 말은? I'll do / take off / put off / make out
 ```
 
 ### 12/26 (토) 19:00 · `릴스_C1_03강_take_BeforeAfter` (템플릿 C)
