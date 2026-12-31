@@ -19,5 +19,5 @@ af55025893596d9fb9f8a2359e83c4be  ./ingles/고정댓글.txt
 123119b23c25d8a8e93f37836d54ae1a  ./ingles/자료.pdf
 05de29ef478bdda2a6a9d97ee6559384  ./ingles/캡션.txt
 52a03ea7b81437bd434e4fd4bdcae677  ./ingles/커버.png
-113c345fce2533c3013f275cee01067a  ./뮤즈_검수_및_포스팅_SOP_2026-12-31.md
+effc76383c958063909b7b8120f37d1b  ./뮤즈_검수_및_포스팅_SOP_2026-12-31.md
 fb3a5ced0271f932c79c1767de8f3ff4  ./뮤즈_발행지시서_2026-12-31_파일럿.md
